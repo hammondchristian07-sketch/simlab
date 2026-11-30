@@ -7,27 +7,11 @@
   },
   "sims": [
     {
-      "id": "orbits",
-      "title": "Orbits",
-      "description": "N-body gravity. Drag to fling planets around a star.",
-      "icon": "🪐",
-      "color": "#2b2350",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "flock",
-      "title": "Flock",
-      "description": "Boids flocking. Touch to attract, two fingers to scatter.",
-      "icon": "🐦",
-      "color": "#173a3a",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "life",
-      "title": "Life",
-      "description": "Conway's Game of Life. Paint cells, hit play.",
-      "icon": "🧬",
-      "color": "#1f3a1f",
+      "id": "earth",
+      "title": "Earth",
+      "description": "World simulation from real 2025 data: climate physics, life and 169 countries. Write your own rules and rerun.",
+      "icon": "🌍",
+      "color": "#16324a",
       "added": "2026-11-30"
     }
   ]

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0d14">
+<title>Earth</title>
+<style>
+:root { --bg:#0b0d14; --panel:#131724; --card:#181d2c; --line:#262c3f; --text:#e8ebf3; --dim:#8a91a6; --faint:#5a6178; --accent:#7aa2ff; --warn:#ff8a65; --good:#66d19e; --bad:#ff6b6b; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html,body { margin:0; background:var(--bg); color:var(--text); font:14px/1.35 system-ui,-apple-system,Roboto,sans-serif; }
+body { padding-bottom:40px; }
+button { font:inherit; color:inherit; }
+header { position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 12px 6px; display:flex; align-items:center; gap:8px; border-bottom:1px solid var(--line); }
+.back { width:38px; height:38px; border-radius:11px; display:grid; place-items:center; background:var(--card); border:1px solid var(--line); color:var(--text); text-decoration:none; font-size:22px; flex:none; }
+.yr { flex:1; min-width:0; }
+.yr b { font-size:24px; letter-spacing:-.5px; font-variant-numeric:tabular-nums; }
+.yr small { display:block; color:var(--dim); font-size:11px; margin-top:-2px; }
+.hbtn { height:38px; min-width:38px; padding:0 10px; border-radius:11px; border:1px solid var(--line); background:var(--card); font-size:15px; flex:none; }
+.hbtn.primary { background:var(--accent); color:#0b0d14; border-color:var(--accent); font-weight:600; }
+#chips { display:flex; gap:6px; overflow-x:auto; padding:8px 12px; scrollbar-width:none; }
+#chips::-webkit-scrollbar { display:none; }
+.chip { flex:none; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:5px 9px; font-size:12px; white-space:nowrap; }
+.chip b { font-size:14px; font-variant-numeric:tabular-nums; }
+.chip .d { font-size:11px; margin-left:3px; }
+.up { color:var(--warn); } .down { color:#7ec8ff; }
+#mapWrap { position:relative; margin:0 8px; }
+#map { width:100%; display:block; border-radius:12px; background:#070a12; touch-action:manipulation; }
+#legend { display:flex; align-items:center; gap:6px; font-size:11px; color:var(--dim); padding:4px 12px 0; }
+#legend canvas { flex:1; height:8px; border-radius:4px; }
+#layers { display:flex; gap:6px; overflow-x:auto; padding:8px 12px 4px; scrollbar-width:none; }
+#layers::-webkit-scrollbar { display:none; }
+.pill { flex:none; height:30px; padding:0 12px; border-radius:15px; border:1px solid var(--line); background:var(--card); font-size:13px; color:var(--dim); }
+.pill.on { background:#24304f; border-color:#3f5590; color:var(--text); }
+#tabs { position:sticky; top:59px; z-index:15; display:flex; background:var(--bg); border-bottom:1px solid var(--line); margin-top:6px; }
+#tabs button { flex:1; height:42px; background:none; border:none; color:var(--dim); font-size:14px; border-bottom:2px solid transparent; }
+#tabs button.on { color:var(--text); border-bottom-color:var(--accent); }
+.tab { display:none; padding:12px; }
+.tab.on { display:block; }
+#charts { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.cc { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 8px 4px; }
+.cc .h { display:flex; justify-content:space-between; font-size:11px; color:var(--dim); }
+.cc .h b { color:var(--text); font-size:13px; }
+.cc canvas { width:100%; height:70px; display:block; }
+.ghostkey { font-size:11px; color:var(--dim); margin:0 0 8px; display:flex; gap:14px; }
+.ghostkey i { display:inline-block; width:14px; height:2px; vertical-align:middle; margin-right:5px; }
+.banner { background:#2a2140; border:1px solid #4a3b73; border-radius:12px; padding:10px 12px; margin-bottom:10px; font-size:13px; display:flex; align-items:center; gap:10px; }
+.banner button { margin-left:auto; flex:none; }
+.rule { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+.rule.off { opacity:.5; }
+.rule .top { display:flex; align-items:center; gap:8px; }
+.rule .nm { font-weight:600; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.rule pre { margin:6px 0 0; font:12px/1.4 ui-monospace,Menlo,Consolas,monospace; color:#b9c3e0; white-space:pre-wrap; word-break:break-word; }
+.rule .err { color:var(--bad); font-size:12px; margin-top:4px; }
+.sw { position:relative; width:40px; height:24px; flex:none; }
+.sw input { opacity:0; width:0; height:0; }
+.sw span { position:absolute; inset:0; background:#2c3348; border-radius:12px; transition:.15s; }
+.sw span:before { content:''; position:absolute; width:18px; height:18px; left:3px; top:3px; background:#fff; border-radius:50%; transition:.15s; }
+.sw input:checked + span { background:var(--accent); }
+.sw input:checked + span:before { transform:translateX(16px); }
+.ibtn { background:none; border:none; color:var(--dim); font-size:16px; padding:4px 6px; }
+.btn { height:40px; padding:0 14px; border-radius:10px; border:1px solid var(--line); background:var(--card); font-size:14px; }
+.btn.primary { background:var(--accent); color:#0b0d14; border-color:var(--accent); font-weight:600; }
+.btn.wide { width:100%; }
+.row { display:flex; gap:8px; }
+h3 { font-size:13px; text-transform:uppercase; letter-spacing:.6px; color:var(--dim); margin:16px 0 8px; font-weight:600; }
+.ex { background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:9px 12px; margin-bottom:6px; display:flex; gap:10px; align-items:center; }
+.ex div { flex:1; min-width:0; } .ex small { color:var(--dim); display:block; }
+.const { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+.const .t { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+.const .t b { font-variant-numeric:tabular-nums; }
+.const .t b.changed { color:var(--accent); }
+.const small { color:var(--dim); font-size:12px; display:block; }
+.const input[type=range] { width:100%; accent-color:var(--accent); margin:6px 0 0; }
+.ev { display:flex; gap:10px; padding:8px 2px; border-bottom:1px solid var(--line); }
+.ev .y { color:var(--dim); width:40px; flex:none; font-variant-numeric:tabular-nums; }
+.ev .i { width:20px; flex:none; text-align:center; }
+.sheet { position:fixed; inset:0; z-index:50; background:rgba(0,0,0,.55); display:none; align-items:flex-end; }
+.sheet.on { display:flex; }
+.sheet > div { background:var(--panel); width:100%; max-height:92vh; overflow:auto; border-radius:18px 18px 0 0; padding:14px 14px 28px; border-top:1px solid var(--line); }
+.sheet h2 { margin:0 0 10px; font-size:18px; display:flex; align-items:center; gap:8px; }
+.sheet h2 .x { margin-left:auto; }
+textarea { width:100%; min-height:140px; background:#0b0e17; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px; font:14px/1.45 ui-monospace,Menlo,Consolas,monospace; resize:vertical; }
+input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:0 10px; font-size:15px; margin-bottom:8px; }
+.status { font-size:13px; margin:6px 0 10px; min-height:18px; }
+.status.ok { color:var(--good); } .status.bad { color:var(--bad); }
+.ins { display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; scrollbar-width:none; }
+.ins button { flex:none; height:30px; padding:0 10px; border-radius:8px; border:1px solid var(--line); background:var(--card); font:12px ui-monospace,Menlo,monospace; color:#b9c3e0; }
+.ins.kw button { color:#ffcb6b; }
+.help { font-size:12px; color:var(--dim); background:var(--card); border-radius:10px; padding:10px; margin-top:10px; }
+.help code { color:#b9c3e0; }
+.kv { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+.kv div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+.kv small { color:var(--dim); display:block; font-size:11px; }
+.kv b { font-size:15px; }
+#cSpark { width:100%; height:80px; margin-top:8px; }
+.toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#24304f; border:1px solid #3f5590; border-radius:12px; padding:10px 14px; z-index:60; font-size:13px; max-width:90vw; opacity:0; transition:opacity .3s; pointer-events:none; }
+.toast.on { opacity:1; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../../">‹</a>
+  <div class="yr"><b id="year">2025</b><small id="sub">Real Earth · 2025 baseline</small></div>
+  <button class="hbtn" id="speed">5×</button>
+  <button class="hbtn" id="skip" title="Jump to end">⏭</button>
+  <button class="hbtn primary" id="play">▶</button>
+</header>
+<div id="chips"></div>
+<div id="mapWrap"><canvas id="map"></canvas></div>
+<div id="legend"><span id="lgLo"></span><canvas id="lgBar" width="200" height="8"></canvas><span id="lgHi"></span></div>
+<div id="layers"></div>
+<div id="tabs">
+  <button data-t="charts" class="on">Charts</button>
+  <button data-t="rules">Rules</button>
+  <button data-t="world">World</button>
+  <button data-t="events">Events</button>
+</div>
+
+<div class="tab on" id="t-charts">
+  <div class="ghostkey"><span><i style="background:var(--accent)"></i>This run</span><span><i style="background:#5a6178"></i>Previous run</span></div>
+  <div id="charts"></div>
+</div>
+
+<div class="tab" id="t-rules">
+  <div class="banner" id="rulesBanner" style="display:none">Rules changed. <button class="btn primary" onclick="rerun()">Rerun</button></div>
+  <div id="ruleList"></div>
+  <button class="btn primary wide" onclick="openEditor()">+ New rule</button>
+  <h3>Example rules — tap + to add</h3>
+  <div id="examples"></div>
+  <div class="help">
+    <b>How rules work.</b> Every simulated year, each enabled rule is checked top to bottom.
+    Start with <code>IF</code>, <code>AT YEAR</code>, <code>EVERY n YEARS</code>, <code>ONCE</code> or <code>EACH COUNTRY</code>, then <code>THEN</code> and one or more actions
+    separated by <code>;</code> or new lines. Actions change a value with <code>=</code> <code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code>,
+    write to the event log with <code>log "text {value}"</code>, or pause with <code>stop</code>.
+    Combine conditions with <code>and</code>, <code>or</code>, <code>not</code>. Text compares ignore case: <code>region == "asia"</code>.
+  </div>
+</div>
+
+<div class="tab" id="t-world">
+  <div class="banner" id="worldBanner" style="display:none">Settings changed. <button class="btn primary" onclick="rerun()">Rerun</button></div>
+  <div id="consts"></div>
+  <div class="row" style="margin-top:6px"><button class="btn wide" onclick="resetConsts()">Reset to real Earth</button></div>
+  <div class="help">These are starting conditions. The world always begins from real 2025 data (169 countries from Our World in Data, Natural Earth borders); the climate is spun up from 1850 so ocean heat lag is realistic. Changing a planet value means "what if this changed in 2025". Models are simplified for cause-and-effect, not a forecast.</div>
+</div>
+
+<div class="tab" id="t-events"><div id="evList"></div></div>
+
+<div class="sheet" id="editor"><div>
+  <h2><span id="edTitle">New rule</span><button class="btn x" onclick="closeSheet('editor')">✕</button></h2>
+  <input type="text" id="edName" placeholder="Rule name (optional)">
+  <textarea id="edText" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder='IF warming > 2 THEN cleanGrowth += 1'></textarea>
+  <div class="status" id="edStatus"></div>
+  <div class="ins kw" id="insKw"></div>
+  <div class="ins" id="insG"></div>
+  <div class="ins" id="insC"></div>
+  <div class="ins" id="insF"></div>
+  <div class="row" style="margin-top:8px">
+    <button class="btn" id="edDelete" onclick="deleteRule()">Delete</button>
+    <button class="btn primary" style="flex:1" onclick="saveRule()">Save</button>
+  </div>
+  <div class="help" id="edHelp"></div>
+</div></div>
+
+<div class="sheet" id="country"><div>
+  <h2><span id="cName"></span><button class="btn x" onclick="closeSheet('country')">✕</button></h2>
+  <div class="kv" id="cKv"></div>
+  <canvas id="cSpark"></canvas>
+  <div style="font-size:11px;color:var(--dim)">Population since 2025</div>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="engine.js"></script>
+<script src="rules.js"></script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('earth.' + k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('earth.' + k, JSON.stringify(v)); } catch {} },
+};
+
+// ---------- state ----------
+let DATA = null, world = null, ghost = null, playing = false, speedIdx = 1, acc = 0, layer = 'warming', selected = null, editing = null;
+const SPEEDS = [1, 5, 20, 60];
+let consts = store.get('consts', {});
+let rules = store.get('rules', null);
+let compiled = [];
+let rulesDirty = false, worldDirty = false;
+
+const EXAMPLES = [
+  ['The Sun dims 3% in 2040', 'AT YEAR 2040 THEN solar *= 0.97\n  log "The Sun dims to {solar} W/m²"'],
+  ['Global carbon tax at 1.5 °C', 'ONCE IF warming > 1.5 THEN cleanGrowth *= 3; efficiency += 1\n  log "Carbon tax passed at {warming} °C"'],
+  ['Asteroid impact in 2060', 'AT YEAR 2060 THEN dust = 40; log "Asteroid impact! Skies go dark"'],
+  ['Supervolcano every 100 years', 'EVERY 100 YEARS THEN dust += 25; log "Supervolcano erupts"'],
+  ['Pandemic in 2035', 'AT YEAR 2035 THEN deathRate *= 1.6; log "Pandemic begins"\nAT YEAR 2038 THEN deathRate /= 1.6; log "Pandemic ends"'],
+  ['Carbon capture scales up', 'IF year >= 2040 THEN carbonCapture = min(20, (year - 2040) * 0.5)'],
+  ['Rich countries go 100% clean by 2050', 'EACH COUNTRY IF gdpPerCap > 40000 and year >= 2050 THEN clean = 100'],
+  ['Famine triggers aid', 'EACH COUNTRY IF food < 0.85 THEN gdpPerCap *= 1.02; deathRate = 0.95'],
+  ['Wars spread under heat', 'EACH COUNTRY IF localWarming > 3 and chance(0.02) THEN war = 1'],
+  ['Moon pushes Earth to longer days', 'EVERY 10 YEARS THEN dayLength += 2'],
+  ['Gravity doubles in 2030', 'AT YEAR 2030 THEN gravity = 19.6; log "Gravity doubles!"'],
+  ['Solar shield (geoengineering)', 'IF warming > 2 THEN albedo = min(0.05, albedo + 0.005)\nIF warming < 1.5 THEN albedo = max(0, albedo - 0.005)'],
+  ['Baby boom in Europe', 'EACH COUNTRY IF region == "Europe" THEN birthRate = 1.8'],
+  ['Stop when humanity collapses', 'ONCE IF population < 4 THEN log "Population fell under 4 billion"; stop'],
+];
+if (!rules) rules = [
+  { id: 1, name: EXAMPLES[1][0], text: EXAMPLES[1][1], on: false },
+  { id: 2, name: EXAMPLES[2][0], text: EXAMPLES[2][1], on: false },
+];
+
+// ---------- formatting ----------
+const fmt = {
+  warming: v => (v >= 0 ? '+' : '') + v.toFixed(2) + ' °C', co2: v => Math.round(v) + ' ppm', pop: v => (v / 1e9).toFixed(2) + ' B',
+  gdp: v => '$' + (v / 1e12 >= 1000 ? (v / 1e15).toFixed(2) + ' Q' : Math.round(v / 1e12) + ' T'), seaLevel: v => (v >= 0 ? '+' : '') + v.toFixed(2) + ' m',
+  biodiversity: v => Math.round(v * 100) + '%', forest: v => v.toFixed(1) + '%', cleanShare: v => Math.round(v) + '%', emissions: v => v.toFixed(1) + ' Gt',
+  foodRatio: v => v.toFixed(2) + '×', oceanPH: v => v.toFixed(2), ice: v => v.toFixed(1) + '%', conflicts: v => String(v), meanTemp: v => v.toFixed(1) + ' °C',
+  npp: v => Math.round(v * 100) + '%', fish: v => Math.round(v * 100) + '%',
+};
+const CHIPS = [['🌡️', 'warming', 'Warming'], ['🏭', 'co2', 'CO₂'], ['👥', 'pop', 'People'], ['💰', 'gdp', 'GDP'], ['🌊', 'seaLevel', 'Sea'], ['🦋', 'biodiversity', 'Life'], ['🌳', 'forest', 'Forest'], ['🌾', 'foodRatio', 'Food'], ['⚡', 'cleanShare', 'Clean'], ['⚔️', 'conflicts', 'Wars']];
+const CHARTS = [['warming', 'Warming'], ['co2', 'CO₂'], ['pop', 'Population'], ['gdp', 'World GDP'], ['emissions', 'Emissions'], ['cleanShare', 'Clean energy'],
+  ['seaLevel', 'Sea level'], ['biodiversity', 'Biodiversity'], ['forest', 'Forest cover'], ['foodRatio', 'Food supply'], ['ice', 'Ice cover'], ['oceanPH', 'Ocean pH'], ['conflicts', 'Wars'], ['fish', 'Fish stocks']];
+
+// ---------- map ----------
+const map = $('map'), mctx = map.getContext('2d');
+let proj = null; // {w,h,scale,ox,oy,paths:Map,globe:Path2D}
+function eqEarth(lon, lat) {
+  const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
+  const l = lon * Math.PI / 180, p = lat * Math.PI / 180, t = Math.asin(M * Math.sin(p)), t2 = t * t, t6 = t2 * t2 * t2;
+  return [l * Math.cos(t) / (M * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2))), t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2))];
+}
+function buildProjection() {
+  const dpr = Math.min(devicePixelRatio || 1, 2), cssW = map.clientWidth || innerWidth - 16, cssH = Math.round(cssW / 2.06);
+  map.style.height = cssH + 'px'; map.width = cssW * dpr; map.height = cssH * dpr;
+  const scale = (cssW - 8) / (2 * 2.7066), ox = cssW / 2, oy = cssH / 2;
+  const P = (lon, lat) => { const [x, y] = eqEarth(lon, lat); return [ox + x * scale, oy - y * scale]; };
+  const paths = new Map();
+  for (const c of DATA.countries) {
+    const path = new Path2D();
+    for (const poly of c.poly) for (const ring of poly) {
+      let prevLon = null;
+      ring.forEach(([lon, lat], i) => {
+        const [x, y] = P(lon, lat);
+        if (i === 0 || (prevLon !== null && Math.abs(lon - prevLon) > 180)) path.moveTo(x, y); else path.lineTo(x, y);
+        prevLon = lon;
+      });
+      path.closePath();
+    }
+    paths.set(c.id, path);
+  }
+  const globe = new Path2D();
+  for (let lat = -90; lat <= 90; lat += 2) { const [x, y] = P(-180, lat); lat === -90 ? globe.moveTo(x, y) : globe.lineTo(x, y); }
+  for (let lat = 90; lat >= -90; lat -= 2) { const [x, y] = P(180, lat); globe.lineTo(x, y); }
+  globe.closePath();
+  const bandY = Array.from({ length: Earth.NB + 1 }, (_, i) => P(0, -90 + i * 10)[1]);
+  proj = { cssW, cssH, dpr, P, paths, globe, bandY };
+}
+
+const lerp = (a, b, t) => a + (b - a) * t;
+function ramp(stops, t) {
+  t = Math.max(0, Math.min(1, t));
+  const n = stops.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i, a = stops[i], b = stops[i + 1];
+  return `rgb(${Math.round(lerp(a[0], b[0], f))},${Math.round(lerp(a[1], b[1], f))},${Math.round(lerp(a[2], b[2], f))})`;
+}
+const DIV = [[33, 102, 172], [103, 169, 207], [209, 229, 240], [247, 247, 247], [253, 219, 199], [239, 138, 98], [178, 24, 43]];
+const SEQ = [[13, 8, 135], [126, 3, 168], [204, 71, 120], [248, 149, 64], [240, 249, 33]];
+const GRN = [[165, 0, 38], [244, 109, 67], [254, 224, 139], [166, 217, 106], [26, 152, 80]];
+const TEMP = [[49, 54, 149], [69, 117, 180], [171, 217, 233], [255, 255, 191], [253, 174, 97], [215, 48, 39], [120, 0, 30]];
+const LAYERS = {
+  warming:  { name: 'Warming', stops: DIV, lo: -4, hi: 4, lbl: ['−4 °C', '+4 °C vs pre-industrial'], band: (w, i) => w.T[i] - w.T0[i], v: c => c.anomaly },
+  temp:     { name: 'Temperature', stops: TEMP, lo: -30, hi: 40, lbl: ['−30 °C', '40 °C'], band: (w, i) => w.T[i], v: c => c.localT },
+  pop:      { name: 'Population', stops: DIV, lo: -1, hi: 1, lbl: ['÷10 since 2025', '×10'], v: c => Math.log10(Math.max(1, c.pop) / c.pop0) },
+  wealth:   { name: 'Wealth', stops: SEQ, lo: Math.log10(700), hi: Math.log10(120000), lbl: ['$700/person', '$120k'], v: c => Math.log10(c.gdpcap) },
+  food:     { name: 'Food', stops: GRN, lo: 0.5, hi: 1.25, lbl: ['Famine', 'Plenty'], v: c => c.foodSec },
+  clean:    { name: 'Clean energy', stops: GRN, lo: 0, hi: 1, lbl: ['0%', '100% clean'], v: c => c.clean },
+  co2:      { name: 'Emissions', stops: SEQ, lo: 0, hi: 20, lbl: ['0', '20 t CO₂/person'], v: c => c.co2 * 1e6 / Math.max(1, c.pop) },
+  conflict: { name: 'Stress & war', stops: [[30, 60, 50], [200, 180, 60], [230, 90, 40], [170, 20, 30]], lo: 0, hi: 1, lbl: ['Stable', 'At war'], v: c => c.war ? 1 : Math.min(0.85, c.stress) },
+};
+
+function drawMap() {
+  if (!proj) return;
+  const { dpr, cssW, cssH, paths, globe, bandY } = proj, L = LAYERS[layer], w = world;
+  mctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  mctx.clearRect(0, 0, cssW, cssH);
+  mctx.save(); mctx.clip(globe);
+  for (let i = 0; i < Earth.NB; i++) {
+    const v = L.band ? L.band(w, i) : null;
+    mctx.fillStyle = L.band ? shade(ramp(L.stops, (v - L.lo) / (L.hi - L.lo)), 0.45) : '#0d1a2e';
+    mctx.fillRect(0, bandY[i + 1] - 0.5, cssW, bandY[i] - bandY[i + 1] + 1);
+  }
+  mctx.restore();
+  const byId = new Map(w.countries.map(c => [c.id, c]));
+  mctx.lineWidth = 0.5; mctx.strokeStyle = 'rgba(5,8,15,.8)';
+  for (const d of DATA.countries) {
+    const c = byId.get(d.id), path = paths.get(d.id);
+    if (!c) { mctx.fillStyle = d.name === 'Antarctica' ? (w.T[0] < -10 ? '#dfe6ee' : '#6b7a66') : '#3a4050'; mctx.fill(path); continue; }
+    mctx.fillStyle = c.pop < 1000 ? '#222' : ramp(L.stops, (L.v(c) - L.lo) / (L.hi - L.lo));
+    mctx.fill(path); mctx.stroke(path);
+  }
+  if (selected) { const p = paths.get(selected); if (p) { mctx.lineWidth = 2; mctx.strokeStyle = '#fff'; mctx.stroke(p); } }
+  if (layer === 'conflict') {
+    mctx.font = '11px system-ui';
+    for (const c of w.countries) if (c.war) { const [x, y] = proj.P(c.lon, c.lat); mctx.fillText('⚔️', x - 6, y + 4); }
+  }
+  mctx.strokeStyle = 'rgba(255,255,255,.12)'; mctx.lineWidth = 1; mctx.stroke(globe);
+}
+function shade(rgb, k) { const m = rgb.match(/\d+/g).map(Number); return `rgb(${m.map(x => Math.round(x * k + 10 * (1 - k))).join(',')})`; }
+function drawLegend() {
+  const L = LAYERS[layer], c = $('lgBar'), x = c.getContext('2d');
+  for (let i = 0; i < 200; i++) { x.fillStyle = ramp(L.stops, i / 199); x.fillRect(i, 0, 1, 8); }
+  $('lgLo').textContent = L.lbl[0]; $('lgHi').textContent = L.lbl[1];
+}
+map.addEventListener('click', e => {
+  const r = map.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  let hit = null;
+  for (const [id, p] of proj.paths) if (mctx.isPointInPath(p, x * proj.dpr, y * proj.dpr)) { hit = id; break; }
+  // isPointInPath uses the current transform; reset to identity-scaled check
+  if (!hit) { mctx.setTransform(1, 0, 0, 1, 0, 0); for (const [id, p] of proj.paths) if (mctx.isPointInPath(p, x, y)) { hit = id; break; } }
+  if (hit && world.countries.find(c => c.id === hit)) openCountry(hit);
+});
+
+// ---------- country sheet ----------
+function openCountry(id) { selected = id; $('country').classList.add('on'); renderCountry(); drawMap(); }
+function renderCountry() {
+  const c = world.countries.find(c => c.id === selected); if (!c) return;
+  $('cName').textContent = (c.war ? '⚔️ ' : '') + c.name;
+  const kv = [
+    ['Population', (c.pop / 1e6).toFixed(c.pop < 1e7 ? 2 : 1) + ' M', pct(c.pop / c.pop0)], ['GDP per person', '$' + Math.round(c.gdpcap).toLocaleString(), pct(c.gdpcap / c.gdpcap0)],
+    ['Local temperature', c.localT.toFixed(1) + ' °C', (c.anomaly >= 0 ? '+' : '') + c.anomaly.toFixed(1) + ' vs pre-industrial'], ['Food security', c.foodSec.toFixed(2), c.foodSec < 0.85 ? 'famine' : c.foodSec < 1 ? 'strained' : 'secure'],
+    ['Clean energy', Math.round(c.clean * 100) + '%', ''], ['Emissions', c.co2.toFixed(c.co2 < 10 ? 1 : 0) + ' Mt', (c.co2 * 1e6 / Math.max(1, c.pop)).toFixed(1) + ' t/person'],
+    ['Stress', c.stress.toFixed(2), c.war ? 'at war ' + c.warYears + ' yr' : 'peace'], ['Region', c.sub || c.region, ''],
+  ];
+  $('cKv').innerHTML = kv.map(([k, v, s]) => `<div><small>${k}</small><b>${v}</b>${s ? `<small>${s}</small>` : ''}</div>`).join('');
+  sparkline($('cSpark'), world.history.map((h, i) => (c.hist || [])[i] ?? null), null);
+}
+const pct = r => { const d = (r - 1) * 100; return (d >= 0 ? '+' : '') + (Math.abs(d) >= 100 ? Math.round(d) : d.toFixed(1)) + '% since 2025'; };
+
+// ---------- charts ----------
+function sparkline(cv, data, ghostData) {
+  const dpr = Math.min(devicePixelRatio || 1, 2), W = cv.clientWidth, H = cv.clientHeight;
+  if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+  const x = cv.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, W, H);
+  const all = data.concat(ghostData || []).filter(v => v != null && isFinite(v));
+  if (!all.length) return;
+  let lo = Math.min(...all), hi = Math.max(...all); if (hi - lo < 1e-9) { hi += 1; lo -= 1; }
+  const n = Math.max(data.length, ghostData ? ghostData.length : 0, 2);
+  const line = (arr, col, lw) => { x.strokeStyle = col; x.lineWidth = lw; x.beginPath(); let started = false;
+    arr.forEach((v, i) => { if (v == null || !isFinite(v)) return; const px = i / (n - 1) * (W - 2) + 1, py = H - 3 - (v - lo) / (hi - lo) * (H - 6); started ? x.lineTo(px, py) : x.moveTo(px, py); started = true; }); x.stroke(); };
+  if (ghostData) line(ghostData, '#5a6178', 1.2);
+  line(data, '#7aa2ff', 1.8);
+}
+function buildCharts() {
+  $('charts').innerHTML = CHARTS.map(([k, n]) => `<div class="cc"><div class="h"><span>${n}</span><b id="cv-${k}"></b></div><canvas id="ch-${k}"></canvas></div>`).join('');
+}
+function drawCharts() {
+  if (!$('t-charts').classList.contains('on')) return;
+  const span = world.p.endYear - 2025 + 1;
+  for (const [k] of CHARTS) {
+    const d = world.history.map(h => h[k]); while (d.length < span) d.push(null);
+    const g = ghost ? ghost.map(h => h[k]) : null;
+    sparkline($('ch-' + k), d, g);
+    $('cv-' + k).textContent = fmt[k](world[k]);
+  }
+}
+
+// ---------- header chips ----------
+function drawChips() {
+  const h0 = world.history[0];
+  $('chips').innerHTML = CHIPS.map(([ic, k, n]) => {
+    const v = world[k], base = h0[k]; let d = '';
+    if (world.year > 2025 && k !== 'conflicts') {
+      const diff = v - base, rel = base ? diff / Math.abs(base) : 0;
+      if (Math.abs(rel) > 0.005) d = `<span class="d ${diff > 0 ? 'up' : 'down'}">${diff > 0 ? '▲' : '▼'}</span>`;
+    }
+    return `<div class="chip">${ic} <b>${fmt[k](v)}</b>${d}</div>`;
+  }).join('');
+  $('year').textContent = world.year;
+  const active = compiled.filter(r => r.statements).length;
+  $('sub').textContent = (active ? active + ' rule' + (active > 1 ? 's' : '') + ' active' : 'Real Earth · no rules') + (worldIsCustom() ? ' · custom world' : '');
+}
+const worldIsCustom = () => Object.entries(world.p).some(([k, v]) => Earth.DEFAULTS[k] !== undefined && k !== 'endYear' && +v !== Earth.DEFAULTS[k]);
+
+// ---------- events ----------
+let evShown = 0;
+function drawEvents(force) {
+  if (!force && world.events.length === evShown) return;
+  for (let i = evShown; i < world.events.length; i++) { const e = world.events[i]; if (e.icon === '📜' || e.icon === '🌡️' || e.icon === '🧊' || e.icon === '💀' && !e.country) toast(e.icon + ' ' + e.year + ': ' + e.text); }
+  evShown = world.events.length;
+  if (!$('t-events').classList.contains('on') && !force) return;
+  $('evList').innerHTML = world.events.length ? world.events.slice().reverse().slice(0, 400).map(e =>
+    `<div class="ev" ${e.country ? `onclick="openCountry('${e.country}')"` : ''}><span class="y">${e.year}</span><span class="i">${e.icon}</span><span>${esc(e.text)}</span></div>`).join('')
+    : '<div style="color:var(--dim)">Nothing notable yet. Press ▶.</div>';
+}
+let toastT;
+function toast(t) { const el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 2600); }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+// ---------- rules UI ----------
+function compileAll() {
+  compiled = rules.filter(r => r.on).map(r => { const c = Rules.compile(r.text); return { id: r.id, statements: c.ok ? c.statements : null, state: {} }; });
+}
+function renderRules() {
+  $('ruleList').innerHTML = rules.length ? rules.map(r => {
+    const c = Rules.compile(r.text);
+    return `<div class="rule ${r.on ? '' : 'off'}"><div class="top">
+      <label class="sw"><input type="checkbox" ${r.on ? 'checked' : ''} onchange="toggleRule(${r.id}, this.checked)"><span></span></label>
+      <span class="nm">${esc(r.name || 'Untitled rule')}</span><button class="ibtn" onclick="openEditor(${r.id})">✎</button></div>
+      <pre>${esc(r.text)}</pre>${c.ok ? '' : `<div class="err">Line ${c.line}: ${esc(c.error)}</div>`}</div>`;
+  }).join('') : '<div style="color:var(--dim);margin-bottom:10px">No rules yet. The world runs as real Earth would.</div>';
+  $('examples').innerHTML = EXAMPLES.map(([n, t], i) => `<div class="ex"><div><b>${esc(n)}</b><small>${esc(t.split('\n')[0])}</small></div><button class="btn" onclick="addExample(${i})">+</button></div>`).join('');
+  $('rulesBanner').style.display = rulesDirty ? 'flex' : 'none';
+}
+function saveRules() { store.set('rules', rules); compileAll(); rulesDirty = world.year > 2025; renderRules(); drawChips(); }
+function toggleRule(id, on) { rules.find(r => r.id === id).on = on; saveRules(); }
+function addExample(i) { rules.push({ id: Date.now(), name: EXAMPLES[i][0], text: EXAMPLES[i][1], on: true }); saveRules(); toast('Added "' + EXAMPLES[i][0] + '"'); }
+function openEditor(id) {
+  editing = id ?? null; const r = rules.find(r => r.id === id);
+  $('edTitle').textContent = r ? 'Edit rule' : 'New rule'; $('edName').value = r ? r.name : ''; $('edText').value = r ? r.text : '';
+  $('edDelete').style.display = r ? '' : 'none';
+  validate(); $('editor').classList.add('on'); setTimeout(() => $('edText').focus(), 50);
+}
+function validate() {
+  const t = $('edText').value.trim(), s = $('edStatus');
+  if (!t) { s.className = 'status'; s.textContent = ''; return false; }
+  const c = Rules.compile(t);
+  s.className = 'status ' + (c.ok ? 'ok' : 'bad');
+  s.textContent = c.ok ? '✓ Looks good — ' + c.statements.length + ' statement' + (c.statements.length > 1 ? 's' : '') : '✕ Line ' + c.line + ': ' + c.error;
+  return c.ok;
+}
+function saveRule() {
+  const text = $('edText').value.trim(); if (!text) return closeSheet('editor');
+  const name = $('edName').value.trim() || text.split('\n')[0].slice(0, 40);
+  if (editing != null) Object.assign(rules.find(r => r.id === editing), { name, text });
+  else rules.push({ id: Date.now(), name, text, on: true });
+  saveRules(); closeSheet('editor');
+}
+function deleteRule() { rules = rules.filter(r => r.id !== editing); saveRules(); closeSheet('editor'); }
+function insert(s) {
+  const ta = $('edText'), a = ta.selectionStart, b = ta.selectionEnd, pre = ta.value.slice(0, a);
+  const pad = pre && !/[\s(]$/.test(pre) ? ' ' : '';
+  ta.value = pre + pad + s + ta.value.slice(b); const pos = a + pad.length + s.length; ta.setSelectionRange(pos, pos); ta.focus(); validate();
+}
+function buildInserts() {
+  const mk = (el, items) => { $(el).innerHTML = items.map(([label, ins, title]) => `<button title="${esc(title || '')}" data-i="${esc(ins)}">${esc(label)}</button>`).join('');
+    $(el).querySelectorAll('button').forEach(b => b.onclick = () => insert(b.dataset.i)); };
+  mk('insKw', [['IF', 'IF '], ['THEN', 'THEN '], ['AT YEAR', 'AT YEAR 2040 '], ['EVERY', 'EVERY 10 YEARS '], ['ONCE', 'ONCE '], ['EACH COUNTRY', 'EACH COUNTRY '], ['and', 'and '], ['or', 'or '], ['log', 'log "'], ['stop', 'stop'], [';', '; '], ['>', '> '], ['<', '< '], ['==', '== '], ['=', '= '], ['+=', '+= '], ['*=', '*= ']]);
+  mk('insG', Object.entries(Rules.GLOBAL).map(([k, d]) => [k, k + ' ', d[0] + (d[2] ? '' : ' (read only)')]));
+  mk('insC', Object.entries(Rules.COUNTRY).map(([k, d]) => ['🏳️ ' + k, k + ' ', d[0] + (d[2] ? '' : ' (read only)')]));
+  mk('insF', [['min()', 'min('], ['max()', 'max('], ['chance()', 'chance(0.1)'], ['random()', 'random()'], ['clamp()', 'clamp('], ['abs()', 'abs('], ['round()', 'round(']]);
+  const row = (k, d, c) => `<code>${k}</code> ${esc(d[0])}${d[2] ? '' : ' <i>(read only)</i>'}`;
+  $('edHelp').innerHTML = '<b>World values</b><br>' + Object.entries(Rules.GLOBAL).map(([k, d]) => row(k, d)).join('<br>') +
+    '<br><br><b>Country values</b> (inside <code>EACH COUNTRY</code>)<br>' + Object.entries(Rules.COUNTRY).map(([k, d]) => row(k, d)).join('<br>');
+}
+$('edText').addEventListener('input', validate);
+
+// ---------- world constants UI ----------
+function renderConsts() {
+  let html = '', group = '';
+  for (const [k, label, def, min, max, step, unit, g, help] of Earth.CONSTANTS) {
+    if (min === max) continue;
+    if (g !== group) { html += `<h3>${g}</h3>`; group = g; }
+    const v = consts[k] ?? def;
+    html += `<div class="const"><div class="t"><span>${label}</span><b id="cv_${k}" class="${+v !== def ? 'changed' : ''}">${v} ${unit}</b></div>${help ? `<small>${help}</small>` : ''}
+      <input type="range" min="${min}" max="${max}" step="${step}" value="${v}" oninput="setConst('${k}', this.value)"></div>`;
+  }
+  $('consts').innerHTML = html;
+  $('worldBanner').style.display = worldDirty ? 'flex' : 'none';
+}
+function setConst(k, v) {
+  const c = Earth.CONSTANTS.find(c => c[0] === k);
+  consts[k] = +v; if (+v === c[2]) delete consts[k];
+  const el = $('cv_' + k); el.textContent = v + ' ' + c[6]; el.classList.toggle('changed', +v !== c[2]);
+  store.set('consts', consts); worldDirty = true; $('worldBanner').style.display = 'flex';
+}
+function resetConsts() { consts = {}; store.set('consts', consts); worldDirty = true; renderConsts(); }
+
+// ---------- run loop ----------
+function stepYear() {
+  Rules.apply(world, compiled, () => { setPlaying(false); toast('⏸ Paused by a rule'); });
+  Earth.step(world);
+  for (const c of world.countries) (c.hist || (c.hist = [c.pop0])).push(c.pop);
+}
+function setPlaying(on) { playing = on && world.year < world.p.endYear; $('play').textContent = playing ? '⏸' : '▶'; }
+function frame(t) {
+  if (playing) {
+    acc += SPEEDS[speedIdx] / 60;
+    let n = 0;
+    while (acc >= 1 && playing && world.year < world.p.endYear && n < 20) { stepYear(); acc -= 1; n++; }
+    if (world.year >= world.p.endYear) { setPlaying(false); toast('🏁 Reached ' + world.year); }
+    if (n) render();
+  }
+  requestAnimationFrame(frame);
+}
+function render() { drawChips(); drawMap(); drawCharts(); drawEvents(); if ($('country').classList.contains('on')) renderCountry(); }
+function rerun() {
+  if (world && world.year > 2025) ghost = world.history;
+  worldDirty = false; rulesDirty = false; evShown = 0;
+  world = Earth.createWorld(DATA, consts); compileAll();
+  for (const c of world.countries) c.hist = [c.pop];
+  renderRules(); renderConsts(); render(); drawEvents(true);
+  setPlaying(true);
+}
+async function skipToEnd() {
+  setPlaying(false); toast('⏭ Running to ' + world.p.endYear + '…');
+  while (world.year < world.p.endYear) {
+    const until = performance.now() + 30;
+    while (world.year < world.p.endYear && performance.now() < until) stepYear();
+    render(); await new Promise(r => setTimeout(r, 0));
+  }
+}
+
+// ---------- wiring ----------
+$('play').onclick = () => { if (world.year >= world.p.endYear) return rerun(); setPlaying(!playing); };
+$('speed').onclick = () => { speedIdx = (speedIdx + 1) % SPEEDS.length; $('speed').textContent = SPEEDS[speedIdx] + '×'; };
+$('skip').onclick = skipToEnd;
+$('tabs').querySelectorAll('button').forEach(b => b.onclick = () => {
+  $('tabs').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.id === 't-' + b.dataset.t));
+  if (b.dataset.t === 'charts') drawCharts(); if (b.dataset.t === 'events') drawEvents(true);
+});
+$('layers').innerHTML = Object.entries(LAYERS).map(([k, L]) => `<button class="pill ${k === layer ? 'on' : ''}" data-l="${k}">${L.name}</button>`).join('');
+$('layers').querySelectorAll('.pill').forEach(b => b.onclick = () => { layer = b.dataset.l; $('layers').querySelectorAll('.pill').forEach(x => x.classList.toggle('on', x === b)); drawLegend(); drawMap(); });
+function closeSheet(id) { $(id).classList.remove('on'); if (id === 'country') { selected = null; drawMap(); } }
+document.querySelectorAll('.sheet').forEach(s => s.addEventListener('click', e => { if (e.target === s) closeSheet(s.id); }));
+addEventListener('resize', () => { if (DATA) { buildProjection(); drawMap(); drawCharts(); } });
+
+(async function init() {
+  $('sub').textContent = 'Loading real-world data…';
+  DATA = await (await fetch('data/world.json')).json();
+  buildProjection(); buildCharts(); buildInserts(); drawLegend();
+  world = Earth.createWorld(DATA, consts); compileAll();
+  for (const c of world.countries) c.hist = [c.pop];
+  renderRules(); renderConsts(); render(); drawEvents(true);
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
