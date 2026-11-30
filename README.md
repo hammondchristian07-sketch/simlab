@@ -3,7 +3,7 @@
 An Android shell app plus a library of simulations that update over the air.
 
 - **App (install once):** https://github.com/hammondchristian07-sketch/simlab/releases/latest/download/SimLab.apk
-- **Sims (live):** https://hammondchristian07-sketch.github.io/simlab/
+- **Sims:** served to the app straight from `web/` in this repo at the latest commit
 
 ## How it works
 
