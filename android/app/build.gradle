@@ -12,12 +12,10 @@ android {
         targetSdk 34
         // Bump versionCode only when the shell itself changes.
         // New simulations never need a new APK.
-        versionCode 1
-        versionName '1.0'
-        buildConfigField 'String', 'HOME_URL', '"https://hammondchristian07-sketch.github.io/simlab/"'
+        versionCode 2
+        versionName '2.0'
     }
 
-    buildFeatures { buildConfig true }
 
     // A fixed key kept in the repo so every build can install over the last one.
     // It is not a secret: this is a personal sideloaded app, not a Play Store listing.

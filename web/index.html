@@ -49,8 +49,8 @@ async function load() {
     const r = await fetch('sims.json', { cache: 'no-store' });
     data = await r.json();
   } catch (e) {
-    count.textContent = 'Offline — showing cached list';
-    try { data = await (await caches.match('sims.json')).json(); } catch { data = { sims: [] }; }
+    count.textContent = 'Offline';
+    data = { sims: [] };
   }
   render(data);
   checkShell(data);
@@ -83,8 +83,7 @@ function checkShell(data) {
   }
 }
 
-document.getElementById('refresh').onclick = () => location.reload();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+document.getElementById('refresh').onclick = () => window.SimLabShell ? SimLabShell.checkForUpdates() : location.reload();
 load();
 </script>
 </body>
