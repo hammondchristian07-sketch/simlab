@@ -354,5 +354,12 @@ function logEvent(w, icon, text, country) { w.events.push({ year: w.year, icon, 
 const SERIES = ['warming', 'co2', 'seaLevel', 'pop', 'gdp', 'emissions', 'cleanShare', 'foodRatio', 'forest', 'biodiversity', 'oceanPH', 'ice', 'conflicts', 'meanTemp', 'npp', 'fish'];
 function record(w) { const h = { year: w.year }; for (const k of SERIES) h[k] = w[k]; w.history.push(h); }
 
-global.Earth = { createWorld, step, CONSTANTS, DEFAULTS, LAT, NB, bandAt, logEvent, SERIES };
-})(window);
+// Re-derive baselines after Humanity rescales the 2025 countries to its own history
+function recompute(w) {
+  for (const c of w.countries) { c.pop0 = Math.max(1, c.pop0); c.diet0 = diet(c.gdpcap); }
+  w.base.coal = Math.max(1, w.countries.reduce((a, c) => a + c.co2 * c.coalShare, 0));
+  w.emissions = null; updateDerived(w); w.history = []; record(w);
+}
+
+global.Nations = { createWorld, step, recompute, CONSTANTS, DEFAULTS, LAT, NB, bandAt, logEvent, SERIES };
+})(typeof window !== 'undefined' ? window : self);

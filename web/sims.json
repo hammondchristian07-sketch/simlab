@@ -7,11 +7,11 @@
   },
   "sims": [
     {
-      "id": "earth",
-      "title": "Earth",
-      "description": "World simulation from real 2025 data: climate physics, life and 169 countries. Write your own rules and rerun.",
-      "icon": "🌍",
-      "color": "#16324a",
+      "id": "universe",
+      "title": "Universe",
+      "description": "The cosmos from the Big Bang to heat death, with humanity running inside it from the first Homo sapiens to the last human. Write rules for either and rerun.",
+      "icon": "🌌",
+      "color": "#241a44",
       "added": "2026-11-30"
     }
   ]

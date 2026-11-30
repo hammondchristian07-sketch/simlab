@@ -17,19 +17,30 @@ the **Build app** workflow, which publishes `SimLab.apk` to a GitHub Release. Th
 shows an "update available" banner when `shell.latest` in `web/sims.json` is higher than the
 installed app's version.
 
+## Universe (the main simulation)
+
+`web/sims/universe/` — two simulations running at the same time in separate threads:
+
+- **Cosmos** (`cosmos.js`, `cosmos-worker.js`): Planck epoch → heat death. Friedmann expansion (ΛCDM, Big Crunch/Big Rip
+  possible), Madau–Dickinson star formation, stellar ageing, solar evolution, Earth's carbonate-silicate climate,
+  evolution of life, natural disasters, proton decay and black-hole evaporation. Big log-time steps.
+- **Humanity** (`humanity.js`, `humanity-worker.js`, `nations.js`): first Homo sapiens (300,000 years ago) → last human.
+  11 world regions through prehistory and history (ice ages, migrations, farming, cities, contact, industry),
+  169 real nations from 2025 (Our World in Data), then a deep-future civilisation with space colonies and
+  existential risk. Year-scale steps.
+- The Cosmos *calls on* Humanity when Homo sapiens evolves; the two then talk over a direct `MessageChannel`:
+  the Cosmos streams the Sun's brightness, Earth's climate and disasters; Humanity reports back and waits if it
+  ever gets ahead of the Cosmos.
+- Rules (`rules.js`, `vocab.js`): an in-app language for each simulation (`AT AGE …` for the Cosmos,
+  `AT YEAR …` / `EACH REGION` / `EACH COUNTRY` for Humanity).
+- The default run reproduces real history: `humanity.js` ends with a calibration table generated from the
+  default run (seed 42, no rules). Regenerate it after changing the history model.
+
 ## Adding a simulation
 
-1. Create `web/sims/<id>/index.html`. Link the shared chrome:
-   ```html
-   <link rel="stylesheet" href="../../shared/sim.css">
-   <a class="back" href="../../">‹</a>
-   <script src="../../shared/sim.js"></script>
-   ```
-   `Sim.canvas()`, `Sim.loop(dt => …)`, `Sim.panel()` and `Sim.slider(id, cb)` cover the usual setup.
+1. Create `web/sims/<id>/index.html` (self-contained; no external CDNs so it works offline).
 2. Add an entry to `web/sims.json` (`id`, `title`, `description`, `icon`, `color`, `added`) and bump `updated`.
 3. Push to `main`.
-
-Keep each sim self-contained (no external CDNs) so it works offline and loads fast on mobile.
 
 ## Updating the shell
 
