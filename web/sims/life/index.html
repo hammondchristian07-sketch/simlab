@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Life</title>
+<link rel="stylesheet" href="../../shared/sim.css">
+</head>
+<body>
+<canvas></canvas>
+<a class="back" href="../../">‹</a>
+<div class="title">Life</div>
+<div class="hud" id="hud"></div>
+<div class="panel">
+  <div class="row">
+    <button id="play" class="on">Pause</button>
+    <button id="stepb">Step</button>
+    <button id="rand">Random</button>
+    <button id="clear">Clear</button>
+  </div>
+  <label><span>Speed</span><input id="speed" type="range" min="1" max="60" step="1" value="15"></label>
+  <label><span>Cell size</span><input id="size" type="range" min="4" max="24" step="1" value="10"></label>
+</div>
+<script src="../../shared/sim.js"></script>
+<script>
+const s = Sim.canvas();
+const { ctx } = s;
+let cell = 10, cols = 0, rows = 0, grid, next, age, gen = 0, rate = 15, acc = 0;
+
+function alloc(keep) {
+  const oc = cols, or = rows, og = grid;
+  cols = Math.ceil(s.w / cell); rows = Math.ceil(s.h / cell);
+  grid = new Uint8Array(cols * rows); next = new Uint8Array(cols * rows); age = new Uint16Array(cols * rows);
+  if (keep && og) for (let y = 0; y < Math.min(rows, or); y++) for (let x = 0; x < Math.min(cols, oc); x++) grid[y * cols + x] = og[y * oc + x];
+}
+function randomize() { for (let i = 0; i < grid.length; i++) { grid[i] = Math.random() < 0.22; age[i] = 0; } gen = 0; }
+
+function tick() {
+  for (let y = 0; y < rows; y++) {
+    const ym = ((y - 1 + rows) % rows) * cols, y0 = y * cols, yp = ((y + 1) % rows) * cols;
+    for (let x = 0; x < cols; x++) {
+      const xm = (x - 1 + cols) % cols, xp = (x + 1) % cols;
+      const n = grid[ym + xm] + grid[ym + x] + grid[ym + xp] + grid[y0 + xm] + grid[y0 + xp] + grid[yp + xm] + grid[yp + x] + grid[yp + xp];
+      const i = y0 + x, alive = grid[i];
+      next[i] = (n === 3 || (alive && n === 2)) ? 1 : 0;
+      age[i] = next[i] ? (alive ? Math.min(age[i] + 1, 999) : 0) : 0;
+    }
+  }
+  [grid, next] = [next, grid]; gen++;
+}
+
+// Paint cells with a finger
+let painting = null;
+const paint = e => {
+  const x = (e.clientX / cell) | 0, y = (e.clientY / cell) | 0;
+  if (x >= 0 && y >= 0 && x < cols && y < rows) { grid[y * cols + x] = painting; age[y * cols + x] = 0; }
+};
+s.c.addEventListener('pointerdown', e => {
+  const i = ((e.clientY / cell) | 0) * cols + ((e.clientX / cell) | 0);
+  painting = grid[i] ? 0 : 1; paint(e);
+});
+s.c.addEventListener('pointermove', e => painting !== null && paint(e));
+['pointerup', 'pointercancel'].forEach(ev => s.c.addEventListener(ev, () => painting = null));
+
+const loop = Sim.loop(dt => {
+  acc += dt * rate;
+  while (acc >= 1) { tick(); acc -= 1; }
+  ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, s.w, s.h);
+  const pad = cell > 6 ? 1 : 0;
+  let pop = 0;
+  for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+    const i = y * cols + x; if (!grid[i]) continue; pop++;
+    const a = Math.min(age[i], 60);
+    ctx.fillStyle = `hsl(${140 - a * 2},70%,${70 - a * 0.4}%)`;
+    ctx.fillRect(x * cell, y * cell, cell - pad, cell - pad);
+  }
+  document.getElementById('hud').textContent = 'gen ' + gen + ' · ' + pop + ' alive';
+});
+
+s.onResize = () => alloc(true);
+Sim.panel();
+Sim.slider('speed', v => rate = v);
+Sim.slider('size', v => { cell = v; alloc(false); randomize(); });
+const pb = document.getElementById('play');
+pb.onclick = () => { loop.paused = !loop.paused; pb.textContent = loop.paused ? 'Play' : 'Pause'; pb.classList.toggle('on', !loop.paused); };
+document.getElementById('stepb').onclick = tick;
+document.getElementById('rand').onclick = randomize;
+document.getElementById('clear').onclick = () => { grid.fill(0); age.fill(0); gen = 0; };
+</script>
+</body>
+</html>

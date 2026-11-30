@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Orbits</title>
+<link rel="stylesheet" href="../../shared/sim.css">
+</head>
+<body>
+<canvas></canvas>
+<a class="back" href="../../">‹</a>
+<div class="title">Orbits</div>
+<div class="hud" id="hud"></div>
+<div class="panel">
+  <div class="row">
+    <button id="pause">Pause</button>
+    <button id="trails" class="on">Trails</button>
+    <button id="merge" class="on">Merge</button>
+    <button id="reset">Reset</button>
+  </div>
+  <label><span>Speed</span><input id="speed" type="range" min="0.1" max="4" step="0.1" value="1"></label>
+  <label><span>New mass</span><input id="mass" type="range" min="1" max="200" step="1" value="10"></label>
+</div>
+<script src="../../shared/sim.js"></script>
+<script>
+const s = Sim.canvas();
+const { ctx } = s;
+const G = 900;
+let bodies = [], speed = 1, newMass = 10, trails = true, merge = true;
+const cam = { x: 0, y: 0 };
+
+const radius = m => Math.max(2, Math.cbrt(m) * 2.2);
+const hue = m => m > 2000 ? 45 : 200 + (m % 140);
+
+function reset() {
+  bodies = [{ x: 0, y: 0, vx: 0, vy: 0, m: 4000, trail: [], star: true }];
+  const R = Math.min(s.w, s.h);
+  for (let i = 0; i < 6; i++) {
+    const r = R * (0.12 + i * 0.06), a = Math.random() * 6.283, v = Math.sqrt(G * 4000 / r);
+    bodies.push({ x: Math.cos(a) * r, y: Math.sin(a) * r, vx: -Math.sin(a) * v, vy: Math.cos(a) * v, m: 3 + Math.random() * 25, trail: [] });
+  }
+  ctx.fillStyle = '#05060a'; ctx.fillRect(0, 0, s.w, s.h);
+}
+
+function step(dt) {
+  const n = bodies.length;
+  for (let i = 0; i < n; i++) { bodies[i].ax = 0; bodies[i].ay = 0; }
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    const a = bodies[i], b = bodies[j];
+    const dx = b.x - a.x, dy = b.y - a.y;
+    const d2 = dx * dx + dy * dy + 25, inv = 1 / Math.sqrt(d2), f = G * inv * inv * inv;
+    a.ax += dx * f * b.m; a.ay += dy * f * b.m;
+    b.ax -= dx * f * a.m; b.ay -= dy * f * a.m;
+  }
+  for (const b of bodies) { b.vx += b.ax * dt; b.vy += b.ay * dt; b.x += b.vx * dt; b.y += b.vy * dt; }
+  if (merge) {
+    for (let i = 0; i < bodies.length; i++) for (let j = i + 1; j < bodies.length; j++) {
+      const a = bodies[i], b = bodies[j];
+      const r = radius(a.m) + radius(b.m);
+      if ((a.x - b.x) ** 2 + (a.y - b.y) ** 2 < r * r * 0.5) {
+        const [big, small] = a.m >= b.m ? [a, b] : [b, a];
+        const m = big.m + small.m;
+        big.vx = (big.vx * big.m + small.vx * small.m) / m;
+        big.vy = (big.vy * big.m + small.vy * small.m) / m;
+        big.x = (big.x * big.m + small.x * small.m) / m;
+        big.y = (big.y * big.m + small.y * small.m) / m;
+        big.m = m; big.star = big.star || m > 2000;
+        bodies.splice(bodies.indexOf(small), 1); j--;
+      }
+    }
+  }
+  // Drop bodies that wander very far away
+  const lim = Math.max(s.w, s.h) * 6;
+  bodies = bodies.filter(b => Math.abs(b.x) < lim && Math.abs(b.y) < lim);
+}
+
+// Drag to fling: start point = position, drag vector = velocity
+let drag = null;
+s.c.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, cx: e.clientX, cy: e.clientY }; });
+s.c.addEventListener('pointermove', e => { if (drag) { drag.cx = e.clientX; drag.cy = e.clientY; } });
+s.c.addEventListener('pointerup', () => {
+  if (!drag) return;
+  bodies.push({ x: drag.x - s.w / 2 - cam.x, y: drag.y - s.h / 2 - cam.y, vx: (drag.x - drag.cx) * 1.5, vy: (drag.y - drag.cy) * 1.5, m: newMass, trail: [] });
+  drag = null;
+});
+
+const loop = Sim.loop(dt => {
+  const sub = 8, h = dt * speed / sub;
+  for (let k = 0; k < sub; k++) step(h);
+  // Follow the heaviest body
+  let heavy = bodies[0];
+  for (const b of bodies) if (!heavy || b.m > heavy.m) heavy = b;
+  if (heavy) { cam.x += (-heavy.x - cam.x) * 0.05; cam.y += (-heavy.y - cam.y) * 0.05; }
+
+  ctx.fillStyle = trails ? 'rgba(5,6,10,0.12)' : '#05060a';
+  ctx.fillRect(0, 0, s.w, s.h);
+  ctx.save(); ctx.translate(s.w / 2 + cam.x, s.h / 2 + cam.y);
+  for (const b of bodies) {
+    const r = radius(b.m);
+    if (b.star) {
+      const g = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, r * 2.2);
+      g.addColorStop(0, 'rgba(255,220,140,0.55)'); g.addColorStop(1, 'rgba(255,160,60,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(b.x, b.y, r * 2.2, 0, 7); ctx.fill();
+    }
+    ctx.fillStyle = b.star ? '#fff3c4' : `hsl(${hue(b.m)},70%,65%)`;
+    ctx.beginPath(); ctx.arc(b.x, b.y, r, 0, 7); ctx.fill();
+  }
+  ctx.restore();
+  if (drag) {
+    ctx.strokeStyle = 'rgba(122,162,255,0.8)'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(drag.x, drag.y); ctx.lineTo(drag.x * 2 - drag.cx, drag.y * 2 - drag.cy); ctx.stroke();
+    ctx.fillStyle = '#7aa2ff'; ctx.beginPath(); ctx.arc(drag.x, drag.y, radius(newMass), 0, 7); ctx.fill();
+  }
+  document.getElementById('hud').textContent = bodies.length + ' bodies';
+});
+
+Sim.panel();
+Sim.slider('speed', v => speed = v);
+Sim.slider('mass', v => newMass = v);
+const tog = (id, fn) => { const b = document.getElementById(id); b.onclick = () => b.classList.toggle('on', fn()); };
+tog('trails', () => trails = !trails);
+tog('merge', () => merge = !merge);
+document.getElementById('pause').onclick = e => { loop.paused = !loop.paused; e.target.textContent = loop.paused ? 'Play' : 'Pause'; };
+document.getElementById('reset').onclick = reset;
+reset();
+</script>
+</body>
+</html>

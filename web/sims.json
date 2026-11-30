@@ -1,0 +1,34 @@
+{
+  "updated": "2026-11-30",
+  "shell": {
+    "latest": 1,
+    "download": "https://github.com/hammondchristian07-sketch/simlab/releases/latest/download/SimLab.apk",
+    "note": ""
+  },
+  "sims": [
+    {
+      "id": "orbits",
+      "title": "Orbits",
+      "description": "N-body gravity. Drag to fling planets around a star.",
+      "icon": "🪐",
+      "color": "#2b2350",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "flock",
+      "title": "Flock",
+      "description": "Boids flocking. Touch to attract, two fingers to scatter.",
+      "icon": "🐦",
+      "color": "#173a3a",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "life",
+      "title": "Life",
+      "description": "Conway's Game of Life. Paint cells, hit play.",
+      "icon": "🧬",
+      "color": "#1f3a1f",
+      "added": "2026-11-30"
+    }
+  ]
+}

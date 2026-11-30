@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0d14">
+<title>SimLab</title>
+<link rel="manifest" href="manifest.json">
+<style>
+  :root { --bg:#0b0d14; --card:#151925; --line:#232838; --text:#e8ebf3; --dim:#8a91a6; --accent:#7aa2ff; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--bg); color:var(--text); font:16px/1.4 system-ui,-apple-system,Roboto,sans-serif; }
+  header { padding:28px 20px 12px; display:flex; align-items:flex-end; justify-content:space-between; }
+  h1 { margin:0; font-size:28px; letter-spacing:-.5px; }
+  .sub { color:var(--dim); font-size:13px; margin-top:2px; }
+  button.icon { background:var(--card); border:1px solid var(--line); color:var(--text); width:42px; height:42px; border-radius:12px; font-size:18px; }
+  #banner { display:none; margin:0 16px 8px; padding:12px 14px; border-radius:12px; background:#2a2140; border:1px solid #4a3b73; font-size:14px; }
+  #banner a { color:#c9b6ff; }
+  #list { padding:8px 16px 40px; display:grid; gap:12px; }
+  a.sim { display:flex; gap:14px; align-items:center; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px; }
+  a.sim:active { transform:scale(.98); }
+  .ico { width:56px; height:56px; flex:none; border-radius:14px; display:grid; place-items:center; font-size:28px; }
+  .t { font-weight:600; font-size:17px; display:flex; gap:8px; align-items:center; }
+  .new { font-size:10px; font-weight:700; background:var(--accent); color:#0b0d14; padding:2px 6px; border-radius:6px; }
+  .d { color:var(--dim); font-size:14px; margin-top:2px; }
+  .empty { color:var(--dim); text-align:center; padding:40px 0; }
+  footer { color:#4d546a; font-size:12px; text-align:center; padding-bottom:30px; }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>SimLab</h1><div class="sub" id="count">Loading…</div></div>
+  <button class="icon" id="refresh" aria-label="Refresh">⟳</button>
+</header>
+<div id="banner"></div>
+<div id="list"></div>
+<footer id="foot"></footer>
+<script>
+const list = document.getElementById('list');
+const count = document.getElementById('count');
+
+// The Android shell adds "SimLabShell/<n>" to its user agent.
+const shellMatch = navigator.userAgent.match(/SimLabShell\/(\d+)/);
+const shellVersion = shellMatch ? +shellMatch[1] : null;
+
+async function load() {
+  let data;
+  try {
+    const r = await fetch('sims.json', { cache: 'no-store' });
+    data = await r.json();
+  } catch (e) {
+    count.textContent = 'Offline — showing cached list';
+    try { data = await (await caches.match('sims.json')).json(); } catch { data = { sims: [] }; }
+  }
+  render(data);
+  checkShell(data);
+}
+
+function render(data) {
+  const sims = data.sims || [];
+  if (!count.textContent.startsWith('Offline')) count.textContent = sims.length + ' simulation' + (sims.length === 1 ? '' : 's');
+  list.innerHTML = sims.length ? '' : '<div class="empty">No simulations yet.</div>';
+  const now = Date.now();
+  for (const s of sims) {
+    const a = document.createElement('a');
+    a.className = 'sim';
+    a.href = 'sims/' + s.id + '/';
+    const isNew = s.added && (now - Date.parse(s.added)) < 7 * 864e5;
+    a.innerHTML = `<div class="ico" style="background:${s.color || '#222'}">${s.icon || '◆'}</div>
+      <div><div class="t">${s.title}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="d">${s.description || ''}</div></div>`;
+    list.appendChild(a);
+  }
+  document.getElementById('foot').textContent = 'Sims updated ' + (data.updated || '—') + (shellVersion ? ' · app v' + shellVersion : '');
+}
+
+function checkShell(data) {
+  if (!shellVersion || !data.shell) return;
+  if (shellVersion < data.shell.latest) {
+    const b = document.getElementById('banner');
+    b.style.display = 'block';
+    b.innerHTML = `A new version of the app is available. <a href="${data.shell.download}">Download update</a>` +
+      (data.shell.note ? `<div style="color:#a99bd0;margin-top:4px">${data.shell.note}</div>` : '');
+  }
+}
+
+document.getElementById('refresh').onclick = () => location.reload();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+load();
+</script>
+</body>
+</html>

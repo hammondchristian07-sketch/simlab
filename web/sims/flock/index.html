@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Flock</title>
+<link rel="stylesheet" href="../../shared/sim.css">
+</head>
+<body>
+<canvas></canvas>
+<a class="back" href="../../">‹</a>
+<div class="title">Flock</div>
+<div class="hud" id="hud"></div>
+<div class="panel">
+  <div class="row">
+    <button id="pause">Pause</button>
+    <button id="mode" class="on">Attract</button>
+    <button id="reset">Reset</button>
+  </div>
+  <label><span>Count</span><input id="count" type="range" min="50" max="800" step="10" value="300"></label>
+  <label><span>Separation</span><input id="sep" type="range" min="0" max="3" step="0.05" value="1.5"></label>
+  <label><span>Alignment</span><input id="ali" type="range" min="0" max="3" step="0.05" value="1"></label>
+  <label><span>Cohesion</span><input id="coh" type="range" min="0" max="3" step="0.05" value="1"></label>
+</div>
+<script src="../../shared/sim.js"></script>
+<script>
+const s = Sim.canvas();
+const { ctx } = s;
+let boids = [], N = 300, wSep = 1.5, wAli = 1, wCoh = 1, attract = true;
+const VIEW = 50, SEP = 20, MAXV = 160, MAXF = 300;
+const touches = new Map();
+
+function make() { return { x: Math.random() * s.w, y: Math.random() * s.h, vx: (Math.random() - .5) * MAXV, vy: (Math.random() - .5) * MAXV }; }
+function resize() { while (boids.length < N) boids.push(make()); boids.length = N; }
+
+// Spatial grid so this stays fast with hundreds of boids
+function grid() {
+  const g = new Map();
+  for (const b of boids) {
+    const k = ((b.x / VIEW) | 0) + ',' + ((b.y / VIEW) | 0);
+    (g.get(k) || g.set(k, []).get(k)).push(b);
+  }
+  return g;
+}
+
+function step(dt) {
+  const g = grid();
+  for (const b of boids) {
+    let sx = 0, sy = 0, ax = 0, ay = 0, cx = 0, cy = 0, n = 0;
+    const gx = (b.x / VIEW) | 0, gy = (b.y / VIEW) | 0;
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
+      const cell = g.get((gx + i) + ',' + (gy + j)); if (!cell) continue;
+      for (const o of cell) {
+        if (o === b) continue;
+        const dx = o.x - b.x, dy = o.y - b.y, d2 = dx * dx + dy * dy;
+        if (d2 > VIEW * VIEW) continue;
+        n++; ax += o.vx; ay += o.vy; cx += o.x; cy += o.y;
+        if (d2 < SEP * SEP) { const d = Math.sqrt(d2) || 1; sx -= dx / d / d * SEP; sy -= dy / d / d * SEP; }
+      }
+    }
+    let fx = 0, fy = 0;
+    if (n) {
+      fx += (ax / n - b.vx) * wAli + (cx / n - b.x) * wCoh * 1.2 + sx * wSep * 60;
+      fy += (ay / n - b.vy) * wAli + (cy / n - b.y) * wCoh * 1.2 + sy * wSep * 60;
+    }
+    const scatter = touches.size >= 2;
+    for (const t of touches.values()) {
+      const dx = t.x - b.x, dy = t.y - b.y, d = Math.hypot(dx, dy) || 1;
+      const sign = (attract && !scatter) ? 1 : -1;
+      const k = sign * Math.min(400, 60000 / (d + 40));
+      fx += dx / d * k; fy += dy / d * k;
+    }
+    const fm = Math.hypot(fx, fy); if (fm > MAXF) { fx *= MAXF / fm; fy *= MAXF / fm; }
+    b.vx += fx * dt; b.vy += fy * dt;
+    const v = Math.hypot(b.vx, b.vy), lim = scatter ? MAXV * 2 : MAXV;
+    if (v > lim) { b.vx *= lim / v; b.vy *= lim / v; }
+    if (v < 40) { b.vx *= 40 / (v || 1); b.vy *= 40 / (v || 1); }
+    b.x = (b.x + b.vx * dt + s.w) % s.w; b.y = (b.y + b.vy * dt + s.h) % s.h;
+  }
+}
+
+s.c.addEventListener('pointerdown', e => touches.set(e.pointerId, { x: e.clientX, y: e.clientY }));
+s.c.addEventListener('pointermove', e => { if (touches.has(e.pointerId)) touches.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => s.c.addEventListener(ev, e => touches.delete(e.pointerId)));
+
+const loop = Sim.loop(dt => {
+  step(dt);
+  ctx.fillStyle = 'rgba(5,6,10,0.35)'; ctx.fillRect(0, 0, s.w, s.h);
+  for (const b of boids) {
+    const a = Math.atan2(b.vy, b.vx), h = 170 + (a * 180 / Math.PI + 180) / 6;
+    ctx.save(); ctx.translate(b.x, b.y); ctx.rotate(a);
+    ctx.fillStyle = `hsl(${h},70%,62%)`;
+    ctx.beginPath(); ctx.moveTo(7, 0); ctx.lineTo(-4, 3.5); ctx.lineTo(-4, -3.5); ctx.fill();
+    ctx.restore();
+  }
+  for (const t of touches.values()) {
+    ctx.strokeStyle = (attract && touches.size < 2) ? 'rgba(122,162,255,.5)' : 'rgba(255,110,110,.5)';
+    ctx.beginPath(); ctx.arc(t.x, t.y, 30, 0, 7); ctx.stroke();
+  }
+  document.getElementById('hud').textContent = boids.length + ' boids';
+});
+
+s.onResize = () => { for (const b of boids) { b.x %= s.w; b.y %= s.h; } };
+Sim.panel();
+Sim.slider('count', v => { N = v; resize(); });
+Sim.slider('sep', v => wSep = v);
+Sim.slider('ali', v => wAli = v);
+Sim.slider('coh', v => wCoh = v);
+const mb = document.getElementById('mode');
+mb.onclick = () => { attract = !attract; mb.textContent = attract ? 'Attract' : 'Repel'; mb.classList.toggle('on', attract); };
+document.getElementById('pause').onclick = e => { loop.paused = !loop.paused; e.target.textContent = loop.paused ? 'Play' : 'Pause'; };
+document.getElementById('reset').onclick = () => { boids = []; resize(); };
+</script>
+</body>
+</html>
