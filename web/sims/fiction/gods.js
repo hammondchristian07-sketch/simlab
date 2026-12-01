@@ -11,7 +11,7 @@
 'use strict';
 const T = () => G.Tectonics;
 const BORN = 1.45;        // mana needed in a knot (summed nearby, × cosmic level) for a god to condense
-const STARVE = 0.7;      // below this a god can no longer hold itself together
+const STARVE = 0.7;   // a first god weaker than this can no longer hold together      // below this a god can no longer hold itself together
 const MOVE = 9;           // cells a wellspring can drift between snapshots and keep its god
 const DOMAINS = {
   fire:   ['fire', 'god of fire and the deep places'],
@@ -46,51 +46,116 @@ function knots(snap, seed, level) {
   return out;
 }
 
-// Follow gods through the geological snapshots. Returns per-snapshot god lists, events, and a registry.
+// Follow gods through the geological snapshots.
+// FIRST GODS: pure mana. They condense only once, in the first age after Veyra's crust forms, and are
+// bound to their wellsprings (they drift with them, fade when they close). No god condenses after them.
+// BORN GODS: every later god is born — first budded off by a first god, then born to a mother and a
+// father. They have bodies like people's and sexes; they live, age and breathe mana as people breathe
+// air, so they can only live on land where the ley lines make the air rich enough, they move when it
+// thins, suffocate where it is gone, and their numbers are held to what the mana can support.
+const BREATH = 0.35;      // mana a born god needs to breathe (× cosmic level)
+const FIRST_AGE = 100;    // Myr: when the first gods condense
 function history(snaps, present, seed, level) {
   const list = present ? snaps.concat([present]).sort((a, b) => a.age - b.age) : snaps.slice();
   const R = G.Planet.rng((seed | 0) * 131 + 7), used = new Set();
   const name = () => { let n; do n = G.Planet.makeName(R); while (used.has(n)); used.add(n); return n; };
+  const poisson = lam => { let k = 0, p = Math.exp(-lam), c = p, u = R(); while (u > c && k < 50) { k++; p *= lam / k; c += p; } return k; };
   const all = [], events = [], bySnap = new Map();
-  let alive = [], peak = 0;
+  let first = [], born = [], peak = 0, prev = null, firstBirthDone = false, coupleBirthDone = false, popMarks = [25, 50, 100, 200];
+  const title = (dom, sex) => sex ? (sex === 'f' ? 'goddess' : 'god') + DOMAINS[dom][1].slice(3) : DOMAINS[dom][1];
+  const ev = (age, icon, text, god, major) => events.push({ age, icon, text, god, major: !!major });
   for (const snap of list) {
     const ks = level > 0 ? knots(snap, seed, level) : [];
-    const claimed = new Set(), next = [];
-    // each living god follows the strongest knot near it
-    alive.sort((a, b) => b.power - a.power);
-    for (const g of alive) {
-      let best = null, bd = MOVE;
-      for (const k of ks) { if (claimed.has(k)) continue; const d = cellDist(g.cell, k.cell); if (d < bd) { bd = d; best = k; } }
-      if (best) {
-        claimed.add(best); g.cell = best.cell; g.power = best.power; g.dom = g.dom || best.dom; g.fed = true;
-        // other living gods whose knot merged into this one are absorbed
-      } else { g.fed = false; g.power *= 0.45; }                // the wellspring has closed: starving
-      if (g.power < STARVE) { g.died = snap.age; events.push({ age: snap.age, icon: '🕯️', text: g.fed ? `${g.name}, ${g.title}, grows too weak to hold together and dissolves back into mana` : `${g.name}, ${g.title}, fades away — the ley line that fed them has closed`, god: g.id }); continue; }
-      next.push(g);
+    const dt = prev == null ? 0 : snap.age - prev; prev = snap.age;
+    // ---- first gods: condense once, then follow their wellsprings ----
+    if (!list.firstDone && snap.age >= FIRST_AGE) {
+      list.firstDone = true;
+      for (const k of ks) {
+        if (k.power < BORN || first.some(g => cellDist(g.cell, k.cell) < 8)) continue;
+        const g = { id: all.length, kind: 'first', name: name(), dom: k.dom, title: DOMAINS[k.dom][1], cell: k.cell, power: k.power, born: snap.age, children: 0 };
+        all.push(g); first.push(g);
+      }
+      if (first.length) ev(snap.age, '✨', `The first gods condense from pure mana on ${'Veyra'}: ${first.map(g => g.name).join(', ')}. No god will ever condense from mana again — every god after them will be born`, null, true);
+    } else {
+      const claimed = new Set(), keep = [];
+      first.sort((a, b) => b.power - a.power);
+      for (const g of first) {
+        // a first god can flow along the ley lines to a new knot; the farther it must go, the weaker it arrives
+        let best = null, bd = MOVE * 2.5;
+        for (const k of ks) { if (claimed.has(k)) continue; const d = cellDist(g.cell, k.cell) - k.power * 3; if (d < bd) { bd = d; best = k; } }
+        if (best) { claimed.add(best); g.cell = best.cell; g.power = 0.5 * g.power + 0.5 * best.power; } else g.power *= 0.6;
+        if (g.power < STARVE) { g.died = snap.age; g.cause = best ? 'dissolved' : 'faded'; ev(snap.age, '🕯️', best ? `${g.name}, a first god, grows too weak to hold together and dissolves back into mana` : `${g.name}, a first god, fades away — the ley line that fed them has closed`, g.id, true); continue; }
+        keep.push(g);
+      }
+      for (let i = 0; i < keep.length; i++) for (let j = i + 1; j < keep.length; j++) {
+        const x = keep[i], y = keep[j]; if (x.died != null || y.died != null || cellDist(x.cell, y.cell) >= 2.5) continue;
+        const [a, b] = x.power >= y.power ? [x, y] : [y, x];
+        a.power += b.power * 0.5; b.died = snap.age; b.cause = 'merged'; b.mergedInto = a.id;
+        ev(snap.age, '🌀', `The first gods ${b.name} and ${a.name} are drawn into the same wellspring and merge — ${a.name} absorbs ${b.name}'s mana`, a.id, true);
+      }
+      first = keep.filter(g => g.died == null);
     }
-    // gods that ended up sharing a wellspring merge
-    for (let i = 0; i < next.length; i++) for (let j = i + 1; j < next.length; j++) {
-      const x = next[i], y = next[j]; if (x.died != null || y.died != null || cellDist(x.cell, y.cell) >= 2.5) continue;
-      const [a, b] = x.power >= y.power ? [x, y] : [y, x];
-      a.power += b.power * 0.5; b.died = snap.age; b.mergedInto = a.id;
-      events.push({ age: snap.age, icon: '🌀', text: `${b.name} and ${a.name} are drawn into the same wellspring and merge — ${a.name} absorbs ${b.name}'s mana`, god: a.id });
+    if (dt > 0 && level > 0) {
+      // ---- the air born gods breathe: land where the ley lines are rich enough ----
+      const f = G.Tectonics.manaField(snap, seed), air = [];
+      let surplus = 0;
+      for (let i = 0; i < f.length; i++) if (snap.elev[i] > 0 && f[i] * level >= BREATH) { air.push(i); surplus += f[i] * level - 0.3; }
+      const K = Math.max(0, surplus * 0.3), breathe = i => snap.elev[i] > 0 && f[i] * level >= BREATH;
+      const nearestAir = (from, maxD) => { let best = -1, bd = maxD; for (const i of air) { const d = cellDist(from, i); if (d < bd) { bd = d; best = i; } } return best; };
+      const homeNear = from => { const c = air.filter(i => cellDist(from, i) < 10); return c.length ? c[Math.floor(R() * c.length)] : nearestAir(from, 40); };
+      // ---- aging, migration and suffocation ----
+      let choked = 0, chokedWhere = null;
+      for (const g of born) {
+        g.ageMyr = snap.age - g.born;
+        if (g.ageMyr >= g.life) { g.died = snap.age; g.cause = 'old age'; continue; }
+        if (!breathe(g.cell)) {
+          const to = nearestAir(g.cell, 45);
+          if (to >= 0) { g.cell = to; g.moved = (g.moved || 0) + 1; }
+          else { g.died = snap.age; g.cause = 'suffocated'; choked++; chokedWhere = g; }
+        }
+      }
+      const dead = born.filter(g => g.died != null);
+      for (const g of dead) if (g.notable) ev(snap.age, '⚰️', g.cause === 'old age' ? `${g.name}, ${g.title}, dies of old age after ${Math.round((g.died - g.born) / 10) * 10} million years` : `${g.name}, ${g.title}, suffocates as the mana in the air runs out`, g.id, false);
+      if (choked >= 3) ev(snap.age, '💨', `The ley lines shift and the mana in the air thins — ${choked} gods suffocate`, chokedWhere.id, true);
+      born = born.filter(g => g.died == null);
+      // ---- births: held to what the mana can support ----
+      const crowd = K > 0 ? Math.max(0, 1 - born.length / K) : 0, steps = dt / 100;
+      const bear = (mother, father, kind) => {
+        const home = homeNear(mother.cell); if (home < 0) return null;
+        const sex = R() < 0.5 ? 'f' : 'm', dom = (father && R() < 0.5 ? father : mother).dom;
+        const g = { id: all.length, kind: 'born', name: name(), sex, dom, title: title(dom, sex), cell: home, power: 0.4 + 0.6 * R() + (kind === 'firstborn' ? 0.6 : 0), born: snap.age - Math.floor(R() * dt),
+          life: 150 + Math.floor(R() * 450), mother: mother.id, father: father ? father.id : null, gen: (Math.max(mother.gen || 0, father ? father.gen || 0 : 0)) + 1, children: 0 };
+        g.born = Math.max(g.born, snap.age - dt + 1);
+        all.push(g); born.push(g); mother.children++; if (father) father.children++;
+        return g;
+      };
+      // the first gods bud children from their own mana
+      for (const p of first) {
+        const n = poisson(1.1 * crowd * steps * Math.min(2, p.power));
+        for (let k = 0; k < n; k++) {
+          const c = bear(p, null, 'firstborn'); if (!c) break;
+          if (p.children === 1) c.notable = true;
+          if (!firstBirthDone) { firstBirthDone = true; ev(snap.age, '👶', `${p.name}, a first god, gives birth to ${c.name} — the first god ever born, a ${c.sex === 'f' ? 'daughter' : 'son'} with a living body who breathes mana`, c.id, true); }
+          else if (p.children === 1) ev(snap.age, '👶', `${p.name} gives birth to a first child: ${c.name}, ${c.title}`, c.id, false);
+        }
+      }
+      // born gods pair up, mother and father, and have children (adults: older than 20 million years)
+      const men = born.filter(g => g.sex === 'm' && g.born < snap.age - 20);
+      for (const mo of born.filter(g => g.sex === 'f' && g.born < snap.age - 20 && g.died == null)) {
+        const n = poisson(3 * crowd * steps); if (!n) continue;
+        let fa = null, bd = 30; for (const m of men) { if (mo.mother != null && m.mother === mo.mother && m.father === mo.father) continue; const d = cellDist(m.cell, mo.cell) + R() * 4; if (d < bd) { bd = d; fa = m; } }
+        if (!fa) continue;
+        for (let k = 0; k < n; k++) {
+          const c = bear(mo, fa, 'born'); if (!c) break;
+          if (!coupleBirthDone) { coupleBirthDone = true; c.notable = true; ev(snap.age, '💞', `${mo.name} and ${fa.name} have a child, ${c.name} — the first god born to a mother and a father`, c.id, true); }
+        }
+      }
+      while (popMarks.length && born.length >= popMarks[0]) { ev(snap.age, '👪', `${born.length} born gods now live on Veyra`, null, false); popMarks.shift(); }
     }
-    for (let i = next.length - 1; i >= 0; i--) if (next[i].died != null) next.splice(i, 1);
-    // unclaimed strong knots condense new gods
-    for (const k of ks) {
-      if (snap.age < 100 || claimed.has(k) || k.power < BORN || next.some(g => cellDist(g.cell, k.cell) < 8)) continue;
-      const g = { id: all.length, name: name(), dom: k.dom, title: DOMAINS[k.dom][1], cell: k.cell, power: k.power, born: snap.age, bornSnap: snap.age };
-      all.push(g); next.push(g);
-      events.push({ age: snap.age, icon: '✨', text: `A god condenses from pure mana ${({ fire: 'above a mantle hotspot', sea: 'over a spreading ridge', peaks: 'where colliding plates raise mountains', quake: 'along a great fault', sky: 'where ley lines cross' })[k.dom]}: ${g.name}, ${g.title}`, god: g.id });
-    }
-    alive = next;
-    if (alive.length > peak) peak = alive.length;
-    bySnap.set(snap.age, alive.map(g => ({ id: g.id, cell: g.cell, power: g.power })));
+    const living = first.length + born.length; if (living > peak) peak = living;
+    bySnap.set(snap.age, first.map(g => ({ id: g.id, cell: g.cell, power: g.power })).concat(born.map(g => ({ id: g.id, cell: g.cell, power: g.power }))));
   }
-  // the log keeps the gods that matter: those that last at least 300 million years (or are alive at the end)
-  const end = list[list.length - 1].age, span = g => (g.died ?? end) - g.born;
-  const notable = events.filter(e => span(all[e.god]) >= 300 || all[e.god].died == null);
-  return { gods: all.map(({ fed, ...g }) => g), events: notable, bySnap: [...bySnap], level, peak, ever: all.length };
+  return { gods: all, events, bySnap: [...bySnap], level, peak, ever: all.length, firstCount: all.filter(g => g.kind === 'first').length };
 }
 
 // living gods at a geological age (Myr), from the nearest earlier snapshot
@@ -99,5 +164,5 @@ function at(H, ageMyr) {
   return best || [];
 }
 
-G.Gods = { history, at, DOMAINS, BORN, STARVE };
+G.Gods = { history, at, DOMAINS, BORN, STARVE, BREATH };
 })(typeof window !== 'undefined' ? window : self);

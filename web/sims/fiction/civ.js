@@ -21,7 +21,7 @@ let GODS = [];
 function usePlanet(pl) {
   const mMean = pl.regions.reduce((a, g) => a + (g.mana || 0) * g.area, 0) / (pl.regions.reduce((a, g) => a + g.area, 0) || 1) || 1;
   GODS = pl.gods || [];
-  REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, gods: GODS.filter(x => x.region === g.id).length, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
+  REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, gods: GODS.filter(x => x.region === g.id).length, firstGods: GODS.filter(x => x.region === g.id && x.kind === 'first').length, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
   RIDX = Object.fromEntries(REGIONS.map((r, i) => [r.id, i]));
   ORIGIN = REGIONS[pl.origin].id; ORIGIN_COMP = REGIONS[pl.origin].comp;
   LINKS = pl.links.map(l => {

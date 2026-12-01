@@ -423,11 +423,12 @@ function eras(c) {
   }
   // GODS: beings of pure mana condense wherever bound mana is dense enough — the hearts of galaxies first
   const godly = c.oMr > 0 && !c.manaFree && c.manaLevel >= GOD_LEVEL;
-  once(c, 'godsBorn', godly && c.flags.manaPools && c.t > 6e8, '✨', 'The first gods condense from pure mana in the mana-rich hearts of galaxies');
+  once(c, 'godsBorn', godly && c.flags.manaPools && c.t > 6e8, '✨', 'The first gods condense from pure mana in the mana-rich hearts of galaxies — the only gods that ever will');
   if (c.flags.godsBorn && !c.flags.godsGone) {
-    once(c, 'godsStars', c.flags.firstStars && c.aliveMass < 1e-3 && c.t > T_NOW, '🕯️', 'The stars are gone, but the gods — made of mana, not atoms — live on in the dark');
-    once(c, 'godsProtons', c.baryonFrac < 1e-3, '✨', 'Protons decay and every atom in the universe is gone. The gods, made of pure mana, remain');
-    if (!godly || L10(c.t) > 100.3 || c.ended) { c.flags.godsGone = 1; event(c, '🌫️', c.ended === 'Big Rip' ? 'The Big Rip tears the gods apart along with everything else' : c.ended === 'Big Crunch' ? 'The gods are crushed back into the single point with everything else' : !godly ? 'Mana thins below what a god needs — the gods of the universe dissolve' : 'With their galaxies dissolved, the last gods unravel into mana spread thin across the dark', 'milestone'); }
+    once(c, 'godsChildren', c.t > 9e8, '👶', 'The first gods bear children. Only the first gods are pure mana; every god after them is born — male or female, with a living body like a person\'s, breathing mana as people breathe air');
+    once(c, 'godsStars', c.flags.firstStars && c.aliveMass < 1e-3 && c.t > T_NOW, '🕯️', 'The stars are gone, but the gods live on in the dark, breathing the mana that remains');
+    once(c, 'godsProtons', c.baryonFrac < 1e-3, '⚰️', 'Protons decay and every atom in the universe is gone — the born gods, with living bodies, die with them. Only the first gods, pure mana, remain');
+    if (!godly || L10(c.t) > 100.3 || c.ended) { c.flags.godsGone = 1; event(c, '🌫️', c.ended === 'Big Rip' ? 'The Big Rip tears the gods apart along with everything else' : c.ended === 'Big Crunch' ? 'The gods are crushed back into the single point with everything else' : !godly ? 'Mana thins below what a god needs — the gods of the universe dissolve' : 'With their galaxies dissolved, the last of the first gods unravel into mana spread thin across the dark', 'milestone'); }
   }
   once(c, 'firstStars', c.sfr > 0, '⭐', 'First stars ignite (Population III)');
   once(c, 'galaxies', c.t > 4e8 && c.sfr > 1e-3, '🌌', 'Galaxies assemble');
