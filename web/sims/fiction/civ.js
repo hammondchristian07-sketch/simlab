@@ -12,15 +12,17 @@ const CONSTANTS = [
   ['risk', 'Self-destruction risk', 0.2, 0, 5, 0.01, '% / century', 'Civilisation', 'Chance per century that the civilisation destroys itself while it lives on one planet'],
   ['spaceDrive', 'Drive to settle space', 1, 0, 5, 0.05, '×', 'Civilisation', '0 = they never leave their home world'],
   ['techCeiling', 'Technology ceiling', 9, 3, 14, 0.5, 'log₁₀', 'Civilisation', 'Highest technology level physically reachable'],
+  ['heavenChance', 'Believers who reach Heaven', 0.85, 0, 1, 0.01, 'share', 'Realms', 'Share of believers\' souls the gods take into Heaven; the rest, and every non-believer, go to Hell'],
+  ['beliefPush', 'Strength of belief', 1, 0, 3, 0.05, '×', 'Realms', 'How strongly the living are drawn to believe in the gods of Heaven'],
 ];
 const DEFAULTS = Object.fromEntries(CONSTANTS.map(c => [c[0], c[2]]));
 
 // ---------- regions & routes come from the generated planet ----------
 let REGIONS = [], LINKS = [], RIDX = {}, ORIGIN = null, ORIGIN_COMP = null;
-let GODS = [];
+let GODS = [], FALLEN_GODS = 0;
 function usePlanet(pl) {
   const mMean = pl.regions.reduce((a, g) => a + (g.mana || 0) * g.area, 0) / (pl.regions.reduce((a, g) => a + g.area, 0) || 1) || 1;
-  GODS = pl.gods || [];
+  GODS = pl.gods || []; FALLEN_GODS = pl.fallenGods || 0;
   REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, gods: GODS.filter(x => x.region === g.id).length, firstGods: GODS.filter(x => x.region === g.id && x.kind === 'first').length, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
   RIDX = Object.fromEntries(REGIONS.map((r, i) => [r.id, i]));
   ORIGIN = REGIONS[pl.origin].id; ORIGIN_COMP = REGIONS[pl.origin].comp;
@@ -85,9 +87,10 @@ function create(constants, seed, names) {
     p, names: names || { species: 'people' }, rand: rng((seed | 0) + 7), iceShift: Math.round((rng(seed | 0)() - 0.5) * 12000), year: START_YEAR, phase: 'regions', alive: true, cause: null,
     techGrowth: 1, birthMult: 1, deathMult: 1, risk: +p.risk, spaceDrive: +p.spaceDrive, dust: 0, co2: 280,
     ice: 0.5, seaLevel: -60, warming: 0, sunlight: 1, colonies: 0, spacePeople: 0, events: [], history: [], flags: {},
+    belief: 0, heaven: 0, hell: FALLEN_GODS, dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, fallenGods: FALLEN_GODS, lastPop: 0,
     contactEra: false, industrialAny: false, cosmicEvents: [], env: null, steps: 0, calib: [], ideaBoost: 1,
     regions: REGIONS.map(r => ({ id: r.id, name: r.name, area: r.area, def: r, pop: r.id === ORIGIN ? 1e5 : 0, tech: 0, farming: 0,
-      settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, income: 900, contacted: r.comp === ORIGIN_COMP,
+      settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, belief: 0.2, income: 900, contacted: r.comp === ORIGIN_COMP,
       flags: {} })),
   };
   updateWorld(h);
@@ -297,6 +300,44 @@ function applyCosmic(h, e) {
   if (kill >= 1 && h.colonies < 1) h.lastCatastrophe = name;
 }
 
+// ---------- the three realms ----------
+// The MORTAL REALM is where the living are. HEAVEN, above it, is where the gods live; mortals can't see
+// it, only feel it through the mana. HELL is where the dead go: every non-believer, and the believers the
+// gods don't take into Heaven. Belief grows where the gods are near (first gods above a land, born gods
+// living in the Heaven over it), as organised religion appears, and fades a little with science —
+// but less than on Earth, because the gods are real.
+function beliefTarget(h, tech, d) {
+  const near = Math.min(1, 0.22 * (d ? d.firstGods || 0 : 1.5) + 0.03 * (d ? (d.gods || 0) - (d.firstGods || 0) : 6) + 0.1 * Math.min(2, d ? d.mana || 1 : 1));
+  const organised = Math.max(0, Math.min(1, (tech - 0.5) / 1.0));                 // shrines → temples and priesthoods
+  const science = 0.3 * Math.max(0, Math.min(1, (tech - 2.6) / 2)) * (1 - 0.6 * near);
+  const t = 0.2 + 0.25 * near + organised * (0.3 + 0.2 * near) - science;
+  return Math.max(0, Math.min(1, t * h.beliefPush));
+}
+function stepRealms(h, dt) {
+  // belief
+  if (h.phase === 'regions') {
+    const k = 1 - Math.exp(-dt / 300);
+    for (const r of h.regions) if (r.settled) r.belief += (beliefTarget(h, r.tech, r.def) - r.belief) * k;
+    h.belief = h.popWorld > 0 ? h.regions.reduce((a, r) => a + r.pop * r.belief, 0) / h.popWorld : h.belief;
+  } else h.belief += (beliefTarget(h, h.techLevel, null) - h.belief) * (1 - Math.exp(-dt / 300));
+  const lead = h.regions.reduce((a, r) => r.settled && r.belief > a.belief && r.tech >= 0.5 ? r : a, { belief: 0.5 });
+  if (!h.flags.worship && lead.name) { h.flags.worship = 1; ev(h, '🙏', `In ${lead.name} the ${h.names.species} begin to worship the gods of Heaven — the first shrines and priests`, lead.id); }
+  // the dead: a natural death rate from life expectancy, plus any sudden losses (plagues, disasters)
+  const living = h.popWorld + h.spacePeople, L = h.techLevel;
+  const lifeExp = L < 2.8 ? 28 + 4 * Math.max(0, L - 1) : Math.min(95, 35 + 30 * (L - 2.8) / 1.5 + Math.max(0, L - 4.3) * 10);
+  const died = living * dt / lifeExp + Math.max(0, h.lastPop - living) * (h.lastPop > 0 ? 1 : 0);   // a steady population loses pop/lifeExp a year
+  h.lastPop = living;
+  if (died > 0) {
+    const up = died * h.belief * h.heavenChance;
+    h.heaven += up; h.hell += died - up; h.dead += died;
+    if (!h.flags.firstDead) { h.flags.firstDead = 1; ev(h, '🔥', `The first ${h.names.species} die. Most of their souls descend to Hell` + (h.fallenGods ? `, where ${h.fallenGods} dead gods already dwell` : '') + ' — a few believers are taken up into Heaven'); }
+    for (const [m, txt] of [[1e9, 'a billion'], [1e11, 'a hundred billion'], [1e13, 'ten trillion']]) {
+      if (h.heaven >= m && !h.flags['hv' + m]) { h.flags['hv' + m] = 1; ev(h, '😇', `Heaven now holds ${txt} souls of the dead`); }
+      if (h.hell - h.fallenGods >= m && !h.flags['hl' + m]) { h.flags['hl' + m] = 1; ev(h, '🔥', `Hell now holds ${txt} souls of the dead`); }
+    }
+  }
+}
+
 // ---------- the year loop ----------
 function stepSize(h) {
   if (h.phase === 'regions') return h.techLevel < 0.95 ? 100 : h.techLevel < 2.4 ? 10 : 1;   // finer steps as history speeds up
@@ -323,11 +364,13 @@ function step(h, cosmicNow, ruleHook) {
   if (h.cosmicEnd && h.year >= h.cosmicEnd.year) { h.earthPop = 0; h.spacePeople = 0; h.colonies = 0; h.endCause = h.cosmicEnd.cause; for (const r of h.regions) r.pop = 0; }
   if (h.colonies >= 1 && h.cosmicStarsOut && h.year >= h.cosmicStarsOut) { if (h.spacePeople > 0) ev(h, '🕯️', 'The last stars go dark; the last colonies lose their power'); h.spacePeople = 0; h.colonies = 0; h.endCause = h.endCause || 'the stars burned out'; }
   updateWorld(h);
+  stepRealms(h, dt);
   record(h);
   if (h.people < 2) {
     h.alive = false;
     h.cause = h.endCause || h.lastCatastrophe || (h.phase === 'regions' ? 'a population crash' : 'collapse');
     ev(h, '🪦', `The last of the ${h.names.species} dies (${fmtYear(h.year)}). Cause: ${h.cause}. They lasted ${fmtSpan(h.year - START_YEAR)}.`);
+    ev(h, '⚖️', `The mortal realm is empty of ${h.names.species}. Their souls remain: ${fmtSouls(h.heaven)} in Heaven, ${fmtSouls(h.hell - h.fallenGods)} in Hell`);
   }
   return true;
 }
@@ -346,10 +389,11 @@ function updateWorld(h) {
 }
 
 function record(h) {
-  h.history.push({ year: h.year, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
+  h.history.push({ year: h.year, belief: h.belief, heaven: h.heaven, hell: h.hell, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
     regions: h.phase === 'regions' ? h.regions.map(r => r.pop) : null });
 }
 
+function fmtSouls(n) { return n >= 1e15 ? n.toExponential(1).replace(/e\+?(\d+)/, ' × 10^$1') : n >= 1e12 ? (n / 1e12).toPrecision(3) + ' trillion' : n >= 1e9 ? (n / 1e9).toPrecision(3) + ' billion' : n >= 1e6 ? (n / 1e6).toPrecision(3) + ' million' : Math.round(n).toLocaleString('en-US'); }
 // Their own calendar: Year 1 is when the species first appears
 function fmtYear(y) {
   const n = Math.round(y - START_YEAR + 1);

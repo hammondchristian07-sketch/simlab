@@ -49,9 +49,11 @@ function knots(snap, seed, level) {
 // Follow gods through the geological snapshots.
 // FIRST GODS: pure mana. They condense only once, in the first age after Veyra's crust forms, and are
 // bound to their wellsprings (they drift with them, fade when they close). No god condenses after them.
+// All gods live in HEAVEN, the realm above Veyra's mortal one; its air is the mana rising from the ley
+// lines, so Heaven is habitable above the places where they surface.
 // BORN GODS: every later god is born — first budded off by a first god, then born to a mother and a
 // father. They have bodies like people's and sexes; they live, age and breathe mana as people breathe
-// air, so they can only live on land where the ley lines make the air rich enough, they move when it
+// air, so they can only live in the parts of Heaven above land where the ley lines make the air rich enough, they move when it
 // thins, suffocate where it is gone, and their numbers are held to what the mana can support.
 const BREATH = 0.35;      // mana a born god needs to breathe (× cosmic level)
 const FIRST_AGE = 100;    // Myr: when the first gods condense
@@ -115,8 +117,8 @@ function history(snaps, present, seed, level) {
         }
       }
       const dead = born.filter(g => g.died != null);
-      for (const g of dead) if (g.notable) ev(snap.age, '⚰️', g.cause === 'old age' ? `${g.name}, ${g.title}, dies of old age after ${Math.round((g.died - g.born) / 10) * 10} million years` : `${g.name}, ${g.title}, suffocates as the mana in the air runs out`, g.id, false);
-      if (choked >= 3) ev(snap.age, '💨', `The ley lines shift and the mana in the air thins — ${choked} gods suffocate`, chokedWhere.id, true);
+      for (const g of dead) if (g.notable) ev(snap.age, '⚰️', g.cause === 'old age' ? `${g.name}, ${g.title}, dies of old age after ${Math.round((g.died - g.born) / 10) * 10} million years and descends to Hell` : `${g.name}, ${g.title}, suffocates as the mana in Heaven's air runs out — and descends to Hell`, g.id, false);
+      if (choked >= 3) ev(snap.age, '💨', `The ley lines shift and the mana in the air thins — ${choked} gods suffocate and fall to Hell`, chokedWhere.id, true);
       born = born.filter(g => g.died == null);
       // ---- births: held to what the mana can support ----
       const crowd = K > 0 ? Math.max(0, 1 - born.length / K) : 0, steps = dt / 100;
@@ -150,7 +152,7 @@ function history(snaps, present, seed, level) {
           if (!coupleBirthDone) { coupleBirthDone = true; c.notable = true; ev(snap.age, '💞', `${mo.name} and ${fa.name} have a child, ${c.name} — the first god born to a mother and a father`, c.id, true); }
         }
       }
-      while (popMarks.length && born.length >= popMarks[0]) { ev(snap.age, '👪', `${born.length} born gods now live on Veyra`, null, false); popMarks.shift(); }
+      while (popMarks.length && born.length >= popMarks[0]) { ev(snap.age, '👪', `${born.length} born gods now live in Heaven above Veyra`, null, false); popMarks.shift(); }
     }
     const living = first.length + born.length; if (living > peak) peak = living;
     bySnap.set(snap.age, first.map(g => ({ id: g.id, cell: g.cell, power: g.power })).concat(born.map(g => ({ id: g.id, cell: g.cell, power: g.power }))));
