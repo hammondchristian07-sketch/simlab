@@ -13,6 +13,8 @@ const CONSTANTS = [
   ['spaceDrive', 'Drive to settle space', 1, 0, 5, 0.05, '×', 'Civilisation', '0 = they never leave their home world'],
   ['techCeiling', 'Technology ceiling', 9, 3, 14, 0.5, 'log₁₀', 'Civilisation', 'Highest technology level physically reachable'],
   ['heavenChance', 'Believers who reach Heaven', 0.85, 0, 1, 0.01, 'share', 'Realms', 'Share of believers\' souls the gods take into Heaven; the rest, and every non-believer, go to Hell'],
+  ['fallRate', 'Angels who fall', 1, 0, 10, 0.1, '×', 'Realms', 'How often angels rebel, are cast out of Heaven and become demons'],
+  ['deceit', 'Demon deceit', 1, 0, 5, 0.05, '×', 'Realms', 'How often demons rise posing as gods, and how well their false religions spread'],
   ['beliefPush', 'Strength of belief', 1, 0, 3, 0.05, '×', 'Realms', 'How strongly the living are drawn to believe in the gods of Heaven'],
 ];
 const DEFAULTS = Object.fromEntries(CONSTANTS.map(c => [c[0], c[2]]));
@@ -87,10 +89,10 @@ function create(constants, seed, names) {
     p, names: names || { species: 'people' }, rand: rng((seed | 0) + 7), iceShift: Math.round((rng(seed | 0)() - 0.5) * 12000), year: START_YEAR, phase: 'regions', alive: true, cause: null,
     techGrowth: 1, birthMult: 1, deathMult: 1, risk: +p.risk, spaceDrive: +p.spaceDrive, dust: 0, co2: 280,
     ice: 0.5, seaLevel: -60, warming: 0, sunlight: 1, colonies: 0, spacePeople: 0, events: [], history: [], flags: {},
-    belief: 0, heaven: 0, hell: FALLEN_GODS, dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, fallenGods: FALLEN_GODS, lastPop: 0,
+    belief: 0, heaven: 0, hell: FALLEN_GODS, demons: [], demonCount: 0, faiths: [], falseShare: 0, claimed: 0, fallRate: +p.fallRate, deceit: +p.deceit, drand: rng((seed | 0) + 666), dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, fallenGods: FALLEN_GODS, lastPop: 0,
     contactEra: false, industrialAny: false, cosmicEvents: [], env: null, steps: 0, calib: [], ideaBoost: 1,
     regions: REGIONS.map(r => ({ id: r.id, name: r.name, area: r.area, def: r, pop: r.id === ORIGIN ? 1e5 : 0, tech: 0, farming: 0,
-      settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, belief: 0.2, income: 900, contacted: r.comp === ORIGIN_COMP,
+      settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, belief: 0.2, faiths: {}, income: 900, contacted: r.comp === ORIGIN_COMP,
       flags: {} })),
   };
   updateWorld(h);
@@ -328,14 +330,85 @@ function stepRealms(h, dt) {
   const died = living * dt / lifeExp + Math.max(0, h.lastPop - living) * (h.lastPop > 0 ? 1 : 0);   // a steady population loses pop/lifeExp a year
   h.lastPop = living;
   if (died > 0) {
-    const up = died * h.belief * h.heavenChance;
-    h.heaven += up; h.hell += died - up; h.dead += died;
+    // followers of a false god are claimed by the demon behind it: they go to Hell whatever they believed
+    const trueBelief = h.belief * (1 - h.falseShare), up = died * trueBelief * h.heavenChance;
+    h.heaven += up; h.hell += died - up; h.dead += died; h.claimed += died * h.falseShare;
     if (!h.flags.firstDead) { h.flags.firstDead = 1; ev(h, '🔥', `The first ${h.names.species} die. Most of their souls descend to Hell` + (h.fallenGods ? `, where ${h.fallenGods} dead gods already dwell` : '') + ' — a few believers are taken up into Heaven'); }
     for (const [m, txt] of [[1e9, 'a billion'], [1e11, 'a hundred billion'], [1e13, 'ten trillion']]) {
       if (h.heaven >= m && !h.flags['hv' + m]) { h.flags['hv' + m] = 1; ev(h, '😇', `Heaven now holds ${txt} souls of the dead`); }
       if (h.hell - h.fallenGods >= m && !h.flags['hl' + m]) { h.flags['hl' + m] = 1; ev(h, '🔥', `Hell now holds ${txt} souls of the dead`); }
     }
   }
+}
+
+// ---------- angels, demons and false gods ----------
+// The souls taken into Heaven become ANGELS, serving the gods. Now and then an angel rebels and is cast
+// down: a fallen angel is a DEMON, and demons live in Hell. A demon can rise into the mortal realm and
+// pretend to be a god — a FALSE GOD — and begin a religion. Its followers believe, but in a lie: when they
+// die, the demon claims their souls for Hell. False faiths take root where the true gods feel distant and
+// fade where first gods dwell in the Heaven above (their presence exposes the lie) or when their demon is
+// unmasked.
+const SYL = ['ba', 'ze', 'mol', 'ak', 'ur', 'thas', 'ri', 'go', 'vel', 'nar', 'esh', 'ki', 'dra', 'om', 'lis', 'yu', 'zar', 'bel', 'ash', 'te', 'mor', 'qa', 'in', 'sul'];
+const CLAIMS = ['the sun', 'the harvest', 'war', 'death', 'the moon', 'the hunt', 'rain and rivers', 'healing', 'fortune', 'the hearth', 'kings', 'the stars', 'wisdom', 'beasts'];
+function dname(R, n) { let s = ''; for (let i = 0; i < n; i++) s += SYL[Math.floor(R() * SYL.length)]; return s[0].toUpperCase() + s.slice(1); }
+function godNear(r) { const d = r.def; return Math.min(1, 0.3 * (d.firstGods || 0) + 0.03 * ((d.gods || 0) - (d.firstGods || 0))); }
+function stepDemons(h, dt) {
+  const R = h.drand, cap = 300;
+  // angels fall: more angels, more rebels (but it is rare)
+  const falls = h.heaven > 0 ? 1e-3 * Math.sqrt(h.heaven / 1e9) * h.fallRate * dt : 0;
+  let n = falls > 30 ? Math.round(falls) : (() => { let k = 0, p = Math.exp(-falls), c = p, u = R(); while (u > c && k < 30) { k++; p *= falls / k; c += p; } return k; })();
+  n = Math.min(n, h.heaven);
+  for (let i = 0; i < n; i++) {
+    h.heaven -= 1; h.hell += 1; h.demonCount++;
+    if (h.demons.length < cap) { const d = { name: dname(R, 2 + (R() < 0.4)), fell: h.year, faith: null }; h.demons.push(d);
+      if (h.demonCount === 1) ev(h, '🪽', `The first angel falls: ${d.name} rebels against the gods, is cast out of Heaven and becomes a demon in Hell`); }
+  }
+  if (h.phase !== 'regions') {   // the far future: one civilisation; false faiths only as a share
+    const target = Math.min(0.4, 0.02 * Math.log10(1 + h.demonCount) * h.deceit) * (1 - Math.min(1, (h.techLevel - 4) / 4) * 0.5);
+    h.falseShare += (target - h.falseShare) * (1 - Math.exp(-dt / 2000));
+    return;
+  }
+  // demons rise and pose as gods
+  const idle = h.demons.filter(d => d.faith == null && h.year - d.fell > 50), settled = h.regions.filter(r => r.settled && r.pop > 100);
+  let active = h.faiths.filter(f => !f.ended).length;
+  const room = Math.max(1, Math.round((2 + settled.length * 0.6) * Math.min(2, h.deceit)));   // the living can only hold so many cults at once
+  for (const d of idle) {
+    if (active >= room || !settled.length || R() >= 1 - Math.exp(-dt / 8000 * h.deceit)) continue;
+    active++;
+    // a demon looks for people whose gods feel far away
+    const w = settled.map(r => r.pop * (1.2 - godNear(r)) * (1.1 - r.belief)), tot = w.reduce((a, b) => a + b, 0);
+    let x = R() * tot, r = settled[0]; for (let i = 0; i < settled.length; i++) { x -= w[i]; if (x <= 0) { r = settled[i]; break; } }
+    const f = { id: h.faiths.length, demon: d.name, god: dname(R, 2), claim: CLAIMS[Math.floor(R() * CLAIMS.length)], home: r.id, founded: h.year, peak: 0, ended: null, fate: null, reached: [r.id], appeal: 0.6 + 0.8 * R() };
+    d.faith = f.id; h.faiths.push(f); r.faiths[f.id] = 0.01;
+    if (!h.flags.firstFalse) { h.flags.firstFalse = 1; f.logged = 1; ev(h, '😈', `The first false god: the demon ${d.name} rises into the mortal realm in ${r.name}, posing as ${f.god}, god of ${f.claim}, and begins a religion`, r.id); }
+  }
+  // false faiths grow, spread and die
+  for (const f of h.faiths) {
+    if (f.ended) continue;
+    let followers = 0;
+    for (const r of h.regions) {
+      const sh = r.faiths[f.id]; if (!sh) continue;
+      const others = Object.entries(r.faiths).reduce((a, [k, v]) => a + (+k === f.id ? 0 : v), 0);
+      const g = 0.003 * f.appeal * h.deceit * (1.1 - r.belief * 0.6) * (1 - others - sh);
+      const fade = 0.0015 + 0.006 * godNear(r) + 0.002 * Math.max(0, r.tech - 3);
+      r.faiths[f.id] = Math.max(0, Math.min(1 - others, sh * Math.exp((g - fade) * dt)));
+      if (r.faiths[f.id] < 0.002) { delete r.faiths[f.id]; continue; }
+      followers += r.faiths[f.id] * r.pop;
+      // missionaries carry it along the routes
+      if (r.faiths[f.id] > 0.15) for (const [a, b] of LINKS) { const o = a === r.id ? b : b === r.id ? a : null; const q = o && h.regions[RIDX[o]];
+        if (q && q.settled && !q.faiths[f.id] && R() < 1 - Math.exp(-dt * 0.002 * r.faiths[f.id] * (0.5 + r.tech))) { q.faiths[f.id] = 0.01; if (!f.reached.includes(q.id)) { f.reached.push(q.id); if (f.logged && f.reached.length <= 3) ev(h, '🕯️', `The faith of ${f.god} spreads to ${q.name}`, q.id); } } }
+    }
+    f.followers = followers; f.peak = Math.max(f.peak, followers);
+    // unmasking: a first god above one of its lands can expose the demon
+    const exposedBy = h.regions.find(r => r.faiths[f.id] && (r.def.firstGods || 0) > 0 && R() < 1 - Math.exp(-dt / 4000));
+    const gods = GODS.filter(g => g.kind === "first" && exposedBy && g.region === exposedBy.id);
+    if (exposedBy && gods.length) { f.logged = 1; for (const r of h.regions) delete r.faiths[f.id]; f.ended = h.year; f.fate = `unmasked by ${gods[0].name}`; ev(h, '⚡', `${gods[0].name}, a first god, unmasks ${f.god}: the demon ${f.demon} is driven back to Hell and the faith collapses`, exposedBy.id); }
+    else if (!h.regions.some(r => r.faiths[f.id])) { f.ended = h.year; f.fate = 'died out'; if (f.peak > 1e4) ev(h, '🌫️', `The faith of ${f.god} dies out — its demon ${f.demon} returns to Hell`); }
+    if (f.ended) { const d = h.demons.find(d => d.faith === f.id); if (d) { d.faith = null; d.fell = h.year; } }
+    else if (!f.logged && followers > 1e4) { f.logged = 1; ev(h, '😈', `The faith of ${f.god}, "god of ${f.claim}", passes ten thousand followers — it was begun in ${h.regions[RIDX[f.home]].name} by the demon ${f.demon}`, f.home); }
+    else if (!f.big && followers > 1e7) { f.big = 1; ev(h, '😈', `The false god ${f.god} has ten million followers`, f.home); }
+  }
+  h.falseShare = h.popWorld > 0 ? h.regions.reduce((a, r) => a + r.pop * Object.values(r.faiths).reduce((x, y) => x + y, 0), 0) / h.popWorld : 0;
 }
 
 // ---------- the year loop ----------
@@ -365,6 +438,7 @@ function step(h, cosmicNow, ruleHook) {
   if (h.colonies >= 1 && h.cosmicStarsOut && h.year >= h.cosmicStarsOut) { if (h.spacePeople > 0) ev(h, '🕯️', 'The last stars go dark; the last colonies lose their power'); h.spacePeople = 0; h.colonies = 0; h.endCause = h.endCause || 'the stars burned out'; }
   updateWorld(h);
   stepRealms(h, dt);
+  stepDemons(h, dt);
   record(h);
   if (h.people < 2) {
     h.alive = false;
@@ -389,7 +463,7 @@ function updateWorld(h) {
 }
 
 function record(h) {
-  h.history.push({ year: h.year, belief: h.belief, heaven: h.heaven, hell: h.hell, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
+  h.history.push({ year: h.year, falseShare: h.falseShare, demons: h.demonCount, belief: h.belief, heaven: h.heaven, hell: h.hell, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
     regions: h.phase === 'regions' ? h.regions.map(r => r.pop) : null });
 }
 

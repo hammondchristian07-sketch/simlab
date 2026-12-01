@@ -177,6 +177,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
   </div>
   <div style="font-size:11px;color:var(--dim);margin:4px 2px 0"><span id="geoLabel"></span> · <span style="color:#ff6a5a">■</span> colliding <span style="color:#ffdc50">■</span> sliding <span style="color:#50e6ff">■</span> spreading · world seed <span id="wseed"></span></div>
   <h3>The three realms</h3><div id="realms"></div>
+  <h3>False gods</h3><div class="help" style="margin:0 0 6px">Demons — fallen angels — posing as gods. Their followers believe, but the demon claims their souls for Hell.</div><div id="falseGods"></div>
   <h3>Gods</h3><div id="godList"></div>
   <h3>Regions</h3><div id="regionList"></div>
   <h3>World notes — what's been added</h3><div id="notes"></div>
@@ -429,7 +430,8 @@ function drawHumanChips() {
     H.warming > 60 ? null : ['🌊', (H.sea >= 0 ? '+' : '') + Math.round(H.sea) + ' m', 'sea'], ['🧊', Math.round(H.ice * 100) + '%', 'ice age'],
     H.phase === 'regions' ? ['🗺️', H.settled + '/' + H.regions.length, 'regions'] : null,
     PL.gods && PL.gods.length ? ['✨', PL.gods.length, 'gods in Heaven'] : null,
-    ['🙏', Math.round((H.belief || 0) * 100) + '%', 'believe'], ['😇', fmtPeople(H.heaven || 0), 'souls in Heaven'], ['🔥', fmtPeople(H.hell || 0), 'souls in Hell'],
+    ['🙏', Math.round((H.belief || 0) * 100) + '%', 'believe'], H.demons ? ['😈', H.demons.toLocaleString('en-US'), 'demons'] : null,
+    H.falseShare > 0.001 ? ['🕯️', (H.falseShare * 100).toFixed(H.falseShare < 0.1 ? 1 : 0) + '%', 'follow false gods'] : null, ['😇', fmtPeople(H.heaven || 0), 'souls in Heaven'], ['🔥', fmtPeople(H.hell || 0), 'souls in Hell'],
     H.colonies >= 1 ? ['🪐', fmtPeople(H.colonies), 'colonies'] : null,
     Math.abs(H.sunlight - 1) > 0.005 ? ['☀️', (H.sunlight * 100).toFixed(0) + '%', 'sunlight'] : null,
   ].filter(Boolean);
@@ -521,6 +523,7 @@ function sampleF(f, r, c) {   // bilinear sample of any per-cell field
   const ca = ((c0 % C) + C) % C, cb = (ca + 1) % C;
   return (f[r0 * C + ca] * (1 - fc) + f[r0 * C + cb] * fc) * (1 - fr) + (f[r1 * C + ca] * (1 - fc) + f[r1 * C + cb] * fc) * fr;
 }
+function hslRGB(h, s, l) { const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1)); return [f(0) * 255, f(8) * 255, f(4) * 255]; }
 const MANA_STOPS = [[30, 16, 60], [96, 52, 200], [70, 190, 255], [235, 250, 255]];
 const nearCell = (r, c) => Math.min(Planet.ROWS - 1, Math.max(0, Math.round(r))) * Planet.COLS + ((Math.round(c) % Planet.COLS) + Planet.COLS) % Planet.COLS;
 // terrain colour for elevation e (km) at latitude la; ice = ice-age strength
@@ -587,6 +590,9 @@ const LAYERS = {
   plates:  { name: 'Plates', stops: [[255, 70, 60], [255, 220, 80], [80, 230, 255]], lo: 0, hi: 1, lbl: ['colliding', 'spreading'], region: null, plates: true },
   pop:     { name: 'People', stops: SEQ, lo: -3, hi: 2.7, lbl: ['0.001/km²', '500/km²'], region: r => r.settled && r.pop > 0 ? Math.log10(r.pop / (r.area * 1e6)) : null },
   mana:    { name: 'Mana', stops: MANA_STOPS, lo: 0, hi: 1.2, lbl: ['no mana', 'ley line'], region: null, mana: true },
+  faiths:  { name: 'False gods', stops: [[50, 50, 60], [150, 40, 50], [255, 60, 40]], lo: 0, hi: 1, lbl: ['no false faith', 'all follow a false god'], region: r => r.settled ? 0 : null,
+             color: r => { if (!r.settled) return null; const e = Object.entries(r.faiths || {}).sort((a, b) => b[1] - a[1])[0]; if (!e) return [70, 64, 60];
+               const h = (+e[0] * 137.5) % 360, v = Math.min(1, e[1] * 1.6); const c = hslRGB(h, 0.75, 0.55); return [70 + (c[0] - 70) * v, 64 + (c[1] - 64) * v, 60 + (c[2] - 60) * v]; } },
   belief:  { name: 'Belief', stops: [[80, 20, 110], [210, 90, 60], [255, 225, 120]], lo: 0, hi: 1, lbl: ['non-believers', 'devout'], region: r => r.settled ? r.belief : null },
   tech:    { name: 'Technology', stops: SEQ, lo: 0, hi: 5, lbl: ['stone tools', 'space age'], region: r => r.settled ? r.tech : null },
 };
@@ -598,11 +604,13 @@ function drawMap() {
   if (geologyMode()) snap = snapAt(C.earth.ageGyr * 1000);
   else if (H) {
     snap = presentSnap(); ice = H.ice || 0; dist = PL.dist;
-    if (L.region) { const byId = Object.fromEntries(H.regions.map(r => [r.id, r])); layerFn = ri => { const r = byId[PL.regions[ri].id]; const v = r && L.region(r); return v == null ? [24, 26, 34] : rampRGB(L.stops, (v - L.lo) / (L.hi - L.lo)); }; }
+    if (L.region) { const byId = Object.fromEntries(H.regions.map(r => [r.id, r])); layerFn = ri => { const r = byId[PL.regions[ri].id];
+      if (L.color) return (r && L.color(r)) || [24, 26, 34];
+      const v = r && L.region(r); return v == null ? [24, 26, 34] : rampRGB(L.stops, (v - L.lo) / (L.hi - L.lo)); }; }
   } else return;
   if (!snap) return;
   const mLvl = C && !C.manaFree ? (C.manaLevel ?? 1) : 0;
-  const key = [snap.age, Math.round(ice * 20), layer, L.mana ? Math.round(mLvl * 50) : '', layerFn ? JSON.stringify(H.regions.map(r => [Math.round(Math.log10(r.pop + 1) * 4), Math.round(r.tech * 4), Math.round((r.belief || 0) * 20)])) : ''].join('|');
+  const key = [snap.age, Math.round(ice * 20), layer, L.mana ? Math.round(mLvl * 50) : '', layerFn ? JSON.stringify(H.regions.map(r => [Math.round(Math.log10(r.pop + 1) * 4), Math.round(r.tech * 4), Math.round((r.belief || 0) * 20), layer === 'faiths' ? Object.entries(r.faiths || {}).map(([k, v]) => k + ':' + Math.round(v * 20)).join() : ''])) : ''].join('|');
   if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, mana: !!L.mana, manaLevel: mLvl, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
   else { MV.ctx.setTransform(1, 0, 0, 1, 0, 0); MV.ctx.putImageData(MV.img, 0, 0); MV.ctx.setTransform(MV.dpr, 0, 0, MV.dpr, 0, 0); }
   const x = MV.ctx;
@@ -641,7 +649,7 @@ function renderPlace() {
   $('cName').textContent = g.name;
   $('cKv').innerHTML = [['Population', r && r.settled ? fmtPeople(r.pop) : 'not yet reached'], ['Technology', r ? r.tech.toFixed(2) : '—'], ['Farming', r && r.farming ? 'yes' : 'no'],
     ['Industrial', r && r.industrial ? 'yes' : 'no'], ['Climate', climateWords(g)], ['Land', g.area.toFixed(1) + ' million km²'],
-    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'], ['Belief', r && r.settled ? Math.round(r.belief * 100) + '% believe' : '—'], ['Gods in Heaven above', (g.gods && g.gods.length ? g.gods.join(', ') + (g.bornGods ? ' + ' : '') : '') + (g.bornGods ? g.bornGods + ' born' : '') || 'none'], ['Mana', manaWord(g).replace('mana ', '') + (C && C.hasMana && !C.manaFree ? ' · ' + (manaRel(g) * C.manaLevel).toFixed(2) + '×' : '')]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
+    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'], ['Belief', r && r.settled ? Math.round(r.belief * 100) + '% believe' : '—'], ['False gods', r && r.settled && Object.keys(r.faiths || {}).length ? Object.entries(r.faiths).map(([k, v]) => ((H.faiths || []).find(f => f.id === +k) || { god: '?' }).god + ' ' + Math.round(v * 100) + '%').join(', ') : 'none'], ['Gods in Heaven above', (g.gods && g.gods.length ? g.gods.join(', ') + (g.bornGods ? ' + ' : '') : '') + (g.bornGods ? g.bornGods + ' born' : '') || 'none'], ['Mana', manaWord(g).replace('mana ', '') + (C && C.hasMana && !C.manaFree ? ' · ' + (manaRel(g) * C.manaLevel).toFixed(2) + '×' : '')]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
 }
 // ---- World tab: names, regions, notes, and a player for the geological past ----
 let geoIdx = null, geoTimer = null, geoPlates = true, geoMana = false;
@@ -653,8 +661,11 @@ function drawRealms() {
   const card = (icon, name, what, line) => `<div class="ev"><span class="y" style="font-size:20px">${icon}</span><span><b>${name}</b><br><span style="color:var(--dim)">${what}</span><br>${line}</span></div>`;
   $('realms').innerHTML =
     card('🌍', 'The mortal realm', 'Where living beings reside', H ? `${fmtPeople(alive)} ${esc(n.species)} alive${H.inSpace >= 1 ? ' (+' + fmtPeople(H.inSpace) + ' beyond ' + esc(n.planet) + ')' : ''} · ${Math.round((H.belief || 0) * 100)}% believe` : `No ${esc(n.species)} yet`) +
-    card('😇', 'Heaven', 'Where the gods reside, above the mortal realm, breathing the mana that rises from the ley lines', `${gods.filter(g => g.kind === 'first').length} first gods · ${gods.filter(g => g.kind === 'born').length} born gods${H ? ' · ' + fmtPeople(H.heaven || 0) + ' believers\' souls' : ''}`) +
-    card('🔥', 'Hell', 'Where the dead reside — every non-believer, and the believers the gods do not take', `${H ? fmtPeople(Math.max(0, (H.hell || 0) - fallen)) + ' souls of the dead · ' : ''}${fallen} dead gods`);
+    card('😇', 'Heaven', 'Where the gods reside, above the mortal realm, breathing the mana that rises from the ley lines', `${gods.filter(g => g.kind === 'first').length} first gods · ${gods.filter(g => g.kind === 'born').length} born gods${H ? ' · ' + fmtPeople(H.heaven || 0) + ' angels (the souls of believers)' : ''}`) +
+    card('🔥', 'Hell', 'Where the dead reside — every non-believer, and the believers the gods do not take', `${H ? fmtPeople(Math.max(0, (H.hell || 0) - fallen - (H.demons || 0))) + ' souls of the dead (' + fmtPeople(H.claimed || 0) + ' claimed by false gods) · ' + (H.demons || 0).toLocaleString('en-US') + ' demons · ' : ''}${fallen} dead gods`);
+  const fs = H && H.faiths ? H.faiths.slice().sort((a, b) => !!a.ended - !!b.ended || b.peak - a.peak) : [];
+  const rn = id => (PL.regions.find(r => r.id === id) || {}).name || '?';
+  $('falseGods').innerHTML = !fs.length ? `<div style="color:var(--dim)">No demon has posed as a god yet.</div>` : fs.slice(0, 40).map(f => `<div class="ev"><span class="y">${f.ended ? '💀' : '😈'}</span><span><b>${esc(f.god)}</b>, "god of ${esc(f.claim)}" — really the demon ${esc(f.demon)}<br><span style="color:var(--dim)">began in ${esc(rn(f.home))}, ${Humanity.fmtYear(f.founded)} · reached ${f.reached.map(rn).map(esc).join(', ')} · ${f.ended ? (f.fate === 'died out' ? 'died out' : esc(f.fate)) + ', ' + Humanity.fmtYear(f.ended) + ' · peak ' + fmtPeople(f.peak) + ' followers' : fmtPeople(f.followers || 0) + ' followers now'}</span></span></div>`).join('');
 }
 function renderWorld() {
   drawRealms();
@@ -714,7 +725,7 @@ function spark(cv, xs, ys, gx, gy, logY) {
 const thin = (arr, n) => { if (arr.length <= n) return arr; const k = arr.length / n, o = []; for (let i = 0; i < n; i++) o.push(arr[Math.floor(i * k)]); o.push(arr[arr.length - 1]); return o; };
 const C_CHARTS = [['T', 'Radiation temp.', true, v => fmtK(v)], ['manaFrac', 'Mana share of all energy', false, v => v == null ? '—' : (v * 100).toFixed(v < 0.01 ? 2 : 1) + '%'], ['a', 'Size of universe', false, v => fmtScaleLn(v), v => Math.sign(v) * Math.log10(1 + Math.abs(v))], ['stars', 'Stars shining', true, fmtStars],
   ['sunL', 'Sun brightness', true, v => v == null ? '—' : v.toFixed(2) + '×'], ['earthT', 'Earth temperature', false, v => v == null ? '—' : Math.round(v) + ' °C'], ['bio', 'Life on Earth', false, v => v == null ? '—' : Math.round(v * 100) + '%']];
-const H_CHARTS = [['pop', 'People', true, fmtPeople], ['belief', 'Belief in the gods', false, v => v == null ? '—' : Math.round(v * 100) + '%'], ['heaven', 'Souls in Heaven', true, v => v == null ? '—' : fmtPeople(v)], ['hell', 'Souls in Hell', true, v => v == null ? '—' : fmtPeople(v)], ['tech', 'Technology', false, v => v.toFixed(2)], ['warming', 'Temperature', false, v => (v >= 0 ? '+' : '') + v.toFixed(1) + ' °C'],
+const H_CHARTS = [['pop', 'People', true, fmtPeople], ['belief', 'Belief in the gods', false, v => v == null ? '—' : Math.round(v * 100) + '%'], ['falseShare', 'Following false gods', false, v => v == null ? '—' : (v * 100).toFixed(1) + '%'], ['demons', 'Demons', true, v => v == null ? '—' : fmtPeople(v)], ['heaven', 'Souls in Heaven', true, v => v == null ? '—' : fmtPeople(v)], ['hell', 'Souls in Hell', true, v => v == null ? '—' : fmtPeople(v)], ['tech', 'Technology', false, v => v.toFixed(2)], ['warming', 'Temperature', false, v => (v >= 0 ? '+' : '') + v.toFixed(1) + ' °C'],
   ['co2', 'CO₂', false, v => Math.round(v) + ' ppm'], ['sea', 'Sea level', false, v => Math.round(v) + ' m'], ['ice', 'Ice age', false, v => Math.round(v * 100) + '%']];
 function buildCharts() {
   $('cCharts').innerHTML = C_CHARTS.map(([k, n]) => `<div class="cc"><div class="h"><span>${n}</span><b id="cv-${k}"></b></div><canvas id="cc-${k}"></canvas></div>`).join('');
