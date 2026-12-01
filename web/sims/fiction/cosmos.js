@@ -19,6 +19,7 @@ const YR = 3.15576e7;                 // seconds per year
 const T_NOW = 13.787e9;               // age of the universe today (Planck 2018)
 const H0_UNIT = 1 / 3.0857e19 * YR;   // (km/s/Mpc) → 1/yr
 const L10 = Math.log10;
+const fmtTemp = K => K >= 1e6 ? (K / 1e9 >= 0.995 ? (K / 1e9).toPrecision(2) + ' billion' : (K / 1e6).toPrecision(2) + ' million') + ' K' : Math.round(K).toLocaleString('en-US') + ' K';
 
 // ---------- seeded RNG ----------
 function rng(seed) { let a = seed >>> 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -27,8 +28,11 @@ function rng(seed) { let a = seed >>> 0; return () => { a = a + 0x6D2B79F5 | 0; 
 const CONSTANTS = [
   ['H0', 'Hubble constant', 67.7, 20, 150, 0.1, 'km/s/Mpc', 'Universe', 'How fast the universe expands today'],
   ['omegaM', 'Matter density', 0.31, 0.01, 3, 0.01, 'Ωm', 'Universe', 'Dark + normal matter. Above ~1 with no dark energy the universe recollapses'],
-  ['omegaL', 'Dark energy', 0.69, -1, 5, 0.01, 'ΩΛ', 'Universe', 'Negative → Big Crunch. Much larger → galaxies never form'],
+  ['omegaL', 'Dark energy', 0.65, -1, 5, 0.01, 'ΩΛ', 'Universe', 'Negative → Big Crunch. Much larger → galaxies never form'],
   ['w', 'Dark energy type (w)', -1, -2, -0.4, 0.01, 'w', 'Universe', 'Below −1 = phantom energy → Big Rip'],
+  ['manaShare', 'Mana at the Big Bang', 0.1, 0, 0.9, 0.01, 'share', 'Mana', 'Share of the Big Bang\'s primordial energy that is mana (the rest is light and other radiation)'],
+  ['manaFreeze', 'Mana freeze-out', 4, 1, 9, 0.1, 'log₁₀ K', 'Mana', 'Temperature at which mana slows down and starts to clump like matter. Hotter (earlier) = far more mana today; too much and the universe races through its star-forming age before worlds like Veyra can form'],
+  ['manaType', 'Mana type (w)', 0, -2, 0.33, 0.01, 'w', 'Mana', 'How mana behaves after freeze-out. 0 = clumps like matter into galaxies and worlds · −1 = a smooth field like dark energy · below −1 = tears the universe apart'],
   ['starEfficiency', 'Star formation', 1, 0, 5, 0.05, '×', 'Universe', ''],
   ['protonLife', 'Proton lifetime', 37, 33, 60, 1, 'log₁₀ yr', 'Universe', '60 = effectively stable'],
   ['sunMass', 'Star mass', 1, 0.5, 3, 0.01, 'M☉', 'Star system', 'Heavier stars are brighter and die much sooner'],
@@ -112,7 +116,7 @@ function create(constants, cosmosRules) {
   const R = rng(p.seed | 0);
   const H0 = p.H0 * H0_UNIT, oR = 9.1e-5;
   const c = {
-    p, rand: R, H0, oR, oM: +p.omegaM, oL: +p.omegaL, w: +p.w, oK: 1 - p.omegaM - p.omegaL - oR,
+    p, rand: R, H0, oR, oM: +p.omegaM, oL: +p.omegaL, w: +p.w,
     t: 1e-43 / YR, sign: 1, ended: null, starEff: +p.starEfficiency,
     sunMass: +p.sunMass, earthOrbit0: +p.earthOrbit, outgassing: +p.outgassing, impactRate: +p.impactRate, evoSpeed: +p.evolutionSpeed,
     sunBoost: 1, albedo: 0, protonLife: Math.pow(10, p.protonLife), biodiversityMult: 1,
@@ -123,17 +127,40 @@ function create(constants, cosmosRules) {
     starBirth: p.starBirth * 1e9, mergeAt: p.starBirth * 1e9 + 9.1e9,
   };
   c.lna = 0.5 * Math.log(2 * H0 * Math.sqrt(oR) * c.t);          // radiation-era start
-  // Can galaxies form? Compare when dark energy takes over to our universe.
-  const aLeq = c.oL > 0 ? Math.pow(c.oM / c.oL, 1 / 3) : 10, s = aLeq / Math.pow(0.31 / 0.69, 1 / 3);
-  c.galaxyFactor = Math.max(0, Math.min(1, (L10(Math.min(1, s)) + 2.5) / 2.5)) * Math.min(3, c.oM / 0.31) * c.starEff;
+  // MANA — a primary energy of the Big Bang. While the universe is hotter than its freeze-out
+  // temperature it streams at light speed and dilutes like radiation (∝ a⁻⁴); once the universe
+  // cools below it, mana slows down (like neutrinos gaining mass) and then dilutes as a^-3(1+w).
+  const share = Math.min(0.95, Math.max(0, +p.manaShare));
+  c.wm = +p.manaType; c.xf = Math.log(2.725 / Math.pow(10, +p.manaFreeze));
+  c.oMr = share / (1 - share) * oR;                               // relative to radiation while hot
+  c.lnMana = share > 0 ? Math.log(c.oMr) - 4 * c.lna : -Infinity; // ln of mana density (in units of today's critical density)
+  c.lnRatio = share > 0 && c.oM > 0 ? c.lnMana - Math.log(c.oM) + 3 * c.lna : -Infinity; // ln(mana / matter), tracked on its own so it stays exact
+  c.oMana = share > 0 ? c.oMr * Math.exp(-4 * Math.min(0, c.xf)) * Math.exp(3 * (1 + c.wm) * Math.min(0, c.xf)) : 0; // today, if nothing changes
+  // Inflation sets the geometry before mana freezes out, so mana adds energy without bending space:
+  // curvature is fixed by the other settings plus the mana a default universe would hold.
+  const xf0 = Math.log(2.725 / 1e4);
+  c.oK = 1 - c.oM - c.oL - oR - (share > 0 ? c.oMr * Math.exp(-xf0) : 0);
+  // Can galaxies form? Clumping mana adds its gravity to matter's. Compared with the default universe.
+  c.manaClump = Math.max(0, Math.min(1, (c.wm + 1 / 3) / (1 / 3)));
+  const oMe = c.oM + c.oMana * c.manaClump, ref = 0.31 + 0.0371;
+  const oDE = c.oL + (c.wm < -1 / 3 ? c.oMana : 0);                // a smooth mana field pushes like dark energy
+  const aLeq = oDE > 0 ? Math.pow(oMe / oDE, 1 / 3) : 10, s = aLeq / Math.pow(ref / 0.65, 1 / 3);
+  c.galaxyFactor = Math.max(0, Math.min(1, (L10(Math.min(1, s)) + 2.5) / 2.5)) * Math.min(3, oMe / ref) * c.starEff;
+  c.manaRef = 0.0371 / 0.31;                                      // mana per unit of matter in the default universe
   derive(c);
   record(c);
   return c;
 }
 
+const manaW = (c, x) => x < c.xf ? 1 / 3 : c.wm;
+// mana density at ln a = x, extrapolated from the tracked value at the current c.lna
+function manaAt(c, x) {
+  if (!isFinite(c.lnMana)) return 0;
+  return Math.exp(Math.min(700, c.lnMana - 3 * (1 + manaW(c, x)) * (x - c.lna)));
+}
 function H2(c, x) {
   const e = (k) => Math.exp(Math.min(700, k * x));
-  return c.H0 * c.H0 * (c.oR * e(-4) + c.oM * e(-3) + c.oK * e(-2) + c.oL * e(-3 * (1 + c.w)));
+  return c.H0 * c.H0 * (c.oR * e(-4) + c.oM * e(-3) + c.oK * e(-2) + c.oL * e(-3 * (1 + c.w)) + manaAt(c, x));
 }
 
 function fmtAge(y) {
@@ -187,7 +214,7 @@ function step(c, budget) {
   const H = Math.sqrt(Math.max(0, h2));
   // substeps only where H changes quickly (radiation/matter eras, collapse); pure Λ needs few
   const e = k => Math.exp(Math.min(700, k * c.lna));
-  const terms = [[4, c.oR * e(-4)], [3, c.oM * e(-3)], [2, c.oK * e(-2)], [3 * (1 + c.w), c.oL * e(-3 * (1 + c.w))]];
+  const terms = [[4, c.oR * e(-4)], [3, c.oM * e(-3)], [2, c.oK * e(-2)], [3 * (1 + c.w), c.oL * e(-3 * (1 + c.w))], [3 * (1 + manaW(c, c.lna)), manaAt(c, c.lna)]];
   const tot = terms.reduce((a, [, v]) => a + Math.abs(v), 0) || 1;
   const slope = terms.reduce((a, [k, v]) => a + Math.abs(k * v), 0) / tot / 2;
   let n = Math.min(1e9, Math.ceil(slope * H * dt / 0.02)) + 1;
@@ -197,13 +224,15 @@ function step(c, budget) {
   for (let i = 0; i < n; i++) {
     h2 = H2(c, c.lna);
     if (h2 <= 0 && c.sign > 0) { c.sign = -1; c.lna -= 1e-4; event(c, '↩️', 'Expansion stops — the universe begins to collapse', 'era'); }
-    c.lna += c.sign * Math.max(Math.sqrt(Math.max(0, h2)), c.sign < 0 ? 1e-3 * c.H0 : 0) * ds;
-    if (c.w < -1 && (!isFinite(c.lna) || c.lna > 300)) { c.ended = 'Big Rip'; break; }
+    const dx = c.sign * Math.max(Math.sqrt(Math.max(0, h2)), c.sign < 0 ? 1e-3 * c.H0 : 0) * ds;
+    c.lnMana -= 3 * (1 + manaW(c, c.lna)) * dx; c.lnRatio -= 3 * manaW(c, c.lna) * dx;
+    c.lna += dx;
+    if ((c.w < -1 || c.wm < -1) && (!isFinite(c.lna) || c.lna > 300)) { c.ended = 'Big Rip'; c.ripByMana = c.wm < -1 && !(c.w < -1); break; }
     if (c.sign < 0 && c.lna < -60) { c.ended = 'Big Crunch'; break; }
   }
   const t0 = c.t;
   c.t += dt;
-  if (c.ended === 'Big Rip') event(c, '💥', 'Big Rip: phantom dark energy tears apart galaxies, stars, planets and finally atoms', 'era');
+  if (c.ended === 'Big Rip') event(c, '💥', c.ripByMana ? 'Big Rip: runaway mana tears apart galaxies, stars, planets and finally atoms' : 'Big Rip: phantom dark energy tears apart galaxies, stars, planets and finally atoms', 'era');
   if (c.ended === 'Big Crunch') event(c, '💥', 'Big Crunch: all matter and space collapse back into a single point', 'era');
 
   // ----- stars -----
@@ -334,6 +363,16 @@ function derive(c) {
   const a = Math.exp(c.lna);
   c.a = a;
   c.T = 2.725 / a;                                       // radiation temperature (K)
+  // mana bookkeeping: share of all energy, and how much is bound into galaxies and worlds
+  const ex = k => Math.exp(Math.min(700, k * c.lna));
+  const rest = c.oR * ex(-4) + c.oM * ex(-3) + Math.abs(c.oL * ex(-3 * (1 + c.w))), m = manaAt(c, c.lna);
+  c.manaFrac = m / (m + rest || 1);
+  c.manaFree = c.lna < c.xf;                             // still streaming at light speed
+  const clump = c.manaFree ? 0 : Math.max(0, Math.min(1, (c.wm + 1 / 3) / (1 / 3)));
+  // strength of mana in a world like Veyra (1 = the default universe): bound mana follows matter,
+  // a smooth field adds a little everywhere
+  const perMatter = isFinite(c.lnRatio) ? Math.exp(Math.min(50, c.lnRatio)) : 0;
+  c.manaLevel = clump * perMatter / c.manaRef + (1 - clump) * c.manaFrac * 3;
   c.Hkm = c.sign * Math.sqrt(Math.max(0, H2(c, c.lna))) / H0_UNIT;
   c.sfr = sfr(c) * (c.starMult ?? 1);
   // stars you could see: observable universe until dark energy isolates the Local Group
@@ -375,6 +414,13 @@ function eras(c) {
     if (c.era && !c.ended && desc[era]) event(c, icons[era] || '•', era + ': ' + desc[era], 'era');
     c.era = era;
   }
+  if (c.oMr > 0) {
+    once(c, 'manaBorn', true, '✨', `Mana is born with the universe — ${Math.round(c.manaFrac * 100)}% of the Big Bang's energy, streaming at the speed of light`);
+    once(c, 'manaFreeze', !c.manaFree, '❄️', `Mana freeze-out: the universe cools below ${fmtTemp(2.725 / Math.exp(c.xf))} and mana slows down` + (c.wm > -0.1 ? ' — from now on it clumps with matter' : ' — it settles into a smooth field filling space'));
+    once(c, 'manaPools', !c.manaFree && c.wm > -0.1 && c.flags.galaxies, '🌀', 'Mana pools into galaxies, gathering in their stars and in the worlds that form around them');
+    const ex = k => Math.exp(Math.min(700, k * c.lna)), m = manaAt(c, c.lna);
+    once(c, 'manaRules', c.sign > 0 && c.t > 1e5 && m > c.oM * ex(-3) && m > Math.abs(c.oL * ex(-3 * (1 + c.w))) && m > c.oR * ex(-4), '🌌', 'Mana becomes the main energy of the universe and now drives its expansion');
+  }
   once(c, 'firstStars', c.sfr > 0, '⭐', 'First stars ignite (Population III)');
   once(c, 'galaxies', c.t > 4e8 && c.sfr > 1e-3, '🌌', 'Galaxies assemble');
   once(c, 'milkyway', c.t > 1e9 && c.sfr > 1e-3, '🌀', `${c.names.galaxy} forms`);
@@ -390,9 +436,9 @@ function eras(c) {
 
 function record(c) {
   const E = c.earth;
-  c.history.push({ t: c.t, T: c.T, a: c.lna, stars: c.stars, sfr: c.sfr, sunL: c.sun ? c.sun.L : null,
+  c.history.push({ t: c.t, T: c.T, mana: c.manaLevel, manaFrac: c.manaFrac, a: c.lna, stars: c.stars, sfr: c.sfr, sunL: c.sun ? c.sun.L : null,
     earthT: E && !E.gone && c.t >= E.born ? E.Ts - 273.15 : null, bio: E && c.t >= E.born ? E.biodiversity : null, co2: E && !E.gone ? E.co2 : null });
-  if (c.sun && E && !E.gone && c.t >= E.born) c.envOut.push({ t: c.t, L: c.sun.L, Ts: E.Ts, co2: E.co2, orbit: E.orbit, alive: E.alive, oceans: E.oceans });
+  if (c.sun && E && !E.gone && c.t >= E.born) c.envOut.push({ t: c.t, mana: c.manaLevel, L: c.sun.L, Ts: E.Ts, co2: E.co2, orbit: E.orbit, alive: E.alive, oceans: E.oceans });
   if (E && E.gone && !c.flags.envGone) { c.flags.envGone = 1; c.envOut.push({ t: c.t, L: c.sun.L, Ts: 3000, gone: true }); }
 }
 

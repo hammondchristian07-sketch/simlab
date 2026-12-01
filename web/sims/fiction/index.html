@@ -173,6 +173,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
     <button class="btn" id="geoPlay" onclick="geoPlay()" style="width:48px">▶</button>
     <input type="range" id="geoSlider" min="0" max="1" value="0" style="flex:1;accent-color:var(--accent)" oninput="geoIdx=+this.value; drawGeo()">
     <button class="pill on" id="geoPlatesBtn" onclick="geoPlates=!geoPlates; this.classList.toggle('on', geoPlates); drawGeo()">Plates</button>
+    <button class="pill" id="geoManaBtn" onclick="geoMana=!geoMana; this.classList.toggle('on', geoMana); drawGeo()">Mana</button>
   </div>
   <div style="font-size:11px;color:var(--dim);margin:4px 2px 0"><span id="geoLabel"></span> · <span style="color:#ff6a5a">■</span> colliding <span style="color:#ffdc50">■</span> sliding <span style="color:#50e6ff">■</span> spreading · world seed <span id="wseed"></span></div>
   <h3>Regions</h3><div id="regionList"></div>
@@ -280,7 +281,7 @@ function spawnHumanity(tHs) {
   hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
   cw.postMessage({ type: 'port', tHs }, [ch.port1]);
   $('hBody').style.display = ''; $('hWait').style.display = 'none';
-  if (layer === 'terrain' || layer === 'plates') { layer = 'pop'; syncLayers(); }
+  if (layer === 'terrain' || layer === 'plates') { layer = 'pop'; syncLayers(); }  // mana stays if chosen
   setTimeout(() => { buildProjection(); dirty = true; }, 0);
   toast(`🧍 The ${LORE.names.species} have evolved — their story begins`);
 }
@@ -391,6 +392,7 @@ function drawCosmosChips() {
   $('cEra').textContent = (C.ended ? '🏁 ' + C.ended : C.era) + (C.running === false && playing && !C.ended ? ' · paused' : '');
   const E = C.earth, chips = [
     ['🌡️', fmtK(C.T), 'radiation'], ['📏', fmtScaleLn(C.lna), 'size vs now'], ['⭐', fmtStars(C.stars), 'stars'],
+    C.hasMana ? (C.manaFree ? ['✨', Math.round(C.manaFrac * 100) + '%', 'of all energy is mana · streaming free'] : ['✨', C.manaLevel.toFixed(2) + '×', 'mana · ' + (C.manaFrac * 100).toFixed(C.manaFrac < 0.01 ? 2 : 1) + '% of energy']) : null,
     C.sun ? ['☀️', C.sun.L >= 10 ? Math.round(C.sun.L) + '× L☉' : C.sun.L.toFixed(2) + '× L☉', LORE.names.star + ' · ' + C.sun.phase] : null,
     E ? ['🌍', E.gone ? 'gone' : Math.round(E.Ts - 273.15) + ' °C', LORE.names.planet + (E.gone ? '' : E.oceans ? (E.snowball ? ' · snowball' : ' · oceans') : E.Ts > 400 ? ' · molten/dry' : ' · no oceans')] : null,
     E && E.stage >= 0 ? ['🧬', E.stage === Cosmos.STAGES.length - 1 ? 'The ' + LORE.names.species : Cosmos.STAGES[E.stage][1], ''] : null,
@@ -402,7 +404,7 @@ function drawGeologyCard() {
   if (H || !C) return;
   const ready = GEO && PL, formed = C.earth && !C.earth.gone;
   if (ready && formed) {
-    if ($('hBody').style.display === 'none') { $('hBody').style.display = ''; $('hWait').style.display = 'none'; layer = layer === 'plates' ? 'plates' : 'terrain'; syncLayers(); buildProjection(); }
+    if ($('hBody').style.display === 'none') { $('hBody').style.display = ''; $('hWait').style.display = 'none'; layer = layer === 'plates' || layer === 'mana' ? layer : 'terrain'; syncLayers(); buildProjection(); }
     const snap = snapAt(C.earth.ageGyr * 1000);
     $('hYear').textContent = `${LORE.names.planet} · ${C.earth.ageGyr.toFixed(2)} Gyr old`;
     $('hEra').textContent = `Geology: ${snap.plates.length} plates drifting · ${Math.round(snap.landFrac * 100)}% land${snap.superName ? ' · supercontinent ' + snap.superName : ''}`;
@@ -475,6 +477,14 @@ function sampleE(elev, r, c) {   // bilinear, km
   const ca = ((c0 % C) + C) % C, cb = (ca + 1) % C;
   return ((elev[r0 * C + ca] * (1 - fc) + elev[r0 * C + cb] * fc) * (1 - fr) + (elev[r1 * C + ca] * (1 - fc) + elev[r1 * C + cb] * fc) * fr) / 18;
 }
+function sampleF(f, r, c) {   // bilinear sample of any per-cell field
+  const C = Planet.COLS, Rr = Planet.ROWS;
+  let r0 = Math.floor(r), c0 = Math.floor(c); const fr = r - r0, fc = c - c0;
+  const r1 = Math.min(Rr - 1, Math.max(0, r0 + 1)); r0 = Math.min(Rr - 1, Math.max(0, r0));
+  const ca = ((c0 % C) + C) % C, cb = (ca + 1) % C;
+  return (f[r0 * C + ca] * (1 - fc) + f[r0 * C + cb] * fc) * (1 - fr) + (f[r1 * C + ca] * (1 - fc) + f[r1 * C + cb] * fc) * fr;
+}
+const MANA_STOPS = [[30, 16, 60], [96, 52, 200], [70, 190, 255], [235, 250, 255]];
 const nearCell = (r, c) => Math.min(Planet.ROWS - 1, Math.max(0, Math.round(r))) * Planet.COLS + ((Math.round(c) % Planet.COLS) + Planet.COLS) % Planet.COLS;
 // terrain colour for elevation e (km) at latitude la; ice = ice-age strength
 function terrainRGB(e, la, ice, dry) {
@@ -492,26 +502,8 @@ function renderPlanet(V, o) {
   const { W, Hh, gr, gc, lat, det, ok } = V, elev = o.snap.elev, img = V.ctx.createImageData(W, Hh), d = img.data;
   const C = Planet.COLS, seaDrop = 0.125 * (o.ice || 0);      // lower sea level in ice ages exposes shelves
   const plateW = o.plates ? o.snap.plates.map(p => p.w) : null;
-  let bType = null;
-  if (plateW) {
-    // classify each boundary cell by the plates' relative motion: colliding (1), spreading (2), sliding (3)
-    bType = o.snap._bt || new Uint8Array(o.snap.plate.length);
-    if (!o.snap._bt) {
-      const C = Planet.COLS, Rr = Planet.ROWS;
-      for (let cell = 0; cell < bType.length; cell++) {
-        const r = (cell / C) | 0, c = cell % C, p = o.snap.plate[cell];
-        let other = -1;
-        for (const j of [r > 0 ? cell - C : -1, r < Rr - 1 ? cell + C : -1, r * C + (c + 1) % C, r * C + (c + C - 1) % C]) if (j >= 0 && o.snap.plate[j] !== p) { other = j; break; }
-        if (other < 0) continue;
-        const wa = plateW[p], wb = plateW[o.snap.plate[other]], x = Tectonics.VX[cell], y = Tectonics.VY[cell], z = Tectonics.VZ[cell];
-        const rw = [wb[0] - wa[0], wb[1] - wa[1], wb[2] - wa[2]], v = [rw[1] * z - rw[2] * y, rw[2] * x - rw[0] * z, rw[0] * y - rw[1] * x];
-        const dir = [Tectonics.VX[other] - x, Tectonics.VY[other] - y, Tectonics.VZ[other] - z], dl = Math.hypot(...dir) || 1, vl = Math.hypot(...v) || 1e-9;
-        const dot = (v[0] * dir[0] + v[1] * dir[1] + v[2] * dir[2]) / dl / vl;
-        bType[cell] = dot < -0.3 ? 1 : dot > 0.3 ? 2 : 3;
-      }
-      o.snap._bt = bType;
-    }
-  }
+  const bType = plateW ? Tectonics.boundaryTypes(o.snap) : null;
+  const manaF = o.mana ? Tectonics.manaField(o.snap, LORE.planet.seed) : null, mLvl = o.manaLevel ?? 1;
   const E = new Float32Array(W * Hh);
   for (let i = 0; i < W * Hh; i++) if (ok[i]) { const b = sampleE(elev, gr[i], gc[i]); const amp = Math.abs(b) < 0.35 ? 0.22 : b > 0 ? 0.08 + 0.12 * Math.min(3, b - 0.35) : 0.35; E[i] = b + det[i] * amp + seaDrop; }
   for (let py = 0; py < Hh; py++) for (let px = 0; px < W; px++) {
@@ -535,13 +527,18 @@ function renderPlanet(V, o) {
       const bt = bType[cell];
       if (bt) { const col = bt === 1 ? [255, 70, 60] : bt === 2 ? [80, 230, 255] : [255, 220, 80]; r = r * 0.25 + col[0] * 0.75; g = g * 0.25 + col[1] * 0.75; b = b * 0.25 + col[2] * 0.75; }
     }
-    d[k] = r; d[k + 1] = g; d[k + 2] = b; d[k + 3] = 255;
+    if (manaF) {
+      // ley lines: bilinear sample of the mana field, scaled by the cosmic mana strength, glowing over a dimmed world
+      const v = Math.min(1.6, sampleF(manaF, gr[i], gc[i]) * mLvl * (1 + 0.25 * det[i])), col = rampRGB(MANA_STOPS, v / 1.2), gl = Math.min(1, 0.15 + v * 0.9);
+      r = r * 0.38 * (1 - gl) + col[0] * gl + r * 0.2; g = g * 0.38 * (1 - gl) + col[1] * gl + g * 0.2; b = b * 0.38 * (1 - gl) + col[2] * gl + b * 0.2;
+    }
+    d[k] = Math.min(255, r); d[k + 1] = Math.min(255, g); d[k + 2] = Math.min(255, b); d[k + 3] = 255;
   }
   V.ctx.setTransform(1, 0, 0, 1, 0, 0); V.ctx.putImageData(img, 0, 0);
   V.ctx.setTransform(V.dpr, 0, 0, V.dpr, 0, 0);
 }
 function snapAt(ageMyr) { if (!GEO) return null; let best = GEO.snaps[0]; for (const s of GEO.snaps) if (s.age <= ageMyr + 1) best = s; return best; }
-function presentSnap() { return { elev: PL.presentElev, plate: PL.plate, plates: PL.presentPlates || [], age: PL.presentAge }; }
+function presentSnap() { return PL._snap || (PL._snap = { elev: PL.presentElev, plate: PL.plate, plates: PL.presentPlates || [], age: PL.presentAge }); }
 function buildProjection() { if (!PL || $('hBody').style.display === 'none') return; MV = makeView(map, map.clientWidth || innerWidth - 16); dirty = true; }
 const lerp = (a, b, t) => a + (b - a) * t;
 function rampRGB(stops, t) { t = Math.max(0, Math.min(1, t)); const n = stops.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i, a = stops[i], b = stops[i + 1]; return [lerp(a[0], b[0], f), lerp(a[1], b[1], f), lerp(a[2], b[2], f)]; }
@@ -552,6 +549,7 @@ const LAYERS = {
   terrain: { name: 'Terrain', stops: [[46, 112, 54], [150, 128, 92], [228, 234, 242]], lo: 0, hi: 1, lbl: ['lowland', 'snow & ice'], region: null },
   plates:  { name: 'Plates', stops: [[255, 70, 60], [255, 220, 80], [80, 230, 255]], lo: 0, hi: 1, lbl: ['colliding', 'spreading'], region: null, plates: true },
   pop:     { name: 'People', stops: SEQ, lo: -3, hi: 2.7, lbl: ['0.001/km²', '500/km²'], region: r => r.settled && r.pop > 0 ? Math.log10(r.pop / (r.area * 1e6)) : null },
+  mana:    { name: 'Mana', stops: MANA_STOPS, lo: 0, hi: 1.2, lbl: ['no mana', 'ley line'], region: null, mana: true },
   tech:    { name: 'Technology', stops: SEQ, lo: 0, hi: 5, lbl: ['stone tools', 'space age'], region: r => r.settled ? r.tech : null },
 };
 function geologyMode() { return !H && C && C.earth && !C.earth.gone && GEO; }
@@ -565,8 +563,9 @@ function drawMap() {
     if (L.region) { const byId = Object.fromEntries(H.regions.map(r => [r.id, r])); layerFn = ri => { const r = byId[PL.regions[ri].id]; const v = r && L.region(r); return v == null ? [24, 26, 34] : rampRGB(L.stops, (v - L.lo) / (L.hi - L.lo)); }; }
   } else return;
   if (!snap) return;
-  const key = [snap.age, Math.round(ice * 20), layer, layerFn ? JSON.stringify(H.regions.map(r => [Math.round(Math.log10(r.pop + 1) * 4), Math.round(r.tech * 4)])) : ''].join('|');
-  if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
+  const mLvl = C && !C.manaFree ? (C.manaLevel ?? 1) : 0;
+  const key = [snap.age, Math.round(ice * 20), layer, L.mana ? Math.round(mLvl * 50) : '', layerFn ? JSON.stringify(H.regions.map(r => [Math.round(Math.log10(r.pop + 1) * 4), Math.round(r.tech * 4)])) : ''].join('|');
+  if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, mana: !!L.mana, manaLevel: mLvl, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
   else { MV.ctx.setTransform(1, 0, 0, 1, 0, 0); MV.ctx.putImageData(MV.img, 0, 0); MV.ctx.setTransform(MV.dpr, 0, 0, MV.dpr, 0, 0); }
   const x = MV.ctx;
   if (H) {
@@ -603,10 +602,12 @@ function renderPlace() {
   $('cName').textContent = g.name;
   $('cKv').innerHTML = [['Population', r && r.settled ? fmtPeople(r.pop) : 'not yet reached'], ['Technology', r ? r.tech.toFixed(2) : '—'], ['Farming', r && r.farming ? 'yes' : 'no'],
     ['Industrial', r && r.industrial ? 'yes' : 'no'], ['Climate', climateWords(g)], ['Land', g.area.toFixed(1) + ' million km²'],
-    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few']].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
+    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'], ['Mana', manaWord(g).replace('mana ', '') + (C && C.hasMana && !C.manaFree ? ' · ' + (manaRel(g) * C.manaLevel).toFixed(2) + '×' : '')]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
 }
 // ---- World tab: names, regions, notes, and a player for the geological past ----
-let geoIdx = null, geoTimer = null, geoPlates = true;
+let geoIdx = null, geoTimer = null, geoPlates = true, geoMana = false;
+function manaRel(g) { const A = PL.regions.reduce((a, x) => a + x.area, 0), M = PL.regions.reduce((a, x) => a + (x.mana || 0) * x.area, 0) / A || 1; return (g.mana || M) / M; }
+function manaWord(g) { const m = manaRel(g); return m > 1.5 ? 'mana strong' : m > 1.1 ? 'mana rich' : m > 0.8 ? 'mana moderate' : 'mana faint'; }
 function renderWorld() {
   const n = LORE.names;
   $('names').innerHTML = [['Galaxy', n.galaxy], ['Neighbour galaxy', n.neighbour], ['Star', n.star], ['Planet', n.planet], ['Moon', n.moon], ['People', n.species],
@@ -617,14 +618,14 @@ function renderWorld() {
     if (geoIdx == null) geoIdx = GEO.snaps.findIndex(s => s.age >= GEO.peopleAge - 50);
     $('geoSlider').max = GEO.snaps.length - 1; $('geoSlider').value = geoIdx; drawGeo();
     const origin = PL.regions[PL.origin];
-    $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops</span></span></div>`).join('');
+    $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops · ${manaWord(g)}</span></span></div>`).join('');
   }
   $('notes').innerHTML = LORE.notes.slice().reverse().map(e => `<div class="rule"><div class="row1"><span class="nm">${esc(e.title)}</span><span style="color:var(--dim);font-size:11px">${esc(e.date)}</span></div><div style="margin-top:6px;font-size:13px;line-height:1.5;color:#c9cfdf">${esc(e.text)}</div></div>`).join('');
 }
 function drawGeo() {
   if (!WV || !GEO) return;
   const snap = GEO.snaps[geoIdx];
-  renderPlanet(WV, { snap, plates: geoPlates });
+  renderPlanet(WV, { snap, plates: geoPlates, mana: geoMana, manaLevel: C && !C.manaFree && C.hasMana ? C.manaLevel : 1 });
   const x = WV.ctx; x.fillStyle = 'rgba(7,8,13,.6)'; x.fillRect(0, WV.cssH - 22, WV.cssW, 22); x.fillStyle = '#e8ebf3'; x.font = '600 11px system-ui';
   const nowish = Math.abs(snap.age - GEO.peopleAge) < 60;
   x.fillText(`${(snap.age / 1000).toFixed(1)} billion years${nowish ? ' · when the ' + LORE.names.species + ' appear' : snap.age > GEO.peopleAge ? ' · the far future' : ''}${snap.superName ? ' · supercontinent ' + snap.superName : ''} · ${Math.round(snap.landFrac * 100)}% land`, 8, WV.cssH - 7);
@@ -651,7 +652,7 @@ function spark(cv, xs, ys, gx, gy, logY) {
   line(a, '#7aa2ff', 1.7);
 }
 const thin = (arr, n) => { if (arr.length <= n) return arr; const k = arr.length / n, o = []; for (let i = 0; i < n; i++) o.push(arr[Math.floor(i * k)]); o.push(arr[arr.length - 1]); return o; };
-const C_CHARTS = [['T', 'Radiation temp.', true, v => fmtK(v)], ['a', 'Size of universe', false, v => fmtScaleLn(v), v => Math.sign(v) * Math.log10(1 + Math.abs(v))], ['stars', 'Stars shining', true, fmtStars],
+const C_CHARTS = [['T', 'Radiation temp.', true, v => fmtK(v)], ['manaFrac', 'Mana share of all energy', false, v => v == null ? '—' : (v * 100).toFixed(v < 0.01 ? 2 : 1) + '%'], ['a', 'Size of universe', false, v => fmtScaleLn(v), v => Math.sign(v) * Math.log10(1 + Math.abs(v))], ['stars', 'Stars shining', true, fmtStars],
   ['sunL', 'Sun brightness', true, v => v == null ? '—' : v.toFixed(2) + '×'], ['earthT', 'Earth temperature', false, v => v == null ? '—' : Math.round(v) + ' °C'], ['bio', 'Life on Earth', false, v => v == null ? '—' : Math.round(v * 100) + '%']];
 const H_CHARTS = [['pop', 'People', true, fmtPeople], ['tech', 'Technology', false, v => v.toFixed(2)], ['warming', 'Temperature', false, v => (v >= 0 ? '+' : '') + v.toFixed(1) + ' °C'],
   ['co2', 'CO₂', false, v => Math.round(v) + ' ppm'], ['sea', 'Sea level', false, v => Math.round(v) + ' m'], ['ice', 'Ice age', false, v => Math.round(v * 100) + '%']];

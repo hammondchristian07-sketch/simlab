@@ -57,18 +57,19 @@ function generate(opts) {
   }
   function rc(i) { return [Math.floor(i / COLS), i % COLS]; }
   // region attributes from geography
+  const MANA = Tectonics.manaField(opts.present, seed);
   const names = new Set();
   for (const g of regions) {
-    let a = 0, la = 0, coast = 0, x = 0, y = 0, z = 0, hot = 0, cold = 0, dry = 0, mount = 0;
+    let a = 0, la = 0, coast = 0, x = 0, y = 0, z = 0, hot = 0, cold = 0, dry = 0, mount = 0, mana = 0;
     for (const j of g.cells) {
       const r = Math.floor(j / COLS), ca = area[r], L = Math.abs(lat[r]);
       a += ca; la += L * ca; if (dist[j] <= 2) coast += ca;
-      if (L < 15) hot += ca; if (L > 55) cold += ca; if (L > 15 && L < 35 && dist[j] > 4) dry += ca; if (elev[j] > 1.4) mount += ca;
+      if (L < 15) hot += ca; if (L > 55) cold += ca; if (L > 15 && L < 35 && dist[j] > 4) dry += ca; if (elev[j] > 1.4) mount += ca; mana += MANA[j] * ca;
       const v = vec(r, j % COLS); x += v[0] * ca; y += v[1] * ca; z += v[2] * ca;
     }
     const n = Math.hypot(x, y, z);
     g.area = a / 1e6; g.absLat = la / a; g.lat = Math.asin(z / n) / D2R; g.lon = Math.atan2(y, x) / D2R;
-    g.coast = coast / a; g.cold = cold / a; g.dry = dry / a; g.hot = hot / a; g.mount = mount / a;
+    g.mana = mana / a; g.coast = coast / a; g.cold = cold / a; g.dry = dry / a; g.hot = hot / a; g.mount = mount / a;
     let nm; do nm = makeName(R); while (names.has(nm)); names.add(nm); g.name = nm;
     g.id = 'R' + g.idx;
     // farming productivity: temperate & tropical, wet coasts good; deserts and tundra poor

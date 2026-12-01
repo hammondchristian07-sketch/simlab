@@ -43,7 +43,9 @@ const norm = v => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / 
 function elevation(cont, thick, oage, trench) {
   const ocean = -(2.6 + 0.33 * Math.sqrt(Math.min(oage, 200))) - (trench ? 3 : 0);
   const land = 0.7 + (thick - 1) * 4.2;
-  return cont * land + (1 - cont) * ocean;
+  // continental crust is buoyant: the continental slope is a sharp step, not a blend
+  const t = Math.max(0, Math.min(1, (cont - 0.3) / 0.25)), wgt = t * t * (3 - 2 * t);
+  return wgt * land + (1 - wgt) * ocean;
 }
 
 function create(seed) {
@@ -191,14 +193,16 @@ function plateDynamics(s, collide) {
   const contBy = new Map(), areaBy = new Map(); let contTotal = 0;
   for (let i = 0; i < N; i++) { const p = s.plate[i]; areaBy.set(p, (areaBy.get(p) || 0) + AREA[i]); if (s.cont[i] >= 0.5) { contBy.set(p, (contBy.get(p) || 0) + AREA[i]); contTotal += AREA[i]; } }
   let biggest = null, bc = 0; for (const [p, a] of contBy) if (a > bc) { bc = a; biggest = p; }
-  const tooBig = biggest != null && bc > 0.45 * contTotal && s.age - s.lastRift > 250;
+  const tooBig = biggest != null && bc > 0.45 * contTotal && s.age - (s.lastContRift ?? -1e9) > 250;
   const tooFew = s.plates.length < 7;
   const randomRift = R() < DT / 600;
+  const bySize = [...areaBy.entries()].sort((a, b) => b[1] - a[1]);
+  const huge = bySize[0][1] > 0.4 * TOTAL_AREA;            // no real plate covers that much of a planet
   if (tooBig) split(s, biggest, true);
-  else if (tooFew || randomRift) {
-    // split a mostly-oceanic plate: a new spreading ridge (no continent involved)
-    const oceanic = [...areaBy.entries()].filter(([p]) => (contBy.get(p) || 0) < 0.25 * areaBy.get(p)).sort((a, b) => b[1] - a[1]);
-    const pick = oceanic.length ? oceanic[0][0] : [...areaBy.entries()].sort((a, b) => b[1] - a[1])[0][0];
+  else if (huge || tooFew || randomRift) {
+    // a new spreading ridge opens through the ocean floor of a big plate
+    const oceanic = bySize.filter(([p]) => (contBy.get(p) || 0) < 0.25 * areaBy.get(p));
+    const pick = huge || !oceanic.length || bySize[0][1] > 0.2 * TOTAL_AREA ? bySize[0][0] : oceanic[0][0];
     split(s, pick, false);
   }
   // keep the number of plates sensible: tiny plates are swallowed by a neighbour
@@ -213,7 +217,8 @@ function split(s, pid, continental) {
   const R = s.R, old = plateById(s, pid); if (!old) return;
   // split through the plate's continental (or overall) centre along a random great circle
   let cx = 0, cy = 0, cz = 0;
-  for (let i = 0; i < N; i++) if (s.plate[i] === pid && (!continental || s.cont[i] >= 0.5)) { cx += VX[i] * AREA[i]; cy += VY[i] * AREA[i]; cz += VZ[i] * AREA[i]; }
+  for (let i = 0; i < N; i++) if (s.plate[i] === pid && (continental ? s.cont[i] >= 0.5 : s.cont[i] < 0.5)) { cx += VX[i] * AREA[i]; cy += VY[i] * AREA[i]; cz += VZ[i] * AREA[i]; }
+  if (Math.hypot(cx, cy, cz) < 1e-9) for (let i = 0; i < N; i++) if (s.plate[i] === pid) { cx += VX[i]; cy += VY[i]; cz += VZ[i]; }
   const c = norm([cx, cy, cz]);
   const t = norm(cross(c, [R() - 0.5, R() - 0.5, R() - 0.5]));            // a direction perpendicular to c
   const n = t;                                                              // plane through c with normal n
@@ -225,9 +230,9 @@ function split(s, pid, continental) {
   set(A, wA); set(B, wB);
   for (let i = 0; i < N; i++) if (s.plate[i] === pid) s.plate[i] = (VX[i] * n[0] + VY[i] * n[1] + VZ[i] * n[2]) >= 0 ? B.id : A.id;
   s.plates = s.plates.filter(p => p.id !== pid).concat([A, B]);
-  s.lastRift = s.age;
+  s.lastRift = s.age; if (continental) s.lastContRift = s.age;
   s.young = s.young || new Map(); s.young.set(Math.min(A.id, B.id) + ':' + Math.max(A.id, B.id), s.age + 300);
-  if (continental) s.events.push({ age: s.age, icon: '🌋', text: s.superName ? `${s.superName} begins to rift apart — a new ocean opens between the ${A.name} and ${B.name} plates` : `A great rift splits the ${old.name} plate into the ${A.name} and ${B.name} plates` });
+  if (continental) s.events.push({ age: s.age, icon: '🌋', text: s.superName ? (s.riftedSuper === s.superName ? `${s.superName} keeps breaking up — another ocean opens between the ${A.name} and ${B.name} plates` : (s.riftedSuper = s.superName, `${s.superName} begins to rift apart — a new ocean opens between the ${A.name} and ${B.name} plates`)) : `A great rift splits the ${old.name} plate into the ${A.name} and ${B.name} plates` });
 }
 
 // find continents: name a supercontinent when most land joins up, note when it breaks
@@ -261,5 +266,44 @@ function run(seed, untilMyr, onProgress) {
   return s;
 }
 
-G.Tectonics = { create, step, run, snapshot, ROWS, COLS, N, DT, SNAP_EVERY, VX, VY, VZ, AREA, elevation, cellOf };
+// ---- boundaries and mana ----
+// Each boundary cell is classed by the two plates' relative motion: colliding (1), spreading (2), sliding (3)
+function boundaryTypes(snap) {
+  if (snap._bt) return snap._bt;
+  const bt = new Uint8Array(N), W = snap.plates.map(p => p.w);
+  for (let cell = 0; cell < N; cell++) {
+    const r = (cell / COLS) | 0, c = cell % COLS, p = snap.plate[cell];
+    let other = -1;
+    for (const j of [r > 0 ? cell - COLS : -1, r < ROWS - 1 ? cell + COLS : -1, r * COLS + (c + 1) % COLS, r * COLS + (c + COLS - 1) % COLS]) if (j >= 0 && snap.plate[j] !== p) { other = j; break; }
+    if (other < 0 || !W[p] || !W[snap.plate[other]]) continue;
+    const wa = W[p], wb = W[snap.plate[other]], x = VX[cell], y = VY[cell], z = VZ[cell];
+    const rw = [wb[0] - wa[0], wb[1] - wa[1], wb[2] - wa[2]], v = [rw[1] * z - rw[2] * y, rw[2] * x - rw[0] * z, rw[0] * y - rw[1] * x];
+    const dir = [VX[other] - x, VY[other] - y, VZ[other] - z], dl = Math.hypot(...dir) || 1, vl = Math.hypot(...v) || 1e-9;
+    const dot = (v[0] * dir[0] + v[1] * dir[1] + v[2] * dir[2]) / dl / vl;
+    bt[cell] = dot < -0.3 ? 1 : dot > 0.3 ? 2 : 3;
+  }
+  return snap._bt = bt;
+}
+// MANA in the planet. The mana bound into Veyra as it formed sank with the heavy rock into the
+// deep interior. It escapes where the crust is broken or thin: spreading ridges (it wells up with
+// new crust), volcanic arcs over subducting slabs, sliding faults (weakly) and mantle hotspots.
+// The result is a network of ley lines that moves as the plates move. Values: 0 (dead) … ~1.5.
+function manaField(snap, seed) {
+  if (snap._mana) return snap._mana;
+  const bt = boundaryTypes(snap), f = new Float32Array(N), SRC = [0, 0.8, 1, 0.35];
+  for (let i = 0; i < N; i++) f[i] = SRC[bt[i]];
+  const k = Math.exp(-1 / 1.7);                 // falls off over ~1.7 cells (~380 km) from the seam
+  for (let pass = 0; pass < 7; pass++) for (let i = 0; i < N; i++) { let m = f[i]; neighbours(i, j => { if (f[j] * k > m) m = f[j] * k; }); f[i] = m; }
+  // hotspots: fixed in the deep mantle, so plates drift over them
+  const R = rng((seed | 0) * 97 + 13), hs = [];
+  for (let h = 0; h < 7; h++) { const z = R() * 2 - 1, a = R() * 2 * Math.PI, q = Math.sqrt(1 - z * z); hs.push([q * Math.cos(a), q * Math.sin(a), z, 0.6 + 0.7 * R()]); }
+  for (let i = 0; i < N; i++) {
+    let hot = 0; for (const [x, y, z, s] of hs) { const d = Math.acos(Math.max(-1, Math.min(1, x * VX[i] + y * VY[i] + z * VZ[i]))); hot = Math.max(hot, s * Math.exp(-d * d / 0.006)); }
+    f[i] = Math.min(1.5, 0.06 + f[i] + hot);
+  }
+  snap._hotspots = hs;
+  return snap._mana = f;
+}
+
+G.Tectonics = { boundaryTypes, manaField, create, step, run, snapshot, ROWS, COLS, N, DT, SNAP_EVERY, VX, VY, VZ, AREA, elevation, cellOf };
 })(typeof window !== 'undefined' ? window : self);

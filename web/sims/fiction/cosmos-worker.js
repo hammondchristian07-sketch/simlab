@@ -65,7 +65,7 @@ function post(force) {
   const E = c.earth;
   const s = {
     t: c.t, era: c.era, T: c.T, a: c.a, lna: c.lna, Hkm: c.Hkm, stars: c.stars, sfr: c.sfr, ended: c.ended, running,
-    galaxyFactor: c.galaxyFactor, lum: c.lumDensity, baryonFrac: c.baryonFrac, flags: c.flags, tHs,
+    galaxyFactor: c.galaxyFactor, manaLevel: c.manaLevel, manaFrac: c.manaFrac, manaFree: c.manaFree, hasMana: c.oMr > 0, lum: c.lumDensity, baryonFrac: c.baryonFrac, flags: c.flags, tHs,
     sun: c.sun ? { L: c.sun.L, R: c.sun.R, phase: c.sun.phase, age: c.sun.age, M: c.sun.M } : null,
     earth: E && c.t >= E.born ? { Ts: E.Ts, co2: E.co2, oxygen: E.oxygen, stage: E.stage, biodiversity: E.biodiversity, oceans: E.oceans,
       alive: E.alive, gone: !!E.gone, snowball: E.snowball, orbit: E.orbit, ageGyr: E.ageGyr, habitable: E.habitable } : null,
