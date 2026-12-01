@@ -211,8 +211,11 @@ function stepRegions(h, dt) {
   // industrial carbon
   const gdp = h.regions.reduce((a, r) => a + r.pop * r.income, 0);
   const intensity = h.industrialAny ? 0.27e-12 * (1 + 1.2 * Math.exp(-(h.year - 1900) / 70)) : 0;   // GtCO2 per $
-  h.emissions = gdp * intensity * (h.year > 1700 ? 1 : 0) * Math.min(1, gdp / 5e12);
-  h.co2 += (h.emissions / 7.82 - 0.0215 * (h.co2 - 280) * (h.industrialAny ? 1 : 0.02)) * dt;
+  // clean energy spreads as technology matures (like solar, wind and nuclear replacing fossil fuels)
+  const lead = Math.max(...h.regions.map(r => r.tech));
+  h.clean = 1 / (1 + Math.exp(-(lead - 4.45) / 0.18)) * Math.min(1, h.cleanPush ?? 1);
+  h.emissions = gdp * intensity * (h.industrialAny ? 1 : 0) * Math.min(1, gdp / 5e12) * (1 - h.clean);
+  h.co2 += (h.emissions / 7.82 - 0.0215 * (h.co2 - 280) * (h.industrialAny ? 1 : 0.02) - (h.carbonCapture || 0) / 7.82) * dt;
   h.co2 = Math.max(180, h.co2);
 }
 

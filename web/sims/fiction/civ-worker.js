@@ -12,7 +12,7 @@ const compileRules = list => list.map(t => { const r = RU.compile(t); return { s
 onmessage = e => {
   const m = e.data;
   if (m.type === 'init') {
-    tHs = m.tHs; Humanity.usePlanet(Planet.generate(m.lore.planet));
+    tHs = m.tHs; Humanity.usePlanet(m.planet);
     Humanity.calibrateRef(m.constants, m.seed, m.lore.names);       // this world's own 'normal' pace of history
     h = Humanity.create(m.constants, m.seed, m.lore.names);
     rules = compileRules(m.rules); running = !!m.play; speed = m.speed || speed;

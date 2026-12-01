@@ -7,12 +7,21 @@
     "moon": "Lume",
     "species": "Veyrans"
   },
-  "planet": { "seed": 7, "landFraction": 0.29, "regions": 10 },
+  "planet": {
+    "seed": 7,
+    "landFraction": 0.29,
+    "regions": 10
+  },
   "notes": [
     {
       "date": "2026-11-30",
       "title": "The world begins",
       "text": "Veyra is an Earth-like planet orbiting Ashra, a Sun-like star in the Caelum Spiral, a galaxy far from our own. The universe follows the same laws of physics as ours. Ashra forms earlier than our Sun did (8.4 billion years after the Big Bang), so life on Veyra gets a head start of about 800 million years. Veyra has one moon, Lume. Its continents, climate zones and regions are generated from world seed 7, and its people — the Veyrans — start in the richest warm region and spread out on their own. Nothing in their history is copied from Earth: farming, cities, exploration and industry happen wherever and whenever the simulation takes them."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Rule: Veyra's geology follows real physics",
+      "text": "Veyra's surface is now shaped by plate tectonics, the same way Earth's is. Its crust is broken into rigid plates that drift 2–11 cm a year. Where plates pull apart, new ocean floor wells up at mid-ocean ridges, then cools and sinks deeper as it ages. Where they push together, ocean floor dives back into the mantle at deep trenches, and the volcanic arcs above them slowly build new continental crust. When two continents collide, neither can sink, so the crust crumples upward into mountain ranges and the plates weld together; erosion then wears the mountains down over hundreds of millions of years. On Veyra, a few small ancient cores grew into continents covering about a quarter of the planet. 4.1 billion years after Veyra formed they crowded together into the supercontinent Kasanu, and Kasanu is still whole when the Veyrans appear, so they are born on one great landmass with a few offshore islands. About 600 million years after them, Kasanu begins to rift apart and a new ocean opens. The coasts, mountains and regions the Veyrans live in come from this history. The map shows it happening: before the Veyrans exist, the live map follows the drifting continents, and the World tab replays six billion years of geology, with colliding plate edges in red, spreading ridges in cyan and sliding faults in yellow."
     }
   ]
 }

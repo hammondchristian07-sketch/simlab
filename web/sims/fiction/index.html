@@ -167,8 +167,14 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
 </div>
 <div class="tab" id="t-world">
   <div id="names" class="kv" style="margin-bottom:10px"></div>
+  <h3>Geological history</h3>
   <canvas id="worldMap" style="width:100%;display:block;border-radius:12px;background:#070a12"></canvas>
-  <div style="font-size:11px;color:var(--dim);margin:4px 2px 0">Generated from world seed <span id="wseed"></span> · tap a region on the live map for details</div>
+  <div class="row" style="align-items:center;margin-top:6px">
+    <button class="btn" id="geoPlay" onclick="geoPlay()" style="width:48px">▶</button>
+    <input type="range" id="geoSlider" min="0" max="1" value="0" style="flex:1;accent-color:var(--accent)" oninput="geoIdx=+this.value; drawGeo()">
+    <button class="pill on" id="geoPlatesBtn" onclick="geoPlates=!geoPlates; this.classList.toggle('on', geoPlates); drawGeo()">Plates</button>
+  </div>
+  <div style="font-size:11px;color:var(--dim);margin:4px 2px 0"><span id="geoLabel"></span> · <span style="color:#ff6a5a">■</span> colliding <span style="color:#ffdc50">■</span> sliding <span style="color:#50e6ff">■</span> spreading · world seed <span id="wseed"></span></div>
   <h3>Regions</h3><div id="regionList"></div>
   <h3>World notes — what's been added</h3><div id="notes"></div>
 </div>
@@ -199,6 +205,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
 <div class="toast" id="toast"></div>
 
 <script src="cosmos.js"></script>
+<script src="tectonics.js"></script>
 <script src="planet.js"></script>
 <script src="civ.js"></script>
 <script src="rules.js"></script>
@@ -212,7 +219,7 @@ const L10 = Math.log10;
 const R = { cosmos: Rules.make(Vocab.COSMOS), humanity: Rules.make(Vocab.HUMANITY) };
 
 // ---------------- state ----------------
-let LORE = null, PL = null, SRC = {}, cw = null, hw = null, playing = false;
+let LORE = null, PL = null, pendingSpawn = null, SRC = {}, cw = null, hw = null, playing = false;
 let C = null, H = null, cHist = [], hHist = [], cEvents = [], hEvents = [], ghostC = null, ghostH = null;
 let rules = store.get('rules', null), consts = store.get('consts', { cosmos: {}, humanity: {} });
 let cSpeedIdx = store.get('cSpeed', 2), hSpeedIdx = store.get('hSpeed', 2), layer = 'terrain', evFilter = 'all', selected = null, editing = null, editSim = 'cosmos';
@@ -266,12 +273,14 @@ function start() {
 }
 // The Cosmos calls on Humanity: create its worker and a direct channel between the two
 function spawnHumanity(tHs) {
+  if (!PL) { pendingSpawn = tHs; return; }          // geology still being simulated
   const ch = new MessageChannel();
-  hw = workerFrom(['cosmos.js', 'planet.js', 'civ.js', 'rules.js', 'vocab.js', 'civ-worker.js']);
+  hw = workerFrom(['cosmos.js', 'civ.js', 'rules.js', 'vocab.js', 'civ-worker.js']);
   hw.onmessage = e => { const m = e.data; if (m.type === 'state') { H = m.s; hHist.push(...m.hist); for (const x of m.events) hEvents.push(x); dirty = true; } };
-  hw.postMessage({ type: 'init', tHs, lore: LORE, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
+  hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
   cw.postMessage({ type: 'port', tHs }, [ch.port1]);
   $('hBody').style.display = ''; $('hWait').style.display = 'none';
+  if (layer === 'terrain' || layer === 'plates') { layer = 'pop'; syncLayers(); }
   setTimeout(() => { buildProjection(); dirty = true; }, 0);
   toast(`🧍 The ${LORE.names.species} have evolved — their story begins`);
 }
@@ -389,7 +398,21 @@ function drawCosmosChips() {
   ].filter(Boolean);
   $('cChips').innerHTML = chips.map(([i, v, s]) => `<div class="chip">${i} <b>${esc(v)}</b>${s ? ` <span style="color:var(--dim)">${esc(s)}</span>` : ''}</div>`).join('');
 }
+function drawGeologyCard() {
+  if (H || !C) return;
+  const ready = GEO && PL, formed = C.earth && !C.earth.gone;
+  if (ready && formed) {
+    if ($('hBody').style.display === 'none') { $('hBody').style.display = ''; $('hWait').style.display = 'none'; layer = layer === 'plates' ? 'plates' : 'terrain'; syncLayers(); buildProjection(); }
+    const snap = snapAt(C.earth.ageGyr * 1000);
+    $('hYear').textContent = `${LORE.names.planet} · ${C.earth.ageGyr.toFixed(2)} Gyr old`;
+    $('hEra').textContent = `Geology: ${snap.plates.length} plates drifting · ${Math.round(snap.landFrac * 100)}% land${snap.superName ? ' · supercontinent ' + snap.superName : ''}`;
+    let hi = -99; for (let i = 0; i < snap.elev.length; i++) if (snap.elev[i] > hi) hi = snap.elev[i];
+    $('hChips').innerHTML = [['🧩', snap.plates.length + ' plates', ''], ['🗺️', Math.round(snap.landFrac * 100) + '%', 'land'], ['🏔️', (hi / 18).toFixed(1) + ' km', 'highest'], snap.superName ? ['🌐', snap.superName, 'supercontinent'] : null]
+      .filter(Boolean).map(([i, v, s]) => `<div class="chip">${i} <b>${esc(v)}</b>${s ? ` <span style="color:var(--dim)">${s}</span>` : ''}</div>`).join('');
+  } else if (!ready) $('hWait').innerHTML = `🌋 Simulating ${LORE.names.planet}'s plate tectonics… ${Math.round((window.geoProgress || 0) * 100)}%`;
+}
 function drawHumanChips() {
+  drawGeologyCard();
   if (!H) return;
   $('hYear').textContent = Humanity.fmtYear(H.year);
   $('hEra').textContent = H.alive ? `${H.era}${H.waiting ? ' · ⏳ waiting for the Cosmos to reach this year' : ''}` : `🪦 The ${LORE.names.species} are gone — ${H.cause}`;
@@ -404,100 +427,161 @@ function drawHumanChips() {
   $('hChips').innerHTML = chips.map(([i, v, s]) => `<div class="chip">${i} <b>${esc(v)}</b>${s ? ` <span style="color:var(--dim)">${esc(s)}</span>` : ''}</div>`).join('');
 }
 
-// ---------------- planet map ----------------
+// ---------------- planet map (per-pixel, high detail) ----------------
 const map = $('map'), mctx = map.getContext('2d');
-let proj = null;
-function eqEarth(lon, lat) {
-  const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
-  const l = lon * Math.PI / 180, p = lat * Math.PI / 180, t = Math.asin(M * Math.sin(p)), t2 = t * t, t6 = t2 * t2 * t2;
-  return [l * Math.cos(t) / (M * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2))), t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2))];
+let MV = null, WV = null, GEO = null;       // live map view, world-tab view, geology {snaps, events, peopleAge}
+function makeNoise(seed) {
+  const R = Planet.rng(seed), P = new Uint16Array(512), V = new Float32Array(256);
+  for (let i = 0; i < 256; i++) { P[i] = i; V[i] = R() * 2 - 1; }
+  for (let i = 255; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [P[i], P[j]] = [P[j], P[i]]; }
+  for (let i = 0; i < 256; i++) P[i + 256] = P[i];
+  const h = (x, y, z) => V[P[P[P[x & 255] + (y & 255)] + (z & 255)]], sm = t => t * t * (3 - 2 * t), l = (a, b, t) => a + (b - a) * t;
+  const n = (x, y, z) => { const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z), xf = sm(x - xi), yf = sm(y - yi), zf = sm(z - zi);
+    return l(l(l(h(xi, yi, zi), h(xi + 1, yi, zi), xf), l(h(xi, yi + 1, zi), h(xi + 1, yi + 1, zi), xf), yf), l(l(h(xi, yi, zi + 1), h(xi + 1, yi, zi + 1), xf), l(h(xi, yi + 1, zi + 1), h(xi + 1, yi + 1, zi + 1), xf), yf), zf); };
+  return (x, y, z) => { let a = 0, f = 14, amp = 1; for (let o = 0; o < 5; o++) { a += amp * n(x * f + 3.1 * o, y * f + 1.7 * o, z * f + 5.3 * o); f *= 2.1; amp *= 0.5; } return a; };
 }
-let ELEV_CUT = null;
-function biome(i) {
-  if (!ELEV_CUT) { const e = []; for (let k = 0; k < PL.land.length; k++) if (PL.land[k]) e.push(PL.elev[k]); e.sort((a, b) => a - b); ELEV_CUT = [e[Math.floor(e.length * 0.9)], e[Math.floor(e.length * 0.975)]]; }
-  const r = Math.floor(i / PL.COLS), la = Math.abs(PL.lat[r]), el = PL.elev[i], dry = PL.dist[i] > 4 && la > 14 && la < 36;
-  if (la > 68 || (el > ELEV_CUT[1] && la > 25)) return [226, 232, 240];      // ice caps and snowy peaks
-  if (el > ELEV_CUT[0]) return [128, 118, 104];                               // mountains
-  if (la > 56) return [120, 134, 112];
-  if (dry) return [196, 170, 116];
-  if (la < 14) return [44, 112, 58];
-  return [82, 140, 74];
-}
-// draws the planet's terrain into a canvas context with a given projection
-function paintTerrain(x, P) {
-  const res = PL.RES;
-  for (let i = 0; i < PL.land.length; i++) {
-    if (!PL.land[i]) continue;
-    const r = Math.floor(i / PL.COLS), c = i % PL.COLS, la = PL.lat[r], lo = -180 + c * res;
-    const q = [P(lo, la + res / 2), P(lo + res, la + res / 2), P(lo + res, la - res / 2), P(lo, la - res / 2)];
-    const [R, G, B] = biome(i); x.fillStyle = `rgb(${R},${G},${B})`;
-    x.beginPath(); x.moveTo(q[0][0], q[0][1]); for (let k = 1; k < 4; k++) x.lineTo(q[k][0], q[k][1]); x.closePath(); x.fill(); x.strokeStyle = x.fillStyle; x.lineWidth = 0.6; x.stroke();
-  }
-}
-function makeProjection(cv, cssW) {
+let NOISE = null;
+// Equal Earth inverse projection, one lookup per pixel
+function makeView(cv, cssW) {
   const dpr = Math.min(devicePixelRatio || 1, 2), cssH = Math.round(cssW / 2.06);
-  cv.style.height = cssH + 'px'; cv.width = cssW * dpr; cv.height = cssH * dpr;
-  const scale = (cssW - 8) / (2 * 2.7066), ox = cssW / 2, oy = cssH / 2;
-  const P = (lon, lat) => { const [x, y] = eqEarth(lon, lat); return [ox + x * scale, oy - y * scale]; };
-  const globe = new Path2D();
-  for (let lat = -90; lat <= 90; lat += 2) { const [x, y] = P(-180, lat); lat === -90 ? globe.moveTo(x, y) : globe.lineTo(x, y); }
-  for (let lat = 90; lat >= -90; lat -= 2) { const [x, y] = P(180, lat); globe.lineTo(x, y); }
-  globe.closePath();
-  return { dpr, cssW, cssH, P, globe };
-}
-function buildProjection() {
-  if (!PL || $('hBody').style.display === 'none') return;
-  const pr = makeProjection(map, map.clientWidth || innerWidth - 16);
-  // terrain base, rendered once
-  const base = document.createElement('canvas'); base.width = map.width; base.height = map.height;
-  const bx = base.getContext('2d'); bx.setTransform(pr.dpr, 0, 0, pr.dpr, 0, 0);
-  bx.fillStyle = '#10253f'; bx.fill(pr.globe); paintTerrain(bx, pr.P);
-  // one path per region, for colouring and tapping
-  const paths = PL.regions.map(() => new Path2D());
-  for (let i = 0; i < PL.land.length; i++) {
-    const g = PL.regionOf[i]; if (g < 0) continue;
-    const r = Math.floor(i / PL.COLS), c = i % PL.COLS, la = PL.lat[r], lo = -180 + c * PL.RES, res = PL.RES;
-    const q = [pr.P(lo - 0.15, la + res / 2 + 0.15), pr.P(lo + res + 0.15, la + res / 2 + 0.15), pr.P(lo + res + 0.15, la - res / 2 - 0.15), pr.P(lo - 0.15, la - res / 2 - 0.15)];
-    const p = paths[g]; p.moveTo(q[0][0], q[0][1]); for (let k = 1; k < 4; k++) p.lineTo(q[k][0], q[k][1]); p.closePath();
+  cv.style.height = cssH + 'px';
+  const W = Math.round(cssW * dpr), Hh = Math.round(cssH * dpr); cv.width = W; cv.height = Hh;
+  const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
+  const scale = (W - 8 * dpr) / (2 * 2.7066), ox = W / 2, oy = Hh / 2, n = W * Hh, RES = Planet.RES;
+  const gr = new Float32Array(n), gc = new Float32Array(n), lat = new Float32Array(n), det = new Float32Array(n), ok = new Uint8Array(n);
+  NOISE = NOISE || makeNoise(LORE.planet.seed * 31 + 5);
+  for (let py = 0; py < Hh; py++) {
+    const Y = (oy - py) / scale; let t = Y / A1;
+    for (let k = 0; k < 8; k++) { const t2 = t * t, t6 = t2 * t2 * t2; t -= (t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2)) - Y) / (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2)); }
+    if (Math.abs(Math.sin(t) / M) > 1) continue;
+    const t2 = t * t, t6 = t2 * t2 * t2, phi = Math.asin(Math.sin(t) / M), dfac = M * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2)) / Math.cos(t);
+    for (let px = 0; px < W; px++) {
+      const lam = (px - ox) / scale * dfac; if (Math.abs(lam) > Math.PI) continue;
+      const i = py * W + px, la = phi * 180 / Math.PI, lo = lam * 180 / Math.PI;
+      ok[i] = 1; lat[i] = la; gr[i] = (90 - la) / RES - 0.5; gc[i] = (lo + 180) / RES - 0.5;
+      det[i] = NOISE(Math.cos(phi) * Math.cos(lam), Math.cos(phi) * Math.sin(lam), Math.sin(phi));
+    }
   }
-  proj = { ...pr, base, paths };
+  const P = (lon, la) => { const p = la * Math.PI / 180, l = lon * Math.PI / 180, th = Math.asin(M * Math.sin(p)), q2 = th * th, q6 = q2 * q2 * q2;
+    return [(ox + l * Math.cos(th) / (M * (A1 + 3 * A2 * q2 + q6 * (7 * A3 + 9 * A4 * q2))) * scale) / dpr, (oy - th * (A1 + A2 * q2 + q6 * (A3 + A4 * q2)) * scale) / dpr]; };
+  return { cv, ctx: cv.getContext('2d'), W, Hh, dpr, cssW, cssH, gr, gc, lat, det, ok, P, cache: null };
 }
+const PLATE_TINT = [[230, 90, 90], [90, 160, 230], [240, 200, 80], [120, 210, 140], [200, 120, 230], [240, 150, 90], [90, 210, 210], [220, 220, 120], [170, 140, 240], [240, 120, 170], [140, 200, 90], [110, 140, 200], [230, 170, 200], [180, 180, 180], [150, 220, 190], [210, 160, 120]];
+const COLS_ = () => Planet.COLS, ROWS_ = () => Planet.ROWS;
+function sampleE(elev, r, c) {   // bilinear, km
+  const C = Planet.COLS, Rr = Planet.ROWS;
+  let r0 = Math.floor(r), c0 = Math.floor(c); const fr = r - r0, fc = c - c0;
+  const r1 = Math.min(Rr - 1, Math.max(0, r0 + 1)); r0 = Math.min(Rr - 1, Math.max(0, r0));
+  const ca = ((c0 % C) + C) % C, cb = (ca + 1) % C;
+  return ((elev[r0 * C + ca] * (1 - fc) + elev[r0 * C + cb] * fc) * (1 - fr) + (elev[r1 * C + ca] * (1 - fc) + elev[r1 * C + cb] * fc) * fr) / 18;
+}
+const nearCell = (r, c) => Math.min(Planet.ROWS - 1, Math.max(0, Math.round(r))) * Planet.COLS + ((Math.round(c) % Planet.COLS) + Planet.COLS) % Planet.COLS;
+// terrain colour for elevation e (km) at latitude la; ice = ice-age strength
+function terrainRGB(e, la, ice, dry) {
+  const al = Math.abs(la);
+  if (e <= 0) { const t = Math.min(1, -e / 5.5); return [lerp(52, 8, t), lerp(110, 26, t), lerp(150, 52, t)]; }
+  if (al > 72 - 22 * ice || e > 3.4 - 0.8 * ice) return [228, 234, 242];
+  let base = al < 14 ? [46, 112, 54] : al < 50 ? [86, 138, 70] : al < 62 ? [112, 128, 96] : [150, 150, 140];
+  if (dry) base = [196, 172, 118];
+  if (e < 0.6) return base;
+  if (e < 1.6) { const t = (e - 0.6); return [lerp(base[0], 150, t), lerp(base[1], 128, t), lerp(base[2], 92, t)]; }
+  const t = Math.min(1, (e - 1.6) / 1.8); return [lerp(150, 132, t), lerp(128, 122, t), lerp(92, 120, t)];
+}
+// Render a snapshot. opts: { snap, ice, regions:true, layerFn(regionIdx)->rgb|null, plates:true, dist }
+function renderPlanet(V, o) {
+  const { W, Hh, gr, gc, lat, det, ok } = V, elev = o.snap.elev, img = V.ctx.createImageData(W, Hh), d = img.data;
+  const C = Planet.COLS, seaDrop = 0.125 * (o.ice || 0);      // lower sea level in ice ages exposes shelves
+  const plateW = o.plates ? o.snap.plates.map(p => p.w) : null;
+  let bType = null;
+  if (plateW) {
+    // classify each boundary cell by the plates' relative motion: colliding (1), spreading (2), sliding (3)
+    bType = o.snap._bt || new Uint8Array(o.snap.plate.length);
+    if (!o.snap._bt) {
+      const C = Planet.COLS, Rr = Planet.ROWS;
+      for (let cell = 0; cell < bType.length; cell++) {
+        const r = (cell / C) | 0, c = cell % C, p = o.snap.plate[cell];
+        let other = -1;
+        for (const j of [r > 0 ? cell - C : -1, r < Rr - 1 ? cell + C : -1, r * C + (c + 1) % C, r * C + (c + C - 1) % C]) if (j >= 0 && o.snap.plate[j] !== p) { other = j; break; }
+        if (other < 0) continue;
+        const wa = plateW[p], wb = plateW[o.snap.plate[other]], x = Tectonics.VX[cell], y = Tectonics.VY[cell], z = Tectonics.VZ[cell];
+        const rw = [wb[0] - wa[0], wb[1] - wa[1], wb[2] - wa[2]], v = [rw[1] * z - rw[2] * y, rw[2] * x - rw[0] * z, rw[0] * y - rw[1] * x];
+        const dir = [Tectonics.VX[other] - x, Tectonics.VY[other] - y, Tectonics.VZ[other] - z], dl = Math.hypot(...dir) || 1, vl = Math.hypot(...v) || 1e-9;
+        const dot = (v[0] * dir[0] + v[1] * dir[1] + v[2] * dir[2]) / dl / vl;
+        bType[cell] = dot < -0.3 ? 1 : dot > 0.3 ? 2 : 3;
+      }
+      o.snap._bt = bType;
+    }
+  }
+  const E = new Float32Array(W * Hh);
+  for (let i = 0; i < W * Hh; i++) if (ok[i]) { const b = sampleE(elev, gr[i], gc[i]); const amp = Math.abs(b) < 0.35 ? 0.22 : b > 0 ? 0.08 + 0.12 * Math.min(3, b - 0.35) : 0.35; E[i] = b + det[i] * amp + seaDrop; }
+  for (let py = 0; py < Hh; py++) for (let px = 0; px < W; px++) {
+    const i = py * W + px, k = i * 4;
+    if (!ok[i]) { d[k + 3] = 0; continue; }
+    const e = E[i], cell = nearCell(gr[i], gc[i]);
+    const dry = o.dist && e > 0 && Math.abs(lat[i]) > 14 && Math.abs(lat[i]) < 34 && o.dist[cell] > 3;
+    let [r, g, b] = terrainRGB(e, lat[i], o.ice || 0, dry);
+    // hill shading from the elevation gradient (light from the north-west)
+    if (e > 0) { const ex = px + 1 < W && ok[i + 1] ? E[i + 1] : e, ey = py + 1 < Hh && ok[i + W] ? E[i + W] : e; const sh = Math.max(0.55, Math.min(1.35, 1 + ((e - ex) + (e - ey)) * 2.2)); r *= sh; g *= sh; b *= sh; }
+    if (o.layerFn && e > 0 && o.regionOf) {
+      const ri = o.regionOf[cell];
+      const col = ri >= 0 ? o.layerFn(ri) : null;
+      if (col) { r = r * 0.4 + col[0] * 0.6; g = g * 0.4 + col[1] * 0.6; b = b * 0.4 + col[2] * 0.6; }
+      const rr = px + 1 < W ? o.regionOf[nearCell(gr[i + 1], gc[i + 1])] : ri, rd = py + 1 < Hh ? o.regionOf[nearCell(gr[i + W], gc[i + W])] : ri;
+      if ((rr !== ri && E[i + 1] > 0) || (rd !== ri && E[i + W] > 0)) { r *= 0.45; g *= 0.45; b *= 0.45; }
+    }
+    if (plateW) {
+      const p = o.snap.plate[cell], tint = PLATE_TINT[p % PLATE_TINT.length];
+      r = r * 0.82 + tint[0] * 0.18; g = g * 0.82 + tint[1] * 0.18; b = b * 0.82 + tint[2] * 0.18;
+      const bt = bType[cell];
+      if (bt) { const col = bt === 1 ? [255, 70, 60] : bt === 2 ? [80, 230, 255] : [255, 220, 80]; r = r * 0.25 + col[0] * 0.75; g = g * 0.25 + col[1] * 0.75; b = b * 0.25 + col[2] * 0.75; }
+    }
+    d[k] = r; d[k + 1] = g; d[k + 2] = b; d[k + 3] = 255;
+  }
+  V.ctx.setTransform(1, 0, 0, 1, 0, 0); V.ctx.putImageData(img, 0, 0);
+  V.ctx.setTransform(V.dpr, 0, 0, V.dpr, 0, 0);
+}
+function snapAt(ageMyr) { if (!GEO) return null; let best = GEO.snaps[0]; for (const s of GEO.snaps) if (s.age <= ageMyr + 1) best = s; return best; }
+function presentSnap() { return { elev: PL.presentElev, plate: PL.plate, plates: PL.presentPlates || [], age: PL.presentAge }; }
+function buildProjection() { if (!PL || $('hBody').style.display === 'none') return; MV = makeView(map, map.clientWidth || innerWidth - 16); dirty = true; }
 const lerp = (a, b, t) => a + (b - a) * t;
-function ramp(stops, t) { t = Math.max(0, Math.min(1, t)); const n = stops.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i, a = stops[i], b = stops[i + 1]; return `rgba(${lerp(a[0], b[0], f) | 0},${lerp(a[1], b[1], f) | 0},${lerp(a[2], b[2], f) | 0},0.82)`; }
+function rampRGB(stops, t) { t = Math.max(0, Math.min(1, t)); const n = stops.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i, a = stops[i], b = stops[i + 1]; return [lerp(a[0], b[0], f), lerp(a[1], b[1], f), lerp(a[2], b[2], f)]; }
+function ramp(stops, t) { const [r, g, b] = rampRGB(stops, t); return `rgb(${r | 0},${g | 0},${b | 0})`; }
 const DIV = [[33, 102, 172], [103, 169, 207], [209, 229, 240], [247, 247, 247], [253, 219, 199], [239, 138, 98], [178, 24, 43]];
 const SEQ = [[13, 8, 135], [126, 3, 168], [204, 71, 120], [248, 149, 64], [240, 249, 33]];
 const LAYERS = {
-  terrain: { name: 'Terrain', stops: [[44, 112, 58], [196, 170, 116], [226, 232, 240]], lo: 0, hi: 1, lbl: ['forest', 'ice'], region: null },
+  terrain: { name: 'Terrain', stops: [[46, 112, 54], [150, 128, 92], [228, 234, 242]], lo: 0, hi: 1, lbl: ['lowland', 'snow & ice'], region: null },
+  plates:  { name: 'Plates', stops: [[255, 70, 60], [255, 220, 80], [80, 230, 255]], lo: 0, hi: 1, lbl: ['colliding', 'spreading'], region: null, plates: true },
   pop:     { name: 'People', stops: SEQ, lo: -3, hi: 2.7, lbl: ['0.001/km²', '500/km²'], region: r => r.settled && r.pop > 0 ? Math.log10(r.pop / (r.area * 1e6)) : null },
   tech:    { name: 'Technology', stops: SEQ, lo: 0, hi: 5, lbl: ['stone tools', 'space age'], region: r => r.settled ? r.tech : null },
-  warming: { name: 'Climate', stops: DIV, lo: -6, hi: 6, lbl: ['−6 °C (ice age)', '+6 °C'], region: r => H.warming },
 };
-let layerInit = false;
+function geologyMode() { return !H && C && C.earth && !C.earth.gone && GEO; }
 function drawMap() {
-  if (!proj || !H) return;
-  const { dpr, cssW, cssH, globe, base, paths, P } = proj, L = LAYERS[layer];
-  mctx.setTransform(1, 0, 0, 1, 0, 0); mctx.drawImage(base, 0, 0); mctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const byId = Object.fromEntries(H.regions.map(r => [r.id, r]));
-  PL.regions.forEach((g, i) => {
-    const r = byId[g.id]; if (!r) return;
-    if (L.region) { const v = L.region(r); mctx.fillStyle = v == null ? 'rgba(20,22,30,.55)' : ramp(L.stops, (v - L.lo) / (L.hi - L.lo)); mctx.fill(paths[i]); }
-    else if (!r.settled) { mctx.fillStyle = 'rgba(10,12,20,.45)'; mctx.fill(paths[i]); }
-    mctx.strokeStyle = 'rgba(0,0,0,.35)'; mctx.lineWidth = 0.4; mctx.stroke(paths[i]);
-  });
-  if (H.ice > 0.12) {
-    const [, yN] = P(0, 90 - 48 * H.ice), [, yS] = P(0, -90 + 30 * H.ice);
-    mctx.save(); mctx.clip(globe); mctx.fillStyle = `rgba(230,240,255,${0.5 * Math.min(1, H.ice)})`; mctx.fillRect(0, 0, cssW, yN); mctx.fillRect(0, yS, cssW, cssH - yS); mctx.restore();
-  }
-  mctx.font = '600 10px system-ui'; mctx.textAlign = 'center';
-  for (const g of PL.regions) { const [x, y] = P(g.lon, g.lat); mctx.fillStyle = 'rgba(0,0,0,.55)'; mctx.fillText(g.name, x + 0.8, y + 0.8); mctx.fillStyle = 'rgba(255,255,255,.9)'; mctx.fillText(g.name, x, y); }
-  mctx.textAlign = 'left';
-  if (selected != null) { mctx.lineWidth = 1.6; mctx.strokeStyle = '#fff'; mctx.stroke(paths[selected]); }
-  mctx.strokeStyle = 'rgba(255,255,255,.12)'; mctx.lineWidth = 1; mctx.stroke(globe);
-  if (H.phase === 'future') {
-    mctx.fillStyle = 'rgba(7,8,13,.6)'; mctx.fillRect(0, cssH - 44, cssW, 44); mctx.fillStyle = '#e8ebf3'; mctx.font = '600 12px system-ui';
-    mctx.fillText(!H.alive ? 'No one remains' : H.warming > 60 ? LORE.names.planet + ' is uninhabitable' : `${LORE.names.planet}: ${fmtPeople(H.popWorld)} ${LORE.names.species}`, 10, cssH - 26);
-    mctx.fillStyle = '#8a91a6'; mctx.font = '11px system-ui';
-    mctx.fillText(H.colonies >= 1 ? `Beyond ${LORE.names.planet}: ${fmtPeople(H.inSpace)} in ${fmtPeople(H.colonies)} settlements` : 'No settlements beyond the home world', 10, cssH - 10);
+  if (!MV || !PL) return;
+  const L = LAYERS[layer];
+  let snap, ice = 0, layerFn = null, dist = null;
+  if (geologyMode()) snap = snapAt(C.earth.ageGyr * 1000);
+  else if (H) {
+    snap = presentSnap(); ice = H.ice || 0; dist = PL.dist;
+    if (L.region) { const byId = Object.fromEntries(H.regions.map(r => [r.id, r])); layerFn = ri => { const r = byId[PL.regions[ri].id]; const v = r && L.region(r); return v == null ? [24, 26, 34] : rampRGB(L.stops, (v - L.lo) / (L.hi - L.lo)); }; }
+  } else return;
+  if (!snap) return;
+  const key = [snap.age, Math.round(ice * 20), layer, layerFn ? JSON.stringify(H.regions.map(r => [Math.round(Math.log10(r.pop + 1) * 4), Math.round(r.tech * 4)])) : ''].join('|');
+  if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
+  else { MV.ctx.setTransform(1, 0, 0, 1, 0, 0); MV.ctx.putImageData(MV.img, 0, 0); MV.ctx.setTransform(MV.dpr, 0, 0, MV.dpr, 0, 0); }
+  const x = MV.ctx;
+  if (H) {
+    x.font = '600 10px system-ui'; x.textAlign = 'center';
+    for (const g of PL.regions) { const [px, py] = MV.P(g.lon, g.lat); x.fillStyle = 'rgba(0,0,0,.6)'; x.fillText(g.name, px + 0.8, py + 0.8); x.fillStyle = 'rgba(255,255,255,.95)'; x.fillText(g.name, px, py); }
+    x.textAlign = 'left';
+    if (H.phase === 'future') {
+      x.fillStyle = 'rgba(7,8,13,.6)'; x.fillRect(0, MV.cssH - 44, MV.cssW, 44); x.fillStyle = '#e8ebf3'; x.font = '600 12px system-ui';
+      x.fillText(!H.alive ? 'No one remains' : H.warming > 60 ? LORE.names.planet + ' is uninhabitable' : `${LORE.names.planet}: ${fmtPeople(H.popWorld)} ${LORE.names.species}`, 10, MV.cssH - 26);
+      x.fillStyle = '#8a91a6'; x.font = '11px system-ui';
+      x.fillText(H.colonies >= 1 ? `Beyond ${LORE.names.planet}: ${fmtPeople(H.inSpace)} in ${fmtPeople(H.colonies)} settlements` : 'No settlements beyond the home world', 10, MV.cssH - 10);
+    }
+  } else {
+    x.fillStyle = 'rgba(7,8,13,.55)'; x.fillRect(0, MV.cssH - 22, MV.cssW, 22); x.fillStyle = '#e8ebf3'; x.font = '600 11px system-ui';
+    x.fillText(`${(snap.age / 1000).toFixed(1)} billion years after ${LORE.names.planet} formed${snap.superName ? ' · supercontinent ' + snap.superName : ''}`, 10, MV.cssH - 7);
   }
 }
 function drawLegend() {
@@ -506,13 +590,13 @@ function drawLegend() {
   $('lgLo').textContent = L.lbl[0]; $('lgHi').textContent = L.lbl[1];
 }
 map.addEventListener('click', e => {
-  if (!proj || !H) return;
-  const r = map.getBoundingClientRect(), px = (e.clientX - r.left) * proj.dpr, py = (e.clientY - r.top) * proj.dpr;
-  mctx.setTransform(proj.dpr, 0, 0, proj.dpr, 0, 0);
-  for (let i = 0; i < proj.paths.length; i++) if (mctx.isPointInPath(proj.paths[i], px, py)) { openPlace(i); return; }
+  if (!MV || !H) return;
+  const r = map.getBoundingClientRect(), px = Math.round((e.clientX - r.left) * MV.dpr), py = Math.round((e.clientY - r.top) * MV.dpr), i = py * MV.W + px;
+  if (!MV.ok[i]) return;
+  const ri = PL.regionOf[nearCell(MV.gr[i], MV.gc[i])]; if (ri >= 0) openPlace(ri);
 });
-function openPlace(i) { selected = i; $('country').classList.add('on'); renderPlace(); drawMap(); }
-function climateWords(g) { const z = g.absLat < 15 ? 'tropical' : g.absLat < 35 ? (g.dry > 0.3 ? 'dry subtropical' : 'subtropical') : g.absLat < 55 ? 'temperate' : 'cold'; return z + (g.coast > 0.5 ? ', coastal' : ''); }
+function openPlace(i) { selected = i; $('country').classList.add('on'); renderPlace(); }
+function climateWords(g) { const z = g.absLat < 15 ? 'tropical' : g.absLat < 35 ? (g.dry > 0.3 ? 'dry subtropical' : 'subtropical') : g.absLat < 55 ? 'temperate' : 'cold'; return z + (g.mount > 0.2 ? ', mountainous' : '') + (g.coast > 0.5 ? ', coastal' : ''); }
 function renderPlace() {
   if (selected == null || !H) return;
   const g = PL.regions[selected], r = H.regions.find(x => x.id === g.id);
@@ -521,18 +605,35 @@ function renderPlace() {
     ['Industrial', r && r.industrial ? 'yes' : 'no'], ['Climate', climateWords(g)], ['Land', g.area.toFixed(1) + ' million km²'],
     ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few']].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
 }
+// ---- World tab: names, regions, notes, and a player for the geological past ----
+let geoIdx = null, geoTimer = null, geoPlates = true;
 function renderWorld() {
   const n = LORE.names;
   $('names').innerHTML = [['Galaxy', n.galaxy], ['Neighbour galaxy', n.neighbour], ['Star', n.star], ['Planet', n.planet], ['Moon', n.moon], ['People', n.species],
-    ['Land', Math.round(PL.landArea) + ' million km²'], ['Regions', PL.regions.length]].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
+    ['Land', PL ? Math.round(PL.landArea) + ' million km²' : '…'], ['Regions', PL ? PL.regions.length : '…']].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
   $('wseed').textContent = LORE.planet.seed;
-  const cv = $('worldMap'), pr = makeProjection(cv, cv.clientWidth || innerWidth - 24), x = cv.getContext('2d');
-  x.setTransform(pr.dpr, 0, 0, pr.dpr, 0, 0); x.fillStyle = '#10253f'; x.fill(pr.globe); paintTerrain(x, pr.P);
-  x.font = '600 10px system-ui'; x.textAlign = 'center';
-  for (const g of PL.regions) { const [px, py] = pr.P(g.lon, g.lat); x.fillStyle = 'rgba(0,0,0,.6)'; x.fillText(g.name, px + 0.8, py + 0.8); x.fillStyle = '#fff'; x.fillText(g.name, px, py); }
-  const origin = PL.regions[PL.origin];
-  $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops</span></span></div>`).join('');
+  if (PL && GEO) {
+    WV = WV && WV.cssW === ($('worldMap').clientWidth || innerWidth - 24) ? WV : makeView($('worldMap'), $('worldMap').clientWidth || innerWidth - 24);
+    if (geoIdx == null) geoIdx = GEO.snaps.findIndex(s => s.age >= GEO.peopleAge - 50);
+    $('geoSlider').max = GEO.snaps.length - 1; $('geoSlider').value = geoIdx; drawGeo();
+    const origin = PL.regions[PL.origin];
+    $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops</span></span></div>`).join('');
+  }
   $('notes').innerHTML = LORE.notes.slice().reverse().map(e => `<div class="rule"><div class="row1"><span class="nm">${esc(e.title)}</span><span style="color:var(--dim);font-size:11px">${esc(e.date)}</span></div><div style="margin-top:6px;font-size:13px;line-height:1.5;color:#c9cfdf">${esc(e.text)}</div></div>`).join('');
+}
+function drawGeo() {
+  if (!WV || !GEO) return;
+  const snap = GEO.snaps[geoIdx];
+  renderPlanet(WV, { snap, plates: geoPlates });
+  const x = WV.ctx; x.fillStyle = 'rgba(7,8,13,.6)'; x.fillRect(0, WV.cssH - 22, WV.cssW, 22); x.fillStyle = '#e8ebf3'; x.font = '600 11px system-ui';
+  const nowish = Math.abs(snap.age - GEO.peopleAge) < 60;
+  x.fillText(`${(snap.age / 1000).toFixed(1)} billion years${nowish ? ' · when the ' + LORE.names.species + ' appear' : snap.age > GEO.peopleAge ? ' · the far future' : ''}${snap.superName ? ' · supercontinent ' + snap.superName : ''} · ${Math.round(snap.landFrac * 100)}% land`, 8, WV.cssH - 7);
+  $('geoLabel').textContent = `${snap.plates.length} plates`;
+}
+function geoPlay() {
+  if (geoTimer) { clearInterval(geoTimer); geoTimer = null; $('geoPlay').textContent = '▶'; return; }
+  $('geoPlay').textContent = '⏸'; if (geoIdx >= GEO.snaps.length - 1) geoIdx = 0;
+  geoTimer = setInterval(() => { geoIdx++; if (geoIdx >= GEO.snaps.length) { geoIdx = GEO.snaps.length - 1; geoPlay(); return; } $('geoSlider').value = geoIdx; drawGeo(); }, 260);
 }
 
 // ---------------- charts ----------------
@@ -588,6 +689,7 @@ function drawEvents(force) {
   if (!$('t-events').classList.contains('on')) return;
   const items = [];
   if (evFilter !== 'human') for (const e of cEvents) items.push({ k: 'c', when: Cosmos.fmtAge(e.t), sort: e.t, icon: e.icon, text: e.text });
+  if (evFilter !== 'human' && GEO && C && C.earth) { const born = C.t - C.earth.ageGyr * 1e9; for (const e of GEO.events) { const t = born + e.age * 1e6; if (t <= C.t) items.push({ k: 'c', when: Cosmos.fmtAge(t), sort: t, icon: e.icon, text: e.text }); } }
   if (evFilter !== 'cosmos') for (const e of hEvents) items.push({ k: 'h', when: Humanity.fmtYear(e.year), sort: C && C.tHs ? C.tHs + (e.year - Humanity.START_YEAR) : e.year, icon: e.icon, text: e.text });
   items.sort((a, b) => b.sort - a.sort);
   $('evList').innerHTML = items.length ? items.slice(0, 500).map(e => `<div class="ev ${e.k}"><span class="y">${esc(e.when)}</span><span class="i">${e.icon}</span><span>${esc(e.text)}</span></div>`).join('') : '<div style="color:var(--dim)">Press ▶ to start the universe.</div>';
@@ -686,9 +788,10 @@ function speeds(el, list, idx, onPick) {
 }
 speeds('cSpeed', C_SPEEDS, cSpeedIdx, i => { cSpeedIdx = i; store.set('cSpeed', i); cw && cw.postMessage({ type: 'speed', speed: C_SPEEDS[i][0] }); });
 speeds('hSpeed', H_SPEEDS, hSpeedIdx, i => { hSpeedIdx = i; store.set('hSpeed', i); hw && hw.postMessage({ type: 'speed', speed: H_SPEEDS[i][0] }); });
+function syncLayers() { $('layers').querySelectorAll('.pill').forEach(x => x.classList.toggle('on', x.dataset.l === layer)); drawLegend(); }
 layer = 'terrain';
 $('layers').innerHTML = Object.entries(LAYERS).map(([k, L]) => `<button class="pill ${k === layer ? 'on' : ''}" data-l="${k}">${L.name}</button>`).join('');
-$('layers').querySelectorAll('.pill').forEach(b => b.onclick = () => { layer = b.dataset.l; $('layers').querySelectorAll('.pill').forEach(x => x.classList.toggle('on', x === b)); drawLegend(); drawMap(); });
+$('layers').querySelectorAll('.pill').forEach(b => b.onclick = () => { layer = b.dataset.l; syncLayers(); dirty = true; });
 $('evFilter').innerHTML = [['all', 'All'], ['cosmos', 'Cosmos'], ['human', 'Humanity']].map(([k, l]) => `<button class="pill ${k === evFilter ? 'on' : ''}" data-f="${k}">${l}</button>`).join('');
 $('evFilter').querySelectorAll('.pill').forEach(b => b.onclick = () => { evFilter = b.dataset.f; $('evFilter').querySelectorAll('.pill').forEach(x => x.classList.toggle('on', x === b)); drawEvents(true); });
 $('tabs').querySelectorAll('button').forEach(b => b.onclick = () => {
@@ -720,7 +823,16 @@ function frame(t) {
   const texts = await Promise.all(files.map(f => fetch(f).then(r => r.text())));
   files.forEach((f, i) => SRC[f] = texts[i]);
   LORE = await (await fetch('lore.json', { cache: 'no-store' })).json();
-  PL = Planet.generate(LORE.planet);
+  const files2 = ['tectonics.js', 'planet.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
+  const gw = workerFrom(['tectonics.js', 'planet.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
+    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
+  gw.onmessage = e => {
+    if (e.data.type === 'progress') { window.geoProgress = e.data.f; dirty = true; return; }
+    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); dirty = true;
+    if ($('t-world').classList.contains('on')) renderWorld();
+    if (pendingSpawn != null) { const t = pendingSpawn; pendingSpawn = null; spawnHumanity(t); }
+  };
+  gw.postMessage({ ...LORE.planet, untilMyr: 6000 });
   const n = LORE.names;
   document.title = n.planet; $('title').textContent = n.planet; $('hTag').textContent = n.species.toUpperCase();
   document.querySelectorAll('.sp').forEach(e => e.textContent = n.species.toUpperCase());
