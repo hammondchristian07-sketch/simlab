@@ -6,9 +6,11 @@
 //  • The main loop steps 1 million years; each step runs an ordered list of rules (Founding Gods,
 //    Great Gods, Heaven, the underworld). Some subjects zoom in with their own finer minor sims
 //    (the War in Heaven runs in 100,000-year cells).
-//  • DICE ARE KEYED to what they are about and a fixed time window ("god X, betrayal, cell N"), never
-//    drawn from one stream — so any step size tells the same story, and changing one thing does not
-//    reshuffle every later roll.
+//  • DICE ARE KEYED to what they are about and the step they fall in ("god X, betrayal, step N"), never
+//    drawn from one stream — so the same seed and settings always tell the same story, and changing one
+//    thing does not reshuffle every later roll. STEP SIZE MATTERS (the user's rule): every step gives each
+//    rule its own chance, so finer steps mean more chances and more events. Slow processes that are not
+//    chances (forging skill, the thinner gods, demons breeding) still run on real time.
 //  • ACTORS carry character sheets: traits (changed only by dated events), stats, feelings stored as
 //    dated moments that fade when read, views of each other, goals, secrets and beliefs. Decisions read
 //    the sheet AS IT WAS at the decision's date.
@@ -176,9 +178,10 @@ const UNDER_WORKS = ['opened a river that ran with dark energy instead of water'
   'sealed the underworld\'s roof, so that Heaven could no longer see in', 'built a gate that only the fallen could pass'];
 
 // =====================================================================================
-function create(seed) {
+function create(seed, opts) {
+  opts = opts || {};
   const D = Dice('myth' + (seed | 0)), L = Ledger();
-  const W = { seed, D, L, t: 0, actors: {}, founding: [], great: [], heads: [], houses: [], flags: {}, snaps: [], worldForm: null, starAt: null,
+  const W = { seed, D, L, t: 0, step: opts.step || MY, warStep: opts.warStep || 1e5, actors: {}, founding: [], great: [], heads: [], houses: [], flags: {}, snaps: [], worldForm: null, starAt: null,
     throne: null, rightHand: null, high: [], low: [], kiviin: [], keepers: null, cases: 0, caseLog: [], war: null, wars: [], civilWars: [], feuds: [], fallen: [], under: { works: [], ruler: null, demons: 0, dark: 0 },
     heaven: null, thinCap: 0, steer: null, plates: null, lineage: null };
   const add = a => (W.actors[a.id] = a);
@@ -236,18 +239,18 @@ function foundingRules(W, t0, t1) {
     // the first law: forbid dark energy in its realm (orderly natures do it soon; some never do)
     const tr = traitsAt(g, t);
     const order = ['devout', 'steadfast', 'solemn', 'gentle', 'fierce', 'curious', 'proud', 'maker'].filter(x => tr.has(x)).length - ['craven', 'playful', 'treacherous', 'deceitful'].filter(x => tr.has(x)).length * 0.5;
-    if (!g.banned && order >= 1) for (const at of D.windows('ban:' + g.id, t, t1, MY, 0.004 * order)) {
+    if (!g.banned && order >= 1) for (const at of D.windows('ban:' + g.id, t, t1, W.step, 0.004 * order)) {
       g.banned = at; g.banEv = L.ev(at, '📜', 'founding', `${cap(g.name)} forbids any being in its realm to draw on dark energy${W.flags.firstBan ? '' : ' — the first law the gods ever made'}`, { actors: [g.id] }); W.flags.firstBan = 1; break;
     }
     // temptation: a restless or curious god that banned the dark may secretly try it
     if (g.banned && !g.darkTouched && (tr.has('restless') || tr.has('deceitful')) && t > g.banned)
-      for (const at of D.windows('dark:' + g.id, t, t1, MY, 0.0003)) {
+      for (const at of D.windows('dark:' + g.id, t, t1, W.step, 0.0003)) {
         g.darkTouched = at; gainTrait(g, at, 'dark-touched', 'drew on the dark it had forbidden');
         g.secrets.push({ what: 'drew on dark energy, against its own law', at, out: null, ev: L.ev(at, '🌑', 'founding', `${cap(g.name)} breaks its own law: it draws on the dark to feel what the forbidden thing is, and tells no one`, { causes: [g.banEv], actors: [g.id] }) });
         break;
       }
     // secrets come out: a hidden thing is found out by a curious or watchful god after enough time
-    for (const s of g.secrets) if (!s.out && t1 > s.at + 5e8) for (const at of D.windows('secret:' + g.id + ':' + s.at, Math.max(t, s.at + 5e8), t1, MY, 0.0008)) {
+    for (const s of g.secrets) if (!s.out && t1 > s.at + 5e8) for (const at of D.windows('secret:' + g.id + ':' + s.at, Math.max(t, s.at + 5e8), t1, W.step, 0.0008)) {
       s.out = at; L.ev(at, '🗝️', 'founding', `It comes out that ${g.name} ${s.what}` + (s.what.includes('dark') ? '. The gods who keep the ban turn from it' : '. The others laugh, though not to its face'), { causes: [s.ev], actors: [g.id] });
       for (const o of W.founding) if (o !== g && o.banned) feel(o, g.id, 'distrust', 3, at, 'broke the ban in secret', 4000);
       if (s.what.includes('dark')) gainTrait(g, at, 'oathbreaker', 'its secret came out');
@@ -264,7 +267,7 @@ function foundingRules(W, t0, t1) {
     // works: places made in its realm
     const works = WORKS[g.nature] || [];
     g.made = g.made || 0;
-    if (g.made < works.length) for (const at of D.windows('work:' + g.id, t, t1, MY, (tr.has('maker') ? 0.004 : 0.0012))) {
+    if (g.made < works.length) for (const at of D.windows('work:' + g.id, t, t1, W.step, (tr.has('maker') ? 0.004 : 0.0012))) {
       if (g.made >= works.length) break;
       L.ev(at, '🏛️', 'founding', `${cap(g.name)} makes ${works[g.made]} in its realm`, { actors: [g.id] }); g.made++;
       for (const o of W.founding) if (o !== g && (has(o, at, 'greedy') || has(o, at, 'proud') || has(o, at, 'patient')) && D.u('envy:' + o.id + g.id, g.made) < 0.25) feel(o, g.id, 'envy', 1, at, 'envied its works', 2000);
@@ -276,7 +279,7 @@ function foundingRules(W, t0, t1) {
     const a = F[i], b = F[j]; if (!a.settled || !b.settled) continue;
     const t = Math.max(t0, a.settled, b.settled); if (t >= t1) continue;
     const wander = x => (has(x, t, 'restless') ? 2 : 1) * (has(x, t, 'curious') ? 1.5 : 1) * (has(x, t, 'solitary') ? 0.4 : 1);
-    for (const at of D.windows('meet:' + a.id + b.id, t, t1, MY, 0.0009 * wander(a) * wander(b))) meeting(W, a, b, at);
+    for (const at of D.windows('meet:' + a.id + b.id, t, t1, W.step, 0.0009 * wander(a) * wander(b))) meeting(W, a, b, at);
   }
 }
 function meeting(W, a, b, at) {
@@ -403,7 +406,7 @@ function greatRules(W, t0, t1) {
   }
   // the Gentle One cannot look away from this world; when his love for it is strong enough he makes it a Heaven
   if (W.flags.sow && !W.heaven) {
-    for (const at of D.windows('heaven', Math.max(t0, W.worldForm + 4.5e8), t1, MY, 0.02)) {
+    for (const at of D.windows('heaven', Math.max(t0, W.worldForm + 4.5e8), t1, W.step, 0.02)) {
       W.heaven = { made: at, ev: L.ev(at, '☁️', 'heaven', 'Of all the worlds forged in his galaxy, the Gentle One finds he cannot look away from this one. He makes a realm for it and lays it over the world like a second sky: Heaven', { causes: [W.flags.sow], actors: ['gentle'], major: true }) };
       W.heaven.moved = at + 5e6;
       L.ev(at + 5e6, '🏛️', 'heaven', 'The eight Great Gods leave the galaxy\'s heart and make Heaven their home', { causes: [W.heaven.ev] });
@@ -416,10 +419,10 @@ function greatRules(W, t0, t1) {
   const time = A(W, 'gg:Time');
   if (!W.vow) for (const g of W.great) if (g !== time && g.alive && !W.flags['toTime:' + g.id]) {
     const pull = feeling(g, time.id, 'trust', t0) + (has(g, t0, 'forgiving') || has(g, t0, 'solemn') ? 0.5 : 0);
-    for (const at of D.windows('toTime:' + g.id, Math.max(t0, W.heaven.moved + 1e7), t1, MY, 0.0012 + 0.001 * pull)) { W.flags['toTime:' + g.id] = at; feel(g, time.id, 'trust', 1.5, at, 'settled its quarrels', 9000); break; }
+    for (const at of D.windows('toTime:' + g.id, Math.max(t0, W.heaven.moved + 1e7), t1, W.step, 0.0012 + 0.001 * pull)) { W.flags['toTime:' + g.id] = at; feel(g, time.id, 'trust', 1.5, at, 'settled its quarrels', 9000); break; }
   }
   // the vow: weary of settling their quarrels, the Gentle One gives the world over and swears off
-  if (!W.vow && (W.forgeQuarrels || 0) >= 3) for (const at of D.windows('vow', Math.max(t0, W.heaven.moved + 3e7), t1, MY, 0.01)) {
+  if (!W.vow && (W.forgeQuarrels || 0) >= 3) for (const at of D.windows('vow', Math.max(t0, W.heaven.moved + 3e7), t1, W.step, 0.01)) {
     const went = W.great.filter(g => W.flags['toTime:' + g.id] && W.flags['toTime:' + g.id] <= at).map(g => g.the);
     if (went.length) L.ev(at - 1, '🕰️', 'heaven', `${cap(list(went))} have begun to bring their quarrels to Time before they bring them to the throne. Time notices, and says nothing`, { actors: [time.id] });
     W.vow = { at, ev: L.ev(at, '🤲', 'heaven', 'The Gentle One gives the world over to the Great Gods, and vows never to meddle in their affairs again. Now the empty throne is empty in earnest. The Great Gods look at the throne, and then at each other', { causes: [W.heaven.ev, W.lastForgeQuarrel], actors: ['gentle'], major: true }) };
@@ -428,7 +431,7 @@ function greatRules(W, t0, t1) {
   // after the vow, the empty throne is pressure: ambition plus old grievances. A blow comes when a god's
   // grievance against another, sharpened by temper and by wanting the throne, is past bearing.
   if (W.vow && !W.war) {
-    for (const at of D.windows('gathering', Math.max(t0, W.vow.at + 5e6), t1, MY, 0.05)) {
+    for (const at of D.windows('gathering', Math.max(t0, W.vow.at + 5e6), t1, W.step, 0.05)) {
       let best = null, bv = 0;
       for (const a of livingGreat(W, at)) for (const b of livingGreat(W, at)) if (a !== b && a !== time && b !== time) {
         const p = feeling(a, b.id, 'grudge', at) * (1 + stat(a, 'temper', at) / 8) * (1 + stat(a, 'ambition', at) / 10);
@@ -443,11 +446,10 @@ function greatRules(W, t0, t1) {
 
 // =====================================================================================
 // RULE 3 — the War in Heaven (minor sim, 100,000-year cells)
-const CELL = 1e5;
 function startWar(W, striker, struck, at) {
   const { D, L } = W, time = A(W, 'gg:Time');
   const cause = L.ev(at, '⚔️', 'heaven', `At the Gathering, before the empty throne, ${striker.the} strikes ${struck.the}. Their quarrel is old; the blow is new. It is the first time one Great God has raised a hand against another, and the Gentle One's last law breaks with it. Within the hour Heaven is at war`, { causes: [W.vow.ev], actors: [striker.id, struck.id], major: true });
-  const war = W.war = { start: at, cause, sides: { A: [striker.id], B: [struck.id] }, battles: 0, dead: [], log: [], truce: null, cell: Math.floor(at / CELL), over: false, rumours: 0, found: 0 };
+  const war = W.war = { start: at, cause, sides: { A: [striker.id], B: [struck.id] }, battles: 0, dead: [], log: [], truce: null, cell: Math.floor(at / W.warStep), over: false, rumours: 0, found: 0 };
   striker.side = 'A'; struck.side = 'B';
   for (const g of W.great) {
     if (g === striker || g === struck) continue;
@@ -467,6 +469,7 @@ function power(W, g, t) { return stat(g, 'strength', t) * 1.0 + stat(g, 'cunning
 function warRules(W, t0, t1) {
   if (!W.war || W.war.over) return;
   const { D, L } = W, war = W.war, time = A(W, 'gg:Time');
+  const CELL = W.warStep;
   for (let c = Math.max(war.cell, Math.floor(t0 / CELL)); c * CELL < t1 && !war.over; c++) {
     const at = c * CELL + Math.floor(D.u('cellAt', c) * CELL);
     if (at < Math.max(t0, war.start + 1)) continue;
@@ -625,9 +628,9 @@ function heavenRules(W, t0, t1) {
   // the thinner gods: born and fade; Heaven holds as many as the dead gods' energy can hold
   for (const h of W.houses) h.gens = Math.floor((t1 - W.twelveAt) / 8806);
   // seats: Time names seats by his regard; whoever is passed over remembers
-  for (const at of D.windows('seat', t, t1, 8e7, 0.6)) reorder(W, at);
+  for (const at of D.windows('seat', t, t1, W.step, 0.6 * W.step / 8e7)) reorder(W, at);
   // the Kiviin grows as Heaven needs it; the keepers judge lesser gods who break it
-  for (const at of D.windows('case', t, t1, MY, 0.06)) {
+  for (const at of D.windows('case', t, t1, W.step, 0.06)) {
     if (!W.keepers) break;
     const [law] = LAWS[1 + Math.floor(D.u('caseLaw', at) * (LAWS.length - 1))], house = W.houses[Math.floor(D.u('caseH', at) * W.houses.length)];
     W.cases++; W.lawBroken = W.lawBroken || {}; W.lawBroken[law] = (W.lawBroken[law] || 0) + 1;
@@ -636,14 +639,14 @@ function heavenRules(W, t0, t1) {
   // feuds and wars between houses: grievances build from rivalry, marriages, insults and old losses
   for (let i = 0; i < W.houses.length; i++) for (let j = i + 1; j < W.houses.length; j++) {
     const a = W.houses[i], b = W.houses[j], key = a.name + '|' + b.name;
-    for (const at of D.windows('grieve:' + key, t, t1, MY, 0.005)) {
+    for (const at of D.windows('grieve:' + key, t, t1, W.step, 0.005)) {
       W.grief = W.grief || {}; W.grief[key] = (W.grief[key] || 0) * Math.pow(0.5, (at - (W.griefAt || {})[key] || 0) / 4e8) + 1; (W.griefAt = W.griefAt || {})[key] = at;
       if (W.grief[key] >= 3 && D.u('fight:' + key, at) < 0.5) { houseWar(W, a, b, at); W.grief[key] = 0; }
     }
   }
   // civil wars: a Head rises against Time when its grievances are past bearing
   for (const h of W.heads) if (h.alive && !h.cast) {
-    for (const at of D.windows('rise:' + h.id, t, t1, MY, 0.003)) {
+    for (const at of D.windows('rise:' + h.id, t, t1, W.step, 0.003)) {
       const grievance = feeling(h, time.id, 'grudge', at);
       const pressure = grievance * (stat(h, 'ambition', at) + 3) / 10 + (has(h, at, 'proud') ? 0.5 : 0);
       if (pressure > 2.2 && D.u('riseRoll:' + h.id, at) < 0.25) { civilWar(W, h, at); break; }
@@ -653,13 +656,13 @@ function heavenRules(W, t0, t1) {
   const U = W.under;
   if (U.ruler) {
     const r = A(W, U.ruler);
-    for (const at of D.windows('uwork', Math.max(t, U.since + 1), t1, MY, 0.009)) {
+    for (const at of D.windows('uwork', Math.max(t, U.since + 1), t1, W.step, 0.009)) {
       if (U.works.length >= UNDER_WORKS.length) break;
       U.works.push({ at, what: UNDER_WORKS[U.works.length] }); U.dark += 1;
       L.ev(at, '🌑', 'underworld', `With dark energy ${r.name} ${U.works[U.works.length - 1].what}`, { causes: [U.ev], actors: [r.id] });
       if (U.works.length === 7) L.send('sealed', at, {}, U.ev);
     }
-    if (!U.demonsAt && U.dark >= 4) for (const at of D.windows('demons', Math.max(t, U.since + 1), t1, MY, 0.004 * U.dark)) {
+    if (!U.demonsAt && U.dark >= 4) for (const at of D.windows('demons', Math.max(t, U.since + 1), t1, W.step, 0.004 * U.dark)) {
       U.demonsAt = at; U.demonEv = L.ev(at, '👹', 'underworld', `Something new crawls up out of the dark ${r.name} has worked beneath the world: the first demons. They are not gods and not beasts. They are made of the underworld's dark, and they hunger for the world above`, { causes: [U.ev], major: true });
       L.send('demons', at, {}, U.demonEv); break;
     }
@@ -832,7 +835,7 @@ function steerRules(W, t0, t1) {
   // Mevuul tears the supercontinent: one rift, then the next once the last has had time to open
   const nRift = W.steer ? W.steer.rifts || 0 : 0;
   if (W.steer && (W.steer.mode === 'wait' || W.steer.mode === 'rifting') && seas && p.continents < 4 && nRift < 5 && t > (W.steer.superAt || 0) + 3e8 && t > (W.steer.lastRift || 0) + (nRift < 3 ? 4e7 : 3e8)) {
-    for (const at of D.windows('rift', t, t1, MY, 0.02)) {
+    for (const at of D.windows('rift', t, t1, W.step, 0.02)) {
       W.steer.lastRift = at;
       W.steer.mode = 'rifting'; W.steer.rifts = (W.steer.rifts || 0) + 1;
       const n = W.steer.rifts, which = ['in the north', 'in the south', 'down the middle of what is left', 'across the largest land', 'through an old seam'][Math.min(4, n - 1)];
@@ -862,8 +865,8 @@ function snapshot(W, t) {
 function snapAt(W, t) { let s = null; for (const x of W.snaps) { if (x.t <= t) s = x; else break; } return s; }
 
 // the main loop: steady 1-million-year steps, rules in a fixed order
-function advance(W, until, step) {
-  step = step || MY;
+function advance(W, until) {
+  const step = W.step;
   while (W.t < until) {
     const t0 = W.t, t1 = Math.min(until, W.t + step);
     foundingRules(W, t0, t1);
@@ -898,5 +901,9 @@ function summary(W, t) {
     houses: W.houses.map(h => ({ name: h.name, founders: h.founders.map(id => A(W, id).name), kids: h.kids, work: h.work })),
   };
 }
-G.Myth = { summary, create, advance, reportPlates, ledger, snapAt, A, traitsAt, stat, regard, feeling, Dice, godName, humanName, tf, MY };
+const SETTINGS = [
+  ['step', 'Gods\' step', 1, 0.1, 10, 0.1, 'million yr', 'How often each rule of the gods\' history gets a chance. Smaller steps = more chances = more events'],
+  ['warStep', 'War in Heaven step', 100, 10, 1000, 10, 'thousand yr', 'How often the war gets a chance at battles, betrayals and rumours'],
+];
+G.Myth = { SETTINGS, summary, create, advance, reportPlates, ledger, snapAt, A, traitsAt, stat, regard, feeling, Dice, godName, humanName, tf, MY };
 })(typeof window !== 'undefined' ? window : self);

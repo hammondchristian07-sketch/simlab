@@ -265,6 +265,7 @@ function workerFrom(files, extra) {
   return new Worker(URL.createObjectURL(new Blob([code], { type: 'application/javascript' })));
 }
 function start() {
+  if (GEO && GEO.opts !== JSON.stringify(mythOpts())) { GEO = null; PL = null; $('hWait').innerHTML = '⏳ Re-running the gods\' history with the new step…'; runGeology(); }
   if (cw) cw.terminate(); if (hw) hw.terminate();
   hw = null; C = null; H = null; cHist = []; hHist = []; cEvents = []; hEvents = []; selected = null; evShown = -1; mythShown = -1;
   $('hBody').style.display = 'none'; $('hWait').style.display = ''; $('hYear').textContent = '—'; $('hEra').textContent = `Waits for the Cosmos to evolve the ${LORE.names.species}`;
@@ -277,6 +278,19 @@ function start() {
   cw.postMessage({ type: 'init', constants: { ...consts.cosmos, names: LORE.names }, rules: activeRules('cosmos'), play: playing, speed: C_SPEEDS[cSpeedIdx][0] });
   sendMyth();
   rulesDirty = false; setDirty = false; renderRules(); renderConsts();
+}
+function mythOpts() { const m = consts.myth || {}; return { mythStep: (m.step ?? 1) * 1e6, warStep: (m.warStep ?? 100) * 1e3 }; }
+function runGeology() {
+  if (window.gw) window.gw.terminate();
+  const gw = window.gw = workerFrom(['myth.js', 'tectonics.js', 'planet.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
+    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge, present: out.present, formAt: out.formAt, myth: out.myth }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
+  gw.onmessage = e => {
+    if (e.data.type === 'progress') { window.geoProgress = e.data.f; dirty = true; return; }
+    GEO = e.data.geo; GEO.opts = JSON.stringify(mythOpts()); PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); sendMyth(); dirty = true;
+    if ($('t-world').classList.contains('on')) renderWorld();
+    if (pendingSpawn != null) { const t = pendingSpawn; pendingSpawn = null; spawnHumanity(t); }
+  };
+  gw.postMessage({ ...LORE.planet, untilMyr: 7000, ...mythOpts() });
 }
 function sendMyth() { if (cw && GEO && GEO.myth) cw.postMessage({ type: 'myth', ripples: GEO.myth.ripples, starAt: GEO.myth.starAt }); }
 // The Cosmos calls on Humanity: create its worker and a direct channel between the two
@@ -852,11 +866,11 @@ $('edText').addEventListener('input', validate);
 // ---------------- settings ----------------
 function renderConsts() {
   let html = '';
-  for (const [sim, list] of [['cosmos', Cosmos.CONSTANTS], ['humanity', Humanity.CONSTANTS]]) {
+  for (const [sim, list] of [['cosmos', Cosmos.CONSTANTS], ['myth', Myth.SETTINGS.map(([k, l, d, a, b, st, u, h]) => [k, l, d, a, b, st, u, 'Steps', h])], ['humanity', Humanity.CONSTANTS]]) {
     let group = '';
     for (const [k, label, def, min, max, step, unit, g, help] of list) {
-      if (g !== group) { html += `<h3><span class="tag ${sim === 'cosmos' ? 'c' : 'h'}">${sim === 'cosmos' ? 'COSMOS' : LORE.names.species.toUpperCase()}</span> ${g}</h3>`; group = g; }
-      const v = consts[sim][k] ?? def;
+      if (g !== group) { html += `<h3><span class="tag ${sim === 'humanity' ? 'h' : 'c'}">${sim === 'cosmos' ? 'COSMOS' : sim === 'myth' ? 'GODS' : LORE.names.species.toUpperCase()}</span> ${g}</h3>`; group = g; }
+      const v = (consts[sim] || {})[k] ?? def;
       html += `<div class="const"><div class="t"><span>${label}</span><b id="cv_${sim}_${k}" class="${+v !== def ? 'changed' : ''}">${v} ${unit}</b></div>${help ? `<small>${help}</small>` : ''}
         <input type="range" min="${min}" max="${max}" step="${step}" value="${v}" oninput="setConst('${sim}','${k}', this.value)"></div>`;
     }
@@ -865,12 +879,12 @@ function renderConsts() {
   $('setBanner').style.display = setDirty ? 'flex' : 'none';
 }
 function setConst(sim, k, v) {
-  const c = (sim === 'cosmos' ? Cosmos : Humanity).CONSTANTS.find(c => c[0] === k);
-  consts[sim][k] = +v; if (+v === c[2]) delete consts[sim][k];
+  const c = sim === 'myth' ? Myth.SETTINGS.find(c => c[0] === k) : (sim === 'cosmos' ? Cosmos : Humanity).CONSTANTS.find(c => c[0] === k);
+  consts[sim] = consts[sim] || {}; consts[sim][k] = +v; if (+v === c[2]) delete consts[sim][k];
   const el = $(`cv_${sim}_${k}`); el.textContent = v + ' ' + c[6]; el.classList.toggle('changed', +v !== c[2]);
   store.set('consts', consts); setDirty = true; $('setBanner').style.display = 'flex';
 }
-function resetConsts() { consts = { cosmos: {}, humanity: {} }; store.set('consts', consts); setDirty = true; renderConsts(); }
+function resetConsts() { consts = { cosmos: {}, humanity: {}, myth: {} }; store.set('consts', consts); setDirty = true; renderConsts(); }
 
 // ---------------- wiring ----------------
 function speeds(el, list, idx, onPick) {
@@ -915,15 +929,7 @@ function frame(t) {
   files.forEach((f, i) => SRC[f] = texts[i]);
   LORE = await (await fetch('lore.json', { cache: 'no-store' })).json();
   const files2 = ['myth.js', 'tectonics.js', 'planet.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
-  const gw = workerFrom(['myth.js', 'tectonics.js', 'planet.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
-    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge, present: out.present, formAt: out.formAt, myth: out.myth }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
-  gw.onmessage = e => {
-    if (e.data.type === 'progress') { window.geoProgress = e.data.f; dirty = true; return; }
-    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); sendMyth(); dirty = true;
-    if ($('t-world').classList.contains('on')) renderWorld();
-    if (pendingSpawn != null) { const t = pendingSpawn; pendingSpawn = null; spawnHumanity(t); }
-  };
-  gw.postMessage({ ...LORE.planet, untilMyr: 7000 });
+  runGeology();
   const n = LORE.names;
   document.title = n.planet; $('title').textContent = n.planet; $('hTag').textContent = n.species.toUpperCase();
   document.querySelectorAll('.sp').forEach(e => e.textContent = n.species.toUpperCase());

@@ -111,7 +111,7 @@ function build(opts, onProgress) {
   const until = opts.untilMyr ?? 7000;
   let W = null, T = null;
   if (G.Myth) {
-    W = Myth.create(opts.seed);
+    W = Myth.create(opts.seed, { step: opts.mythStep, warStep: opts.warStep });
     while (!W.worldForm && W.t < 9e9) Myth.advance(W, W.t + 1e8);
   }
   T = W && W.worldForm ? W.worldForm : 8.43e9;

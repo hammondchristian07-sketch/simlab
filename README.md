@@ -46,7 +46,8 @@ New ideas get added here over time — each one gets a World note.
 
 Since 2026-12-01 Veyra follows the Reborn King Chronicle from the World Sim (porting guide in the vault):
 `myth.js` is the gods' history — a deterministic ledger with named causes, 1-million-year main steps, a
-100,000-year minor sim for the War in Heaven, keyed dice (any step size gives the same story), character
+100,000-year minor sim for the War in Heaven (both step sizes are settings and change history: finer steps,
+more chances, more events), keyed dice (same seed + settings = same story), character
 sheets with dated traits and fading feelings, beliefs and false reports, and ripples to the other sims.
 `planet.js` runs the myth up to the forging, then steps the plates (`tectonics.js`) and the myth together;
 the cosmos applies the myth's ripples (forged star, life sown, sun dimmed, volcanoes, life left to chance),
