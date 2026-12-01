@@ -217,7 +217,7 @@ function stepRegions(h, dt) {
     if (r.epidemic) { growth -= r.epidemic * 0.03; r.epidemic = Math.max(0, r.epidemic - dt * 0.012); }
     r.pop = Math.max(0, r.pop * Math.exp(growth * dt));
     if (r.pop < 50 && r.settled && h.year > START_YEAR + 1000) { r.pop = 0; r.settled = false; ev(h, '💀', `Humans vanish from ${r.name}`, r.id); }
-    for (const [t, icon, text] of MILESTONES) if (r.tech >= t && !r.flags['m' + t] && t < 4.6) { r.flags['m' + t] = 1; if (!h.flags['m' + t]) { h.flags['m' + t] = 1; ev(h, icon, `${text} — ${r.name}`, r.id); } }
+    for (const [t, icon, text] of MILESTONES) if (r.tech >= t && !r.flags['m' + t] && t < 4.6 && t !== 2.8) { r.flags['m' + t] = 1; if (!h.flags['m' + t]) { h.flags['m' + t] = 1; ev(h, icon, `${text} — ${r.name}`, r.id); } }
   }
   // migration into empty regions across open links
   for (const [a, b, cond] of LINKS) for (const [from, to] of [[a, b], [b, a]]) {
@@ -337,7 +337,8 @@ function extinctionRisk(h, dt) {
   if (h.rand() < 1 - Math.exp(-perYear * dt * spread)) {
     const causes = ['nuclear war', 'an engineered pandemic', 'runaway artificial intelligence', 'a technological accident'];
     const c = causes[Math.floor(h.rand() * causes.length)];
-    ev(h, '☢️', `Global catastrophe: ${c}`);
+    const home = h.phase === 'future' ? h.earthPop : h.popWorld;
+    if (home > 1e3 && (!h.lastCat || h.year - h.lastCat > Math.max(500, h.year * 0.001))) { h.lastCat = h.year; ev(h, '☢️', `Global catastrophe: ${c}`); }
     if (h.phase === 'nations') { for (const x of h.nation.countries) x.pop *= 0.002; } else h.earthPop *= 0.002;
     if (h.colonies < 1) h.lastCatastrophe = c;
   }

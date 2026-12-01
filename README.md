@@ -36,6 +36,14 @@ installed app's version.
 - The default run reproduces real history: `humanity.js` ends with a calibration table generated from the
   default run (seed 42, no rules). Regenerate it after changing the history model.
 
+## Veyra (fictional world)
+
+`web/sims/fiction/` — the Universe sim rebuilt around a fictional Earth-like planet in another galaxy.
+`lore.json` holds the names, the planet seed and the **World notes** (a running log of every change, shown in the
+app's World tab). `planet.js` generates continents, climate zones, regions and land/sea routes from the seed;
+`civ.js` runs the people's history on that map (calibrated per world so its default pace is natural).
+New ideas get added here over time — each one gets a World note.
+
 ## Adding a simulation
 
 1. Create `web/sims/<id>/index.html` (self-contained; no external CDNs so it works offline).

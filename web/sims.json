@@ -13,6 +13,14 @@
       "icon": "🌌",
       "color": "#241a44",
       "added": "2026-11-30"
+    },
+    {
+      "id": "fiction",
+      "title": "Veyra",
+      "description": "A fictional Earth-like world in another galaxy, built up over time. Same physics, its own continents, people and history.",
+      "icon": "🪐",
+      "color": "#1d3a33",
+      "added": "2026-11-30"
     }
   ]
 }
