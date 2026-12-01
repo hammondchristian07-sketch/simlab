@@ -421,6 +421,14 @@ function eras(c) {
     const ex = k => Math.exp(Math.min(700, k * c.lna)), m = manaAt(c, c.lna);
     once(c, 'manaRules', c.sign > 0 && c.t > 1e5 && m > c.oM * ex(-3) && m > Math.abs(c.oL * ex(-3 * (1 + c.w))) && m > c.oR * ex(-4), '🌌', 'Mana becomes the main energy of the universe and now drives its expansion');
   }
+  // GODS: beings of pure mana condense wherever bound mana is dense enough — the hearts of galaxies first
+  const godly = c.oMr > 0 && !c.manaFree && c.manaLevel >= GOD_LEVEL;
+  once(c, 'godsBorn', godly && c.flags.manaPools && c.t > 6e8, '✨', 'The first gods condense from pure mana in the mana-rich hearts of galaxies');
+  if (c.flags.godsBorn && !c.flags.godsGone) {
+    once(c, 'godsStars', c.flags.firstStars && c.aliveMass < 1e-3 && c.t > T_NOW, '🕯️', 'The stars are gone, but the gods — made of mana, not atoms — live on in the dark');
+    once(c, 'godsProtons', c.baryonFrac < 1e-3, '✨', 'Protons decay and every atom in the universe is gone. The gods, made of pure mana, remain');
+    if (!godly || L10(c.t) > 100.3 || c.ended) { c.flags.godsGone = 1; event(c, '🌫️', c.ended === 'Big Rip' ? 'The Big Rip tears the gods apart along with everything else' : c.ended === 'Big Crunch' ? 'The gods are crushed back into the single point with everything else' : !godly ? 'Mana thins below what a god needs — the gods of the universe dissolve' : 'With their galaxies dissolved, the last gods unravel into mana spread thin across the dark', 'milestone'); }
+  }
   once(c, 'firstStars', c.sfr > 0, '⭐', 'First stars ignite (Population III)');
   once(c, 'galaxies', c.t > 4e8 && c.sfr > 1e-3, '🌌', 'Galaxies assemble');
   once(c, 'milkyway', c.t > 1e9 && c.sfr > 1e-3, '🌀', `${c.names.galaxy} forms`);
@@ -453,5 +461,15 @@ function orbitalForcing(yearsBefore2025) {
   return { e, obl, prec, q65: (obl - 23.3) / 0.62 * 0.5 + prec / 0.03 * 0.8 }; // summer insolation index at 65°N
 }
 
-G.Cosmos = { create, step, CONSTANTS, DEFAULTS, fmtAge, T_NOW, YR, sunState, orbitalForcing, STAGES, event };
+// Strength of mana in a world like Veyra for given settings (1 = default), without running the universe
+function manaLevelFor(constants) {
+  const c = create(constants);
+  if (!(c.oMr > 0)) return 0;
+  const m = c.oMr * Math.exp(-c.xf) * Math.exp(3 * c.wm * c.xf) * Math.exp(-3 * 0), ratio = m / c.oM;
+  const frac = m / (m + c.oR + c.oM + Math.abs(c.oL));
+  return c.manaClump * ratio / c.manaRef + (1 - c.manaClump) * frac * 3;
+}
+const GOD_LEVEL = 0.6;   // below this, mana is too thin anywhere for a god to hold together
+
+G.Cosmos = { manaLevelFor, GOD_LEVEL, create, step, CONSTANTS, DEFAULTS, fmtAge, T_NOW, YR, sunState, orbitalForcing, STAGES, event };
 })(typeof window !== 'undefined' ? window : self);

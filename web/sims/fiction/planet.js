@@ -115,7 +115,7 @@ function build(opts, onProgress) {
     if (onProgress && s.age % 200 === 0) onProgress(s.age / (opts.untilMyr ?? 6000));
   }
   const planet = generate({ ...opts, present });
-  return { planet, snaps: s.snaps, events: s.events, peopleAge: PEOPLE_AGE };
+  return { planet, snaps: s.snaps, events: s.events, peopleAge: PEOPLE_AGE, present };
 }
 function snapNow(s) { Tectonics.snapshot(s); return s.snaps.pop(); }
 

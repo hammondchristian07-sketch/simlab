@@ -176,6 +176,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
     <button class="pill" id="geoManaBtn" onclick="geoMana=!geoMana; this.classList.toggle('on', geoMana); drawGeo()">Mana</button>
   </div>
   <div style="font-size:11px;color:var(--dim);margin:4px 2px 0"><span id="geoLabel"></span> · <span style="color:#ff6a5a">■</span> colliding <span style="color:#ffdc50">■</span> sliding <span style="color:#50e6ff">■</span> spreading · world seed <span id="wseed"></span></div>
+  <h3>Gods</h3><div id="godList"></div>
   <h3>Regions</h3><div id="regionList"></div>
   <h3>World notes — what's been added</h3><div id="notes"></div>
 </div>
@@ -208,6 +209,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
 <script src="cosmos.js"></script>
 <script src="tectonics.js"></script>
 <script src="planet.js"></script>
+<script src="gods.js"></script>
 <script src="civ.js"></script>
 <script src="rules.js"></script>
 <script src="vocab.js"></script>
@@ -260,6 +262,7 @@ function workerFrom(files, extra) {
   return new Worker(URL.createObjectURL(new Blob([code], { type: 'application/javascript' })));
 }
 function start() {
+  if (GEO) { const lv = Cosmos.manaLevelFor(consts.cosmos); if (Math.abs(lv - GEO.gods.level) > 1e-6) { GEO.gods = Gods.history(GEO.snaps, GEO.present, LORE.planet.seed, lv); setPresentGods(); } }
   if (cw) cw.terminate(); if (hw) hw.terminate();
   hw = null; C = null; H = null; cHist = []; hHist = []; cEvents = []; hEvents = []; selected = null; evShown = -1;
   $('hBody').style.display = 'none'; $('hWait').style.display = ''; $('hYear').textContent = '—'; $('hEra').textContent = `Waits for the Cosmos to evolve the ${LORE.names.species}`;
@@ -278,7 +281,7 @@ function spawnHumanity(tHs) {
   const ch = new MessageChannel();
   hw = workerFrom(['cosmos.js', 'civ.js', 'rules.js', 'vocab.js', 'civ-worker.js']);
   hw.onmessage = e => { const m = e.data; if (m.type === 'state') { H = m.s; hHist.push(...m.hist); for (const x of m.events) hEvents.push(x); dirty = true; } };
-  hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
+  hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin, gods: PL.gods || [] }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
   cw.postMessage({ type: 'port', tHs }, [ch.port1]);
   $('hBody').style.display = ''; $('hWait').style.display = 'none';
   if (layer === 'terrain' || layer === 'plates') { layer = 'pop'; syncLayers(); }  // mana stays if chosen
@@ -409,7 +412,7 @@ function drawGeologyCard() {
     $('hYear').textContent = `${LORE.names.planet} · ${C.earth.ageGyr.toFixed(2)} Gyr old`;
     $('hEra').textContent = `Geology: ${snap.plates.length} plates drifting · ${Math.round(snap.landFrac * 100)}% land${snap.superName ? ' · supercontinent ' + snap.superName : ''}`;
     let hi = -99; for (let i = 0; i < snap.elev.length; i++) if (snap.elev[i] > hi) hi = snap.elev[i];
-    $('hChips').innerHTML = [['🧩', snap.plates.length + ' plates', ''], ['🗺️', Math.round(snap.landFrac * 100) + '%', 'land'], ['🏔️', (hi / 18).toFixed(1) + ' km', 'highest'], snap.superName ? ['🌐', snap.superName, 'supercontinent'] : null]
+    $('hChips').innerHTML = [['🧩', snap.plates.length + ' plates', ''], ['🗺️', Math.round(snap.landFrac * 100) + '%', 'land'], ['🏔️', (hi / 18).toFixed(1) + ' km', 'highest'], snap.superName ? ['🌐', snap.superName, 'supercontinent'] : null, GEO.gods ? ['✨', godsAt(snap.age).length + ' gods', ''] : null]
       .filter(Boolean).map(([i, v, s]) => `<div class="chip">${i} <b>${esc(v)}</b>${s ? ` <span style="color:var(--dim)">${s}</span>` : ''}</div>`).join('');
   } else if (!ready) $('hWait').innerHTML = `🌋 Simulating ${LORE.names.planet}'s plate tectonics… ${Math.round((window.geoProgress || 0) * 100)}%`;
 }
@@ -423,6 +426,7 @@ function drawHumanChips() {
     ['🌡️', H.warming > 60 ? LORE.names.planet + ' uninhabitable' : (H.warming >= 0 ? '+' : '') + H.warming.toFixed(1) + ' °C', ''], ['🏭', Math.round(H.co2) + ' ppm', ''],
     H.warming > 60 ? null : ['🌊', (H.sea >= 0 ? '+' : '') + Math.round(H.sea) + ' m', 'sea'], ['🧊', Math.round(H.ice * 100) + '%', 'ice age'],
     H.phase === 'regions' ? ['🗺️', H.settled + '/' + H.regions.length, 'regions'] : null,
+    PL.gods && PL.gods.length ? ['✨', PL.gods.length, 'gods'] : null,
     H.colonies >= 1 ? ['🪐', fmtPeople(H.colonies), 'colonies'] : null,
     Math.abs(H.sunlight - 1) > 0.005 ? ['☀️', (H.sunlight * 100).toFixed(0) + '%', 'sunlight'] : null,
   ].filter(Boolean);
@@ -431,6 +435,27 @@ function drawHumanChips() {
 
 // ---------------- planet map (per-pixel, high detail) ----------------
 const map = $('map'), mctx = map.getContext('2d');
+// ---- gods (beings of pure mana; see gods.js) ----
+function godsAt(ageMyr) { return GEO && GEO.gods ? Gods.at(GEO.gods, ageMyr).map(g => ({ ...GEO.gods.gods[g.id], cell: g.cell, power: g.power })) : []; }
+function setPresentGods() {
+  if (!GEO || !PL) return;
+  PL.gods = godsAt(GEO.peopleAge).map(g => ({ id: g.id, name: g.name, title: g.title, dom: g.dom, power: g.power, born: g.born, cell: g.cell, region: PL.regionOf[g.cell] >= 0 ? PL.regions[PL.regionOf[g.cell]].id : null }));
+  for (const r of PL.regions) r.gods = PL.gods.filter(g => g.region === r.id).map(g => g.name);
+  if (MV) MV.cache = null;
+}
+const GOD_COL = { fire: [255, 150, 70], sea: [90, 200, 255], peaks: [220, 200, 255], quake: [255, 220, 90], sky: [200, 255, 240] };
+function drawGods(V, gods, labels) {
+  const x = V.ctx, C = Planet.COLS, RES = Planet.RES;
+  for (const g of gods) {
+    const r = (g.cell / C) | 0, c = g.cell % C, [px, py] = V.P((c + 0.5) * RES - 180, 90 - (r + 0.5) * RES), col = GOD_COL[g.dom] || [255, 255, 255];
+    const rad = 3 + 2.2 * Math.min(3, g.power);
+    const gr = x.createRadialGradient(px, py, 0, px, py, rad * 2.2); gr.addColorStop(0, `rgba(${col},0.95)`); gr.addColorStop(0.35, `rgba(${col},0.45)`); gr.addColorStop(1, `rgba(${col},0)`);
+    x.fillStyle = gr; x.beginPath(); x.arc(px, py, rad * 2.2, 0, 7); x.fill();
+    x.fillStyle = '#fff'; x.font = `${Math.round(rad * 1.6)}px system-ui`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('✦', px, py + 0.5);
+    if (labels) { x.font = '600 9px system-ui'; x.fillStyle = 'rgba(0,0,0,.65)'; x.fillText(g.name, px + 0.7, py + rad + 7.7); x.fillStyle = `rgb(${col})`; x.fillText(g.name, px, py + rad + 7); }
+  }
+  x.textAlign = 'left'; x.textBaseline = 'alphabetic';
+}
 let MV = null, WV = null, GEO = null;       // live map view, world-tab view, geology {snaps, events, peopleAge}
 function makeNoise(seed) {
   const R = Planet.rng(seed), P = new Uint16Array(512), V = new Float32Array(256);
@@ -568,6 +593,7 @@ function drawMap() {
   if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, mana: !!L.mana, manaLevel: mLvl, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
   else { MV.ctx.setTransform(1, 0, 0, 1, 0, 0); MV.ctx.putImageData(MV.img, 0, 0); MV.ctx.setTransform(MV.dpr, 0, 0, MV.dpr, 0, 0); }
   const x = MV.ctx;
+  if (GEO && GEO.gods) drawGods(MV, H ? PL.gods || [] : godsAt(snap.age), layer === 'mana');
   if (H) {
     x.font = '600 10px system-ui'; x.textAlign = 'center';
     for (const g of PL.regions) { const [px, py] = MV.P(g.lon, g.lat); x.fillStyle = 'rgba(0,0,0,.6)'; x.fillText(g.name, px + 0.8, py + 0.8); x.fillStyle = 'rgba(255,255,255,.95)'; x.fillText(g.name, px, py); }
@@ -602,7 +628,7 @@ function renderPlace() {
   $('cName').textContent = g.name;
   $('cKv').innerHTML = [['Population', r && r.settled ? fmtPeople(r.pop) : 'not yet reached'], ['Technology', r ? r.tech.toFixed(2) : '—'], ['Farming', r && r.farming ? 'yes' : 'no'],
     ['Industrial', r && r.industrial ? 'yes' : 'no'], ['Climate', climateWords(g)], ['Land', g.area.toFixed(1) + ' million km²'],
-    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'], ['Mana', manaWord(g).replace('mana ', '') + (C && C.hasMana && !C.manaFree ? ' · ' + (manaRel(g) * C.manaLevel).toFixed(2) + '×' : '')]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
+    ['Farmland quality', g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'], ['Wild crops', g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'], ['Gods here', g.gods && g.gods.length ? g.gods.join(', ') : 'none'], ['Mana', manaWord(g).replace('mana ', '') + (C && C.hasMana && !C.manaFree ? ' · ' + (manaRel(g) * C.manaLevel).toFixed(2) + '×' : '')]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
 }
 // ---- World tab: names, regions, notes, and a player for the geological past ----
 let geoIdx = null, geoTimer = null, geoPlates = true, geoMana = false;
@@ -618,6 +644,8 @@ function renderWorld() {
     if (geoIdx == null) geoIdx = GEO.snaps.findIndex(s => s.age >= GEO.peopleAge - 50);
     $('geoSlider').max = GEO.snaps.length - 1; $('geoSlider').value = geoIdx; drawGeo();
     const origin = PL.regions[PL.origin];
+    const gs = (PL.gods || []).slice().sort((a, b) => b.power - a.power), where = g => g.region ? PL.regions.find(r => r.id === g.region).name : 'the open sea';
+    $('godList').innerHTML = `<div class="help" style="margin:0 0 6px">Beings of pure mana. ${gs.length} live when the ${esc(n.species)} appear; ${GEO.gods.ever} have existed over ${esc(n.planet)}'s history.</div>` + (gs.length ? gs.map(g => `<div class="ev"><span class="y">${'✦'.repeat(Math.max(1, Math.min(4, Math.round(g.power))))}</span><span><b>${esc(g.name)}</b>, ${esc(g.title)}<br><span style="color:var(--dim)">dwells over ${esc(where(g))} · ${(a => a >= 1000 ? (a / 1000).toFixed(1) + ' billion' : Math.max(10, Math.round(a / 10) * 10) + ' million')(GEO.peopleAge - g.born)} years old · power ${g.power.toFixed(1)}</span></span></div>`).join('') : '<div style="color:var(--dim)">Mana is too thin for any god to exist.</div>');
     $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops · ${manaWord(g)}</span></span></div>`).join('');
   }
   $('notes').innerHTML = LORE.notes.slice().reverse().map(e => `<div class="rule"><div class="row1"><span class="nm">${esc(e.title)}</span><span style="color:var(--dim);font-size:11px">${esc(e.date)}</span></div><div style="margin-top:6px;font-size:13px;line-height:1.5;color:#c9cfdf">${esc(e.text)}</div></div>`).join('');
@@ -626,10 +654,11 @@ function drawGeo() {
   if (!WV || !GEO) return;
   const snap = GEO.snaps[geoIdx];
   renderPlanet(WV, { snap, plates: geoPlates, mana: geoMana, manaLevel: C && !C.manaFree && C.hasMana ? C.manaLevel : 1 });
+  const gods = godsAt(snap.age); drawGods(WV, gods, geoMana);
   const x = WV.ctx; x.fillStyle = 'rgba(7,8,13,.6)'; x.fillRect(0, WV.cssH - 22, WV.cssW, 22); x.fillStyle = '#e8ebf3'; x.font = '600 11px system-ui';
   const nowish = Math.abs(snap.age - GEO.peopleAge) < 60;
   x.fillText(`${(snap.age / 1000).toFixed(1)} billion years${nowish ? ' · when the ' + LORE.names.species + ' appear' : snap.age > GEO.peopleAge ? ' · the far future' : ''}${snap.superName ? ' · supercontinent ' + snap.superName : ''} · ${Math.round(snap.landFrac * 100)}% land`, 8, WV.cssH - 7);
-  $('geoLabel').textContent = `${snap.plates.length} plates`;
+  $('geoLabel').textContent = `${snap.plates.length} plates · ${gods.length} gods`;
 }
 function geoPlay() {
   if (geoTimer) { clearInterval(geoTimer); geoTimer = null; $('geoPlay').textContent = '▶'; return; }
@@ -690,7 +719,7 @@ function drawEvents(force) {
   if (!$('t-events').classList.contains('on')) return;
   const items = [];
   if (evFilter !== 'human') for (const e of cEvents) items.push({ k: 'c', when: Cosmos.fmtAge(e.t), sort: e.t, icon: e.icon, text: e.text });
-  if (evFilter !== 'human' && GEO && C && C.earth) { const born = C.t - C.earth.ageGyr * 1e9; for (const e of GEO.events) { const t = born + e.age * 1e6; if (t <= C.t) items.push({ k: 'c', when: Cosmos.fmtAge(t), sort: t, icon: e.icon, text: e.text }); } }
+  if (evFilter !== 'human' && GEO && C && C.earth) { const born = C.t - C.earth.ageGyr * 1e9; for (const e of GEO.events.concat(GEO.gods ? GEO.gods.events : [])) { const t = born + e.age * 1e6; if (t <= C.t) items.push({ k: 'c', when: Cosmos.fmtAge(t), sort: t, icon: e.icon, text: e.text }); } }
   if (evFilter !== 'cosmos') for (const e of hEvents) items.push({ k: 'h', when: Humanity.fmtYear(e.year), sort: C && C.tHs ? C.tHs + (e.year - Humanity.START_YEAR) : e.year, icon: e.icon, text: e.text });
   items.sort((a, b) => b.sort - a.sort);
   $('evList').innerHTML = items.length ? items.slice(0, 500).map(e => `<div class="ev ${e.k}"><span class="y">${esc(e.when)}</span><span class="i">${e.icon}</span><span>${esc(e.text)}</span></div>`).join('') : '<div style="color:var(--dim)">Press ▶ to start the universe.</div>';
@@ -824,16 +853,17 @@ function frame(t) {
   const texts = await Promise.all(files.map(f => fetch(f).then(r => r.text())));
   files.forEach((f, i) => SRC[f] = texts[i]);
   LORE = await (await fetch('lore.json', { cache: 'no-store' })).json();
-  const files2 = ['tectonics.js', 'planet.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
-  const gw = workerFrom(['tectonics.js', 'planet.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
-    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
+  const files2 = ['tectonics.js', 'planet.js', 'gods.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
+  const gw = workerFrom(['tectonics.js', 'planet.js', 'gods.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
+    const gods = Gods.history(out.snaps, out.present, e.data.seed, e.data.manaLevel);
+    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge, present: out.present, gods }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
   gw.onmessage = e => {
     if (e.data.type === 'progress') { window.geoProgress = e.data.f; dirty = true; return; }
-    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); dirty = true;
+    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); setPresentGods(); dirty = true;
     if ($('t-world').classList.contains('on')) renderWorld();
     if (pendingSpawn != null) { const t = pendingSpawn; pendingSpawn = null; spawnHumanity(t); }
   };
-  gw.postMessage({ ...LORE.planet, untilMyr: 6000 });
+  gw.postMessage({ ...LORE.planet, untilMyr: 6000, manaLevel: Cosmos.manaLevelFor(consts.cosmos) });
   const n = LORE.names;
   document.title = n.planet; $('title').textContent = n.planet; $('hTag').textContent = n.species.toUpperCase();
   document.querySelectorAll('.sp').forEach(e => e.textContent = n.species.toUpperCase());
