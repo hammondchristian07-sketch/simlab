@@ -63,6 +63,7 @@ function history(snaps, present, seed, level) {
   const name = () => { let n; do n = G.Planet.makeName(R); while (used.has(n)); used.add(n); return n; };
   const poisson = lam => { let k = 0, p = Math.exp(-lam), c = p, u = R(); while (u > c && k < 50) { k++; p *= lam / k; c += p; } return k; };
   const all = [], events = [], bySnap = new Map();
+  let throne = null, wars = [], reigns = [];
   let first = [], born = [], peak = 0, prev = null, firstBirthDone = false, coupleBirthDone = false, popMarks = [25, 50, 100, 200];
   const title = (dom, sex) => sex ? (sex === 'f' ? 'goddess' : 'god') + DOMAINS[dom][1].slice(3) : DOMAINS[dom][1];
   const ev = (age, icon, text, god, major) => events.push({ age, icon, text, god, major: !!major });
@@ -74,7 +75,7 @@ function history(snaps, present, seed, level) {
       list.firstDone = true;
       for (const k of ks) {
         if (k.power < BORN || first.some(g => cellDist(g.cell, k.cell) < 8)) continue;
-        const g = { id: all.length, kind: 'first', name: name(), dom: k.dom, title: DOMAINS[k.dom][1], cell: k.cell, power: k.power, born: snap.age, children: 0 };
+        const g = { id: all.length, kind: 'first', house: all.length, name: name(), dom: k.dom, title: DOMAINS[k.dom][1], cell: k.cell, power: k.power, born: snap.age, children: 0 };
         all.push(g); first.push(g);
       }
       if (first.length) ev(snap.age, '✨', `The first gods condense from pure mana on ${'Veyra'}: ${first.map(g => g.name).join(', ')}. No god will ever condense from mana again — every god after them will be born`, null, true);
@@ -128,6 +129,7 @@ function history(snaps, present, seed, level) {
         const g = { id: all.length, kind: 'born', name: name(), sex, dom, title: title(dom, sex), cell: home, power: 0.4 + 0.6 * R() + (kind === 'firstborn' ? 0.6 : 0), born: snap.age - Math.floor(R() * dt),
           life: 150 + Math.floor(R() * 450), mother: mother.id, father: father ? father.id : null, gen: (Math.max(mother.gen || 0, father ? father.gen || 0 : 0)) + 1, children: 0 };
         g.born = Math.max(g.born, snap.age - dt + 1);
+        g.house = mother.kind === 'first' ? mother.id : mother.house;   // a god belongs to their mother's house
         all.push(g); born.push(g); mother.children++; if (father) father.children++;
         return g;
       };
@@ -154,10 +156,46 @@ function history(snaps, present, seed, level) {
       }
       while (popMarks.length && born.length >= popMarks[0]) { ev(snap.age, '👪', `${born.length} born gods now live in Heaven above Veyra`, null, false); popMarks.shift(); }
     }
+    // ---- HEAVEN'S HIERARCHY: it is first formed by war, out of the want for the throne ----
+    // Once Heaven is crowded enough for rank to matter, every house (a first god and the born gods
+    // descended from them through their mothers) wants the throne. The strongest house usually wins.
+    // Wars come again when the throne falls empty, or when a house grows far stronger than the throne's.
+    if (level > 0 && first.length) {
+      const houses = new Map();
+      for (const g of first) houses.set(g.id, { head: g, str: g.power * 4, members: [] });
+      for (const g of born) { const H = houses.get(g.house); if (H) { H.members.push(g); H.str += g.power; } }
+      const throneHouse = throne && houses.get(throne.id);
+      const rival = throneHouse && [...houses.values()].filter(H => H !== throneHouse).sort((a, b) => b.str - a.str)[0];
+      const why = !throne && !wars.length && born.length >= 25 ? 'first' : throne && throne.died != null ? 'empty' : rival && rival.str > 2.5 * throneHouse.str && R() < 0.2 ? 'rebellion' : null;
+      if (why && houses.size >= 2) {
+        const hs = [...houses.values()], w = hs.map(H => H.str * H.str), tot = w.reduce((a, b) => a + b, 0);
+        let x = R() * tot, win = hs[0]; for (let i = 0; i < hs.length; i++) { x -= w[i]; if (x <= 0) { win = hs[i]; break; } }
+        const nth = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth'][wars.length] || `${wars.length + 1}th`;
+        const war = { n: wars.length + 1, name: `the ${nth} War for the Throne`, age: snap.age, why, winner: win.head.id, fallen: [], dead: 0, vanquished: [] };
+        const lead = why === 'first' ? `Every house in Heaven wants the throne, and none will kneel. ${war.name[0].toUpperCase() + war.name.slice(1)} begins` :
+          why === 'empty' ? `The throne of Heaven stands empty after ${throne.name} is gone. ${war.name[0].toUpperCase() + war.name.slice(1)} begins` :
+          `The house of ${rival.head.name} has grown far stronger than the throne's and rises against ${throne.name}. ${war.name[0].toUpperCase() + war.name.slice(1)} begins`;
+        for (const H of hs) {
+          const lost = H !== win;
+          for (const g of H.members) if (R() < (lost ? 0.35 : 0.15)) { g.died = snap.age; g.cause = 'war'; war.dead++; }
+          if (lost && R() < 0.12) { H.head.died = snap.age; H.head.cause = 'war'; war.fallen.push(H.head.name); }
+          else if (lost) war.vanquished.push(H.head.id);
+        }
+        born = born.filter(g => g.died == null); first = first.filter(g => g.died == null);
+        if (throne && throne.id !== win.head.id && throne.died == null) war.deposed = throne.name;
+        reigns.push({ god: win.head.id, from: snap.age, how: war.name });
+        throne = win.head; throne.everSovereign = 1; wars.push(war);
+        for (const H of hs) if (H !== win && H.head.died == null) H.head.vanquishedIn = war.n; win.head.vanquishedIn = null;
+        ev(snap.age, '⚔️', `${lead}. ${war.dead} born gods die and descend to Hell` + (war.fallen.length ? `; the first god${war.fallen.length > 1 ? 's' : ''} ${war.fallen.join(' and ')} ${war.fallen.length > 1 ? 'are' : 'is'} torn apart, their mana scattered into the ley lines` : '') + `. ${win.head.name}, ${win.head.title}, takes the throne` + (war.deposed ? `, casting down ${war.deposed}` : '') + (why === 'first' ? ' — and Heaven has a hierarchy for the first time' : ''), win.head.id, true);
+      }
+    }
     const living = first.length + born.length; if (living > peak) peak = living;
-    bySnap.set(snap.age, first.map(g => ({ id: g.id, cell: g.cell, power: g.power })).concat(born.map(g => ({ id: g.id, cell: g.cell, power: g.power }))));
+    // rank in Heaven's hierarchy (once there is one)
+    const rank = g => !throne ? null : g.kind === 'first' ? (g === throne ? 'throne' : g.vanquishedIn ? 'vanquished-high' : 'high')
+      : g.house === throne.id ? 'royal' : all[g.house] && all[g.house].died == null ? 'noble' : 'lesser';   // a house whose first god is gone has no one to speak for it
+    bySnap.set(snap.age, first.map(g => ({ id: g.id, cell: g.cell, power: g.power, rank: rank(g) })).concat(born.map(g => ({ id: g.id, cell: g.cell, power: g.power, rank: rank(g), house: g.house }))));
   }
-  return { gods: all, events, bySnap: [...bySnap], level, peak, ever: all.length, firstCount: all.filter(g => g.kind === 'first').length };
+  return { gods: all, events, wars, reigns, bySnap: [...bySnap], level, peak, ever: all.length, firstCount: all.filter(g => g.kind === 'first').length };
 }
 
 // living gods at a geological age (Myr), from the nearest earlier snapshot

@@ -79,6 +79,8 @@ const HUMANITY = {
     deceit:        ['How active and persuasive demons are (multiplier)', h => h.deceit, (h, v) => h.deceit = Math.max(0, v)],
     hell:          ['Souls in Hell (billions; includes dead gods)', h => h.hell / 1e9],
     dead:          ['Everyone who has ever died (billions)', h => h.dead / 1e9],
+    royalGods:     ['Gods of the royal house (the Sovereign of Heaven and their descendants)', h => Humanity.gods().filter(g => g.rank === 'throne' || g.rank === 'royal').length],
+    heavenWars:    ['Wars for the throne of Heaven fought before the people appeared', h => Humanity.heavenWars()],
     firstGods:     ['First gods still alive (pure mana, bound to the ley lines)', h => Humanity.gods().filter(g => g.kind === 'first').length],
     bornGods:      ['Born gods alive (living bodies that breathe mana; male and female)', h => Humanity.gods().filter(g => g.kind === 'born').length],
     dust:          ['Sky-darkening dust/ash (W/m²)', h => h.dust, (h, v) => { h.dust = Math.max(0, v); }],
