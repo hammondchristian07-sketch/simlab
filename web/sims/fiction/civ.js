@@ -13,7 +13,7 @@ const CONSTANTS = [
   ['spaceDrive', 'Drive to settle space', 1, 0, 5, 0.05, '×', 'Civilisation', '0 = they never leave their home world'],
   ['techCeiling', 'Technology ceiling', 9, 3, 14, 0.5, 'log₁₀', 'Civilisation', 'Highest technology level physically reachable'],
   ['heavenChance', 'Believers who reach Heaven', 0.85, 0, 1, 0.01, 'share', 'Realms', 'Share of believers\' souls the gods take into Heaven; the rest, and every non-believer, go to Hell'],
-  ['fallRate', 'Angels who fall', 1, 0, 10, 0.1, '×', 'Realms', 'How often angels rebel, are cast out of Heaven and become demons'],
+  ['demonHunger', 'Demons\' hunger for the world', 1, 0, 5, 0.05, '×', 'Realms', 'How strongly the demons of the underworld are drawn up into the mortal realm'],
   ['deceit', 'Demon deceit', 1, 0, 5, 0.05, '×', 'Realms', 'How often demons rise posing as gods, and how well their false religions spread'],
   ['beliefPush', 'Strength of belief', 1, 0, 3, 0.05, '×', 'Realms', 'How strongly the living are drawn to believe in the gods of Heaven'],
 ];
@@ -21,11 +21,11 @@ const DEFAULTS = Object.fromEntries(CONSTANTS.map(c => [c[0], c[2]]));
 
 // ---------- regions & routes come from the generated planet ----------
 let REGIONS = [], LINKS = [], RIDX = {}, ORIGIN = null, ORIGIN_COMP = null;
-let GODS = [], FALLEN_GODS = 0, HEAVEN_WARS = 0;
+let HEAVEN = null;   // Heaven and the underworld as they stood when the first humans appeared (from the myth)
 function usePlanet(pl) {
   const mMean = pl.regions.reduce((a, g) => a + (g.mana || 0) * g.area, 0) / (pl.regions.reduce((a, g) => a + g.area, 0) || 1) || 1;
-  GODS = pl.gods || []; FALLEN_GODS = pl.fallenGods || 0; HEAVEN_WARS = pl.heavenWars || 0;
-  REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, gods: GODS.filter(x => x.region === g.id).length, firstGods: GODS.filter(x => x.region === g.id && x.kind === 'first').length, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
+  HEAVEN = pl.heaven || null;
+  REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
   RIDX = Object.fromEntries(REGIONS.map((r, i) => [r.id, i]));
   ORIGIN = REGIONS[pl.origin].id; ORIGIN_COMP = REGIONS[pl.origin].comp;
   LINKS = pl.links.map(l => {
@@ -89,13 +89,15 @@ function create(constants, seed, names) {
     p, names: names || { species: 'people' }, rand: rng((seed | 0) + 7), iceShift: Math.round((rng(seed | 0)() - 0.5) * 12000), year: START_YEAR, phase: 'regions', alive: true, cause: null,
     techGrowth: 1, birthMult: 1, deathMult: 1, risk: +p.risk, spaceDrive: +p.spaceDrive, dust: 0, co2: 280,
     ice: 0.5, seaLevel: -60, warming: 0, sunlight: 1, colonies: 0, spacePeople: 0, events: [], history: [], flags: {},
-    belief: 0, heaven: 0, hell: FALLEN_GODS, demons: [], demonCount: 0, faiths: [], falseShare: 0, claimed: 0, fallRate: +p.fallRate, deceit: +p.deceit, drand: rng((seed | 0) + 666), dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, fallenGods: FALLEN_GODS, lastPop: 0,
+    belief: 0, heaven: 0, hell: 0, demons: [], demonCount: HEAVEN ? HEAVEN.demons || 0 : 0, faiths: [], falseShare: 0, claimed: 0, demonHunger: +p.demonHunger, deceit: +p.deceit, drand: rng((seed | 0) + 666), lrand: rng((seed | 0) + 1987), line: null, dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, lastPop: 0,
     contactEra: false, industrialAny: false, cosmicEvents: [], env: null, steps: 0, calib: [], ideaBoost: 1,
     regions: REGIONS.map(r => ({ id: r.id, name: r.name, area: r.area, def: r, pop: r.id === ORIGIN ? 1e5 : 0, tech: 0, farming: 0,
       settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, belief: 0.2, faiths: {}, income: 900, contacted: r.comp === ORIGIN_COMP,
       flags: {} })),
   };
   updateWorld(h);
+  const life = head('Life');
+  ev(h, '🧍', `A clever kind of ape, the Speakers, has begun shaping stones into tools and keeping fire. ` + (life ? `${life.name}, who holds the domain of Life in Heaven, looks down on them and gives them the shape the gods wear: a head, two arms, two legs and a face like a god's. They are the first ${h.names.species}` : `They are the first ${h.names.species}, and they already wear the gods' shape`));
   return h;
 }
 
@@ -309,7 +311,7 @@ function applyCosmic(h, e) {
 // living in the Heaven over it), as organised religion appears, and fades a little with science —
 // but less than on Earth, because the gods are real.
 function beliefTarget(h, tech, d) {
-  const near = Math.min(1, 0.22 * (d ? d.firstGods || 0 : 1.5) + 0.03 * (d ? (d.gods || 0) - (d.firstGods || 0) : 6) + 0.1 * Math.min(2, d ? d.mana || 1 : 1));
+  const near = Math.min(1, 0.35 + 0.15 * Math.min(2, d ? d.mana || 1 : 1));   // Heaven lies over the whole world; strong mana makes it felt
   const organised = Math.max(0, Math.min(1, (tech - 0.5) / 1.0));                 // shrines → temples and priesthoods
   const science = 0.3 * Math.max(0, Math.min(1, (tech - 2.6) / 2)) * (1 - 0.6 * near);
   const t = 0.2 + 0.25 * near + organised * (0.3 + 0.2 * near) - science;
@@ -333,36 +335,74 @@ function stepRealms(h, dt) {
     // followers of a false god are claimed by the demon behind it: they go to Hell whatever they believed
     const trueBelief = h.belief * (1 - h.falseShare), up = died * trueBelief * h.heavenChance;
     h.heaven += up; h.hell += died - up; h.dead += died; h.claimed += died * h.falseShare;
-    if (!h.flags.firstDead) { h.flags.firstDead = 1; ev(h, '🔥', `The first ${h.names.species} die. Most of their souls descend to Hell` + (h.fallenGods ? `, where ${h.fallenGods} dead gods already dwell` : '') + ' — a few believers are taken up into Heaven'); }
+    if (!h.flags.firstDead) { h.flags.firstDead = 1; const s = head('Souls'); ev(h, '🔥', `The first ${h.names.species} die. Most of their souls go down into the underworld` + (HEAVEN && HEAVEN.underRuler ? `, where ${HEAVEN.underRuler} rules in the dark` : '') + ` — the few who believed are taken up into Heaven` + (s ? ` by ${s.name}, ${s.sex === 'f' ? 'Goddess' : 'God'} of Souls` : '')); }
     for (const [m, txt] of [[1e9, 'a billion'], [1e11, 'a hundred billion'], [1e13, 'ten trillion']]) {
       if (h.heaven >= m && !h.flags['hv' + m]) { h.flags['hv' + m] = 1; ev(h, '😇', `Heaven now holds ${txt} souls of the dead`); }
-      if (h.hell - h.fallenGods >= m && !h.flags['hl' + m]) { h.flags['hl' + m] = 1; ev(h, '🔥', `Hell now holds ${txt} souls of the dead`); }
+      if (h.hell >= m && !h.flags['hl' + m]) { h.flags['hl' + m] = 1; ev(h, '🔥', `The underworld now holds ${txt} souls of the dead`); }
     }
   }
 }
 
-// ---------- angels, demons and false gods ----------
-// The souls taken into Heaven become ANGELS, serving the gods. Now and then an angel rebels and is cast
-// down: a fallen angel is a DEMON, and demons live in Hell. A demon can rise into the mortal realm and
-// pretend to be a god — a FALSE GOD — and begin a religion. Its followers believe, but in a lie: when they
-// die, the demon claims their souls for Hell. False faiths take root where the true gods feel distant and
-// fade where first gods dwell in the Heaven above (their presence exposes the lie) or when their demon is
-// unmasked.
-const SYL = ['ba', 'ze', 'mol', 'ak', 'ur', 'thas', 'ri', 'go', 'vel', 'nar', 'esh', 'ki', 'dra', 'om', 'lis', 'yu', 'zar', 'bel', 'ash', 'te', 'mor', 'qa', 'in', 'sul'];
+// ---------- demons, false gods and the line of daughters ----------
+// Demons are made of the underworld's dark (see the myth): they are not gods and not beasts, and they
+// hunger for the world above. A demon can climb into the mortal realm and pretend to be a god — a FALSE
+// GOD — and begin a religion. Its followers believe, but in a lie: when they die, the demon claims their
+// souls for the underworld. False faiths take root where the true gods feel distant, fade with science,
+// and collapse when a Head of Heaven unmasks the demon.
+const SYL = ['gor', 'zar', 'kh', 'ul', 'thak', 'mor', 'ra', 'gul', 'vesh', 'drak', 'oz', 'ur', 'bal', 'nek', 'shra', 'ug'];
 const CLAIMS = ['the sun', 'the harvest', 'war', 'death', 'the moon', 'the hunt', 'rain and rivers', 'healing', 'fortune', 'the hearth', 'kings', 'the stars', 'wisdom', 'beasts'];
-function dname(R, n) { let s = ''; for (let i = 0; i < n; i++) s += SYL[Math.floor(R() * SYL.length)]; return s[0].toUpperCase() + s.slice(1); }
-function godNear(r) { const d = r.def; return Math.min(1, 0.3 * (d.firstGods || 0) + 0.03 * ((d.gods || 0) - (d.firstGods || 0))); }
+const GSYL = ['ba', 'ze', 'mol', 'ak', 'ur', 'thas', 'ri', 'go', 'vel', 'nar', 'esh', 'ki', 'dra', 'om', 'lis', 'yu', 'zar', 'bel', 'ash', 'te'];
+const HSYL = ['fi', 'mi', 'we', 'se', 'sa', 'ri', 'ho', 'da', 'ta', 'ne', 'ka', 'vo', 'is', 'or', 'ue', 'ha', 'ru', 'le', 'na', 'ma'];
+function dname(R, n, syl) { syl = syl || SYL; let s = ''; for (let i = 0; i < n; i++) s += syl[Math.floor(R() * syl.length)]; return s[0].toUpperCase() + s.slice(1); }
+function godNear(r) { return Math.min(1, 0.3 + 0.15 * Math.min(2, r.def.mana || 1)); }
+function head(domain) { return HEAVEN && HEAVEN.heads ? HEAVEN.heads.find(x => x.domain === domain) : null; }
+// THE LINE OF DAUGHTERS. A demon climbs out of the underworld and comes among the first humans; a
+// woman bears its child, a daughter. Hers becomes the only human line with demon blood. Fearing what a son
+// with demon blood might become, the Head of Death binds the line: it will bear only daughters, and it will
+// never die out, so the blood can be watched forever. Every generation the demon blood pushes against the
+// curse a little harder; one day a son is born.
+function stepLine(h, dt) {
+  const R = h.lrand, L = h.line;
+  if (!L) {
+    if (h.popWorld < 2000 || h.year < START_YEAR + 5000) return;
+    h.hunger = (h.hunger || 0) + dt * h.demonHunger;            // pressure: the demons' hunger for the world above
+    if (R() < 1 - Math.exp(-dt * h.hunger / 2e10)) {
+      const demon = dname(R, 2) + 'kh', mother = dname(R, 2, HSYL), girl = dname(R, 2, HSYL);
+      const reg = h.regions.filter(r => r.settled).sort((a, b) => b.pop - a.pop)[0];
+      h.line = { demon, mother, first: girl, start: h.year, gen: 1, region: reg.id, bound: null, daughters: [girl], kael: null, curseHold: 1 };
+      ev(h, '👹', `A demon called ${demon} climbs out of the underworld through a crack in the world's floor and comes among the ${h.names.species} of ${reg.name}. ${mother}, a woman of the ${h.names.species}, bears its child, a daughter, ${girl}. Hers becomes the only human line with demon blood in it`, reg.id);
+    }
+    return;
+  }
+  if (L.kael) return;
+  const gens = Math.floor((h.year - L.start) / 25) + 1;
+  while (L.gen < gens) {
+    L.gen++;
+    if (L.gen === 3 && !L.bound) {
+      const death = head('Death'); L.bound = death ? death.name : 'the Head of Death';
+      ev(h, '⛓️', `In the line's third generation, fearing what a son with demon blood might become, ${L.bound}, who holds the domain of Death in Heaven, binds it: the line will bear only daughters, and it will never die out, so the blood can be watched forever`, L.region);
+    }
+    const mother = L.daughters[L.daughters.length - 1];
+    // the blood pushes against the curse: a little more each generation
+    L.curseHold *= 0.985;
+    if (L.bound && R() < (1 - L.curseHold) * 0.06) {
+      L.kael = h.year; L.kaelMother = mother;
+      ev(h, '👶', `${mother}, of the line of ${L.mother} and the demon ${L.demon}, bears a son: Kael, the first son the line has borne in ${L.gen} generations. The curse had held for every daughter before him. How a son came to it, no one can say`, L.region);
+      h.flags.kael = h.year; break;
+    }
+    const d = dname(R, 2, HSYL); L.daughters.push(d);
+    if (L.gen % 10 === 0) ev(h, '👧', `${d}, born to ${mother}: the ${L.gen}th daughter of the line of ${L.mother} and the demon ${L.demon}. Not one son`, L.region);
+  }
+}
 function stepDemons(h, dt) {
   const R = h.drand, cap = 300;
-  // angels fall: more angels, more rebels (but it is rare)
-  const falls = h.heaven > 0 ? 1e-3 * Math.sqrt(h.heaven / 1e9) * h.fallRate * dt : 0;
-  let n = falls > 30 ? Math.round(falls) : (() => { let k = 0, p = Math.exp(-falls), c = p, u = R(); while (u > c && k < 30) { k++; p *= falls / k; c += p; } return k; })();
-  n = Math.min(n, h.heaven);
-  for (let i = 0; i < n; i++) {
-    h.heaven -= 1; h.hell += 1; h.demonCount++;
-    if (h.demons.length < cap) { const d = { name: dname(R, 2 + (R() < 0.4)), fell: h.year, faith: null }; h.demons.push(d);
-      if (h.demonCount === 1) ev(h, '🪽', `The first angel falls: ${d.name} rebels against the gods, is cast out of Heaven and becomes a demon in Hell`); }
-  }
+  if (!HEAVEN || !HEAVEN.demonsAt) return;                   // no demons have crawled out of the dark yet
+  // the underworld keeps breeding demons, slowly
+  h.demonCount = Math.min(1e5, h.demonCount + dt * 0.001 * (1 + h.demonCount / 1000));
+  // demons climb out through cracks in the world's floor when they find people to hunger for
+  const want = h.popWorld > 0 ? Math.min(cap, Math.floor(Math.log10(1 + h.popWorld) * 4 * h.demonHunger)) : 0;
+  while (h.demons.length < want && h.demons.length < h.demonCount) h.demons.push({ name: dname(R, 2 + (R() < 0.4)), fell: h.year, faith: null });
+  stepLine(h, dt);
   if (h.phase !== 'regions') {   // the far future: one civilisation; false faiths only as a share
     const target = Math.min(0.4, 0.02 * Math.log10(1 + h.demonCount) * h.deceit) * (1 - Math.min(1, (h.techLevel - 4) / 4) * 0.5);
     h.falseShare += (target - h.falseShare) * (1 - Math.exp(-dt / 2000));
@@ -378,7 +418,7 @@ function stepDemons(h, dt) {
     // a demon looks for people whose gods feel far away
     const w = settled.map(r => r.pop * (1.2 - godNear(r)) * (1.1 - r.belief)), tot = w.reduce((a, b) => a + b, 0);
     let x = R() * tot, r = settled[0]; for (let i = 0; i < settled.length; i++) { x -= w[i]; if (x <= 0) { r = settled[i]; break; } }
-    const f = { id: h.faiths.length, demon: d.name, god: dname(R, 2), claim: CLAIMS[Math.floor(R() * CLAIMS.length)], home: r.id, founded: h.year, peak: 0, ended: null, fate: null, reached: [r.id], appeal: 0.6 + 0.8 * R() };
+    const f = { id: h.faiths.length, demon: d.name, god: dname(R, 2, GSYL), claim: CLAIMS[Math.floor(R() * CLAIMS.length)], home: r.id, founded: h.year, peak: 0, ended: null, fate: null, reached: [r.id], appeal: 0.6 + 0.8 * R() };
     d.faith = f.id; h.faiths.push(f); r.faiths[f.id] = 0.01;
     if (!h.flags.firstFalse) { h.flags.firstFalse = 1; f.logged = 1; ev(h, '😈', `The first false god: the demon ${d.name} rises into the mortal realm in ${r.name}, posing as ${f.god}, god of ${f.claim}, and begins a religion`, r.id); }
   }
@@ -400,10 +440,10 @@ function stepDemons(h, dt) {
     }
     f.followers = followers; f.peak = Math.max(f.peak, followers);
     // unmasking: a first god above one of its lands can expose the demon
-    const exposedBy = h.regions.find(r => r.faiths[f.id] && (r.def.firstGods || 0) > 0 && R() < 1 - Math.exp(-dt / 4000));
-    const gods = GODS.filter(g => g.kind === "first" && exposedBy && g.region === exposedBy.id);
-    if (exposedBy && gods.length) { f.logged = 1; for (const r of h.regions) delete r.faiths[f.id]; f.ended = h.year; f.fate = `unmasked by ${gods[0].name}`; ev(h, '⚡', `${gods[0].name}, a first god, unmasks ${f.god}: the demon ${f.demon} is driven back to Hell and the faith collapses`, exposedBy.id); }
-    else if (!h.regions.some(r => r.faiths[f.id])) { f.ended = h.year; f.fate = 'died out'; if (f.peak > 1e4) ev(h, '🌫️', `The faith of ${f.god} dies out — its demon ${f.demon} returns to Hell`); }
+    // unmasking: the Head of Souls watches over the living; when a false faith grows loud enough, Heaven notices
+    const souls = head('Souls') || head('Death');
+    if (souls && followers > 1e5 && R() < 1 - Math.exp(-dt / 6000 * Math.log10(followers / 1e4))) { f.logged = 1; for (const r of h.regions) delete r.faiths[f.id]; f.ended = h.year; f.fate = `unmasked by ${souls.name}`; ev(h, '⚡', `${souls.name}, ${souls.sex === 'f' ? 'Goddess' : 'God'} of ${souls.domain}, unmasks ${f.god}: it was the demon ${f.demon} all along. The demon is driven back down into the underworld and the faith collapses`, f.home); }
+    else if (!h.regions.some(r => r.faiths[f.id])) { f.ended = h.year; f.fate = 'died out'; if (f.peak > 1e4) ev(h, '🌫️', `The faith of ${f.god} dies out — its demon ${f.demon} goes back down into the underworld`); }
     if (f.ended) { const d = h.demons.find(d => d.faith === f.id); if (d) { d.faith = null; d.fell = h.year; } }
     else if (!f.logged && followers > 1e4) { f.logged = 1; ev(h, '😈', `The faith of ${f.god}, "god of ${f.claim}", passes ten thousand followers — it was begun in ${h.regions[RIDX[f.home]].name} by the demon ${f.demon}`, f.home); }
     else if (!f.big && followers > 1e7) { f.big = 1; ev(h, '😈', `The false god ${f.god} has ten million followers`, f.home); }
@@ -444,7 +484,7 @@ function step(h, cosmicNow, ruleHook) {
     h.alive = false;
     h.cause = h.endCause || h.lastCatastrophe || (h.phase === 'regions' ? 'a population crash' : 'collapse');
     ev(h, '🪦', `The last of the ${h.names.species} dies (${fmtYear(h.year)}). Cause: ${h.cause}. They lasted ${fmtSpan(h.year - START_YEAR)}.`);
-    ev(h, '⚖️', `The mortal realm is empty of ${h.names.species}. Their souls remain: ${fmtSouls(h.heaven)} in Heaven, ${fmtSouls(h.hell - h.fallenGods)} in Hell`);
+    ev(h, '⚖️', `The mortal realm is empty of ${h.names.species}. Their souls remain: ${fmtSouls(h.heaven)} in Heaven, ${fmtSouls(h.hell)} in the underworld`);
   }
   return true;
 }
@@ -463,7 +503,7 @@ function updateWorld(h) {
 }
 
 function record(h) {
-  h.history.push({ year: h.year, falseShare: h.falseShare, demons: h.demonCount, belief: h.belief, heaven: h.heaven, hell: h.hell, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
+  h.history.push({ year: h.year, falseShare: h.falseShare, demons: Math.round(h.demonCount), belief: h.belief, heaven: h.heaven, hell: h.hell, pop: h.people, earth: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2, sea: h.seaLevel, ice: h.ice, income: h.income, space: h.spacePeople,
     regions: h.phase === 'regions' ? h.regions.map(r => r.pop) : null });
 }
 
@@ -507,7 +547,7 @@ function calibrateRef(constants, seed, names) {
   POP_REF = h.calib.length > 1 ? h.calib : null;
   return POP_REF;
 }
-G.Humanity = { gods: () => GODS, heavenWars: () => HEAVEN_WARS, calibrateRef, setPopRef, setRegionTech, applyCosmic, usePlanet, create, step, CONSTANTS, DEFAULTS, regions: () => REGIONS, fmtYear, fmtSpan, START_YEAR, ERAS, ev };
+G.Humanity = { heaven: () => HEAVEN, calibrateRef, setPopRef, setRegionTech, applyCosmic, usePlanet, create, step, CONSTANTS, DEFAULTS, regions: () => REGIONS, fmtYear, fmtSpan, START_YEAR, ERAS, ev };
 })(typeof window !== 'undefined' ? window : self);
 
 

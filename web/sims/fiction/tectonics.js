@@ -161,7 +161,37 @@ function tidyPlates(s) {
   const alive = new Set(s.plate); s.plates = s.plates.filter(p => alive.has(p.id));
 }
 
+// ---- the gods' hands on the plates (ripples from the myth): they can only steer what the world already does ----
+function guide(s) {
+  const g = s.guide; if (!g) return;
+  if (g.rifts && g.rifts.length) { g.rifts.shift(); const contBy = new Map(); for (let i = 0; i < N; i++) if (s.cont[i] >= 0.5) contBy.set(s.plate[i], (contBy.get(s.plate[i]) || 0) + AREA[i]); let best = null, bc = 0; for (const [p, a] of contBy) if (a > bc) { bc = a; best = p; } if (best != null) split(s, best, true, true); }
+  if (!g.mode || g.mode === 'none' || g.mode === 'hold') return;
+  // continental centroid of each plate and of all continents
+  const cen = new Map(); let gx = 0, gy = 0, gz = 0;
+  for (let i = 0; i < N; i++) if (s.cont[i] >= 0.5) { const p = s.plate[i], a = AREA[i]; const c = cen.get(p) || [0, 0, 0, 0]; c[0] += VX[i] * a; c[1] += VY[i] * a; c[2] += VZ[i] * a; c[3] += a; cen.set(p, c); gx += VX[i] * a; gy += VY[i] * a; gz += VZ[i] * a; }
+  const gn = Math.hypot(gx, gy, gz) || 1; gx /= gn; gy /= gn; gz /= gn;
+  const k = g.mode === 'assemble' ? 0.12 : 0.05, sign = g.mode === 'assemble' ? 1 : -1;
+  for (const p of s.plates) {
+    const c = cen.get(p.id); if (!c || c[3] < 0.004 * TOTAL_AREA) continue;
+    const cp = norm([c[0], c[1], c[2]]), d = gx * cp[0] + gy * cp[1] + gz * cp[2];
+    const t = norm([gx - d * cp[0], gy - d * cp[1], gz - d * cp[2]]);
+    if (!isFinite(t[0])) continue;
+    const want = norm(cross(cp, t).map(x => x * sign));   // rotation that moves the continent toward (or away from) the others
+    const w = p.axis.map(x => x * p.w), target = want.map(x => x * Math.max(0.006, Math.abs(p.w)));
+    const nw = [w[0] + (target[0] - w[0]) * k, w[1] + (target[1] - w[1]) * k, w[2] + (target[2] - w[2]) * k], m = Math.hypot(...nw) || 1e-4;
+    p.axis = [nw[0] / m, nw[1] / m, nw[2] / m]; p.w = m;
+  }
+}
+// large continents (≥ 2.5% of the surface each)
+function continents(s) {
+  const land = new Uint8Array(N); for (let i = 0; i < N; i++) if (elevation(s.cont[i], s.thick[i], s.oage[i], 0) > 0) land[i] = 1;
+  const seen = new Uint8Array(N); let n = 0;
+  for (let i = 0; i < N; i++) if (land[i] && !seen[i]) { let a = 0; const q = [i]; seen[i] = 1; for (let k = 0; k < q.length; k++) { a += AREA[q[k]]; neighbours(q[k], j => { if (land[j] && !seen[j]) { seen[j] = 1; q.push(j); } }); } if (a > 0.025 * TOTAL_AREA) n++; }
+  return n;
+}
+
 function plateDynamics(s, collide) {
+  guide(s);
   const R = s.R;
   // continents that keep colliding weld into one plate (a suture zone with mountains)
   s.coll = s.coll || new Map();
@@ -174,7 +204,7 @@ function plateDynamics(s, collide) {
     const fresh = s.young && s.young.get(key) > s.age;          // daughters of a recent rift can't re-weld yet
     if (fresh) { s.coll.delete(key); continue; }
     if (n > 25 && !s.coll.has('m' + key) && s.age - (s.lastOrogeny ?? -1e9) >= 100) { s.coll.set('m' + key, 1); s.lastOrogeny = s.age; s.events.push({ age: s.age, icon: '🏔️', text: `Continents on the ${A.name} and ${B.name} plates collide — a mountain range begins to rise` }); }
-    if (n < 90) continue;
+    if (n < 90 || (s.guide && s.guide.mode === 'keep')) continue;
     s.coll.delete(key);
     const areaA = s.plate.reduce((x, p, i) => x + (p === a ? AREA[i] : 0), 0), areaB = s.plate.reduce((x, p, i) => x + (p === b ? AREA[i] : 0), 0);
     const [keep, gone] = areaA >= areaB ? [A, B] : [B, A];
@@ -198,7 +228,7 @@ function plateDynamics(s, collide) {
   const randomRift = R() < DT / 600;
   const bySize = [...areaBy.entries()].sort((a, b) => b[1] - a[1]);
   const huge = bySize[0][1] > 0.4 * TOTAL_AREA;            // no real plate covers that much of a planet
-  if (tooBig) split(s, biggest, true);
+  if (tooBig && !(s.guide && ['hold', 'keep', 'assemble'].includes(s.guide.mode))) split(s, biggest, true);
   else if (huge || tooFew || randomRift) {
     // a new spreading ridge opens through the ocean floor of a big plate
     const oceanic = bySize.filter(([p]) => (contBy.get(p) || 0) < 0.25 * areaBy.get(p));
@@ -213,7 +243,7 @@ function plateDynamics(s, collide) {
   }
 }
 
-function split(s, pid, continental) {
+function split(s, pid, continental, byGods) {
   const R = s.R, old = plateById(s, pid); if (!old) return;
   // split through the plate's continental (or overall) centre along a random great circle
   let cx = 0, cy = 0, cz = 0;
@@ -232,7 +262,7 @@ function split(s, pid, continental) {
   s.plates = s.plates.filter(p => p.id !== pid).concat([A, B]);
   s.lastRift = s.age; if (continental) s.lastContRift = s.age;
   s.young = s.young || new Map(); s.young.set(Math.min(A.id, B.id) + ':' + Math.max(A.id, B.id), s.age + 300);
-  if (continental) s.events.push({ age: s.age, icon: '🌋', text: s.superName ? (s.riftedSuper === s.superName ? `${s.superName} keeps breaking up — another ocean opens between the ${A.name} and ${B.name} plates` : (s.riftedSuper = s.superName, `${s.superName} begins to rift apart — a new ocean opens between the ${A.name} and ${B.name} plates`)) : `A great rift splits the ${old.name} plate into the ${A.name} and ${B.name} plates` });
+  if (continental && !byGods) s.events.push({ age: s.age, icon: '🌋', text: s.superName ? (s.riftedSuper === s.superName ? `${s.superName} keeps breaking up — another ocean opens between the ${A.name} and ${B.name} plates` : (s.riftedSuper = s.superName, `${s.superName} begins to rift apart — a new ocean opens between the ${A.name} and ${B.name} plates`)) : `A great rift splits the ${old.name} plate into the ${A.name} and ${B.name} plates` });
 }
 
 // find continents: name a supercontinent when most land joins up, note when it breaks
@@ -305,5 +335,5 @@ function manaField(snap, seed) {
   return snap._mana = f;
 }
 
-G.Tectonics = { boundaryTypes, manaField, create, step, run, snapshot, ROWS, COLS, N, DT, SNAP_EVERY, VX, VY, VZ, AREA, elevation, cellOf };
+G.Tectonics = { continents, boundaryTypes, manaField, create, step, run, snapshot, ROWS, COLS, N, DT, SNAP_EVERY, VX, VY, VZ, AREA, elevation, cellOf };
 })(typeof window !== 'undefined' ? window : self);

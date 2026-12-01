@@ -35,9 +35,9 @@ const CONSTANTS = [
   ['manaType', 'Mana type (w)', 0, -2, 0.33, 0.01, 'w', 'Mana', 'How mana behaves after freeze-out. 0 = clumps like matter into galaxies and worlds · −1 = a smooth field like dark energy · below −1 = tears the universe apart'],
   ['starEfficiency', 'Star formation', 1, 0, 5, 0.05, '×', 'Universe', ''],
   ['protonLife', 'Proton lifetime', 37, 33, 60, 1, 'log₁₀ yr', 'Universe', '60 = effectively stable'],
-  ['sunMass', 'Star mass', 1, 0.5, 3, 0.01, 'M☉', 'Star system', 'Heavier stars are brighter and die much sooner'],
-  ['earthOrbit', 'Planet orbit', 1, 0.6, 2, 0.01, 'AU', 'Star system', ''],
-  ['starBirth', 'When the star forms', 8.4, 3, 20, 0.1, 'billion yr', 'Star system', 'After the Big Bang. Too early and there are too few heavy elements for planets'],
+  ['sunMass', 'Star mass', 0.85, 0.5, 3, 0.01, 'M☉', 'Star system', 'Heavier stars are brighter and die much sooner'],
+  ['earthOrbit', 'Planet orbit', 0.75, 0.4, 2, 0.01, 'AU', 'Star system', ''],
+  ['starBirth', 'When the star forms', 8.4, 1, 20, 0.1, 'billion yr', 'Star system', 'Only used if the gods never forge the world: the Great God of Light lights it when the forging is done'],
   ['outgassing', 'Volcanic CO₂', 1, 0, 5, 0.05, '×', 'Star system', 'Feeds the long-term climate thermostat'],
   ['impactRate', 'Asteroid & disaster rate', 1, 0, 20, 0.1, '×', 'Star system', ''],
   ['evolutionSpeed', 'Evolution speed', 1, 0.2, 5, 0.05, '×', 'Star system', 'How fast life complexifies while the planet is habitable'],
@@ -262,9 +262,35 @@ function step(c, budget) {
   if (c.t > 1e110 && !c.ended) { c.ended = 'Heat death'; event(c, '🌑', 'The universe reaches maximum entropy. Nothing more can happen.', 'era'); }
 }
 
+// ---- ripples from the myth (Heaven's acts and wounds reach the world below) ----
+// Each ripple has an id and a time; it is applied once, when the Cosmos reaches it.
+function setMyth(c, m) {
+  c.myth = true; c.ripples = (m.ripples || []).slice().sort((a, b) => a.at - b.at); c.applied = new Set(); c.mythEffects = [];
+  if (m.starAt) { c.starBirth = m.starAt; c.p.forged = true; c.mergeAt = m.starAt + 9.1e9; }
+}
+function applyRipples(c) {
+  if (!c.ripples) return;
+  while (c.ripples.length && c.ripples[0].at <= c.t) {
+    const r = c.ripples.shift(); if (c.applied.has(r.id)) continue; c.applied.add(r.id);
+    const sev = r.sev ?? 1, E = c.earth;
+    const temp = (kind, f, years) => c.mythEffects.push({ kind, f, until: r.at + years });
+    if (r.kind === 'sowLife') c.lifeSown = r.at;
+    else if (r.kind === 'volcanoes' || (r.kind === 'greatDeath' && r.domain === 'Fire')) temp('outgas', r.kind === 'greatDeath' ? 4 : 1 + 2 * sev, r.kind === 'greatDeath' ? 2e7 : 3e6);
+    else if (r.kind === 'sunDim' || (r.kind === 'captive' && r.domain === 'Light')) temp('sun', 1 - 0.05 * sev, r.kind === 'captive' ? 5e6 : 1e6);
+    else if (r.kind === 'greatDeath' && r.domain === 'Light') temp('sun', 0.93, 2e6);
+    else if (r.kind === 'greatDeath' && r.domain === 'Life') { c.evoSpeed *= 0.8; if (E && E.alive) E.biodiversity *= 0.5; }   // life is left to chance
+    if (E && E.alive && ['storms', 'quakes', 'wobble', 'sickness', 'tides', 'greatDeath'].includes(r.kind)) E.biodiversity *= 1 - 0.08 * sev;
+  }
+  let sun = 1, gas = 1;
+  c.mythEffects = c.mythEffects.filter(e => e.until > c.t);
+  for (const e of c.mythEffects) { if (e.kind === 'sun') sun *= e.f; if (e.kind === 'outgas') gas *= e.f; }
+  c.mythSun = sun; c.mythOutgas = gas;
+}
+
 function solarSystem(c, t0, dt) {
+  applyRipples(c);
   // The Sun forms once enough earlier stars have seeded the galaxy with heavy elements
-  if (!c.sun && c.t >= c.starBirth && c.stellarFormed >= 2.0e8) {
+  if (!c.sun && c.t >= c.starBirth && (c.stellarFormed >= 2.0e8 || c.p.forged)) {   // a forged star is lit on purpose, where chance would have made nothing
     c.sun = { born: c.t };
     c.earth = { born: c.t + 3e7, alive: false, evo: 0, stage: -1, oxygen: 0, biodiversity: 0, oceans: false, snowball: false, Ts: 1500, co2: 0 };
     event(c, '☀️', `${c.names.star} ignites in ${c.names.galaxy}`, 'milestone');
@@ -274,7 +300,7 @@ function solarSystem(c, t0, dt) {
   if (!c.sun) return;
   const sun = c.sun, age = c.t - sun.born;
   const st = sunState(age, c.sunMass);
-  sun.L = st.L * c.sunBoost; sun.R = st.R; sun.M = st.M; sun.phase = st.phase; sun.age = age;
+  sun.L = st.L * c.sunBoost * (c.mythSun || 1); sun.R = st.R; sun.M = st.M; sun.phase = st.phase; sun.age = age;
   once(c, 'sunRG', st.phase === 'red giant', '🔴', `${c.names.star} swells into a red giant`);
   once(c, 'sunWD', st.phase === 'white dwarf', '⚪', `${c.names.star} sheds its outer layers and becomes a white dwarf`);
   once(c, 'sunBD', st.phase === 'black dwarf', '⚫', `${c.names.star} cools into a cold black dwarf`);
@@ -292,7 +318,7 @@ function solarSystem(c, t0, dt) {
   once(c, 'moon', eAge > 0.03, '🌕', `A small world strikes ${c.names.planet} — the debris forms its moon, ${c.names.moon}`);
   // climate
   const plants = E.stage >= 8 && !E.plantsDead;
-  const cl = earthClimate(sun.L, E.orbit, eAge, c.outgassing, plants, c.albedo);
+  const cl = earthClimate(sun.L, E.orbit, eAge, c.outgassing * (c.mythOutgas || 1), plants, c.albedo);
   let T = eAge < 0.15 ? 1500 - (1500 - cl.T) * (eAge / 0.15) : cl.T;    // molten beginning
   const snow = SNOWBALLS.find(([a, b]) => eAge >= a && eAge < b && E.alive);
   if (snow && cl.T < 320) { T = 235; once(c, 'sb' + snow[2], true, '🧊', snow[2] + ': ice reaches the equator', 'earth'); }
@@ -306,7 +332,7 @@ function solarSystem(c, t0, dt) {
   if (E.oceans && E.hotTime > 2e7) { E.oceans = false; E.oceansLost = true; event(c, '♨️', `Runaway greenhouse: ${c.names.planet}'s oceans boil away`, 'milestone'); }
   E.habitable = E.oceans && T > 255 && T < 330 && !E.snowball;
   // life
-  if (!E.alive && !E.sterile && E.habitable && eAge >= LIFE_ORIGIN) { E.alive = true; E.stage = 0; E.evo = 0; event(c, '🦠', STAGES[0][1] + ' appears in the oceans', 'milestone'); }
+  if (!E.alive && !E.sterile && E.habitable && (eAge >= LIFE_ORIGIN || (c.lifeSown && c.t >= c.lifeSown && eAge > 0.1))) { E.alive = true; E.stage = 0; E.evo = 0; event(c, '🦠', STAGES[0][1] + ' appears in the oceans', 'milestone'); }
   if (E.alive) {
     if (E.habitable) E.evo += dt * c.evoSpeed;
     while (E.stage + 1 < Math.min(STAGES.length, E.maxStage ?? STAGES.length) && E.evo >= STAGE_EVO[E.stage + 1]) {
@@ -421,14 +447,11 @@ function eras(c) {
     const ex = k => Math.exp(Math.min(700, k * c.lna)), m = manaAt(c, c.lna);
     once(c, 'manaRules', c.sign > 0 && c.t > 1e5 && m > c.oM * ex(-3) && m > Math.abs(c.oL * ex(-3 * (1 + c.w))) && m > c.oR * ex(-4), '🌌', 'Mana becomes the main energy of the universe and now drives its expansion');
   }
-  // GODS: beings of pure mana condense wherever bound mana is dense enough — the hearts of galaxies first
-  const godly = c.oMr > 0 && !c.manaFree && c.manaLevel >= GOD_LEVEL;
-  once(c, 'godsBorn', godly && c.flags.manaPools && c.t > 6e8, '✨', 'The first gods condense from pure mana in the mana-rich hearts of galaxies — the only gods that ever will');
-  if (c.flags.godsBorn && !c.flags.godsGone) {
-    once(c, 'godsChildren', c.t > 9e8, '👶', 'The first gods bear children. Only the first gods are pure mana; every god after them is born — male or female, with a living body like a person\'s, breathing mana as people breathe air');
-    once(c, 'godsStars', c.flags.firstStars && c.aliveMass < 1e-3 && c.t > T_NOW, '🕯️', 'The stars are gone, but the gods live on in the dark, breathing the mana that remains');
-    once(c, 'godsProtons', c.baryonFrac < 1e-3, '⚰️', 'Protons decay and every atom in the universe is gone — the born gods, with living bodies, die with them. Only the first gods, pure mana, remain');
-    if (!godly || L10(c.t) > 100.3 || c.ended) { c.flags.godsGone = 1; event(c, '🌫️', c.ended === 'Big Rip' ? 'The Big Rip tears the gods apart along with everything else' : c.ended === 'Big Crunch' ? 'The gods are crushed back into the single point with everything else' : !godly ? 'Mana thins below what a god needs — the gods of the universe dissolve' : 'With their galaxies dissolved, the last of the first gods unravel into mana spread thin across the dark', 'milestone'); }
+  // The gods' own history (the Founding Gods, Heaven) is the myth's; here only what the universe does to them
+  if (c.p.forged) {
+    once(c, 'godsStars', c.flags.firstStars && c.aliveMass < 1e-3 && c.t > T_NOW, '🕯️', 'The last star fades. The Founding Gods, who cannot die, wander a dark universe');
+    once(c, 'godsProtons', c.baryonFrac < 1e-3, '✨', 'Protons decay and every atom in the universe is gone. The gods, made of energy and not of atoms, remain');
+    if (c.ended && !c.flags.godsGone) { c.flags.godsGone = 1; event(c, '🌫️', c.ended === 'Big Rip' ? 'The Big Rip tears the gods apart along with everything else' : c.ended === 'Big Crunch' ? 'The gods are crushed back into the single point with everything else' : 'Even the gods have nothing left to do', 'milestone'); }
   }
   once(c, 'firstStars', c.sfr > 0, '⭐', 'First stars ignite (Population III)');
   once(c, 'galaxies', c.t > 4e8 && c.sfr > 1e-3, '🌌', 'Galaxies assemble');
@@ -472,5 +495,5 @@ function manaLevelFor(constants) {
 }
 const GOD_LEVEL = 0.6;   // below this, mana is too thin anywhere for a god to hold together
 
-G.Cosmos = { manaLevelFor, GOD_LEVEL, create, step, CONSTANTS, DEFAULTS, fmtAge, T_NOW, YR, sunState, orbitalForcing, STAGES, event };
+G.Cosmos = { setMyth, manaLevelFor, GOD_LEVEL, create, step, CONSTANTS, DEFAULTS, fmtAge, T_NOW, YR, sunState, orbitalForcing, STAGES, event };
 })(typeof window !== 'undefined' ? window : self);

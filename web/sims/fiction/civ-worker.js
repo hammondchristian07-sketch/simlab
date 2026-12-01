@@ -86,7 +86,7 @@ function post(force) {
   const s = {
     year: h.year, era: h.era, phase: h.phase, people: h.people, popWorld: h.popWorld, tech: h.techLevel, warming: h.warming, co2: h.co2,
     sea: h.seaLevel, ice: h.ice, colonies: h.colonies, inSpace: h.spacePeople, sunlight: h.sunlight, alive: h.alive, cause: h.cause,
-    waiting, running, settled: h.settledCount, belief: h.belief, falseShare: h.falseShare, demons: h.demonCount, claimed: h.claimed, faiths: h.faiths.slice(-60), heaven: h.heaven, hell: h.hell, dead: h.dead, fallenGods: h.fallenGods,
+    waiting, running, settled: h.settledCount, belief: h.belief, falseShare: h.falseShare, demons: Math.round(h.demonCount), line: h.line ? { demon: h.line.demon, mother: h.line.mother, start: h.line.start, gen: h.line.gen, region: h.line.region, bound: h.line.bound, daughters: h.line.daughters.slice(-3), kael: h.line.kael, kaelMother: h.line.kaelMother } : null, claimed: h.claimed, faiths: h.faiths.slice(-60), heaven: h.heaven, hell: h.hell, dead: h.dead, fallenGods: h.fallenGods,
     regions: h.regions.map(r => ({ id: r.id, name: r.name, belief: r.belief, faiths: r.faiths, pop: r.pop, tech: r.tech, farming: r.farming, settled: r.settled, industrial: r.industrial, income: r.income, area: r.area })),
   };
   const hist = h.history.slice(sent.hist).map(x => ({ year: x.year, falseShare: x.falseShare, demons: x.demons, belief: x.belief, heaven: x.heaven, hell: x.hell, pop: x.pop, earth: x.earth, tech: x.tech, warming: x.warming, co2: x.co2, sea: x.sea, ice: x.ice, space: x.space })); sent.hist = h.history.length;

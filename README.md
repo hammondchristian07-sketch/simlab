@@ -44,6 +44,15 @@ app's World tab). `planet.js` generates continents, climate zones, regions and l
 `civ.js` runs the people's history on that map (calibrated per world so its default pace is natural).
 New ideas get added here over time — each one gets a World note.
 
+Since 2026-12-01 Veyra follows the Reborn King Chronicle from the World Sim (porting guide in the vault):
+`myth.js` is the gods' history — a deterministic ledger with named causes, 1-million-year main steps, a
+100,000-year minor sim for the War in Heaven, keyed dice (any step size gives the same story), character
+sheets with dated traits and fading feelings, beliefs and false reports, and ripples to the other sims.
+`planet.js` runs the myth up to the forging, then steps the plates (`tectonics.js`) and the myth together;
+the cosmos applies the myth's ripples (forged star, life sown, sun dimmed, volcanoes, life left to chance),
+and `civ.js` carries Heaven's state into human history (souls, demons, false gods, the line of daughters, Kael).
+Test harnesses: `run_myth.js`, `step_test.js`, `run_world.js`, `run_civ.js` (in the session's build folder).
+
 ## Adding a simulation
 
 1. Create `web/sims/<id>/index.html` (self-contained; no external CDNs so it works offline).

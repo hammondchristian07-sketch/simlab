@@ -68,7 +68,7 @@ function generate(opts) {
       const v = vec(r, j % COLS); x += v[0] * ca; y += v[1] * ca; z += v[2] * ca;
     }
     const n = Math.hypot(x, y, z);
-    g.area = a / 1e6; g.absLat = la / a; g.lat = Math.asin(z / n) / D2R; g.lon = Math.atan2(y, x) / D2R;
+    g.area = a / 1e6 * 3; g.absLat = la / a; g.lat = Math.asin(z / n) / D2R; g.lon = Math.atan2(y, x) / D2R;   // the world is about three times the size of Earth
     g.mana = mana / a; g.coast = coast / a; g.cold = cold / a; g.dry = dry / a; g.hot = hot / a; g.mount = mount / a;
     let nm; do nm = makeName(R); while (names.has(nm)); names.add(nm); g.name = nm;
     g.id = 'R' + g.idx;
@@ -100,22 +100,44 @@ function generate(opts) {
   // where the people first appear: the richest warm region
   const warm = regions.filter(g => g.absLat < 30);
   const origin = (warm.length ? warm : regions).reduce((a, b) => a.fert * a.area > b.fert * b.area ? a : b);
-  return { seed, ROWS, COLS, RES, lat: Array.from(lat), land, elev, seaLevel, dist, regionOf, plate: opts.present.plate, presentElev: opts.present.elev, presentPlates: opts.present.plates, presentSuper: opts.present.superName, regions: regions.map(({ cells, ...g }) => ({ ...g, cellCount: cells.length })), links, origin: origin.idx, landArea: landArea / 1e6 };
+  return { seed, ROWS, COLS, RES, lat: Array.from(lat), land, elev, seaLevel, dist, regionOf, plate: opts.present.plate, presentElev: opts.present.elev, presentPlates: opts.present.plates, presentSuper: opts.present.superName, regions: regions.map(({ cells, ...g }) => ({ ...g, cellCount: cells.length })), links, origin: origin.idx, landArea: landArea / 1e6 * 3 };
 }
 
 // Full pipeline: geological history → present-day world. Snapshots let the map replay the past.
-const PEOPLE_AGE = 4540;                     // Myr: when the first people appear on an Earth-like timeline
+const PEOPLE_AGE = 5800;                     // Myr: about when the first humans appear (life on this world was slowed by the war in Heaven)
+// The whole pipeline, run as the World Sim runs: the myth first, up to the forging (piece 1); then the
+// world's plates and the gods' history step together, each reading the other's dated state through ripples.
 function build(opts, onProgress) {
+  const until = opts.untilMyr ?? 7000;
+  let W = null, T = null;
+  if (G.Myth) {
+    W = Myth.create(opts.seed);
+    while (!W.worldForm && W.t < 9e9) Myth.advance(W, W.t + 1e8);
+  }
+  T = W && W.worldForm ? W.worldForm : 8.43e9;
   const s = Tectonics.create(opts.seed);
   Tectonics.snapshot(s);
-  let present = null;
-  while (s.age < (opts.untilMyr ?? 6000)) {
+  let present = null, used = new Set(), ri = 0;
+  s.guide = { mode: null, rifts: [] };
+  while (s.age < until) {
+    if (W) {
+      const now = T + s.age * 1e6;
+      if (s.age % 50 === 0) Myth.reportPlates(W, now, { superName: s.superName, continents: Tectonics.continents(s) });
+      Myth.advance(W, now + Tectonics.DT * 1e6);
+      const rs = W.L.ripples;
+      for (; ri < rs.length; ri++) { const r = rs[ri]; if (used.has(r.id)) continue; used.add(r.id); if (r.kind === 'steer') s.guide.mode = r.mode; if (r.kind === 'rift') s.guide.rifts.push(r.n); }
+    }
     Tectonics.step(s);
     if (s.age === PEOPLE_AGE) present = snapNow(s);
-    if (onProgress && s.age % 200 === 0) onProgress(s.age / (opts.untilMyr ?? 6000));
+    if (onProgress && s.age % 200 === 0) onProgress(s.age / until);
   }
   const planet = generate({ ...opts, present });
-  return { planet, snaps: s.snaps, events: s.events, peopleAge: PEOPLE_AGE, present };
+  const out = { planet, snaps: s.snaps, events: s.events, peopleAge: PEOPLE_AGE, present, formAt: T };
+  if (W) {
+    out.myth = { ledger: Myth.ledger(W), ripples: W.L.ripples.filter(r => !['steer', 'rift'].includes(r.kind)), starAt: W.starAt, formAt: W.worldForm,
+      heaven: W.snaps, summary: Myth.summary(W, T + PEOPLE_AGE * 1e6), demonsBy: W.under.demonsAt || null };
+  }
+  return out;
 }
 function snapNow(s) { Tectonics.snapshot(s); return s.snaps.pop(); }
 

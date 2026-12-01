@@ -44,7 +44,7 @@ canvas.scene { width:100%; height:190px; display:block; background:#000; }
 .ev { display:flex; gap:8px; padding:7px 2px; border-bottom:1px solid var(--line); font-size:13px; }
 .ev .y { color:var(--dim); width:92px; flex:none; font-size:11px; padding-top:2px; font-variant-numeric:tabular-nums; }
 .ev .i { width:20px; flex:none; text-align:center; }
-.ev.c .y { color:#9c8bd6; } .ev.h .y { color:#58b893; }
+.ev.c .y { color:#9c8bd6; } .ev.h .y { color:#58b893; } .ev.g .y { color:#e0b35a; }
 .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
 .cc { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 8px 4px; }
 .cc .h { display:flex; justify-content:space-between; font-size:11px; color:var(--dim); gap:6px; }
@@ -177,8 +177,9 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
   </div>
   <div style="font-size:11px;color:var(--dim);margin:4px 2px 0"><span id="geoLabel"></span> · <span style="color:#ff6a5a">■</span> colliding <span style="color:#ffdc50">■</span> sliding <span style="color:#50e6ff">■</span> spreading · world seed <span id="wseed"></span></div>
   <h3>The three realms</h3><div id="realms"></div>
-  <h3>False gods</h3><div class="help" style="margin:0 0 6px">Demons — fallen angels — posing as gods. Their followers believe, but the demon claims their souls for Hell.</div><div id="falseGods"></div>
-  <h3>Heaven's hierarchy</h3><div id="godList"></div>
+  <h3>The gods</h3><div id="godList"></div>
+  <h3>False gods</h3><div class="help" style="margin:0 0 6px">Demons of the underworld posing as gods. Their followers believe, but the demon claims their souls for the underworld.</div><div id="falseGods"></div>
+  <h3>The line of daughters</h3><div id="lineView"></div>
   <h3>Regions</h3><div id="regionList"></div>
   <h3>World notes — what's been added</h3><div id="notes"></div>
 </div>
@@ -211,7 +212,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
 <script src="cosmos.js"></script>
 <script src="tectonics.js"></script>
 <script src="planet.js"></script>
-<script src="gods.js"></script>
+<script src="myth.js"></script>
 <script src="civ.js"></script>
 <script src="rules.js"></script>
 <script src="vocab.js"></script>
@@ -264,9 +265,8 @@ function workerFrom(files, extra) {
   return new Worker(URL.createObjectURL(new Blob([code], { type: 'application/javascript' })));
 }
 function start() {
-  if (GEO) { const lv = Cosmos.manaLevelFor(consts.cosmos); if (Math.abs(lv - GEO.gods.level) > 1e-6) { GEO.gods = Gods.history(GEO.snaps, GEO.present, LORE.planet.seed, lv); setPresentGods(); } }
   if (cw) cw.terminate(); if (hw) hw.terminate();
-  hw = null; C = null; H = null; cHist = []; hHist = []; cEvents = []; hEvents = []; selected = null; evShown = -1;
+  hw = null; C = null; H = null; cHist = []; hHist = []; cEvents = []; hEvents = []; selected = null; evShown = -1; mythShown = -1;
   $('hBody').style.display = 'none'; $('hWait').style.display = ''; $('hYear').textContent = '—'; $('hEra').textContent = `Waits for the Cosmos to evolve the ${LORE.names.species}`;
   cw = workerFrom(['cosmos.js', 'rules.js', 'vocab.js', 'cosmos-worker.js']);
   cw.onmessage = e => {
@@ -275,15 +275,17 @@ function start() {
     else if (m.type === 'spawnHumanity') spawnHumanity(m.tHs);
   };
   cw.postMessage({ type: 'init', constants: { ...consts.cosmos, names: LORE.names }, rules: activeRules('cosmos'), play: playing, speed: C_SPEEDS[cSpeedIdx][0] });
+  sendMyth();
   rulesDirty = false; setDirty = false; renderRules(); renderConsts();
 }
+function sendMyth() { if (cw && GEO && GEO.myth) cw.postMessage({ type: 'myth', ripples: GEO.myth.ripples, starAt: GEO.myth.starAt }); }
 // The Cosmos calls on Humanity: create its worker and a direct channel between the two
 function spawnHumanity(tHs) {
   if (!PL) { pendingSpawn = tHs; return; }          // geology still being simulated
   const ch = new MessageChannel();
   hw = workerFrom(['cosmos.js', 'civ.js', 'rules.js', 'vocab.js', 'civ-worker.js']);
   hw.onmessage = e => { const m = e.data; if (m.type === 'state') { H = m.s; hHist.push(...m.hist); for (const x of m.events) hEvents.push(x); dirty = true; } };
-  hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin, gods: PL.gods || [], fallenGods: PL.fallenGods || 0, heavenWars: GEO && GEO.gods && GEO.gods.wars ? GEO.gods.wars.filter(w => w.age <= GEO.peopleAge).length : 0 }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
+  hw.postMessage({ type: 'init', tHs, lore: LORE, planet: { regions: PL.regions, links: PL.links, origin: PL.origin, heaven: (() => { const hv = heavenAt(tHs); return hv ? { heads: hv.heads, houses: hv.houses, demons: hv.demons, demonsAt: GEO.myth.demonsBy && GEO.myth.demonsBy <= tHs ? GEO.myth.demonsBy : null, underRuler: hv.underRuler } : null; })() }, constants: consts.humanity, seed: consts.cosmos.seed || Cosmos.DEFAULTS.seed, rules: activeRules('humanity'), play: playing, speed: H_SPEEDS[hSpeedIdx][0] }, [ch.port2]);
   cw.postMessage({ type: 'port', tHs }, [ch.port1]);
   $('hBody').style.display = ''; $('hWait').style.display = 'none';
   if (layer === 'terrain' || layer === 'plates') { layer = 'pop'; syncLayers(); }  // mana stays if chosen
@@ -394,7 +396,7 @@ function drawTimeline() {
 function drawCosmosChips() {
   if (!C) return;
   $('cAge').textContent = C.t < 1e-30 ? 'Big Bang' : Cosmos.fmtAge(C.t);
-  $('cEra').textContent = (C.ended ? '🏁 ' + C.ended : C.era) + (C.running === false && playing && !C.ended ? ' · paused' : '');
+  $('cEra').textContent = (C.ended ? '🏁 ' + C.ended : C.era) + (C.waitMyth ? ' · ⏳ waiting for the gods\' history' : C.running === false && playing && !C.ended ? ' · paused' : '');
   const E = C.earth, chips = [
     ['🌡️', fmtK(C.T), 'radiation'], ['📏', fmtScaleLn(C.lna), 'size vs now'], ['⭐', fmtStars(C.stars), 'stars'],
     C.hasMana ? (C.manaFree ? ['✨', Math.round(C.manaFrac * 100) + '%', 'of all energy is mana · streaming free'] : ['✨', C.manaLevel.toFixed(2) + '×', 'mana · ' + (C.manaFrac * 100).toFixed(C.manaFrac < 0.01 ? 2 : 1) + '% of energy']) : null,
@@ -414,7 +416,7 @@ function drawGeologyCard() {
     $('hYear').textContent = `${LORE.names.planet} · ${C.earth.ageGyr.toFixed(2)} Gyr old`;
     $('hEra').textContent = `Geology: ${snap.plates.length} plates drifting · ${Math.round(snap.landFrac * 100)}% land${snap.superName ? ' · supercontinent ' + snap.superName : ''}`;
     let hi = -99; for (let i = 0; i < snap.elev.length; i++) if (snap.elev[i] > hi) hi = snap.elev[i];
-    $('hChips').innerHTML = [['🧩', snap.plates.length + ' plates', ''], ['🗺️', Math.round(snap.landFrac * 100) + '%', 'land'], ['🏔️', (hi / 18).toFixed(1) + ' km', 'highest'], snap.superName ? ['🌐', snap.superName, 'supercontinent'] : null, GEO.gods ? ['✨', godsAt(snap.age).length + ' gods', ''] : null]
+    $('hChips').innerHTML = [['🧩', snap.plates.length + ' plates', ''], ['🗺️', Math.round(snap.landFrac * 100) + '%', 'land'], ['🏔️', (hi / 18).toFixed(1) + ' km', 'highest'], snap.superName ? ['🌐', snap.superName, 'supercontinent'] : null]
       .filter(Boolean).map(([i, v, s]) => `<div class="chip">${i} <b>${esc(v)}</b>${s ? ` <span style="color:var(--dim)">${s}</span>` : ''}</div>`).join('');
   } else if (!ready) $('hWait').innerHTML = `🌋 Simulating ${LORE.names.planet}'s plate tectonics… ${Math.round((window.geoProgress || 0) * 100)}%`;
 }
@@ -429,7 +431,6 @@ function drawHumanChips() {
     ['🌡️', H.warming > 60 ? LORE.names.planet + ' uninhabitable' : (H.warming >= 0 ? '+' : '') + H.warming.toFixed(1) + ' °C', ''], ['🏭', Math.round(H.co2) + ' ppm', ''],
     H.warming > 60 ? null : ['🌊', (H.sea >= 0 ? '+' : '') + Math.round(H.sea) + ' m', 'sea'], ['🧊', Math.round(H.ice * 100) + '%', 'ice age'],
     H.phase === 'regions' ? ['🗺️', H.settled + '/' + H.regions.length, 'regions'] : null,
-    PL.gods && PL.gods.length ? ['✨', PL.gods.length, 'gods in Heaven'] : null,
     ['🙏', Math.round((H.belief || 0) * 100) + '%', 'believe'], H.demons ? ['😈', H.demons.toLocaleString('en-US'), 'demons'] : null,
     H.falseShare > 0.001 ? ['🕯️', (H.falseShare * 100).toFixed(H.falseShare < 0.1 ? 1 : 0) + '%', 'follow false gods'] : null, ['😇', fmtPeople(H.heaven || 0), 'souls in Heaven'], ['🔥', fmtPeople(H.hell || 0), 'souls in Hell'],
     H.colonies >= 1 ? ['🪐', fmtPeople(H.colonies), 'colonies'] : null,
@@ -440,37 +441,11 @@ function drawHumanChips() {
 
 // ---------------- planet map (per-pixel, high detail) ----------------
 const map = $('map'), mctx = map.getContext('2d');
-// ---- gods (beings of pure mana; see gods.js) ----
-function godsAt(ageMyr) { return GEO && GEO.gods ? Gods.at(GEO.gods, ageMyr).map(g => ({ ...GEO.gods.gods[g.id], cell: g.cell, power: g.power, rank: g.rank })) : []; }
-function setPresentGods() {
-  if (!GEO || !PL) return;
-  const byId = GEO.gods.gods;
-  PL.gods = godsAt(GEO.peopleAge).map(g => ({ id: g.id, kind: g.kind, sex: g.sex, gen: g.gen || 0, name: g.name, title: g.title, dom: g.dom, power: g.power, born: g.born, cell: g.cell,
-    rank: g.rank, house: g.house, vanquished: byId[g.id].vanquishedIn || null, mother: g.mother != null ? byId[g.mother].name : null, father: g.father != null ? byId[g.father].name : null, region: PL.regionOf[g.cell] >= 0 ? PL.regions[PL.regionOf[g.cell]].id : null }));
-  PL.fallenGods = GEO.gods.gods.filter(g => g.kind === 'born' && g.died != null && g.died <= GEO.peopleAge).length;
-  for (const r of PL.regions) { const here = PL.gods.filter(g => g.region === r.id); r.gods = here.filter(g => g.kind === 'first').map(g => g.name); r.bornGods = here.filter(g => g.kind === 'born').length; }
-  if (MV) MV.cache = null;
-}
-const GOD_COL = { fire: [255, 150, 70], sea: [90, 200, 255], peaks: [220, 200, 255], quake: [255, 220, 90], sky: [200, 255, 240] };
-function drawGods(V, gods, labels) {
-  const x = V.ctx, C = Planet.COLS, RES = Planet.RES;
-  for (const g of gods.slice().sort((a, b) => (a.kind === 'first') - (b.kind === 'first'))) {
-    const r = (g.cell / C) | 0, c = g.cell % C, [px, py] = V.P((c + 0.5) * RES - 180, 90 - (r + 0.5) * RES), col = GOD_COL[g.dom] || [255, 255, 255];
-    if (g.kind === 'born') {   // born gods: small living lights, scattered around their homes
-      const jx = ((g.id * 7919) % 11 - 5) * 0.9, jy = ((g.id * 104729) % 11 - 5) * 0.9;
-      x.fillStyle = `rgba(${col},0.35)`; x.beginPath(); x.arc(px + jx, py + jy, 3.2, 0, 7); x.fill();
-      x.fillStyle = g.sex === 'f' ? '#ffc2e6' : '#c2dcff'; x.beginPath(); x.arc(px + jx, py + jy, 1.5, 0, 7); x.fill();
-      continue;
-    }
-    const rad = 3 + 2.2 * Math.min(3, g.power);
-    const gr = x.createRadialGradient(px, py, 0, px, py, rad * 2.2); gr.addColorStop(0, `rgba(${col},0.95)`); gr.addColorStop(0.35, `rgba(${col},0.45)`); gr.addColorStop(1, `rgba(${col},0)`);
-    x.fillStyle = gr; x.beginPath(); x.arc(px, py, rad * 2.2, 0, 7); x.fill();
-    x.fillStyle = '#fff'; x.font = `${Math.round(rad * 1.6)}px system-ui`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('✦', px, py + 0.5);
-    if (g.rank === 'throne') { x.font = '12px system-ui'; x.textAlign = 'center'; x.fillText('👑', px, py - rad - 6); }
-    if (labels) { x.font = '600 9px system-ui'; x.fillStyle = 'rgba(0,0,0,.65)'; x.fillText(g.name, px + 0.7, py + rad + 7.7); x.fillStyle = `rgb(${col})`; x.fillText(g.name, px, py + rad + 7); }
-  }
-  x.textAlign = 'left'; x.textBaseline = 'alphabetic';
-}
+// ---- the myth (see myth.js): the gods' history, Heaven and the underworld ----
+function heavenAt(t) { if (!GEO || !GEO.myth) return null; let s = null; for (const x of GEO.myth.heaven) { if (x.t <= t) s = x; else break; } return s; }
+function mythNow() { return C ? C.t : GEO && GEO.myth ? GEO.myth.formAt + GEO.peopleAge * 1e6 : 0; }
+const tfy = t => t < 1e6 ? Math.round(t).toLocaleString('en-US') + ' years' : t >= 1e9 ? (t / 1e9).toFixed(2) + ' billion years' : Math.round(t / 1e6) + ' million years';
+const DOMN = d => ({ Seas: 'the Seas', Sky: 'the Sky' })[d] || d;
 let MV = null, WV = null, GEO = null;       // live map view, world-tab view, geology {snaps, events, peopleAge}
 function makeNoise(seed) {
   const R = Planet.rng(seed), P = new Uint16Array(512), V = new Float32Array(256);
@@ -615,7 +590,6 @@ function drawMap() {
   if (MV.cache !== key) { renderPlanet(MV, { snap, ice, layerFn, regionOf: PL.regionOf, plates: !!L.plates, mana: !!L.mana, manaLevel: mLvl, dist }); MV.cache = key; MV.img = MV.ctx.getImageData(0, 0, MV.W, MV.Hh); }
   else { MV.ctx.setTransform(1, 0, 0, 1, 0, 0); MV.ctx.putImageData(MV.img, 0, 0); MV.ctx.setTransform(MV.dpr, 0, 0, MV.dpr, 0, 0); }
   const x = MV.ctx;
-  if (GEO && GEO.gods) drawGods(MV, H ? PL.gods || [] : godsAt(snap.age), layer === 'mana');
   if (H) {
     x.font = '600 10px system-ui'; x.textAlign = 'center';
     for (const g of PL.regions) { const [px, py] = MV.P(g.lon, g.lat); x.fillStyle = 'rgba(0,0,0,.6)'; x.fillText(g.name, px + 0.8, py + 0.8); x.fillStyle = 'rgba(255,255,255,.95)'; x.fillText(g.name, px, py); }
@@ -658,18 +632,69 @@ function manaRel(g) { const A = PL.regions.reduce((a, x) => a + x.area, 0), M = 
 function manaWord(g) { const m = manaRel(g); return m > 1.5 ? 'mana strong' : m > 1.1 ? 'mana rich' : m > 0.8 ? 'mana moderate' : 'mana faint'; }
 function drawRealms() {
   if (!$('t-world').classList.contains('on') || !PL) return;
-  const n = LORE.names, gods = PL.gods || [], fallen = PL.fallenGods || 0, alive = H ? H.popWorld : 0;
+  const n = LORE.names, alive = H ? H.popWorld : 0, now = mythNow(), hv = heavenAt(now), M = GEO && GEO.myth ? GEO.myth.summary : null;
   const card = (icon, name, what, line) => `<div class="ev"><span class="y" style="font-size:20px">${icon}</span><span><b>${name}</b><br><span style="color:var(--dim)">${what}</span><br>${line}</span></div>`;
+  const ruler = hv ? (hv.timeAlive ? 'the Great God of Time' : '—') : M && M.heavenMade && now >= M.heavenMade ? 'no one: the throne stands empty' : null;
   $('realms').innerHTML =
     card('🌍', 'The mortal realm', 'Where living beings reside', H ? `${fmtPeople(alive)} ${esc(n.species)} alive${H.inSpace >= 1 ? ' (+' + fmtPeople(H.inSpace) + ' beyond ' + esc(n.planet) + ')' : ''} · ${Math.round((H.belief || 0) * 100)}% believe` : `No ${esc(n.species)} yet`) +
-    card('😇', 'Heaven', 'Where the gods reside, above the mortal realm, breathing the mana that rises from the ley lines', `${(gods.find(g => g.rank === 'throne') || {}).name ? 'Ruled from the throne by ' + esc(gods.find(g => g.rank === 'throne').name) + ' · ' : ''}${gods.filter(g => g.kind === 'first').length} first gods · ${gods.filter(g => g.kind === 'born').length} born gods${H ? ' · ' + fmtPeople(H.heaven || 0) + ' angels (the souls of believers)' : ''}`) +
-    card('🔥', 'Hell', 'Where the dead reside — every non-believer, and the believers the gods do not take', `${H ? fmtPeople(Math.max(0, (H.hell || 0) - fallen - (H.demons || 0))) + ' souls of the dead (' + fmtPeople(H.claimed || 0) + ' claimed by false gods) · ' + (H.demons || 0).toLocaleString('en-US') + ' demons · ' : ''}${fallen} dead gods`);
+    card('😇', 'Heaven', 'Laid over the world like a second sky; where the gods reside', ruler ? `Ruled by ${ruler}${hv ? ` · ${hv.heads.length} Heads · ${hv.thin.toLocaleString('en-US')} short-lived gods in ${hv.houses.length} houses` : ''}${H ? ' · ' + fmtPeople(H.heaven || 0) + ' souls of believers' : ''}` : 'Not made yet') +
+    card('🕳️', 'The underworld (Hell)', 'Beneath the ground: where fallen gods go, where demons are made of the dark, and where the dead who did not believe reside', hv && hv.underRuler ? `Ruled by ${esc(hv.underRuler)}${hv.fallenBelow.length > 1 ? ' with ' + list2(hv.fallenBelow.filter(x => x !== hv.underRuler)) : ''} · ${Math.round(H ? H.demons || 0 : hv.demons).toLocaleString('en-US')} demons${H ? ' · ' + fmtPeople(H.hell || 0) + ' souls of the dead (' + fmtPeople(H.claimed || 0) + ' claimed by false gods)' : ''}` : 'Dark and empty: no god has entered it yet');
   const fs = H && H.faiths ? H.faiths.slice().sort((a, b) => !!a.ended - !!b.ended || b.peak - a.peak) : [];
   const rn = id => (PL.regions.find(r => r.id === id) || {}).name || '?';
   $('falseGods').innerHTML = !fs.length ? `<div style="color:var(--dim)">No demon has posed as a god yet.</div>` : fs.slice(0, 40).map(f => `<div class="ev"><span class="y">${f.ended ? '💀' : '😈'}</span><span><b>${esc(f.god)}</b>, "god of ${esc(f.claim)}" — really the demon ${esc(f.demon)}<br><span style="color:var(--dim)">began in ${esc(rn(f.home))}, ${Humanity.fmtYear(f.founded)} · reached ${f.reached.map(rn).map(esc).join(', ')} · ${f.ended ? (f.fate === 'died out' ? 'died out' : esc(f.fate)) + ', ' + Humanity.fmtYear(f.ended) + ' · peak ' + fmtPeople(f.peak) + ' followers' : fmtPeople(f.followers || 0) + ' followers now'}</span></span></div>`).join('');
+  drawLine();
+}
+const list2 = a => a.length <= 1 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+function drawLine() {
+  const L = H && H.line;
+  $('lineView').innerHTML = !L ? `<div style="color:var(--dim)">No demon has come among the ${esc(LORE.names.species)} yet.</div>` :
+    `<div class="ev"><span class="y">👹</span><span><b>The line of ${esc(L.mother)} and the demon ${esc(L.demon)}</b><br><span style="color:var(--dim)">the only human line with demon blood · began ${Humanity.fmtYear(L.start)} in ${esc((PL.regions.find(r => r.id === L.region) || {}).name || '?')}${L.bound ? ' · bound by ' + esc(L.bound) + ' to bear only daughters' : ''}</span><br>${L.kael ? `<b>Kael</b> was born ${Humanity.fmtYear(L.kael)} to ${esc(L.kaelMother)}: the first son in ${L.gen} generations` : `${L.gen} generations of daughters, and not one son`}</span></div>`;
+}
+function renderHeaven() {
+  if (!GEO || !GEO.myth) { $('godList').innerHTML = ''; return; }
+  const M = GEO.myth.summary, now = mythNow(), hv = heavenAt(now);
+  const head = t => `<div style="font-size:12px;color:var(--dim);margin:12px 2px 6px">${t}</div>`;
+  const row = (icon, title, sub) => `<div class="ev"><span class="y">${icon}</span><span>${title}${sub ? `<br><span style="color:var(--dim)">${sub}</span>` : ''}</span></div>`;
+  const tr = a => a.traits.filter(x => x !== 'dark-touched' && x !== 'oathbreaker').join(', ');
+  let html = '';
+  // Heaven's order now
+  if (hv) {
+    const by = id => hv.heads.find(h => h.id === id), H2 = h => `<b>${esc(h.name)}</b>, ${h.sex === 'f' ? 'Goddess' : 'God'} of ${esc(DOMN(h.domain))}`;
+    const sub = h => `${h.house ? 'House of ' + esc(h.house.replace(/^the /, 'the ')) : 'no house'}${h.raised ? ' · the Raised' : ''}`;
+    const lastT = GEO.myth.heaven[GEO.myth.heaven.length - 1].t;
+    html += head(now > lastT ? `The hierarchy of Heaven · as last simulated, ${tfy(lastT)} after the Big Bang` : `The hierarchy of Heaven · ${tfy(now)} after the Big Bang`);
+    html += row('⏳', '<b>The Great God of Time</b>', 'deathless ruler of Heaven; he stands before the empty throne and keeps the count');
+    if (hv.right && by(hv.right)) html += row('✋', `Right hand: ${H2(by(hv.right))}`, sub(by(hv.right)));
+    html += hv.high.map(by).filter(Boolean).map(h => row('⭐', `High circle: ${H2(h)}`, sub(h))).join('');
+    html += hv.low.map(by).filter(Boolean).map(h => row('·', H2(h), sub(h))).join('');
+    const tot = hv.houses.reduce((a, h) => a + h.share, 0) || 1;
+    html += head(`The houses of Heaven · about ${hv.thin.toLocaleString('en-US')} short-lived gods, each living about 8,800 years`);
+    html += `<div style="display:flex;height:14px;border-radius:7px;overflow:hidden;margin:4px 2px 6px">${hv.houses.map((h, i) => `<div title="${esc(h.name)}" style="width:${h.share / tot * 100}%;background:${['#c98bff', '#ffb34d', '#6fd3ff', '#7be0a0', '#ff7a6b'][i % 5]}"></div>`).join('')}</div>`;
+    html += hv.houses.map((h, i) => `<div style="font-size:12px;margin:2px"><span style="color:${['#c98bff', '#ffb34d', '#6fd3ff', '#7be0a0', '#ff7a6b'][i % 5]}">■</span> ${esc(h.name)} — ${Math.round(h.share / tot * 100)}% of Heaven · ${esc((M.houses.find(x => x.name === h.name) || {}).work || '')}</div>`).join('');
+    // the Kiviin
+    const ch = M.kiviin.filter(k => k.at <= now);
+    html += head(`The Kiviin, the Law of the Count · ${ch.length} chapters · kept by ${esc(hv.keepers || '—')}`);
+    html += `<div style="font-size:12px;color:var(--dim);margin:0 2px 6px">“The count is the law, and the law is the count.” Chapters: ${ch.map(k => esc(k.name)).join(' · ')}</div>`;
+    html += M.laws.map(l => row('📜', `<b>${esc(l.name[0].toUpperCase() + l.name.slice(1))}</b>`, esc(l.text) + (l.broken ? ` · broken ${l.broken} times` : ''))).join('');
+    const cws = M.civilWars.filter(c => c.at <= now);
+    if (cws.length) html += head(`Civil wars of Heaven · ${cws.length}`) + cws.map(c => row(c.won === 'Time' ? '⚖️' : '🌗', `<b>${esc(c.rebel)}</b>, of ${esc(DOMN(c.rebelDomain))}, rises against Time · ${tfy(c.at)}`, `${c.rebels.length ? 'with ' + c.rebels.map(esc).join(', ') + ' · ' : ''}${c.won === 'Time' ? 'Time won; ' + esc(c.rebel) + ' ' + esc(c.fate || '') : 'the rebels won the right hand\'s seat'}${c.killed.length ? ' · killed: ' + c.killed.map(esc).join(', ') : ''}`)).join('');
+  } else if (M.heavenMade && now >= M.heavenMade) html += head('Heaven') + `<div style="color:var(--dim);margin:0 2px">The Great Gods live in Heaven; the throne stands empty.</div>`;
+  // the War in Heaven and the Great Gods
+  if (M.great.length) {
+    const w = M.war && now >= M.war.start ? M.war : null;
+    html += head('The Great Gods, the Gods of Formation' + (w ? ` · the War in Heaven, ${tfy(w.start)}${now >= w.end ? ` – ${tfy(w.end)}, ${w.battles} battles` : ', still being fought'}` : ''));
+    html += M.great.map(g => row(g.domain === 'Time' ? '⏳' : g.died && g.died <= now ? '💀' : '✦', `<b>${esc(g.the[0].toUpperCase() + g.the.slice(1))}</b>`, `${esc(tr(g))} · servants: ${esc(g.servants)}, champion ${esc(g.champion)}${g.died && g.died <= now ? ` · killed by ${esc(g.killedBy || 'Time')}, ${tfy(g.died)}` : ''}`)).join('');
+  }
+  // the Founding Gods
+  html += head('The eight Founding Gods · deathless, made of nothing but energy, and shaped like people');
+  html += M.founding.filter(f => f.wake <= now).map(f => row('✴️', `<b>${esc(f.name[0].toUpperCase() + f.name.slice(1))}</b> — ${esc(tr(f))}${f.traits.includes('dark-touched') && f.darkTouched <= now ? ', dark-touched' : ''}`,
+    `${f.settled && f.settled <= now ? 'settled ' + esc(f.place) + ' · ' : 'wandering · '}${f.children.length ? 'made ' + f.children.map(c => esc(c.name)).join(', ') + ' · ' : f.alone ? 'rules alone · ' : ''}${f.friends.length ? 'friends: ' + f.friends.map(esc).join(', ') + ' · ' : ''}${f.enemies.length ? 'grudges: ' + f.enemies.map(esc).join(', ') + ' · ' : ''}${f.goals.filter(g => g.at && g.at <= now).map(g => (g.state === 'achieved' ? '✓ ' : '✗ ') + esc(g.what)).join(' · ')}`)).join('');
+  // the underworld
+  if (M.under.ruler && M.under.since <= now) html += head('The underworld') + row('🕳️', `<b>${esc(M.under.ruler)}</b> rules in the dark`, M.under.works.filter(w => w.at <= now).map(w => esc(w.what)).join(' · ') + (M.under.demonsAt && M.under.demonsAt <= now ? ' · demons crawl out of its dark' : ''));
+  $('godList').innerHTML = html;
 }
 function renderWorld() {
-  drawRealms();
+  drawRealms(); renderHeaven();
   const n = LORE.names;
   $('names').innerHTML = [['Galaxy', n.galaxy], ['Neighbour galaxy', n.neighbour], ['Star', n.star], ['Planet', n.planet], ['Moon', n.moon], ['People', n.species],
     ['Land', PL ? Math.round(PL.landArea) + ' million km²' : '…'], ['Regions', PL ? PL.regions.length : '…']].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
@@ -679,27 +704,6 @@ function renderWorld() {
     if (geoIdx == null) geoIdx = GEO.snaps.findIndex(s => s.age >= GEO.peopleAge - 50);
     $('geoSlider').max = GEO.snaps.length - 1; $('geoSlider').value = geoIdx; drawGeo();
     const origin = PL.regions[PL.origin];
-    const gs = (PL.gods || []).slice().sort((a, b) => b.power - a.power), where = g => 'Heaven above ' + (g.region ? PL.regions.find(r => r.id === g.region).name : g.kind === 'born' ? 'an island' : 'the open sea');
-    const yrs = a => a >= 1000 ? (a / 1000).toFixed(1) + ' billion' : Math.max(10, Math.round(a / 10) * 10) + ' million';
-    const fg = gs.filter(g => g.kind === 'first'), bg = gs.filter(g => g.kind === 'born').sort((a, b) => a.gen - b.gen || b.power - a.power);
-    const firstEver = GEO.gods.firstCount, bornEver = GEO.gods.ever - firstEver;
-    const G2 = GEO.gods, reign = G2.reigns && G2.reigns[G2.reigns.length - 1], sov = gs.find(g => g.rank === 'throne');
-    const row = (icon, g, sub) => `<div class="ev"><span class="y">${icon}</span><span><b>${esc(g.name)}</b>, ${esc(g.title)}<br><span style="color:var(--dim)">${sub}</span></span></div>`;
-    const head = t => `<div style="font-size:12px;color:var(--dim);margin:10px 2px 6px">${t}</div>`;
-    const bornSub = g => `${g.sex === 'f' ? 'daughter' : 'son'} of ${esc(g.mother)}${g.father ? ' and ' + esc(g.father) : ''} · gen ${g.gen} · lives in ${esc(where(g))} · ${yrs(GEO.peopleAge - g.born)} years old`;
-    const bornRow = (g, f, m) => row(g.sex === 'f' ? '♀' : '♂', { name: g.name, title: (g.sex === 'f' ? f : m) + ', ' + g.title }, bornSub(g));
-    const houses = new Map(); for (const g of bg) if (g.rank === 'noble') { if (!houses.has(g.house)) houses.set(g.house, []); houses.get(g.house).push(g); }
-    const warText = G2.wars && G2.wars.length ? G2.wars.map(w => `<div class="ev"><span class="y">⚔️</span><span><b>${esc(w.name[0].toUpperCase() + w.name.slice(1))}</b>, ${((w.age) / 1000).toFixed(1)} billion years after ${esc(n.planet)} formed<br><span style="color:var(--dim)">${w.why === 'first' ? 'every house wanted the throne' : w.why === 'empty' ? 'the throne stood empty' : 'a house rose against the throne'} · won by ${esc(G2.gods[w.winner].name)}${w.deposed ? ', casting down ' + esc(w.deposed) : ''} · ${w.dead} born gods killed${w.fallen.length ? ' · first gods destroyed: ' + w.fallen.map(esc).join(', ') : ''}</span></span></div>`).join('') : '';
-    $('godList').innerHTML = !G2.ever ? '<div style="color:var(--dim)">Mana is too thin for any god to exist.</div>' :
-      `<div class="help" style="margin:0 0 6px">When the ${esc(n.species)} appear, ${fg.length} of the ${firstEver} first gods (pure mana) and ${bg.length} born gods live in Heaven. ${bornEver} gods have been born over ${esc(n.planet)}'s history.</div>` +
-      (!sov ? head('No throne yet — Heaven has no hierarchy') + fg.map(g => row('✦', g, `dwells in ${esc(where(g))}`)).join('') + bg.map(g => bornRow(g, 'goddess', 'god')).join('') :
-      head('👑 The throne') + row('👑', { name: sov.name, title: 'Sovereign of Heaven, ' + sov.title }, `won the throne in ${esc(reign.how)} · dwells in ${esc(where(sov))} · ${yrs(GEO.peopleAge - sov.born)} years old`) +
-      head('✦ High gods — the other first gods') + (fg.filter(g => g !== sov).map(g => row('✦', g, `${g.vanquished ? 'defeated in ' + esc(G2.wars[g.vanquished - 1].name) + ' · ' : ''}dwells in ${esc(where(g))} · ${G2.gods[g.id].children} children`)).join('') || '<div style="color:var(--dim)">none survive</div>') +
-      head(`Royal house of ${esc(sov.name)} — princes and princesses`) + (bg.filter(g => g.rank === 'royal').map(g => bornRow(g, 'princess', 'prince')).join('') || '<div style="color:var(--dim)">none</div>') +
-      [...houses].map(([hid, gs2]) => head(`Noble house of ${esc(G2.gods[hid].name)} — lords and ladies`) + gs2.map(g => bornRow(g, 'lady', 'lord')).join('')).join('') +
-      (bg.some(g => g.rank === 'lesser') ? head('Lesser gods — houses whose first god is gone') + bg.filter(g => g.rank === 'lesser').map(g => bornRow(g, 'lesser goddess', 'lesser god')).join('') : '') +
-      head('🪽 Angels — serve below every god') + `<div style="color:var(--dim);margin:0 2px 6px">${H ? fmtPeople(H.heaven || 0) + ' angels, the souls of believers' : 'none yet: no one has died'}</div>`) +
-      (warText ? head('Wars for the throne') + warText : '');
     $('regionList').innerHTML = PL.regions.map(g => `<div class="ev"><span class="y">${g.area.toFixed(1)} M km²</span><span><b>${esc(g.name)}</b>${g === origin ? ' · <span style="color:var(--hum)">birthplace of the ' + esc(n.species) + '</span>' : ''}<br><span style="color:var(--dim)">${climateWords(g)} · farmland ${g.fert > 1.1 ? 'rich' : g.fert > 0.7 ? 'good' : g.fert > 0.35 ? 'poor' : 'barren'} · ${g.dom > 1.1 ? 'many' : g.dom > 0.8 ? 'some' : 'few'} wild crops · ${manaWord(g)}</span></span></div>`).join('');
   }
   $('notes').innerHTML = LORE.notes.slice().reverse().map(e => `<div class="rule"><div class="row1"><span class="nm">${esc(e.title)}</span><span style="color:var(--dim);font-size:11px">${esc(e.date)}</span></div><div style="margin-top:6px;font-size:13px;line-height:1.5;color:#c9cfdf">${esc(e.text)}</div></div>`).join('');
@@ -708,11 +712,10 @@ function drawGeo() {
   if (!WV || !GEO) return;
   const snap = GEO.snaps[geoIdx];
   renderPlanet(WV, { snap, plates: geoPlates, mana: geoMana, manaLevel: C && !C.manaFree && C.hasMana ? C.manaLevel : 1 });
-  const gods = godsAt(snap.age); drawGods(WV, gods, geoMana);
   const x = WV.ctx; x.fillStyle = 'rgba(7,8,13,.6)'; x.fillRect(0, WV.cssH - 22, WV.cssW, 22); x.fillStyle = '#e8ebf3'; x.font = '600 11px system-ui';
   const nowish = Math.abs(snap.age - GEO.peopleAge) < 60;
   x.fillText(`${(snap.age / 1000).toFixed(1)} billion years${nowish ? ' · when the ' + LORE.names.species + ' appear' : snap.age > GEO.peopleAge ? ' · the far future' : ''}${snap.superName ? ' · supercontinent ' + snap.superName : ''} · ${Math.round(snap.landFrac * 100)}% land`, 8, WV.cssH - 7);
-  $('geoLabel').textContent = `${snap.plates.length} plates · ${gods.length} gods`;
+  $('geoLabel').textContent = `${snap.plates.length} plates`;
 }
 function geoPlay() {
   if (geoTimer) { clearInterval(geoTimer); geoTimer = null; $('geoPlay').textContent = '▶'; return; }
@@ -759,22 +762,26 @@ function drawCharts() {
 }
 
 // ---------------- events ----------------
-let evShown = -1;
+let evShown = -1, mythShown = -1;
 function drawEvents(force) {
-  const total = cEvents.length + hEvents.length;
+  // the gods' history plays out as the Cosmos reaches each moment
+  let mythN = 0; if (GEO && GEO.myth && C) { const L = GEO.myth.ledger; while (mythN < L.length && L[mythN].t <= C.t) mythN++;
+    if (mythShown >= 0 && mythN > mythShown) { const big = L.slice(mythShown, mythN).filter(e => e.major); if (big.length) toast(big[big.length - 1].icon + ' ' + big[big.length - 1].text.split('. ')[0]); } mythShown = mythN; }
+  const total = cEvents.length + hEvents.length + mythN;
   if (!force && total === evShown) return;
   // toasts for big moments
   if (evShown >= 0) {
-    const fresh = [...cEvents.slice(Math.max(0, cEvents.length - (total - evShown))), ...hEvents.slice(Math.max(0, hEvents.length - (total - evShown)))];
-    const big = fresh.filter(e => e.kind === 'era' || e.kind === 'rule' || e.icon === '🪦' || e.icon === '📜' || e.icon === '🧍' || e.icon === '🔥' || e.icon === '🏭' || e.icon === '🪐');
+    const fresh = [...cEvents.slice(Math.max(0, cEvents.length - (total - evShown))), ...hEvents.slice(Math.max(0, hEvents.length - (total - evShown)))].filter(Boolean);
+    const big = fresh.filter(e => e.kind === 'era' || e.kind === 'rule' || ['🪦', '🧍', '🏭', '🪐', '👹', '⛓️', '👶'].includes(e.icon));
     if (big.length) toast(big[big.length - 1].icon + ' ' + big[big.length - 1].text);
   }
   evShown = total;
   if (!$('t-events').classList.contains('on')) return;
   const items = [];
-  if (evFilter !== 'human') for (const e of cEvents) items.push({ k: 'c', when: Cosmos.fmtAge(e.t), sort: e.t, icon: e.icon, text: e.text });
-  if (evFilter !== 'human' && GEO && C && C.earth) { const born = C.t - C.earth.ageGyr * 1e9; for (const e of GEO.events.concat(GEO.gods ? GEO.gods.events : [])) { const t = born + e.age * 1e6; if (t <= C.t) items.push({ k: 'c', when: Cosmos.fmtAge(t), sort: t, icon: e.icon, text: e.text }); } }
-  if (evFilter !== 'cosmos') for (const e of hEvents) items.push({ k: 'h', when: Humanity.fmtYear(e.year), sort: C && C.tHs ? C.tHs + (e.year - Humanity.START_YEAR) : e.year, icon: e.icon, text: e.text });
+  if (evFilter !== 'human' && evFilter !== 'gods') for (const e of cEvents) items.push({ k: 'c', when: Cosmos.fmtAge(e.t), sort: e.t, icon: e.icon, text: e.text });
+  if (evFilter !== 'human' && GEO && C) { for (const e of GEO.myth ? GEO.myth.ledger : []) if (e.t <= C.t && (e.major || evFilter === 'all' || evFilter === 'gods')) items.push({ k: 'g', when: Cosmos.fmtAge(e.t), sort: e.t, icon: e.icon, text: e.text }); }
+  if (evFilter !== 'human' && evFilter !== 'gods' && GEO && C && C.earth) { const born = GEO.formAt || (C.t - C.earth.ageGyr * 1e9); for (const e of GEO.events) { const t = born + e.age * 1e6; if (t <= C.t) items.push({ k: 'c', when: Cosmos.fmtAge(t), sort: t, icon: e.icon, text: e.text }); } }
+  if (evFilter !== 'cosmos' && evFilter !== 'gods') for (const e of hEvents) items.push({ k: 'h', when: Humanity.fmtYear(e.year), sort: C && C.tHs ? C.tHs + (e.year - Humanity.START_YEAR) : e.year, icon: e.icon, text: e.text });
   items.sort((a, b) => b.sort - a.sort);
   $('evList').innerHTML = items.length ? items.slice(0, 500).map(e => `<div class="ev ${e.k}"><span class="y">${esc(e.when)}</span><span class="i">${e.icon}</span><span>${esc(e.text)}</span></div>`).join('') : '<div style="color:var(--dim)">Press ▶ to start the universe.</div>';
 }
@@ -876,7 +883,7 @@ function syncLayers() { $('layers').querySelectorAll('.pill').forEach(x => x.cla
 layer = 'terrain';
 $('layers').innerHTML = Object.entries(LAYERS).map(([k, L]) => `<button class="pill ${k === layer ? 'on' : ''}" data-l="${k}">${L.name}</button>`).join('');
 $('layers').querySelectorAll('.pill').forEach(b => b.onclick = () => { layer = b.dataset.l; syncLayers(); dirty = true; });
-$('evFilter').innerHTML = [['all', 'All'], ['cosmos', 'Cosmos'], ['human', 'Humanity']].map(([k, l]) => `<button class="pill ${k === evFilter ? 'on' : ''}" data-f="${k}">${l}</button>`).join('');
+$('evFilter').innerHTML = [['all', 'All'], ['gods', 'Gods'], ['cosmos', 'Cosmos'], ['human', 'Humanity']].map(([k, l]) => `<button class="pill ${k === evFilter ? 'on' : ''}" data-f="${k}">${l}</button>`).join('');
 $('evFilter').querySelectorAll('.pill').forEach(b => b.onclick = () => { evFilter = b.dataset.f; $('evFilter').querySelectorAll('.pill').forEach(x => x.classList.toggle('on', x === b)); drawEvents(true); });
 $('tabs').querySelectorAll('button').forEach(b => b.onclick = () => {
   $('tabs').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
@@ -907,17 +914,16 @@ function frame(t) {
   const texts = await Promise.all(files.map(f => fetch(f).then(r => r.text())));
   files.forEach((f, i) => SRC[f] = texts[i]);
   LORE = await (await fetch('lore.json', { cache: 'no-store' })).json();
-  const files2 = ['tectonics.js', 'planet.js', 'gods.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
-  const gw = workerFrom(['tectonics.js', 'planet.js', 'gods.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
-    const gods = Gods.history(out.snaps, out.present, e.data.seed, e.data.manaLevel);
-    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge, present: out.present, gods }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
+  const files2 = ['myth.js', 'tectonics.js', 'planet.js']; (await Promise.all(files2.map(f => fetch(f).then(r => r.text())))).forEach((t, i) => SRC[files2[i]] = t);
+  const gw = workerFrom(['myth.js', 'tectonics.js', 'planet.js'], `onmessage = e => { const out = Planet.build(e.data, f => postMessage({ type: 'progress', f })); const p = out.planet;
+    postMessage({ type: 'done', geo: { snaps: out.snaps, events: out.events, peopleAge: out.peopleAge, present: out.present, formAt: out.formAt, myth: out.myth }, planet: { regions: p.regions, links: p.links, origin: p.origin, landArea: p.landArea, regionOf: p.regionOf, dist: p.dist, plate: p.plate, presentElev: p.presentElev, presentPlates: p.presentPlates } }); };`);
   gw.onmessage = e => {
     if (e.data.type === 'progress') { window.geoProgress = e.data.f; dirty = true; return; }
-    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); setPresentGods(); dirty = true;
+    GEO = e.data.geo; PL = e.data.planet; PL.presentAge = GEO.peopleAge; gw.terminate(); sendMyth(); dirty = true;
     if ($('t-world').classList.contains('on')) renderWorld();
     if (pendingSpawn != null) { const t = pendingSpawn; pendingSpawn = null; spawnHumanity(t); }
   };
-  gw.postMessage({ ...LORE.planet, untilMyr: 6000, manaLevel: Cosmos.manaLevelFor(consts.cosmos) });
+  gw.postMessage({ ...LORE.planet, untilMyr: 7000 });
   const n = LORE.names;
   document.title = n.planet; $('title').textContent = n.planet; $('hTag').textContent = n.species.toUpperCase();
   document.querySelectorAll('.sp').forEach(e => e.textContent = n.species.toUpperCase());
