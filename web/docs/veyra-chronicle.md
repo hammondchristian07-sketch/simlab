@@ -1,6 +1,6 @@
 # Veyra — the chronicle
 
-The default history (seed 7, default settings, no rules). Generated 2026-12-02 00:55 UTC from commit 1fd1695.
+The default history (seed 7, default settings, no rules). Generated 2026-12-02 19:53 UTC from commit fbe1257.
 
 | | Default run |
 |---|---|
@@ -126,6 +126,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **2.40 billion years** 🌧️ The rain comes, and the Great God of the Seas gathers it into great seas
 - **2.42 billion years** 🌊 Veyra cools enough for oceans to form
 - **2.46 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **2.46 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
 - **2.47 billion years** 🎁 Moviimo wants to give the Playful One something it does not have, and finds it; it stays at its maker's side
 - **2.50 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
 - **2.55 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
@@ -153,7 +154,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **2.99 billion years** 🏛️ The Fierce One makes the Treasury in its realm
 - **3.00 billion years** 🏆 The Fierce One achieves what it set out to do: to drive the Patient One out of its dark
 - **3.02 billion years** 🎭 The Playful One plays a trick on the Restless One, who does not laugh, and sets the insult aside where it can find it again
-- **3.08 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **3.12 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **3.12 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **3.13 billion years** 🌋 A great rift splits the Dorka plate into the Lunra and Ordrazan plates
@@ -205,7 +205,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **3.28 billion years** 💀 **Time kills Life. The gardens of Heaven stop bearing fruit, sickness runs through the beasts below, and life on the world is left to chance. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
 - **3.28 billion years** 👑 **The war in Heaven is over after 90 million years and 12 battles. Of the eight Great Gods only Time remains, and the top spot is his. He does not sit on the empty throne; he stands before it and counts the dead aloud, in the order they fell: Worlds, Stone, Fire, Seas, Air, Light and Life. His first law is the old one: no god of Heaven is ever to touch dark energy**
 - **3.28 billion years** 🖤 Far away, the Gentle One has kept his vow, though he came close to breaking it, and the grief leaves him bitter. The Patient One, the Proud One and the Curious One are glad to see the Great Gods fall
-- **3.28 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 
 ## The reign of Time
 
@@ -241,6 +240,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **3.61 billion years** 🤝 The Curious One and the Playful One part as friends
 - **3.67 billion years** ⚡ The Proud One and the Solemn One meet again and quarrel again over whose light was older, and part in anger
 - **3.67 billion years** 🔥 The Proud One pays the Solemn One back: it starves one of the Solemn One's oldest stars and breaks a work it spent an age on
+- **3.67 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Solemn One's name again. From now on the two turn their backs when they pass
 - **3.69 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **3.69 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
 - **3.71 billion years** 🌊 Under Mevuul's hand Drayr begins to tear along a great rift in the north, and the first of the new seas floods in behind it. The rift lays veins of mana open along its floor
@@ -260,28 +260,24 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **3.92 billion years** ⚡ The Restless One and the Proud One meet and quarrel over whose light was older, and part in anger
 - **3.96 billion years** 🎁 Daniise wants to give the Restless One something it does not have, and finds nothing; it stays at its maker's side
 - **4.00 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **4.00 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Fierce One's name again. From now on the two turn their backs when they pass
 - **4.01 billion years** 🗺️ **The world now has four large continents, and three young seas between them, still widening a few centimetres every year. The God of Stone goes on working: folding mountain ranges, raising chains of islands out of the deep**
 - **4.12 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **4.12 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
 - **4.12 billion years** 📜 Time adds a chapter to the Kiviin: Of the Houses at War
 - **4.12 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a marriage one house forbade. Twilight wins, and many of Legends's gods fall
 - **4.14 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 50th judgment
-- **4.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.30 billion years** ⚔️ Twilight and the Shore fall into a long feud over a killing no one would own. The Shore wins, and many of Twilight's gods fall
 - **4.38 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
-- **4.41 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.45 billion years** 🏛️ The Gentle One makes the Silent Field in its realm
 - **4.46 billion years** 🎭 Kiilivi tries to play a trick on the Playful One, is seen coming, and is ashamed
-- **4.46 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
 - **4.47 billion years** 🧬 Great Oxidation Event
 - **4.53 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Gardens — the 75th judgment
 - **4.53 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over who would stand nearest to Time. Twilight wins, and many of Legends's gods fall
 - **4.55 billion years** ⚡ The Restless One and the Patient One meet and quarrel over a cloud of gas both wanted, and part in anger
-- **4.56 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.59 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
 - **4.64 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **4.67 billion years** ⚔️ Legends and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **4.69 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.78 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
 - **4.78 billion years** ⬆️ Mosiil of the Sky rises into the high circle
 - **4.79 billion years** ⚡ The Gentle One and the Proud One meet and quarrel over whose light was older, and part in anger
@@ -291,22 +287,17 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **4.84 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
 - **4.85 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
 - **4.85 billion years** ⬆️ Latiiri of Worlds rises into the high circle
-- **4.85 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.87 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **4.87 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **4.87 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Curious One's name again. From now on the two turn their backs when they pass
 - **4.87 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a long silence shared
-- **4.92 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **4.97 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **4.98 billion years** 🤝 The Fierce One and the Playful One part as friends
 - **5.00 billion years** 🏆 The Proud One achieves what it set out to do: to set foot in every galaxy
-- **5.04 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **5.04 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **5.07 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a sphere of light
 - **5.07 billion years** ⚡ The Patient One and the Gentle One meet and quarrel over the right to name a star, and part in anger
 - **5.08 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
 - **5.08 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **5.08 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
-- **5.09 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.10 billion years** 🏆 The Playful One achieves what it set out to do: to play its greatest trick on the Curious One
 - **5.13 billion years** 🧬 Complex cells (eukaryotes)
 - **5.17 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs — the 125th judgment
@@ -314,11 +305,10 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **5.18 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
 - **5.20 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.20 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
+- **5.20 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Fierce One's name again. From now on the two turn their backs when they pass
 - **5.21 billion years** ⚡ The Curious One and the Playful One meet and quarrel over the right to name a star, and part in anger
 - **5.24 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: a long silence shared
 - **5.25 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of Twilight's gods fall
-- **5.25 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **5.25 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **5.28 billion years** ⚔️ The Crossing and Twilight fall into a long feud over an insult at a wedding. The Crossing wins, and many of Twilight's gods fall
 - **5.33 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.37 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins, and many of Twilight's gods fall
@@ -326,10 +316,10 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **5.47 billion years** 🤝 The Gentle One and the Solemn One part as friends, and trade gifts: a long silence shared
 - **5.53 billion years** ⚡ The Fierce One and the Playful One meet and quarrel over a trick that was not laughed at, and part in anger
 - **5.56 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **5.56 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.56 billion years** 🚫 After 3 quarrels, the Patient One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
 - **5.61 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **5.61 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
 - **5.61 billion years** ⚡ The Patient One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **5.62 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.62 billion years** 🏛️ The Gentle One makes the Long Light in its realm
 - **5.63 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of Address — the 150th judgment
 - **5.67 billion years** ⚔️ The Crossing and the Shore fall into a long feud over a marriage one house forbade. The Shore wins, and many of the Crossing's gods fall
@@ -339,15 +329,12 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **5.72 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
 - **5.72 billion years** ⬆️ Mosiil of the Sky rises into the high circle
 - **5.72 billion years** ⬆️ Latiiri of Worlds rises into the high circle
-- **5.72 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
-- **5.72 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
 - **5.73 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of the Shore's gods fall
 - **5.74 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: news of far places
 - **5.74 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **5.78 billion years** 🎭 The Playful One plays a trick on the Fierce One, who does not laugh, and sets the insult aside where it can find it again
 - **5.79 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
 - **5.80 billion years** 🏆 The Fierce One achieves what it set out to do: to hold more mana than anywhere else in the universe
-- **5.81 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
 - **5.81 billion years** ⬆️ Ivediiri of Light rises into the high circle
 - **5.81 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
 - **5.82 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
@@ -357,10 +344,8 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **5.96 billion years** ⚔️ Twilight and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **5.96 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **5.98 billion years** 🔥 **Heaven breaks in two for the first time. Mosiil, Goddess of the Sky, refuses to bow when Time names a new seat, and rises against Time. Legends rises with her; the Crossing, Twilight, the Shore and the Hearth, with Time's right hand, stand with Time**
-- **5.99 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
 - **6.00 billion years** 🥀 The Restless One fails to set foot in every galaxy, and lets it go
 - **6.00 billion years** 🥀 The Solemn One fails to break the Proud One, and lets it go
-- **6.00 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **6.01 billion years** ⚖️ **After 22 million years Time wins. Mosiil is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Thakuun is killed in the war — the first Head of Heaven ever to die. A Head cannot fade, but it can die**
 - **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of the Fallen
 - **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of Empty Seats
@@ -368,24 +353,16 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **6.01 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Laluu the Raised, of the Hearth, becomes the new God of the Sky. He lays down his house's work and never lifts a hand again, and from that day will never fade
 - **6.01 billion years** ⬆️ Katoveel of Fire rises into the high circle
 - **6.02 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
-- **6.03 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **6.04 billion years** ⚡ The Patient One and the Proud One meet and quarrel over whose light was older, and part in anger
 - **6.04 billion years** ⬆️ Mevuul of the Seas rises into the high circle
 - **6.04 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
 - **6.05 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 175th judgment
-- **6.11 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **6.11 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **6.15 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **6.15 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
 - **6.19 billion years** ⬇️ Mevuul of the Seas is pushed down out of the high circle
 - **6.19 billion years** ⬆️ Laluu of the Sky rises into the high circle
-- **6.20 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **6.20 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **6.20 billion years** 🥀 The Proud One fails to outshine the Solemn One, and lets it go
 - **6.21 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins, and many of the Crossing's gods fall
-- **6.30 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **6.30 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
-- **6.30 billion years** 🔥 The Fierce One pays the Proud One back: it drives the Proud One off with fire and sends a burning star across its borders
 - **6.33 billion years** 🔥 **Heaven breaks in two for the second time. Isiivi, Goddess of Souls, swears that the war-dead of her house have gone unavenged, and rises against Time. The Crossing and Twilight rise with her; Legends, the Shore and the Hearth, with Time's right hand, stand with Time**
 - **6.34 billion years** ⚖️ **After 7 million years Time wins. Isiivi is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
 - **6.34 billion years** 🕳️ **Isiivi does not go to the world as a mortal. She goes deeper, into the underworld, a third layer of the world beneath the ground — the first god ever to enter it. She finds it dark and empty. There, where no law of Heaven reaches, she draws on dark energy: the first being in the universe known to use it**
@@ -394,8 +371,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **6.34 billion years** ⬆️ Toskodiiri of Night rises into the high circle
 - **6.34 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
 - **6.34 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the True Word — the 200th judgment
-- **6.35 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
-- **6.35 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
 - **6.37 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **6.37 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
 - **6.41 billion years** ⚡ The Curious One and the Solemn One meet and quarrel over whose light was older, and part in anger
@@ -403,16 +378,13 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **6.52 billion years** 🧬 Multicellular life
 - **6.54 billion years** ⚡ The Patient One and the Curious One meet and quarrel over a cloud of gas both wanted, and part in anger
 - **6.54 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **6.54 billion years** 🚫 After 3 quarrels, the Restless One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
 - **6.56 billion years** ⚡ The Restless One and the Fierce One meet and quarrel over a trick that was not laughed at, and part in anger
-- **6.60 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **6.60 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **6.64 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a broken oath. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **6.64 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **6.66 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **6.67 billion years** 🌑 With dark energy Isiivi opened a river that ran with dark energy instead of water
 - **6.67 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
 - **6.67 billion years** ⬆️ Katoveel of Fire rises to Time's right hand
-- **6.70 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **6.71 billion years** 🔥 **Heaven breaks in two for the third time. Latiiri, Goddess of Worlds, refuses to bow when Time names a new seat, and rises against Time. Legends and the Hearth rise with her; the Crossing, Twilight and the Shore, with Time's right hand, stand with Time**
 - **6.71 billion years** 🧬 Ediacaran animals
 - **6.72 billion years** ⚖️ **After 15 million years Time wins. Latiiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
@@ -420,16 +392,13 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **6.72 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rukokuu the Raised, of the Crossing, becomes the new Goddess of Worlds. She lays down her house's work and never lifts a hand again, and from that day will never fade
 - **6.72 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
 - **6.72 billion years** ⬇️ Katoveel of Fire is pushed down from Time's right hand
-- **6.73 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **6.73 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Unlit Lamp — the 225th judgment
 - **6.75 billion years** ⚔️ The Shore and the Hearth fall into a long feud over a marriage one house forbade. The Hearth wins, and many of the Shore's gods fall
 - **6.76 billion years** 🧬 Cambrian explosion
 - **6.77 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **6.77 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
 - **6.79 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
 - **6.79 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
-- **6.79 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **6.79 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
-- **6.79 billion years** 🔥 The Fierce One pays the Proud One back: it drives the Proud One off with fire and sends a burning star across its borders
 - **6.81 billion years** ⚔️ Twilight and Legends fall into a long feud over who would stand nearest to Time. Legends wins, and many of Twilight's gods fall
 - **6.82 billion years** 🌑 With dark energy Isiivi lit fires that burned without giving any light
 - **6.84 billion years** 🧬 Plants colonise land
@@ -438,38 +407,30 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **6.95 billion years** 🌑 With dark energy Isiivi grew a forest of black glass in the deepest part of the dark
 - **6.95 billion years** 🧬 First forests
 - **6.96 billion years** 🧬 Animals walk on land
-- **6.98 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **7.00 billion years** 🥀 The Solemn One fails to build a refuge, and lets it go
 - **7.03 billion years** 🌑 With dark energy Isiivi wove a sky of shadow over the underworld
 - **7.04 billion years** 👹 **Something new crawls up out of the dark Isiivi has worked beneath the world: the first demons. They are not gods and not beasts. They are made of the underworld's dark, and they hunger for the world above**
 - **7.04 billion years** 🧬 Reptiles
-- **7.08 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
-- **7.08 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
-- **7.08 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **7.13 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word — the 250th judgment
 - **7.13 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **7.13 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **7.13 billion years** 🚫 After 3 quarrels, the Fierce One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
 - **7.14 billion years** 🧬 Age of great reptiles
 - **7.14 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
 - **7.15 billion years** 🧬 First warm-blooded animals
 - **7.15 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **7.16 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **7.15 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
 - **7.20 billion years** 🗝️ It comes out that the Restless One had failed to set foot in every galaxy. The others laugh, though not to its face
-- **7.23 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **7.23 billion years** 🕊️ After 4.76 billion years of silence, the Restless One speaks the Curious One's name again, and the two are reconciled
 - **7.24 billion years** 🧬 Flying animals
 - **7.27 billion years** ⬇️ Ivediiri of Light is pushed down out of the high circle
 - **7.27 billion years** ⬆️ Lalimaa of Souls rises into the high circle
 - **7.27 billion years** 🧬 Flowering plants
 - **7.28 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
 - **7.30 billion years** 🌑 With dark energy Isiivi raised a throne of black stone that drank the light around it
-- **7.30 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
-- **7.30 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
 - **7.31 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of the Shore's gods fall
-- **7.32 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **7.36 billion years** 🧬 Clever tree-dwellers
 - **7.38 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
-- **7.39 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **7.39 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
 - **7.42 billion years** 🧬 Upright ancestors
 - **7.42 billion years** 🌑 With dark energy Isiivi carved great halls out of the dark beneath the world
 - **7.43 billion years** 🧬 First tool-makers
@@ -859,8 +820,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 22.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **Year 23.7 million** ☄️ 10 km asteroid — 100% of the people on the home world die
 - **Year 24.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **7.46 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **7.46 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
 - **Year 26.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 26.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 27.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
@@ -955,7 +914,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 144.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **Year 146.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 148.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **7.58 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **Year 150.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 152.8 million** 🌋 13 super-eruptions — 45% of the people on the home world die
 - **Year 155.1 million** 🌋 17 super-eruptions — 54% of the people on the home world die
@@ -983,8 +941,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 208.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **7.64 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Crossing's gods fall
 - **Year 211.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **7.65 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **7.65 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
 - **Year 215.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **Year 218.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 221.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
@@ -1005,8 +961,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 272.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **7.71 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
 - **Year 276.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **7.71 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **7.71 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
 - **Year 281.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 285.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 289.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
@@ -1035,7 +989,6 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 401.7 million** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 407.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
 - **Year 413.8 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **7.85 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 420.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 426.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 432.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
@@ -1053,17 +1006,12 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 517.3 million** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 525.0 million** ☄️ 21 km asteroid — 100% of the people on the home world die
 - **Year 532.9 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **7.97 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **7.97 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **Year 540.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **7.98 billion years** ⬆️ Ivediiri of Light rises into the high circle
 - **7.98 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
 - **Year 549.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **Year 557.2 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 565.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **8.00 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
-- **8.00 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
-- **8.00 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **Year 574.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
 - **Year 582.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
 - **Year 591.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
@@ -1073,17 +1021,12 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 618.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **8.06 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Winds — the 300th judgment
 - **Year 627.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **8.06 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 637.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **8.08 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **Year 646.6 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **8.08 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **Year 656.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **Year 666.2 million** 🌋 13 super-eruptions — 45% of the people on the home world die
 - **Year 676.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **Year 686.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **8.12 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **8.12 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
 - **Year 696.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 707.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **8.15 billion years** 🔥 **Heaven breaks in two for the fourth time. Ivediiri, God of Light, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight, Legends, the Shore and the Hearth rise with him; only Time's right hand stands with Time**
@@ -1101,34 +1044,24 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 750.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 761.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 773.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **8.21 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
-- **8.21 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 784.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
 - **Year 796.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **8.23 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 808.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **Year 820.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 832.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **8.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **Year 845.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **8.28 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **8.28 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
 - **Year 857.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **Year 870.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **Year 883.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 897.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **8.34 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 910.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **8.35 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 924.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **Year 938.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **8.37 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **Year 952.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **8.39 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
-- **8.39 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
 - **Year 966.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
 - **8.40 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
-- **8.40 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **Year 980.9 million** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 995.6 million** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 1.01 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
@@ -1161,20 +1094,16 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 1.34 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **Year 1.36 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
 - **Year 1.38 billion** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **8.82 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **Year 1.40 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **8.85 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **Year 1.42 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **Year 1.44 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **Year 1.47 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **8.91 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **8.91 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
 - **Year 1.49 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
 - **8.93 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
 - **Year 1.51 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **8.95 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a broken oath. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **8.95 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **8.95 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **8.95 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
 - **Year 1.53 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **8.99 billion years** 🗝️ It comes out that the Proud One had failed to outshine the Solemn One. The others laugh, though not to its face
 - **Year 1.56 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
@@ -1184,21 +1113,17 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 0
 - **Year 1.58 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **9.01 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Shore's gods fall
 - **9.03 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **9.03 billion years** 🚫 After 4 quarrels, the Patient One swears never to speak the Curious One's name again. From now on the two turn their backs when they pass
 - **Year 1.60 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **9.04 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
-- **9.04 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
-- **9.05 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **Year 1.63 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
 - **Year 1.65 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 1.68 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 1.70 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 1.73 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
 - **Year 1.75 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **9.19 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **9.19 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **Year 1.78 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **9.22 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **9.24 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
+- **9.24 billion years** 🚫 After 3 quarrels, the Patient One swears never to speak the Solemn One's name again. From now on the two turn their backs when they pass
 - **Year 1.81 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **9.24 billion years** ⚔️ The Crossing and Legends fall into a long feud over an insult at a wedding. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **9.25 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
