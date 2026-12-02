@@ -18,7 +18,7 @@ function meta() {
 function evs(k, sim, when) {
   const log = sim.g.log, out = [];
   for (let i = sent[k] || 0; i < log.length; i++) { const e = log[i];
-    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, late: e.late && Math.abs(e.late) >= (k === 'people' ? 0.5 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
+    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, why2: e.why2 || '', reading: e.reading || '', late: e.late && Math.abs(e.late) >= (k === 'people' ? 0.5 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
   sent[k] = log.length; return out;
 }
 function hist(k, sim) { const h = sim.history.slice(hsent[k] || 0); hsent[k] = sim.history.length; return h; }
@@ -31,6 +31,7 @@ function post() {
   if (W) { m.W = { t: W.t, ma: W.ma(W.t), when: World.fmtMa(W.ma(W.t)), T: W.T, co2: W.CO2, o2: W.O2, life: W.life, day: W.day, L: W.L, stage: World.stage(W), ended: W.ended, alive: W.alive, div: W.g.div && { when: World.fmtMa(W.ma(W.g.div.at)), cause: W.g.div.cause }, step: W.step };
     m.ev.world = evs('world', W, t => World.fmtMa(W.ma(t))); m.hist.world = hist('world', W); m.gone.world = gone(W); }
   if (P) { m.P = { y: P.y, when: P.label(P.y), pop: P.pop, regions: Object.fromEntries(People.RID.map(r => [r, P.regions[r].pop])), co2: P.co2, temp: P.temp, warming: P.warming, sea: P.sea, gdp: P.gdp, lifeExp: P.lifeExp, alive: P.alive, ended: P.ended, shift: P.shift, peak: P.peak, peakWhen: P.peakY != null ? P.label(P.peakY) : '', div: P.g.div && { when: P.label(P.g.div.at), cause: P.g.div.cause }, step: P.step };
+    if (P.agents) { m.A = Agents.summary(P); m.A.log = m.A.log.map(e => ({ when: P.label(e.t), icon: e.icon, text: e.text, why: e.why })); }
     m.ev.people = evs('people', P, y => P.label(y)); m.hist.people = hist('people', P); m.gone.people = gone(P); }
   postMessage(m);
 }

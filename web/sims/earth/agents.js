@@ -1,0 +1,151 @@
+// AGENTS — the people inside the People simulation, as actors.
+//
+// Two levels. COMMUNITIES are the lands of the real map (today's borders, used only as outlines). Each has
+// people, a harvest, grain stores and a level of unrest, and each tries to stay fed: when it cannot, people
+// leave for the least crowded neighbouring land. STATES are groups of lands under one capital. Each tries to
+// stay secure and to grow: it takes a neighbouring land when it is much the stronger and has a reason to
+// (hunger at home, disorder next door, or overwhelming strength), allies with another against a stronger
+// neighbour, and loses lands that are too far away or too unhappy to hold.
+//
+// Nothing here is scripted and nothing is random. Wars, alliances, migrations, rebellions and collapses
+// happen when the pressures produce them:  failed harvest -> empty stores -> famine -> flight -> unrest ->
+// rebellion or conquest -> ruined fields -> failed harvest ...
+//
+// While history is on the real record, the agents run alongside it as a reading of the pressures (they do
+// not change the recorded numbers). Once history has diverged, the wars, famines and rebellions still to
+// come in the record are dropped, and what the agents do becomes the history: their dead are counted.
+(function (G) {
+'use strict';
+const { interp } = G.Core;
+// when each region first had states (record years; compared with the region's own clock)
+const STATEHOOD = { MEA: -3500, SAS: -2600, EAS: -1600, EUR: -1600, NAM: -1200, SAM: -900, AFR: -780, CAS: -700, SEA: 100, OCE: 1788 };
+// how far a capital can hold land, km, by the region's clock (messengers on foot, horses and roads, ships, telegraph)
+const REACH = [[-3500, 500], [-1500, 900], [-500, 2200], [1000, 2600], [1500, 4000], [1850, 6000], [1950, 8000]];
+// how many lands one government can run, by the same clock
+const SPAN = [[-3500, 3], [-500, 9], [1500, 12], [1900, 20]];
+const NEW = { NAM: 1, SAM: 1 };
+const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
+
+function create(p, lands) {
+  const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r)
+    .map((l, i) => ({ ...l, i, pop: 0, x: 1, stores: 0.3, crowd: 1, harvest: 1, unrest: 0, famine: 0, ruin: 0, ruinUntil: -1e9, state: -1, nb: [], lastFamine: -1e9 }));
+  for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
+  for (const a of L) for (const j of a.nb) if (!L[j].nb.includes(a.i)) L[j].nb.push(a.i);
+  const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
+  for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
+  return { L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
+}
+const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
+const landName = l => 'what is now ' + l.name;
+const stName = (A, s) => (s.lands.length >= 8 ? 'the empire' : s.lands.length >= 3 ? 'the kingdom' : 'the state') + ' centred on ' + landName(A.L[s.cap]);
+const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest), 0) * s.tech;
+
+function note(p, y, icon, text, why, big) {
+  const A = p.agents;
+  if (A.live) p.g.note(y, icon, text, { kind: 'emergent', why2: why, big: !!big });
+  else { A.log.push({ t: y, icon, text, why }); if (A.log.length > 300) A.log.splice(0, 100); }
+}
+// people lost in one land: counted only once history is the agents' to make
+function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; const share = Math.min(1, l.pop / R.pop); G.People.shock(p, y, { [l.r]: Math.min(0.9, depth * share) }, onset, rec); return depth * l.pop; }
+function found(A, l, tech) { const s = { id: A.states.length, cap: l.i, lands: [l.i], weary: 0.3, ally: -1, tech, alive: true, near: [] }; A.states.push(s); l.state = s.id; s.S = strength(A, s); return s; }
+function take(A, s, l) { const o = l.state >= 0 ? A.states[l.state] : null; if (o) { o.lands = o.lands.filter(i => i !== l.i); if (!o.lands.length) o.alive = false; else if (o.cap === l.i) o.cap = o.lands.reduce((b, i) => A.L[i].pop > A.L[b].pop ? i : b, o.lands[0]); } l.state = s.id; s.lands.push(l.i); }
+
+function tick(p, y, dt) {
+  const A = p.agents, g = p.g, L = A.L;
+  // history has left the record: from here the agents make it
+  if (!A.live && g.div && y >= g.div.at) { A.live = true; for (const d of g.defs) if (d.emergent && g.fired[d.id] == null) g.drop(d.id, 'left to the agents: it happens only if the pressures produce it'); }
+  const buffer = g.fired.green != null ? 0.2 : g.fired.industrial != null ? 0.5 : 1;       // trade and fertiliser soften a bad harvest
+  const cap = g.fired.green != null ? 2 : g.fired.industrial != null ? 0.8 : 0.3;            // years of food in store
+  const peace = g.fired.nuclear != null;                                                     // conquest no longer pays between armed states
+  const industrial = g.fired.industrial != null;
+  for (const r in A.byR) {
+    const R = p.regions[r], lands = A.byR[r]; if (!R.settled || R.pop <= 0) { for (const l of lands) l.pop = 0; continue; }
+    const m = Math.max(0, Math.min(1, (R.clock + 10000) / 12025)); let W = 0;
+    for (const l of lands) { l.w = Math.pow(l.wA, 1 - m) * Math.pow(l.wP, m) * l.x; W += l.w; }
+    let cut = 0; for (const c of A.climate) if (y >= c.y && y < c.y + c.dur && c.cut[r]) cut += c.cut[r];
+    const ratio = R.base > 0 ? R.pop / R.base : 1;                                           // people compared with what the land was feeding
+    for (const l of lands) {
+      l.x += (1 - l.x) * Math.min(1, 0.03 * dt);                                             // newcomers settle in; the land adjusts
+      l.pop = R.pop * l.w / W;
+      l.ruin = y < l.ruinUntil ? l.ruin : 0;
+      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin);
+      l.crowd = ratio * l.x / l.harvest;
+      l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
+      l.unrest *= Math.pow(0.9, dt);
+      const was = l.famine; l.famine = short > 0.05 ? short : 0;
+      if (l.famine && !was && y - l.lastFamine > 3) {
+        // FAMINE -> deaths, flight to the least crowded neighbour, unrest at both ends
+        l.lastFamine = y; l.unrest = Math.min(1, l.unrest + 0.25 + short);
+        const dead = loss(p, y, l, Math.min(0.25, 0.25 * short), 3, 60);
+        const to = l.nb.map(j => L[j]).filter(n => n.pop > 0).sort((a, b) => a.crowd - b.crowd)[0], share = Math.min(0.1, 0.3 * short);
+        if (to && to.crowd < l.crowd) { const moved = share * l.pop; if (to.r === l.r) { to.x += Math.min(0.15, share * l.x * l.pop / Math.max(1, to.pop)); } l.x *= 1 - share; to.unrest = Math.min(1, to.unrest + 0.1 + share); 
+          if (l.pop > 2e4 && (l.pop > p.pop * 0.004 || short > 0.3)) note(p, y, '🥀', `Famine in ${landName(l)}` + (dead ? `: about ${G.People.fmtPop(dead)} die` : '') + `. About ${G.People.fmtPop(moved)} people leave for ${landName(to)}`, `harvest ${Math.round(l.harvest * 100)}% of normal, stores empty, ${Math.round(short * 100)}% short of food`, l.pop > p.pop * 0.03); }
+        epidemic(p, y, l, 'famine and flight');
+      }
+    }
+    // STATES: where the region has reached statehood, every land is someone's
+    if (R.clock >= STATEHOOD[r]) { const tech = interp(G.People.GDPT, R.clock, true) / 700; for (const l of lands) { if (l.state < 0 && l.pop > 0) found(A, l, tech); } for (const s of A.states) if (s.alive && L[s.cap].r === r) s.tech = tech; }
+  }
+  if (!A.states.length) return;
+  const reachOf = s => interp(REACH, p.regions[L[s.cap].r].clock);
+  for (const s of A.states) if (s.alive) { s.S = strength(A, s); s.weary = Math.max(0, s.weary - 0.05 * dt); s.ally = -1; }
+  // ALLIANCES: two states that share a neighbour stronger than either, but not than both together
+  for (const s of A.states) { if (!s.alive) continue; const seen = new Set();
+    for (const i of s.lands) for (const j of L[i].nb) { const o = L[j].state; if (o >= 0 && o !== s.id) seen.add(o); }
+    s.near = [...seen]; }
+  for (const b of A.states) { if (!b.alive || b.ally >= 0) continue;
+    const threat = b.near.map(i => A.states[i]).filter(a => a.alive && a.S > 1.4 * b.S).sort((x, y) => y.S - x.S)[0]; if (!threat) continue;
+    const friend = threat.near.map(i => A.states[i]).filter(c => c.alive && c !== b && c.ally < 0 && c.S < threat.S && b.S + c.S > threat.S / 1.4).sort((x, y) => y.S - x.S)[0];
+    if (friend) { b.ally = friend.id; friend.ally = b.id; const key = Math.min(b.id, friend.id) + ':' + Math.max(b.id, friend.id) + ':' + threat.id; if (y - (A.allied[key] ?? -1e9) > 150 && b.S / b.tech + friend.S / friend.tech > p.pop * 0.05) { A.allied[key] = y; note(p, y, '🤝', `${cap1(stName(A, b))} and ${stName(A, friend)} ally against ${stName(A, threat)}`, `each is weaker than their neighbour; together they are not`); } } }
+  // REBELLION and COLLAPSE: lands too unhappy, or too far from the capital, to hold
+  for (const s of A.states) { if (!s.alive) continue; const reach = reachOf(s), c = L[s.cap], clock = p.regions[c.r].clock, over = Math.max(0, s.lands.length - interp(SPAN, clock));
+    for (const i of s.lands.slice()) { const l = L[i]; if (i === s.cap) continue; const km_ = D(A, c, l), far = km_ / reach; if (far > 0.6) l.unrest = Math.min(1, l.unrest + 0.04 * (far - 0.6) * dt);
+      if (over) l.unrest = Math.min(1, l.unrest + 0.006 * over * far * dt);                 // too many lands for one government
+      if (p.regions[l.r].clock >= 1850 && km_ > 1200) l.unrest = Math.min(1, l.unrest + 0.06 * dt);   // readers of newspapers do not stay ruled from far away
+      l.nation = p.regions[l.r].clock >= 1850 && km_ > 1200;
+      if (l.unrest > 0.6 && s.lands.length > 1) { const big = l.pop > p.pop * 0.01; s.lands = s.lands.filter(k => k !== i); l.state = -1; found(A, l, s.tech); l.unrest = 0.2; l.freeSince = y; s.weary += 0.2; loss(p, y, l, 0.01, 3, 30);
+        if (big) note(p, y, '✊', `${cap1(landName(l))} breaks away from ${stName(A, s)}`, l.nation ? 'its people will no longer be ruled from a distant capital' : far > 1 ? `it lies ${Math.round(D(A, c, l))} km from the capital, beyond what could be held` : over ? 'the state had grown too large to govern' : `unrest after ${l.lastFamine > y - 15 ? 'famine' : 'war and hardship'}`); } }
+    if (c.unrest > 0.75 && s.lands.length > 2) { const n = s.lands.length; for (const i of s.lands.slice()) if (i !== s.cap) { L[i].state = -1; found(A, L[i], s.tech); L[i].unrest = 0.3; } s.lands = [s.cap]; c.unrest = 0.4;
+      note(p, y, '🏚️', `${cap1(stName(A, { ...s, lands: new Array(n) }))} collapses into ${n} separate lands`, `disorder in the capital after ${c.lastFamine > y - 15 ? 'famine' : 'defeat and hardship'}`, n >= 6); } }
+  // WAR: a state takes a neighbouring land when it is much the stronger and has a reason to
+  for (const a of A.states) { if (!a.alive || a.weary > 0.25) continue; const reach = reachOf(a), c = L[a.cap];
+    const hungry = a.lands.reduce((t, i) => t + Math.max(0, L[i].crowd - 1) * L[i].pop, 0) / Math.max(1, a.lands.reduce((t, i) => t + L[i].pop, 0));
+    let best = null;
+    for (const i of a.lands) for (const j of L[i].nb) { const l = L[j]; if (l.state === a.id || l.state < 0 || l.pop <= 0 || D(A, c, l) > reach || y - (l.freeSince ?? -1e9) < 40 || y - (l.takenAt ?? -1e9) < 10) continue;
+      // the attacker's strength fades with distance from its capital
+      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
+      if (peace && b.tech > 3) continue;
+      const motive = 2 * hungry + l.unrest * 0.8 + (ratio > 3 ? 0.35 : 0) + (l.crowd < 0.85 ? 0.2 : 0); if (motive < 0.3) continue;
+      const score = motive * Math.min(ratio, 5); if (!best || score > best.score) best = { l, b, ratio, motive, score, hungry }; }
+    if (!best) continue;
+    const { l, b, ratio } = best; l.nation = false; const even = Math.min(1, 1.4 / ratio), depth = (0.02 + 0.06 * even) * (industrial ? 1.5 : 1);
+    const dead = loss(p, y, l, depth, 4, 40) + loss(p, y, L[a.cap], depth * 0.3, 4, 40);
+    const big = l.pop > p.pop * 0.01, why = [best.hungry > 0.05 ? 'hunger at home' : '', l.unrest > 0.3 ? 'disorder in the land taken' : '', ratio > 3 ? `${ratio.toFixed(1)} times the strength` : `${ratio.toFixed(1)} times the strength`, l.crowd < 0.85 ? 'land there to spare' : ''].filter(Boolean).join(', ');
+    take(A, a, l); l.takenAt = y; a.S = strength(A, a); if (b.alive) b.S = strength(A, b); l.unrest = Math.min(1, l.unrest + 0.3); l.ruin = 0.2 * even + 0.05; l.ruinUntil = y + 5; a.weary += 0.2 + 0.5 * even; b.weary += 0.4; A.wars++;
+    if (big) note(p, y, '⚔️', `War: ${stName(A, a)} takes ${landName(l)}` + (b.alive ? ` from ${stName(A, b)}` : ', ending the state there') + (dead ? `. About ${G.People.fmtPop(dead)} die` : ''), why, l.pop > p.pop * 0.04);
+    epidemic(p, y, l, 'war');
+  }
+}
+const cap1 = s => s[0].toUpperCase() + s.slice(1);
+// armies and refugees carry disease: before germ theory, war or famine in a crowded land brings an epidemic
+function epidemic(p, y, l, cause) {
+  const A = p.agents, g = p.g; if (g.fired.germ != null || g.fired.cities == null || l.pop < p.pop * 0.01 || y - (A.lastEpi[l.r] ?? -1e9) < 30) return;
+  if (l.crowd < 0.95) return; A.lastEpi[l.r] = y; const depth = Math.min(0.15, 0.04 * l.crowd);
+  let dead = loss(p, y, l, depth, 3, 60); for (const j of l.nb) dead += loss(p, y, A.L[j], depth * 0.5, 3, 60);
+  note(p, y, '☠️', `Disease follows ${cause} in ${landName(l)} and spreads to its neighbours` + (dead ? `: about ${G.People.fmtPop(dead)} die` : ''), `crowding ${l.crowd.toFixed(2)}, people on the move, no knowledge of germs`, dead > p.pop * 0.01);
+}
+// what the agents show about a set of regions right now (attached to real events as the pressures behind them)
+function reading(p, regs) {
+  const A = p.agents, ls = A.L.filter(l => regs.includes(l.r) && l.pop > 0); if (!ls.length) return '';
+  const tot = ls.reduce((s, l) => s + l.pop, 0), avg = f => ls.reduce((s, l) => s + f(l) * l.pop, 0) / tot;
+  const fam = ls.filter(l => l.famine).length, st = new Set(ls.map(l => l.state).filter(s => s >= 0)).size;
+  return `crowding ${avg(l => l.crowd).toFixed(2)}, harvest ${Math.round(avg(l => l.harvest) * 100)}%, unrest ${Math.round(avg(l => l.unrest) * 100)}%` + (fam ? `, famine in ${fam} land${fam > 1 ? 's' : ''}` : '') + (st ? `, ${st} state${st > 1 ? 's' : ''}` : '');
+}
+function summary(p) {
+  const A = p.agents, alive = A.states.filter(s => s.alive);
+  return { live: A.live, states: alive.length, wars: A.wars, famine: A.L.filter(l => l.famine).length,
+    top: alive.map(s => ({ name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
+    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state]), log: A.log.slice(-60) };
+}
+G.Agents = { create, tick, reading, summary, STATEHOOD };
+})(typeof window !== 'undefined' ? window : self);

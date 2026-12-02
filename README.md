@@ -37,6 +37,10 @@ built from measured data. There is no invented content and there are no gameplay
   - **the butterfly effect**: a change (a setting, a prevented event, a rule) travels down every causal chain
     that leads from it, and nowhere else. Among People the cause→effect gap also scales with the number of
     people compared with the real number (Kremer 1993).
+- `agents.js`: inside People, two levels of agents. Communities (the lands of the map) try to stay fed; states
+  (groups of lands) try to stay secure and grow. Wars, alliances, migrations, rebellions and collapses emerge
+  from pressures (harvest → stores → famine → flight → unrest → war → ruined fields), never from a list. On the
+  real record the agents only read the pressures; after a divergence they make the history.
 - After today there is no record: the run follows published projections only.
 - `engine.js` interleaves the three (a child never passes its parent); `sim-worker.js` runs it off the main
   thread; `rules.js` + `vocab.js` are the in-app "what if" rule language.

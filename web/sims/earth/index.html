@@ -62,7 +62,7 @@ table.v { width:100%; border-collapse:collapse; font-size:12px; } table.v td { p
 'use strict';
 const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SIMS = [['universe', 'u', 'UNIVERSE', '1 step = 1 million years'], ['world', 'w', 'WORLD', '1 step = 100,000 years'], ['people', 'p', 'PEOPLE', '1 step = 1 year']];
-const FILES = ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js', 'sim-worker.js'];
+const FILES = ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'agents.js', 'vocab.js', 'engine.js', 'sim-worker.js'];
 const KEY = 'simlab-earth-v2';
 let cfg = { speeds: { universe: 'auto', world: 'auto', people: 'auto' }, universe: { settings: {}, prevent: [] }, world: { prevent: [] }, people: { prevent: [] }, rules: { universe: '', world: '', people: '' } };
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) cfg = Object.assign(cfg, s); } catch (e) {}
@@ -75,7 +75,7 @@ const tempK = T => T >= 1e4 ? fmt(T) + ' K' : T >= 10 ? Math.round(T) + ' K' : T
 async function boot() {
   const src = await Promise.all(FILES.map(f => fetch(f, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(f); return r.text(); })));
   const url = URL.createObjectURL(new Blob([src.join('\n;\n')], { type: 'application/javascript' }));
-  fetch('data/world.json').then(r => r.json()).then(d => { MAP = d.countries; dirty = true; }).catch(() => {});
+  try { MAP = (await fetch('data/world.json').then(r => r.json())).countries; } catch (e) { MAP = null; }
   buildCards();
   worker = new Worker(url);
   worker.onmessage = e => { const m = e.data;
@@ -86,21 +86,21 @@ async function boot() {
 }
 function start() {
   EV = { universe: [], world: [], people: [] }; HIST = { universe: [], world: [], people: [] }; SNAP = null; GONE = {}; playing = true; $('play').textContent = '⏸';
-  worker.postMessage({ type: 'start', speeds: cfg.speeds, opts: { rules: cfg.rules, universe: { settings: cfg.universe.settings, prevent: cfg.universe.prevent }, world: { prevent: cfg.world.prevent }, people: { prevent: cfg.people.prevent } } });
+  worker.postMessage({ type: 'start', speeds: cfg.speeds, opts: { lands: MAP ? MAP.map(c => ({ id: c.id, name: c.name, region: c.region, sub: c.sub, lat: c.lat, lon: c.lon, area: c.area, pop: c.pop })) : null, rules: cfg.rules, universe: { settings: cfg.universe.settings, prevent: cfg.universe.prevent }, world: { prevent: cfg.world.prevent }, people: { prevent: cfg.people.prevent } } });
 }
 function buildCards() {
   $('cards').innerHTML = SIMS.map(([k, c, name, stepz]) => `<div class="sim ${c}" id="card-${k}"><div class="top"><span class="dot" id="dot-${k}"></span><span class="tag">${name}</span><span class="stepz">${stepz}</span>
     <select id="spd-${k}" title="Speed">${[['slow', 'Slow'], ['auto', 'Normal'], ['fast', 'Fast'], ['max', 'Fastest']].map(([v, n]) => `<option value="${v}"${cfg.speeds[k] === v ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
     <div class="when" id="when-${k}">—</div><div class="sub" id="sub-${k}"></div><div class="stats" id="stats-${k}"></div></div>`).join('');
   for (const [k] of SIMS) {
-    $('card-' + k).onclick = e => { if (e.target.tagName === 'SELECT' || e.target.tagName === 'OPTION') return; sel = k; if (tab === 'map' && k !== 'people') tab = 'events'; renderTabs(); dirty = true; };
+    $('card-' + k).onclick = e => { if (e.target.tagName === 'SELECT' || e.target.tagName === 'OPTION') return; sel = k; if ((tab === 'map' || tab === 'agents') && k !== 'people') tab = 'events'; renderTabs(); dirty = true; };
     $('spd-' + k).onchange = e => { cfg.speeds[k] = e.target.value; save(); worker.postMessage({ type: 'speed', speeds: cfg.speeds }); };
   }
 }
 function renderTabs() {
   const c = SIMS.find(s => s[0] === sel)[1];
   for (const [k] of SIMS) $('card-' + k).classList.toggle('sel', k === sel);
-  const list = [['events', 'Events'], ...(sel === 'people' ? [['map', 'Map']] : []), ['charts', 'Charts'], ['rules', 'Rules'], ['settings', 'Settings'], ['about', 'About']];
+  const list = [['events', 'Events'], ...(sel === 'people' ? [['map', 'Map'], ['agents', 'Agents']] : []), ['charts', 'Charts'], ['rules', 'Rules'], ['settings', 'Settings'], ['about', 'About']];
   $('tabs').innerHTML = list.map(([id, n]) => `<button class="tab${tab === id ? ' on' : ''}" data-t="${id}" style="--c:var(--${c})">${n}</button>`).join('');
   $('tabs').querySelectorAll('.tab').forEach(b => b.onclick = () => { tab = b.dataset.t; renderTabs(); });
   $('pane').style.setProperty('--c', `var(--${c})`);
@@ -130,6 +130,7 @@ function renderPane() {
   if (tab === 'events') return paneEvents(key);
   if (tab === 'charts') return paneCharts(key);
   if (tab === 'map') return paneMap(key);
+  if (tab === 'agents') return paneAgents(key);
   if (paneBuilt === key) return; paneBuilt = key;
   if (tab === 'rules') paneRules(); else if (tab === 'settings') paneSettings(); else paneAbout();
 }
@@ -140,7 +141,7 @@ function paneEvents(key) {
   const shown = (evAll ? list : list.filter(e => e.big || e.kind === 'rule')), cut = shown.slice(-300).reverse(), gone = GONE[sel] || [];
   $('pane').innerHTML = `<div class="chips"><button class="chip${!evAll ? ' on' : ''}" id="evKey">Key events</button><button class="chip${evAll ? ' on' : ''}" id="evAll">All ${list.length}</button></div>
     <div class="box">${cut.length ? cut.map(e => `<div class="ev${e.big ? ' big' : ''}"><div class="ic">${e.icon || '•'}</div><div class="tx"><div class="wh">${esc(e.when)}</div>${esc(e.text)}
-      <div class="mt">${e.kind === 'rule' ? '<em>your rule</em>' : e.kind === 'chance' ? '<em>cause outside the simulation</em>' + (e.why.length ? ' · <em>needed:</em> ' + e.why.map(esc).join('; ') : '') : e.why.length ? '<em>because of:</em> ' + e.why.map(esc).join('; ') : ''}${e.late ? ` · <b>${esc(e.late)}</b>` : ''}${e.src ? ' · ' + esc(e.src) : ''}</div></div></div>`).join('') : '<p style="color:var(--dim);margin:4px 0">Nothing yet.</p>'}
+      <div class="mt">${e.kind === 'rule' ? '<em>your rule</em>' : e.kind === 'emergent' ? '<b>emerged from the agents</b> · ' + esc(e.why2) : e.kind === 'chance' ? '<em>cause outside the simulation</em>' + (e.why.length ? ' · <em>needed:</em> ' + e.why.map(esc).join('; ') : '') : e.why.length ? '<em>because of:</em> ' + e.why.map(esc).join('; ') : ''}${e.reading ? ` · <em>pressures then:</em> ${esc(e.reading)}` : ''}${e.late ? ` · <b>${esc(e.late)}</b>` : ''}${e.src ? ' · ' + esc(e.src) : ''}</div></div></div>`).join('') : '<p style="color:var(--dim);margin:4px 0">Nothing yet.</p>'}
     ${shown.length > 300 ? `<p class="note">Showing the latest 300 of ${shown.length}.</p>` : ''}</div>
     ${gone.length ? `<div class="box"><h3>In the real record, but not in this run</h3>${gone.slice(0, 80).map(g => `<div class="ev"><div class="ic">✖️</div><div class="tx">${esc(g.what)}<div class="mt">${esc(g.why)}</div></div></div>`).join('')}</div>` : ''}`;
   $('evKey').onclick = () => { evAll = false; dirty = true; }; $('evAll').onclick = () => { evAll = true; dirty = true; };
@@ -189,16 +190,29 @@ function drawChart(cv, d, h) {
     for (const p of h) { let v = f(p); const x = d.x(p); if (v == null || !isFinite(v) || !isFinite(x) || (d.log && v <= 0)) { on = false; continue; } if (d.ymax != null) v = Math.min(v, d.ymax); if (d.ymin != null) v = Math.max(v, d.ymin); const px = X(x), py = Y(ty(v)); if (on) g.lineTo(px, py); else { g.moveTo(px, py); on = true; } }
     g.stroke(); }
 }
-let mapPaths = null, mapW = 0;
+let mapPaths = null, mapMode = 'regions';
+const hue = i => `hsl(${(i * 137.5) % 360} 55% 55%)`;
+function paneAgents(key) {
+  const A = SNAP && SNAP.A; const sig = A ? A.states + ':' + A.wars + ':' + A.log.length + ':' + A.live + ':' + Math.round((SNAP.P || {}).y / 5) : 'none';
+  if (paneBuilt === key && evCount === sig) return; paneBuilt = key; evCount = sig;
+  if (!A) { $('pane').innerHTML = '<div class="box"><p>The agents start with the first people.</p></div>'; return; }
+  $('pane').innerHTML = `<div class="box"><h3>${A.live ? 'The agents are making history' : 'The agents are reading the pressures'}</h3><p>${A.live ? 'History has left the record. The wars, famines, migrations and rebellions from here on are the ones the agents produce, and their dead are counted.' : 'History is on the real record, so the agents do not change it. They run alongside as the model\'s reading of the pressures: where harvests fail, who is crowded, which states would fight. Their states are the model\'s, not the real ones.'}</p>
+    <div class="stats">${stat('States', A.states)}${stat('Wars so far', A.wars)}${stat('Lands in famine', A.famine)}</div></div>
+    <div class="box"><h3>The largest states</h3>${A.top.length ? `<table class="v">${A.top.map(s => `<tr><td style="font-family:inherit;white-space:normal">${esc(s.name)}${s.ally ? `<div class="note">allied with ${esc(s.ally)}</div>` : ''}</td><td>${s.lands} land${s.lands > 1 ? 's' : ''}</td><td>${fmt(s.pop)}</td></tr>`).join('')}</table>` : '<p>No states yet: people live in bands and villages.</p>'}</div>
+    ${A.live ? '' : `<div class="box"><h3>What the agents would be doing</h3>${A.log.length ? A.log.slice().reverse().map(e => `<div class="ev"><div class="ic">${e.icon}</div><div class="tx"><div class="wh">${esc(e.when)}</div>${esc(e.text)}<div class="mt">${esc(e.why)}</div></div></div>`).join('') : '<p>Nothing yet.</p>'}</div>`}`;
+}
 function paneMap(key) {
-  if (paneBuilt !== key) { paneBuilt = key; mapPaths = null; $('pane').innerHTML = `<div class="box"><canvas id="map"></canvas><div id="mapLeg" style="margin-top:8px"></div><p class="note">Coloured by the ten regions the record is kept for. Brighter means more people. Borders are today's, for orientation only.</p></div>`; }
+  if (paneBuilt !== key) { paneBuilt = key; mapPaths = null; $('pane').innerHTML = `<div class="chips">${[['regions', 'Regions'], ['pressure', 'Pressure'], ['states', 'States']].map(([m, n]) => `<button class="chip${mapMode === m ? ' on' : ''}" data-m="${m}">${n}</button>`).join('')}</div><div class="box"><canvas id="map"></canvas><div id="mapLeg" style="margin-top:8px"></div><p class="note">${mapMode === 'regions' ? 'Coloured by the ten regions the record is kept for. Brighter means more people.' : mapMode === 'pressure' ? 'Each land as an agent: green has food to spare, yellow is crowded, orange is restless, red is in famine.' : 'Each colour is one state the agents have formed; grey lands have none. These are the model\'s states, not the real ones.'} Borders are today's, used only as outlines.</p></div>`;
+    $('pane').querySelectorAll('[data-m]').forEach(b => b.onclick = () => { mapMode = b.dataset.m; paneBuilt = null; dirty = true; }); }
   const cv = $('map'), P = SNAP && SNAP.P; if (!MAP || !cv.clientWidth) return;
   const dpr = Math.min(2, devicePixelRatio || 1), W = cv.clientWidth, H = Math.round(W * 0.5);
   if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + 'px'; mapPaths = null; }
-  if (!mapPaths) { mapPaths = MAP.map(c => { const path = new Path2D(); for (const poly of c.poly) for (const ring of poly) { let pl = null; ring.forEach(([lon, lat], i) => { const x = (lon + 180) / 360 * W, y = (84 - lat) / 144 * H; if (i === 0 || (pl !== null && Math.abs(lon - pl) > 180)) path.moveTo(x, y); else path.lineTo(x, y); pl = lon; }); path.closePath(); } return [path, regionOf(c)]; }); }
+  if (!mapPaths) { mapPaths = MAP.map(c => { const path = new Path2D(); for (const poly of c.poly) for (const ring of poly) { let pl = null; ring.forEach(([lon, lat], i) => { const x = (lon + 180) / 360 * W, y = (84 - lat) / 144 * H; if (i === 0 || (pl !== null && Math.abs(lon - pl) > 180)) path.moveTo(x, y); else path.lineTo(x, y); pl = lon; }); path.closePath(); } return [path, regionOf(c), c.id]; }); }
   const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#070a12'; g.fillRect(0, 0, W, H);
   const col = {}; for (const r of META.regions) { const n = P ? P.regions[r.id] : 0; col[r.id] = n > 0 ? [r.color, Math.max(0.18, Math.min(1, (Math.log10(n) - 3) / 6.3))] : null; }
-  for (const [path, r] of mapPaths) { const c = col[r]; g.globalAlpha = 1; g.fillStyle = '#1a1f2e'; g.fill(path); if (c) { g.globalAlpha = c[1]; g.fillStyle = c[0]; g.fill(path); } g.globalAlpha = 1; g.strokeStyle = '#070a12'; g.lineWidth = 0.4; g.stroke(path); }
+  const AL = SNAP && SNAP.A ? Object.fromEntries(SNAP.A.lands.map(l => [l[0], l])) : {};
+  for (const [path, r, id] of mapPaths) { let c = col[r]; const a = AL[id];
+    if (mapMode !== 'regions') c = !a || a[1] <= 0 ? null : mapMode === 'states' ? (a[5] >= 0 ? [hue(a[5]), 0.9] : ['#4a5166', 0.8]) : [a[4] ? '#ff4d4d' : a[3] > 0.4 ? '#ff9a3c' : a[2] > 1.02 ? '#e6d24a' : a[2] < 0.9 ? '#3fbf7f' : '#8fbf5a', 0.9]; g.globalAlpha = 1; g.fillStyle = '#1a1f2e'; g.fill(path); if (c) { g.globalAlpha = c[1]; g.fillStyle = c[0]; g.fill(path); } g.globalAlpha = 1; g.strokeStyle = '#070a12'; g.lineWidth = 0.4; g.stroke(path); }
   $('mapLeg').innerHTML = `<div class="leg" style="display:grid;grid-template-columns:1fr 1fr;gap:4px 10px">${META.regions.map(r => `<span><i style="background:${r.color}"></i>${r.name}: <b style="color:var(--text)">${P && P.regions[r.id] > 0 ? fmt(P.regions[r.id]) : 'nobody yet'}</b></span>`).join('')}</div>`;
 }
 function regionOf(c) { const s = c.sub || '', r = c.region || ''; if (s === 'Northern Africa' || s === 'Western Asia') return 'MEA'; if (r === 'Africa') return 'AFR'; if (r === 'Europe') return 'EUR'; if (s === 'Central Asia') return 'CAS'; if (s === 'Southern Asia') return 'SAS'; if (s === 'Eastern Asia') return 'EAS'; if (s === 'South-Eastern Asia') return 'SEA'; if (r === 'Oceania') return 'OCE'; if (s === 'South America') return 'SAM'; if (r === 'Americas') return 'NAM'; return null; }
@@ -243,12 +257,13 @@ function paneAbout() {
     <p><b style="color:var(--text)">Cause and effect.</b> Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. If a cause comes late, so does everything after it. If a cause never comes, neither do its effects. A few events have causes outside what is simulated (an asteroid's orbit, a plume rising in the Earth's mantle); those keep their real dates, because nothing inside the simulation can move them.</p>
     <p><b style="color:var(--text)">The butterfly effect.</b> Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. Run the same change twice and you get the same history twice.</p>
     ${sel === 'people' ? '<p><b style="color:var(--text)">The pace of history.</b> More people means more minds at work. The time from a cause to its effect shortens when there are more people than there really were, and lengthens when there are fewer (Kremer 1993). So a plague that never happens brings later inventions forward, and a catastrophe pushes them back.</p>' : ''}
+    ${sel === 'people' ? '<p><b style="color:var(--text)">Agents.</b> Under the regions, every land is a community that tries to stay fed, and every state tries to stay secure and to grow. A failed harvest empties the stores; famine sends people to the neighbours; unrest follows; a restless land rebels or is taken by a stronger state; war ruins fields, which brings the next failed harvest. Wars, alliances, migrations and collapses are not listed anywhere: they happen when these pressures produce them. While history is on the real record the agents only read the pressures (see the Agents tab and the map). Once you change something, the wars and famines still to come in the record are set aside and the agents make the history.</p>' : ''}
     <p><b style="color:var(--text)">The future.</b> After today there is no record. The run follows published projections and nothing else: no plague, war or impact is invented. It is not a forecast.</p></div>
   <div class="box"><h3>Limits you should know</h3><ul style="margin:0;padding-left:18px">
     <li>Figures are rounded from published reconstructions. Older ones (early Earth, populations before 1800) are uncertain, and scholars disagree about some.</li>
     <li>When history diverges, events keep their real names and descriptions (the "Industrial Revolution" still "begins in Britain"); only their timing and consequences change.</li>
     <li>After 2100 the population figures simply hold near the last UN projection, and with nothing random, people last until the Earth itself can no longer feed them. Real futures hold surprises this cannot contain.</li>
-    <li>Some causes are simplified to one link (the Black Death follows the Mongol conquests, the Second World War the First). Real causes are many.</li><li>What a world without a given event would look like is reasoned from these links, not known.</li></ul></div>
+    <li>Some causes are simplified to one link (the Black Death follows the Mongol conquests, the Second World War the First). Real causes are many.</li><li>What a world without a given event would look like is reasoned from these links, not known.</li><li>The agents' lands use today's borders as outlines, and their states are named after today's countries ("the kingdom centred on what is now Egypt"). The model has no record of real past states, so on the real record its states will not match the real ones.</li></ul></div>
   <div class="box"><h3>Sources</h3><ul style="margin:0;padding-left:18px">${META.sources[sel].map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
 }
 function frame() { if (dirty && META) { dirty = false; try { renderCards(); renderPane(); } catch (e) { console.error(e); } } requestAnimationFrame(frame); }

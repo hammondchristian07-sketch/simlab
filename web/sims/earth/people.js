@@ -81,13 +81,22 @@ const REC = [
   { id: 'farm-cas', y: -5000, kind: 'caused', after: 'farm-mea', needs: ['cas'], farm: 'CAS', icon: '🐎', text: 'Farming and herding reach Central Asia; on the steppe the horse is tamed' },
   { id: 'farm-afr', y: -3000, kind: 'caused', after: 'holocene', farm: 'AFR', icon: '🌾', text: 'Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent' },
   { id: 'farm-sea', y: -3000, kind: 'caused', after: 'farm-eas', needs: ['sea'], farm: 'SEA', icon: '🌾', text: 'Rice farming spreads into South-East Asia, and by canoe into the Pacific' },
+  { id: 'c42', y: -2200, kind: 'chance', name: '4.2-thousand-year drought', harvest: { MEA: 0.25, SAS: 0.25, EAS: 0.15 }, dur: 100, icon: '🏜️', text: 'A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt\'s Old Kingdom fall apart' },
+  { id: 'c12', y: -1200, kind: 'chance', name: 'Late Bronze Age drought', harvest: { MEA: 0.2 }, dur: 150, icon: '🏜️', text: 'The eastern Mediterranean turns drier for more than a century' },
+  { id: 'c536', y: 536, kind: 'chance', name: 'Volcanic winter of 536', harvest: { EUR: 0.3, MEA: 0.3, EAS: 0.25, CAS: 0.25 }, dur: 9, icon: '🌫️', text: 'A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north' },
+  { id: 'c1257', y: 1257, kind: 'chance', name: 'Samalas eruption', harvest: ALL(0.12), dur: 2, icon: '🌋', text: 'The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide' },
+  { id: 'c1315', y: 1315, kind: 'chance', name: 'Rains of 1315', harvest: { EUR: 0.3 }, dur: 3, icon: '🌧️', text: 'Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies' },
+  { id: 'c1600', y: 1590, kind: 'chance', name: 'Little Ice Age cold', harvest: { EUR: 0.1, EAS: 0.12, CAS: 0.1 }, dur: 70, icon: '❄️', text: 'The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations' },
+  { id: 'c1783', y: 1783, kind: 'chance', name: 'Laki eruption', harvest: { EUR: 0.15 }, dur: 2, icon: '🌋', text: 'The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe' },
+  { id: 'c1815', y: 1815, kind: 'chance', name: 'Tambora eruption', harvest: ALL(0.12), dur: 2, icon: '🌋', text: 'Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"' },
+  { id: 'c1876', y: 1876, kind: 'chance', name: 'Drought of 1876', harvest: { SAS: 0.3, EAS: 0.3, SAM: 0.2, AFR: 0.15 }, dur: 3, icon: '🏜️', text: 'A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve' },
   { id: 'cities', y: -3500, kind: 'caused', after: 'farm-mea', clock: true, icon: '🏛️', big: true, name: 'First cities', text: 'The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts' },
   { id: 'writing', y: -3300, kind: 'caused', after: 'cities', icon: '✍️', big: true, name: 'Writing', text: 'Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins' },
   { id: 'indus', y: -2600, kind: 'caused', after: 'farm-sas', icon: '🏛️', text: 'Planned cities with drains and standard weights rise along the Indus' },
   { id: 'pyramid', y: -2560, kind: 'caused', after: 'writing', icon: '🔺', text: 'The Great Pyramid of Giza is completed' },
   { id: 'shang', y: -1600, kind: 'caused', after: 'farm-eas', icon: '🏛️', text: 'Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing' },
   { id: 'iron', y: -1200, kind: 'caused', after: 'cities', clock: true, icon: '⚒️', big: true, name: 'Iron', text: 'Iron-working spreads from Anatolia. Tools and weapons become cheap' },
-  { id: 'bronzecollapse', y: -1177, kind: 'caused', after: 'cities', name: 'Bronze Age collapse', hit: { MEA: 0.12 }, onset: 50, rec: 300, icon: '🔥', text: 'Within a few decades the Bronze Age kingdoms of the eastern Mediterranean fall: drought, earthquakes, raids and broken trade' },
+  { id: 'bronzecollapse', emergent: true, y: -1177, kind: 'caused', after: 'cities', name: 'Bronze Age collapse', hit: { MEA: 0.12 }, onset: 50, rec: 300, icon: '🔥', text: 'Within a few decades the Bronze Age kingdoms of the eastern Mediterranean fall: drought, earthquakes, raids and broken trade' },
   { id: 'olmec', y: -1200, kind: 'caused', after: 'farm-nam', icon: '🗿', text: 'The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)' },
   { id: 'alphabet', y: -1050, kind: 'caused', after: 'writing', icon: '🔤', text: 'The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it' },
   { id: 'axial', y: -500, kind: 'caused', after: 'iron', icon: '📜', big: true, text: 'Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers' },
@@ -96,33 +105,33 @@ const REC = [
   { id: 'jesus', y: 30, kind: 'caused', after: 'rome', name: 'Jesus of Nazareth', icon: '✝️', text: 'Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers\' faith becomes Christianity' },
   { id: 'paper', y: 105, kind: 'caused', after: 'qin', icon: '📄', text: 'Paper-making is recorded at the Han court' },
   { id: 'antonine', y: 165, kind: 'caused', after: 'rome', name: 'Antonine Plague', hit: { EUR: 0.08, MEA: 0.08 }, onset: 15, rec: 80, icon: '☠️', text: 'The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire' },
-  { id: 'romefall', y: 476, kind: 'caused', after: 'rome', icon: '🏚️', text: 'The western Roman Empire ends' },
+  { id: 'romefall', emergent: true, y: 476, kind: 'caused', after: 'rome', icon: '🏚️', text: 'The western Roman Empire ends' },
   { id: 'justinian', y: 541, kind: 'caused', after: 'rome', name: 'Plague of Justinian', hit: { EUR: 0.22, MEA: 0.22 }, onset: 8, rec: 200, icon: '☠️', big: true, text: 'The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)' },
   { id: 'muhammad', y: 622, kind: 'caused', after: 'axial', name: 'Muhammad', icon: '☪️', text: 'Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India' },
-  { id: 'anlushan', y: 755, kind: 'caused', after: 'qin', name: 'An Lushan Rebellion', hit: { EAS: 0.15 }, onset: 8, rec: 100, icon: '⚔️', text: 'The An Lushan Rebellion tears Tang China apart; millions die of war and famine' },
+  { id: 'anlushan', emergent: true, y: 755, kind: 'caused', after: 'qin', name: 'An Lushan Rebellion', hit: { EAS: 0.15 }, onset: 8, rec: 100, icon: '⚔️', text: 'The An Lushan Rebellion tears Tang China apart; millions die of war and famine' },
   { id: 'gunpowder', y: 850, kind: 'caused', after: 'paper', icon: '🧨', text: 'Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use' },
-  { id: 'mongols', y: 1206, kind: 'caused', after: 'farm-cas', name: 'Mongol conquests', hit: { EAS: 0.25, CAS: 0.3, MEA: 0.12, EUR: 0.03 }, onset: 60, rec: 150, icon: '🏹', big: true, text: 'Genghis Khan unites the Mongols. Their conquests, from Korea to Hungary, kill perhaps 40 million' },
+  { id: 'mongols', emergent: true, y: 1206, kind: 'caused', after: 'farm-cas', name: 'Mongol conquests', hit: { EAS: 0.25, CAS: 0.3, MEA: 0.12, EUR: 0.03 }, onset: 60, rec: 150, icon: '🏹', big: true, text: 'Genghis Khan unites the Mongols. Their conquests, from Korea to Hungary, kill perhaps 40 million' },
   { id: 'blackdeath', y: 1347, kind: 'caused', after: 'mongols', name: 'Black Death', hit: { EUR: 0.4, MEA: 0.33, CAS: 0.2, EAS: 0.1, SAS: 0.03 }, onset: 6, rec: 150, icon: '☠️', big: true, text: 'The Black Death: plague kills between a third and a half of Europe and the Middle East within six years' },
   { id: 'press', y: 1450, kind: 'caused', after: 'paper', clock: true, name: 'Printing press', icon: '🖨️', big: true, text: 'Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast' },
   { id: 'columbus', y: 1492, kind: 'caused', after: 'press', name: 'Columbian exchange', hit: { NAM: 0.85, SAM: 0.8 }, onset: 120, rec: 280, icon: '⛵', big: true, text: 'Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World' },
   { id: 'science', y: 1543, kind: 'caused', after: 'press', clock: true, name: 'Scientific Revolution', icon: '🔭', big: true, text: 'The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment' },
-  { id: 'thirty', y: 1618, kind: 'caused', after: 'press', name: 'Thirty Years\' War', hit: { EUR: 0.05 }, onset: 30, rec: 80, icon: '⚔️', text: 'The Thirty Years\' War: about 8 million die in central Europe' },
-  { id: 'mingqing', y: 1630, kind: 'caused', after: 'gunpowder', name: 'Fall of the Ming', hit: { EAS: 0.15 }, onset: 30, rec: 80, icon: '⚔️', text: 'Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die' },
+  { id: 'thirty', emergent: true, y: 1618, kind: 'caused', after: 'press', name: 'Thirty Years\' War', hit: { EUR: 0.05 }, onset: 30, rec: 80, icon: '⚔️', text: 'The Thirty Years\' War: about 8 million die in central Europe' },
+  { id: 'mingqing', emergent: true, y: 1630, kind: 'caused', after: 'gunpowder', name: 'Fall of the Ming', hit: { EAS: 0.15 }, onset: 30, rec: 80, icon: '⚔️', text: 'Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die' },
   { id: 'industrial', y: 1760, kind: 'caused', after: 'science', clock: true, name: 'Industrial Revolution', icon: '🏭', big: true, text: 'The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them' },
   { id: 'vaccine', y: 1796, kind: 'caused', after: 'science', name: 'Vaccination', icon: '💉', text: 'The first vaccine (Jenner, against smallpox)' },
   { id: 'rail', y: 1825, kind: 'caused', after: 'industrial', icon: '🚂', text: 'The first public steam railway' },
-  { id: 'taiping', y: 1850, kind: 'caused', after: 'qin', name: 'Taiping Rebellion', hit: { EAS: 0.06 }, onset: 14, rec: 50, icon: '⚔️', text: 'The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history' },
+  { id: 'taiping', emergent: true, y: 1850, kind: 'caused', after: 'qin', name: 'Taiping Rebellion', hit: { EAS: 0.06 }, onset: 14, rec: 50, icon: '⚔️', text: 'The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history' },
   { id: 'germ', y: 1861, kind: 'caused', after: 'vaccine', name: 'Germ theory', icon: '🔬', big: true, text: 'Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall' },
   { id: 'electric', y: 1879, kind: 'caused', after: 'industrial', clock: true, name: 'Electricity', icon: '💡', big: true, text: 'Electric light and power; within a decade the petrol engine and the car' },
   { id: 'flight', y: 1903, kind: 'caused', after: 'electric', icon: '✈️', text: 'The first powered aeroplane flight (the Wright brothers)' },
   { id: 'haber', y: 1909, kind: 'caused', after: 'electric', clock: true, name: 'Haber-Bosch process', icon: '🧪', big: true, text: 'The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity' },
-  { id: 'ww1', y: 1914, kind: 'caused', after: 'rail', name: 'First World War', hit: { EUR: 0.035, MEA: 0.03 }, onset: 4, rec: 30, icon: '⚔️', big: true, text: 'The First World War: about 20 million dead' },
+  { id: 'ww1', emergent: true, y: 1914, kind: 'caused', after: 'rail', name: 'First World War', hit: { EUR: 0.035, MEA: 0.03 }, onset: 4, rec: 30, icon: '⚔️', big: true, text: 'The First World War: about 20 million dead' },
   { id: 'flu', y: 1918, kind: 'caused', after: 'ww1', name: '1918 influenza', hit: { ...ALL(0.02), SAS: 0.05, AFR: 0.03 }, onset: 2, rec: 20, icon: '☠️', big: true, text: 'The 1918 influenza pandemic kills about 50 million people, some 2.5% of humanity, in two years' },
   { id: 'antibiotics', y: 1928, kind: 'caused', after: 'germ', name: 'Antibiotics', icon: '💊', text: 'Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s' },
-  { id: 'ww2', y: 1939, kind: 'caused', after: 'ww1', name: 'Second World War', hit: { EUR: 0.07, EAS: 0.035, SEA: 0.02 }, onset: 6, rec: 30, icon: '⚔️', big: true, text: 'The Second World War: 70 to 85 million dead, the deadliest war in history' },
+  { id: 'ww2', emergent: true, y: 1939, kind: 'caused', after: 'ww1', name: 'Second World War', hit: { EUR: 0.07, EAS: 0.035, SEA: 0.02 }, onset: 6, rec: 30, icon: '⚔️', big: true, text: 'The Second World War: 70 to 85 million dead, the deadliest war in history' },
   { id: 'nuclear', y: 1945, kind: 'caused', after: 'electric', name: 'Nuclear weapons', icon: '☢️', big: true, text: 'The first nuclear weapons are built and used. For the first time people can destroy their own civilisation' },
   { id: 'computer', y: 1946, kind: 'caused', after: 'electric', icon: '🖥️', text: 'The first general-purpose electronic computers' },
-  { id: 'chinafamine', y: 1959, kind: 'caused', after: 'ww2', name: 'Great Chinese Famine', hit: { EAS: 0.04 }, onset: 3, rec: 10, icon: '🥀', text: 'The Great Chinese Famine: 15 to 45 million deaths' },
+  { id: 'chinafamine', emergent: true, y: 1959, kind: 'caused', after: 'ww2', name: 'Great Chinese Famine', hit: { EAS: 0.04 }, onset: 3, rec: 10, icon: '🥀', text: 'The Great Chinese Famine: 15 to 45 million deaths' },
   { id: 'green', y: 1965, kind: 'caused', after: 'haber', clock: true, name: 'Green Revolution', icon: '🌾', big: true, text: 'The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America' },
   { id: 'moon', y: 1969, kind: 'caused', after: 'flight', needs: ['computer'], icon: '🌕', big: true, text: 'People walk on the Moon (Apollo 11)' },
   { id: 'smallpox', y: 1980, kind: 'caused', after: 'vaccine', needs: ['flight'], icon: '🎉', text: 'Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out' },
@@ -131,7 +140,7 @@ const REC = [
   { id: 'ai', y: 2022, kind: 'caused', after: 'web', clock: true, icon: '🤖', text: 'Machines that write and reason in ordinary language come into everyday use' },
   { id: 'today', y: TODAY, open: true, icon: '📍', big: true, text: 'Today. From here on there is no record: only projections, and chance' },
 ];
-const SOURCES = ['Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993'];
+const SOURCES = ['Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
 const SETTINGS = [];
 // real kernel of all real shocks on region r at record year y (used to take them out of the measured table)
 const realHits = REC.filter(d => d.hit);
@@ -166,12 +175,15 @@ function create(W, o) {
     if (d.farm) { p.regions[d.farm].farming = true; p.regions[d.farm].anchors.push([t, d.y]); }
     if (d.clock) for (const r of RID) p.regions[r].anchors.push([t, d.y]);
     if (d.hit) p.shocks.push({ y: t, hit: d.hit, onset: d.onset, rec: d.rec });
+    if (d.harvest && p.agents) p.agents.climate.push({ y: t, dur: d.dur, cut: d.harvest });
+    if (p.agents && (d.hit || d.harvest || d.emergent)) { const rd = G.Agents.reading(p, Object.keys(d.hit || d.harvest || {}).length ? Object.keys(d.hit || d.harvest) : RID); if (rd) g.log[g.log.length - 1].reading = rd; }
     if (fx0) fx0(sim, t);
   }; }
   const clockDefs = {}; for (const r of RID) clockDefs[r] = g.defs.filter(d => d.clock || d.farm === r);
   p.nextClock = r => { const l = clockDefs[r]; while (l.length && g.fired[l[0].id] != null) l.shift(); return l[0]; };
   if (o.parentDiv) g.diverge(Math.max(START, p.yearOf(o.parentDiv.at)), 'the World differs: ' + o.parentDiv.cause);
   if (Math.abs(p.shift) > 0.5) g.diverge(START, 'people appeared at a different time');
+  if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands);
   g.fire('start', START);
   state(p);
   return p;
@@ -197,7 +209,7 @@ function state(p) {
     const nx = p.nextClock(r); if (nx && c > nx.y) c = nx.y;
     if (c < R.clock) c = R.clock; R.clock = c;
     let k = 1; for (const s of p.shocks) { const d = s.hit[r]; if (d) k *= dip(y - s.y, d, s.onset, s.rec); }
-    const b = interp(B[r], c, true) * 1e6; R.pop = b * k; total += R.pop; realTotal += b * kernel(REAL, r, c); clockSum += c * R.pop; n++;
+    const b = interp(B[r], c, true) * 1e6; R.base = b; R.pop = b * k; total += R.pop; realTotal += b * kernel(REAL, r, c); clockSum += c * R.pop; n++;
   }
   p.pop = total; p.clock = total > 0 ? clockSum / total : y;
   const c = p.clock;
@@ -240,11 +252,13 @@ function step(p) {
   g.step(y0, y1, p);
   for (const [n, label] of [[1e9, '1 billion'], [2e9, '2 billion'], [4e9, '4 billion'], [8e9, '8 billion'], [1e10, '10 billion']]) if (p.pop >= n && !p.popMarks[n]) { p.popMarks[n] = y1; g.note(y1, '👥', `There are ${label} people`, { kind: 'caused' }); }
   if (g.fired.industrial != null) for (const [d, text] of [[1.5, 'The world is 1.5 °C warmer than before industry'], [2, 'The world is 2 °C warmer than before industry'], [3, 'The world is 3 °C warmer than before industry']]) if (p.warming >= d && !p.popMarks['w' + d]) { p.popMarks['w' + d] = y1; g.note(y1, '🌡️', text, { kind: 'caused' }); }
+  // the agents: every year once there are states, every 25 years before that and in the far future
+  if (p.agents) { const A = p.agents, every = (A.states.length && y1 < 2400) || (y1 > -3600 && y1 < 2400) ? 1 : 25; if (A.lastTick == null || y1 - A.lastTick >= every) { G.Agents.tick(p, y1, Math.min(25, A.lastTick == null ? 1 : y1 - A.lastTick)); A.lastTick = y1; } }
   if (p.pop < 100 && p.step > 10) return end(p, y1, 'Too few people are left to carry on');
   // people change the World: the air they have altered
   W.dT = p.warming; W.co2Mult = p.co2 / (p.co2 - p.excess);
   const gap = Math.max(1, Math.min(2000, Math.abs(y1 - TODAY) / 150));
   if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp }); }
 }
-G.People = { shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
+G.People = { GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
 })(typeof window !== 'undefined' ? window : self);

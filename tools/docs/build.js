@@ -44,8 +44,8 @@ function book(sheets) { const wb = XLSX.utils.book_new(); for (const [name, rows
 // =====================================================================================
 // EARTH: run the default history (the real record, then one possible future) and write it all down
 const DIR = path.join(WEB, 'sims/earth');
-const X = sandbox(DIR, ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js']);
-const E = X.Engine.create({});
+const X = sandbox(DIR, ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'agents.js', 'vocab.js', 'engine.js']);
+const E = X.Engine.create({ lands: JSON.parse(fs.readFileSync(path.join(DIR, 'data/world.json'), 'utf8')).countries });
 { const t0 = Date.now(); while (X.Engine.step(E)) if (Date.now() - t0 > 600000) throw new Error('The default run did not finish'); }
 const { U, W, P } = E;
 const kind = e => e.kind === 'rule' ? 'rule' : e.kind === 'chance' ? 'cause outside the simulation' : 'caused';
@@ -83,6 +83,7 @@ let hb = `<p class="meta">How the three simulations work, the record they hold, 
 <div class="note"><b>Cause and effect</b><small>Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. A late cause makes everything after it late; a cause that never comes takes its effects with it. A few events have causes outside what is simulated (an asteroid's orbit, a mantle plume) and keep their real dates.</small></div>
 <div class="note"><b>The butterfly effect</b><small>Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. The same change always gives the same history.</small></div>
 <div class="note"><b>The pace of history</b><small>Among People, the time from a cause to its effect shortens when there are more people than there really were and lengthens when there are fewer (Kremer 1993).</small></div>
+<div class="note"><b>Agents</b><small>Inside People, every land is a community that tries to stay fed and every state tries to stay secure and to grow. Failed harvest, empty stores, famine, flight, unrest, rebellion or conquest, ruined fields: wars, alliances, migrations and collapses happen when these pressures produce them. On the real record the agents only read the pressures; once history diverges, they make it.</small></div>
 <div class="note"><b>Three simulations</b><small>The Universe (1-million-year steps) starts the World (100,000-year steps) when the Earth forms; the World starts People (1-year steps) when Homo sapiens evolves. A child never runs ahead of its parent.</small></div>
 <h2>The record</h2>${sims.map(([k, name, icon, sim, lab]) => `<h3>${icon} ${name}: ${recs[k].length} events</h3>${table(['Real date', 'Event', 'Type', 'Caused by'], recRows(k, sim, lab).map(r => [r['real date'], r.event, r.type, r['caused by']]))}`).join('')}
 <h2>Settings</h2>${table(['Simulation', 'Setting', 'Real value', 'Unit', 'Note'], setRows.map(r => [r.simulation, r.setting, r['real value'], r.unit, r.note]))}
@@ -99,6 +100,7 @@ XLSX.writeFile(book([
   ['World over time', W.history.filter((h, i) => i % 6 === 0 || Math.abs(h.ma) < 3).map(h => ({ 'million years ago': r3(h.ma), 'temperature °C': r3(h.T), 'CO2 ppm': r3(h.co2), 'oxygen %': r3(h.o2), 'diversity (today = 100)': r3(h.life), 'Sun brightness': r3(h.L), 'day length h': r3(h.day) }))],
   ['People over time', P.history.map(h => ({ year: Math.round(h.y), people: Math.round(h.pop), ...Object.fromEntries(RID.map((r, i) => [r, Math.round(h.r[i])])), 'CO2 ppm': r3(h.co2), 'temperature vs 1750 °C': r3(h.temp), 'income $': Math.round(h.gdp), 'life expectancy': r3(h.life) }))],
   ['Population record', YEARS.map((y, i) => ({ year: y, ...Object.fromEntries(RID.map(r => [r + ' (millions)', POP[r][i]])), 'world (millions)': +RID.reduce((s, r) => s + POP[r][i], 0).toFixed(1), note: y > 2025 ? (y > 2100 ? 'held near the last projection' : 'UN projection') : 'record' }))],
+  ['Agents (model reading)', P.agents ? P.agents.log.map(e => ({ when: P.label(e.t), event: e.text, 'pressures behind it': e.why })) : []],
   ['The record', allRec], ['Settings', setRows], ['Rule values', vRows],
   ['Sources', sims.flatMap(([k, name]) => SRC[k].map(s => ({ simulation: name, source: s })))],
   ['Changelog', changelog.map(c => ({ date: c.date, commit: c.hash, change: c.msg }))]]), path.join(OUT, 'earth-data.xlsx'));
