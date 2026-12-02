@@ -131,6 +131,8 @@ function build(opts, onProgress) {
     if (s.age === PEOPLE_AGE) present = snapNow(s);
     if (onProgress && s.age % 200 === 0) onProgress(s.age / until);
   }
+  // Heaven does not stop when the map does: the gods' history runs on for as long as the world can bear life
+  if (W) Myth.advance(W, T + (opts.heavenUntilMyr ?? 9500) * 1e6);
   const planet = generate({ ...opts, present });
   const out = { planet, snaps: s.snaps, events: s.events, peopleAge: PEOPLE_AGE, present, formAt: T };
   if (W) {
