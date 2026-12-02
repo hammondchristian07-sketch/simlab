@@ -1,0 +1,60 @@
+// The values each simulation's rules can read, and the few they can change. A rule that changes anything
+// is a difference from the real record, so it starts the butterfly effect from that moment.
+(function (G) {
+'use strict';
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const prevent = sim => ['Set to the name of a real chance event to stop it happening, e.g. prevent = "Chicxulub impact"', () => '', (s, v) => { s.g.prevented.add(String(v).toLowerCase()); }];
+const UNIVERSE = {
+  timeVar: 'age', timeHelp: 'years since the Big Bang', start: 0,
+  globals: {
+    age: ['Years since the Big Bang', c => c.t],
+    temperature: ['Temperature of the Big Bang\'s afterglow (K)', c => c.T],
+    size: ['Size of the universe compared with today (1 = now)', c => c.a],
+    expansion: ['Expansion rate (km/s/Mpc)', c => c.Hkm],
+    starBirth: ['Rate at which stars are being born (1 = today\'s rate)', c => c.sfr],
+    sunBrightness: ['Brightness of the Sun (1 = today; 0 before it forms)', c => c.sun ? c.sun.L : 0],
+    sunPhase: ['"main sequence", "red giant", "white dwarf"...', c => c.sun ? c.sun.phase : 'none'],
+    starFormation: ['Multiplier on star birth (1 = real)', c => c.starFormation ?? 1, (c, v) => { c.starFormation = clamp(v, 0, 100); c.g.diverge(c.t, 'a rule changed star formation'); }],
+    sunBoost: ['Multiplier on the Sun\'s brightness (1 = real)', c => c.sunBoost || 1, (c, v) => { c.sunBoost = clamp(v, 0, 100); c.g.diverge(c.t, 'a rule changed the Sun'); }],
+    prevent: prevent(),
+  },
+};
+const WORLD = {
+  timeVar: 'year', timeHelp: 'years from today; negative = years ago, e.g. AT YEAR -66 million', start: 0,
+  globals: {
+    year: ['Years from today (negative = years ago)', w => w.t - w.NOW],
+    temperature: ['Average surface temperature (°C)', w => w.T],
+    co2: ['Carbon dioxide (parts per million)', w => w.CO2],
+    oxygen: ['Oxygen (% of the air)', w => w.O2],
+    life: ['Diversity of animal life (100 = today)', w => w.life],
+    sunBrightness: ['Brightness of the Sun (1 = today)', w => w.L],
+    dayLength: ['Length of the day (hours)', w => w.day],
+    stage: ['What is alive, e.g. "age of dinosaurs"', w => G.World.stage(w)],
+    impact: ['Set to a size in km to strike the Earth with an asteroid now', () => 0, (w, v) => { if (v > 0) { const km = clamp(v, 0.1, 1000), sev = Math.min(0.98, 0.76 * Math.pow(km / 12, 4)); w.g.diverge(w.t, 'a rule sent an asteroid'); w.g.note(w.t, '☄️', `An asteroid ${Math.round(km)} km across strikes the Earth (by rule)` + (sev >= 0.1 && w.life > 1 ? `. About ${Math.round(sev * 100)}% of species die` : ''), { kind: 'chance', big: sev >= 0.5 }); G.World.strike(w, w.t, { sev, km, name: `the impact of a ${Math.round(km)} km asteroid` }); w.hazard(w.t, { type: 'impact', size: km }); } }],
+    eruptions: ['Set to a share of species (0 to 1) to start eruptions that kill that many', () => 0, (w, v) => { const sev = clamp(v, 0, 0.98); if (sev > 0) { w.g.diverge(w.t, 'a rule started eruptions'); w.g.note(w.t, '🌋', `Vast eruptions begin (by rule). About ${Math.round(sev * 100)}% of species die`, { kind: 'chance', big: sev >= 0.5 }); w.episode(w.t, { dT: 9 * sev, dur: 1 + 4 * sev, fade: true, co2: 1 + 5 * sev }); G.World.strike(w, w.t, { sev, name: 'the great eruptions' }); w.hazard(w.t, { type: 'eruptions', size: sev }); } }],
+    warming: ['Extra warming or cooling you add (°C)', w => w.userDT || 0, (w, v) => { w.userDT = clamp(v, -100, 100); w.g.diverge(w.t, 'a rule changed the climate'); }],
+    prevent: prevent(),
+  },
+};
+const PEOPLE = {
+  timeVar: 'year', timeHelp: 'calendar year; negative = BCE', start: 0,
+  globals: {
+    year: ['Calendar year (negative = BCE)', p => p.y],
+    population: ['People alive', p => p.pop],
+    co2: ['Carbon dioxide (parts per million)', p => p.co2],
+    warming: ['Warming caused by people (°C)', p => p.warming],
+    temperature: ['Global temperature compared with 1750 (°C)', p => p.temp],
+    seaLevel: ['Sea level compared with today (m)', p => p.sea],
+    income: ['Average income per person (2011 dollars a year)', p => p.gdp],
+    lifeExpectancy: ['Life expectancy at birth (years)', p => p.lifeExp],
+    plague: ['Set to a share (0 to 1) to kill that share of everyone now', () => 0, (p, v) => { const d = clamp(v, 0, 0.99); if (d > 0) { p.g.diverge(p.y, 'a rule sent a plague'); G.People.shock(p, p.y, Object.fromEntries(G.People.RID.map(r => [r, d])), 3, 150); p.g.note(p.y, '☠️', `A plague kills ${Math.round(d * 100)}% of humanity (by rule)`, { kind: 'chance', big: true }); } }],
+    prevent: prevent(),
+  },
+  scopes: { region: { list: p => Object.values(p.regions), vars: {
+    name: ['Region name', (p, r) => r.name], id: ['Short code: AFR, MEA, EUR, CAS, SAS, EAS, SEA, OCE, NAM, SAM', (p, r) => r.id],
+    people: ['People living in the region', (p, r) => r.pop], farming: ['1 once the region farms', (p, r) => r.farming ? 1 : 0],
+    loss: ['Set to a share (0 to 1) to kill that share of the region now', () => 0, (p, r, v) => { const d = clamp(v, 0, 0.99); if (d > 0) { p.g.diverge(p.y, 'a rule struck ' + r.name); G.People.shock(p, p.y, { [r.id]: d }, 3, 150); } }],
+  } } },
+};
+G.Vocab = { UNIVERSE, WORLD, PEOPLE };
+})(typeof window !== 'undefined' ? window : self);

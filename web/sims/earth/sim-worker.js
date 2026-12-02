@@ -1,0 +1,58 @@
+// Runs the engine off the main thread and reports to the screen about ten times a second.
+'use strict';
+let E = null, playing = false, last = 0, lastPost = 0, cur = null, allow = 0;
+const speeds = { universe: 'auto', world: 'auto', people: 'auto' }, carry = { universe: 0, world: 0, people: 0 };
+let sent = {}, hsent = {};
+const MULT = { slow: 0.2, auto: 1, fast: 10, max: Infinity };
+const span = y => { const a = Math.abs(y); return a >= 1e9 ? (a / 1e9).toFixed(2) + ' billion years' : a >= 1e6 ? (a / 1e6).toFixed(1) + ' million years' : a >= 1e4 ? Math.round(a / 1e3) + ',000 years' : Math.round(a) + ' years'; };
+const short = s => { s = String(s).split(/[:.(]/)[0]; return s.length > 60 ? s.slice(0, 57) + '…' : s; };
+function meta() {
+  const U0 = Universe.create({}, {}), names = defs => defs.filter(d => d.name && (d.kind === 'chance' || d.kind === 'caused')).map(d => ({ name: d.name, kind: d.kind, text: short(typeof d.text === 'function' ? d.name : d.text) }));
+  const voc = v => ({ timeVar: v.timeVar, timeHelp: v.timeHelp, globals: Object.entries(v.globals).map(([k, d]) => [k, d[0], !!d[2]]), scopes: Object.entries(v.scopes || {}).map(([s, o]) => [s, Object.entries(o.vars).map(([k, d]) => [k, d[0], !!d[2]])]) });
+  postMessage({ type: 'meta', NOW: Universe.NOW, uSettings: Universe.SETTINGS, pSettings: People.SETTINGS, regions: People.REGIONS,
+    names: { universe: names(U0.g.defs), world: names(World.REC), people: names(People.REC) },
+    counts: { universe: U0.g.defs.length, world: World.REC.length, people: People.REC.length },
+    sources: { universe: ['Cosmology: Planck Collaboration 2018 (H₀, matter, dark energy)', 'Star formation history: Madau & Dickinson 2014', 'Milky Way: Xiang & Rix 2022; Helmi et al. 2018 (Gaia)', 'The Sun\'s life: Sackmann, Boothroyd & Kraemer 1993; Schröder & Smith 2008', 'Andromeda: van der Marel et al. 2019', 'The far future: Adams & Laughlin 1997'], world: World.SOURCES, people: People.SOURCES },
+    vocab: { universe: voc(Vocab.UNIVERSE), world: voc(Vocab.WORLD), people: voc(Vocab.PEOPLE) } });
+}
+function evs(k, sim, when) {
+  const log = sim.g.log, out = [];
+  for (let i = sent[k] || 0; i < log.length; i++) { const e = log[i];
+    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, gen: !!e.gen, late: e.late && Math.abs(e.late) >= (k === 'people' ? 1 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
+  sent[k] = log.length; return out;
+}
+function hist(k, sim) { const h = sim.history.slice(hsent[k] || 0); hsent[k] = sim.history.length; return h; }
+const gone = sim => Object.entries(sim.g.gone).map(([id, why]) => ({ what: sim.g.by[id] ? (sim.g.by[id].name || short(sim.g.by[id].text)) : id, why }));
+function post() {
+  if (!E) return; const { U, W, P } = E, m = { type: 'snap', playing, done: E.done, active: E.done ? null : Engine.peek(E), ev: {}, hist: {}, gone: {}, ruleErr: {} };
+  for (const k in E.rules) if (E.rules[k].error) m.ruleErr[k] = E.rules[k].error;
+  m.U = { t: U.t, age: Universe.fmtAge(U.t), T: U.T, a: U.a, H: U.Hkm, sfr: U.sfr, sunL: U.sun ? U.sun.L : null, sunPhase: U.sun ? U.sun.phase : null, ended: U.ended, div: U.g.div && { when: Universe.fmtAge(U.g.div.at), cause: U.g.div.cause }, step: U.step };
+  m.ev.universe = evs('universe', U, t => Universe.fmtAge(t)); m.hist.universe = hist('universe', U); m.gone.universe = gone(U);
+  if (W) { m.W = { t: W.t, ma: W.ma(W.t), when: World.fmtMa(W.ma(W.t)), T: W.T, co2: W.CO2, o2: W.O2, life: W.life, day: W.day, L: W.L, stage: World.stage(W), ended: W.ended, alive: W.alive, div: W.g.div && { when: World.fmtMa(W.ma(W.g.div.at)), cause: W.g.div.cause }, step: W.step };
+    m.ev.world = evs('world', W, t => World.fmtMa(W.ma(t))); m.hist.world = hist('world', W); m.gone.world = gone(W); }
+  if (P) { m.P = { y: P.y, when: P.label(P.y), pop: P.pop, regions: Object.fromEntries(People.RID.map(r => [r, P.regions[r].pop])), co2: P.co2, temp: P.temp, warming: P.warming, sea: P.sea, gdp: P.gdp, lifeExp: P.lifeExp, alive: P.alive, ended: P.ended, shift: P.shift, peak: P.peak, peakWhen: P.peakY != null ? P.label(P.peakY) : '', div: P.g.div && { when: P.label(P.g.div.at), cause: P.g.div.cause }, step: P.step };
+    m.ev.people = evs('people', P, y => P.label(y)); m.hist.people = hist('people', P); m.gone.people = gone(P); }
+  postMessage(m);
+}
+function tick() {
+  const now = performance.now(), dt = Math.min(0.25, (now - last) / 1000); last = now;
+  if (E && playing && !E.done) {
+    cur = null;
+    while (performance.now() - now < 24) {
+      const who = Engine.peek(E);
+      if (!who) { Engine.step(E); break; }
+      if (who !== cur) { if (cur) carry[cur] = 0; cur = who; const m = MULT[speeds[who]] ?? 1; allow = m === Infinity ? Infinity : carry[who] + Engine.autoRate(E, who) * m * dt; }
+      if (allow < 1) { carry[who] = allow; break; }
+      Engine.step(E); allow--; carry[who] = 0;
+      if (E.stopped) { playing = false; E.stopped = false; break; }
+    }
+  }
+  if (now - lastPost > 100) { lastPost = now; post(); }
+  setTimeout(tick, playing && E && !E.done ? 4 : 60);
+}
+onmessage = e => { const m = e.data;
+  if (m.type === 'start') { E = Engine.create(m.opts); sent = {}; hsent = {}; for (const k in carry) carry[k] = 0; playing = m.play !== false; Object.assign(speeds, m.speeds || {}); post(); }
+  else if (m.type === 'play') playing = true; else if (m.type === 'pause') playing = false;
+  else if (m.type === 'speed') Object.assign(speeds, m.speeds);
+};
+meta(); last = performance.now(); tick();

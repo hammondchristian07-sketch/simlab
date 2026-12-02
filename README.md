@@ -17,42 +17,31 @@ the **Build app** workflow, which publishes `SimLab.apk` to a GitHub Release. Th
 shows an "update available" banner when `shell.latest` in `web/sims.json` is higher than the
 installed app's version.
 
-## Universe (the main simulation)
+## Earth (the simulation)
 
-`web/sims/universe/` — two simulations running at the same time in separate threads:
+`web/sims/earth/` — the real universe, the real Earth and real human history, as three linked simulations
+built from measured data. There is no invented content and there are no gameplay rules.
 
-- **Cosmos** (`cosmos.js`, `cosmos-worker.js`): Planck epoch → heat death. Friedmann expansion (ΛCDM, Big Crunch/Big Rip
-  possible), Madau–Dickinson star formation, stellar ageing, solar evolution, Earth's carbonate-silicate climate,
-  evolution of life, natural disasters, proton decay and black-hole evaporation. Big log-time steps.
-- **Humanity** (`humanity.js`, `humanity-worker.js`, `nations.js`): first Homo sapiens (300,000 years ago) → last human.
-  11 world regions through prehistory and history (ice ages, migrations, farming, cities, contact, industry),
-  169 real nations from 2025 (Our World in Data), then a deep-future civilisation with space colonies and
-  existential risk. Year-scale steps.
-- The Cosmos *calls on* Humanity when Homo sapiens evolves; the two then talk over a direct `MessageChannel`:
-  the Cosmos streams the Sun's brightness, Earth's climate and disasters; Humanity reports back and waits if it
-  ever gets ahead of the Cosmos.
-- Rules (`rules.js`, `vocab.js`): an in-app language for each simulation (`AT AGE …` for the Cosmos,
-  `AT YEAR …` / `EACH REGION` / `EACH COUNTRY` for Humanity).
-- The default run reproduces real history: `humanity.js` ends with a calibration table generated from the
-  default run (seed 42, no rules). Regenerate it after changing the history model.
+- **Universe** (`universe.js`): one step is 1 million years. Big Bang → heat death (Planck 2018 cosmology,
+  Madau–Dickinson star formation, the Sun's life). When the Earth forms it starts the World.
+- **World** (`world.js`): one step is 100,000 years. The Earth from 4.54 billion years ago to its end: the dated
+  record of geology and life, mass extinctions, reconstructed temperature, CO₂, oxygen and diversity.
+  When Homo sapiens has evolved it starts People.
+- **People** (`people.js`): one step is 1 year. Humanity from 300,000 years ago: ten regions, population from
+  HYDE / Maddison / UN, the dated events of prehistory and history, measured death tolls, climate.
+- `core.js` holds what they share:
+  - **the record**: left alone, a run replays real history at the real dates;
+  - **cause and effect**: every event is `chance` or `caused` (it follows its cause after the real gap, once
+    its conditions hold; a late cause makes late effects, a missing cause removes them);
+  - **the butterfly effect**: once anything differs from the record (a setting, a prevented event, a rule, a
+    hand-placed butterfly), chance events past a horizon are dropped and re-drawn from measured rates, and
+    cause→effect gaps are re-drawn.
+- After today there is no record: the run follows published projections and the same measured rates.
+- `engine.js` interleaves the three (a child never passes its parent); `sim-worker.js` runs it off the main
+  thread; `rules.js` + `vocab.js` are the in-app "what if" rule language.
 
-## Veyra (fictional world)
-
-`web/sims/fiction/` — the Universe sim rebuilt around a fictional Earth-like planet in another galaxy.
-`lore.json` holds the names, the planet seed and the **World notes** (a running log of every change, shown in the
-app's World tab). `planet.js` generates continents, climate zones, regions and land/sea routes from the seed;
-`civ.js` runs the people's history on that map (calibrated per world so its default pace is natural).
-New ideas get added here over time — each one gets a World note.
-
-Since 2026-12-01 Veyra follows the Reborn King Chronicle from the World Sim (porting guide in the vault):
-`myth.js` is the gods' history — a deterministic ledger with named causes, 1-million-year main steps, a
-100,000-year minor sim for the War in Heaven (both step sizes are settings and change history: finer steps,
-more chances, more events), keyed dice (same seed + settings = same story), character
-sheets with dated traits and fading feelings, beliefs and false reports, and ripples to the other sims.
-`planet.js` runs the myth up to the forging, then steps the plates (`tectonics.js`) and the myth together;
-the cosmos applies the myth's ripples (forged star, life sown, sun dimmed, volcanoes, life left to chance),
-and `civ.js` carries Heaven's state into human history (souls, demons, false gods, the line of daughters, Kael).
-Test harnesses: `run_myth.js`, `step_test.js`, `run_world.js`, `run_civ.js` (in the session's build folder).
+The earlier simulations (the first Universe and the fictional world Veyra) were removed on 2026-12-02 and
+exist only in the commit history.
 
 ## Adding a simulation
 

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#07080d">
+<title>Earth</title>
+<style>
+:root { --bg:#07080d; --panel:#11141f; --card:#161a27; --line:#252b3d; --text:#e8ebf3; --dim:#8a91a6; --faint:#5a6178; --accent:#7aa2ff; --u:#b49cff; --w:#5fd4a8; --p:#ffb86b; --bad:#ff7b7b; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html,body { margin:0; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,-apple-system,Roboto,sans-serif; }
+body { padding-bottom:48px; }
+button,select,input,textarea { font:inherit; color:inherit; }
+header { position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 12px 8px; display:flex; align-items:center; gap:8px; border-bottom:1px solid var(--line); }
+.back { width:38px; height:38px; border-radius:11px; display:grid; place-items:center; background:var(--card); border:1px solid var(--line); color:var(--text); text-decoration:none; font-size:22px; flex:none; }
+header h1 { flex:1; margin:0; font-size:18px; font-weight:600; }
+.hbtn { height:38px; min-width:38px; padding:0 12px; border-radius:11px; border:1px solid var(--line); background:var(--card); font-size:15px; flex:none; }
+.hbtn.primary { background:var(--accent); color:#07080d; border-color:var(--accent); font-weight:600; }
+#status { margin:8px 10px 0; padding:8px 11px; border-radius:11px; background:var(--panel); border:1px solid var(--line); font-size:12.5px; color:var(--dim); }
+#status b { color:var(--text); font-weight:600; } #status.div { border-color:#6b4a1c; } #status.div b { color:var(--p); }
+.sim { margin:8px 8px 0; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:10px 12px; cursor:pointer; position:relative; }
+.sim.sel { border-color:var(--c); box-shadow:0 0 0 1px var(--c) inset; }
+.sim.u { --c:var(--u); } .sim.w { --c:var(--w); } .sim.p { --c:var(--p); }
+.sim .top { display:flex; align-items:center; gap:8px; }
+.tag { font-size:10.5px; font-weight:700; letter-spacing:.8px; padding:2px 7px; border-radius:6px; color:var(--c); background:color-mix(in srgb, var(--c) 18%, transparent); flex:none; }
+.stepz { font-size:11px; color:var(--faint); flex:1; }
+.sim select { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:3px 6px; font-size:12px; }
+.when { font-size:21px; font-weight:600; font-variant-numeric:tabular-nums; margin-top:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sub { color:var(--dim); font-size:12.5px; min-height:18px; }
+.stats { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:9px; padding:3px 8px; font-size:12px; white-space:nowrap; } .stat i { font-style:normal; color:var(--dim); margin-right:4px; }
+.dot { width:8px; height:8px; border-radius:50%; background:var(--faint); flex:none; } .dot.run { background:var(--c); box-shadow:0 0 8px var(--c); } .dot.end { background:var(--bad); }
+.tabs { display:flex; gap:4px; margin:12px 8px 0; overflow-x:auto; scrollbar-width:none; } .tabs::-webkit-scrollbar { display:none; }
+.tab { flex:none; padding:7px 13px; border-radius:10px; border:1px solid var(--line); background:var(--card); font-size:13px; } .tab.on { background:var(--c); color:#07080d; border-color:var(--c); font-weight:600; }
+#pane { margin:8px 8px 0; }
+.box { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:11px 12px; margin-bottom:8px; }
+.box h3 { margin:0 0 6px; font-size:13.5px; } .box p { margin:6px 0; color:var(--dim); font-size:13px; } .box li { color:var(--dim); font-size:12.5px; margin:3px 0; }
+.chips { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:5px 10px; font-size:12px; } .chip.on { border-color:var(--c); color:var(--c); }
+.ev { display:flex; gap:9px; padding:8px 2px; border-bottom:1px solid var(--line); } .ev:last-child { border:0; }
+.ev .ic { font-size:18px; width:24px; text-align:center; flex:none; } .ev .tx { flex:1; min-width:0; font-size:13px; } .ev.big .tx { font-weight:600; }
+.ev .wh { font-size:11.5px; color:var(--c); font-variant-numeric:tabular-nums; } .ev .mt { font-size:11.5px; color:var(--faint); margin-top:2px; font-weight:400; }
+.ev .mt b { color:var(--p); font-weight:500; } .ev .mt em { font-style:normal; color:var(--dim); }
+canvas { width:100%; display:block; } .ch { margin-bottom:10px; } .ch h4 { margin:0 0 3px; font-size:12.5px; font-weight:600; } .ch h4 span { color:var(--dim); font-weight:400; }
+label.f { display:block; margin:9px 0 2px; font-size:13px; } .note { font-size:11.5px; color:var(--faint); }
+input[type=number],input[type=text],textarea { width:100%; background:var(--card); border:1px solid var(--line); border-radius:9px; padding:7px 9px; }
+textarea { min-height:130px; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; }
+.ck { display:flex; gap:8px; align-items:flex-start; padding:4px 0; font-size:13px; } .ck input { margin-top:3px; }
+.go { width:100%; margin-top:10px; padding:10px; border-radius:11px; border:0; background:var(--accent); color:#07080d; font-weight:600; }
+code { background:var(--card); padding:1px 5px; border-radius:5px; font-size:12px; } pre { background:var(--card); padding:8px; border-radius:9px; font-size:12px; overflow-x:auto; margin:6px 0; white-space:pre-wrap; }
+.err { color:var(--bad); font-size:12.5px; margin-top:6px; } .leg { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:11.5px; color:var(--dim); margin-top:4px; } .leg i { display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:4px; }
+table.v { width:100%; border-collapse:collapse; font-size:12px; } table.v td { padding:3px 4px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--dim); } table.v td:first-child { color:var(--text); font-family:ui-monospace,monospace; white-space:nowrap; }
+</style>
+</head>
+<body>
+<header><a class="back" href="../../index.html">‹</a><h1>Earth</h1><button class="hbtn" id="restart" title="Start again">↺</button><button class="hbtn primary" id="play">⏸</button></header>
+<div id="status">Loading…</div>
+<div id="cards"></div>
+<div class="tabs" id="tabs"></div>
+<div id="pane"></div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const SIMS = [['universe', 'u', 'UNIVERSE', '1 step = 1 million years'], ['world', 'w', 'WORLD', '1 step = 100,000 years'], ['people', 'p', 'PEOPLE', '1 step = 1 year']];
+const FILES = ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js', 'sim-worker.js'];
+const KEY = 'simlab-earth-v1';
+let cfg = { seed: 1, speeds: { universe: 'auto', world: 'auto', people: 'auto' }, universe: { settings: {}, butterfly: '', prevent: [] }, world: { butterflyMa: '', prevent: [] }, people: { settings: {}, butterfly: '', prevent: [] }, rules: { universe: '', world: '', people: '' } };
+try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) cfg = Object.assign(cfg, s); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cfg)); } catch (e) {} };
+let worker = null, META = null, SNAP = null, EV, HIST, GONE = {}, sel = 'universe', tab = 'events', evAll = false, range = { universe: 0, world: 0, people: 0 }, MAP = null, dirty = true, playing = true;
+
+function fmt(n, d) { if (n == null || !isFinite(n)) return '—'; const a = Math.abs(n); if (a >= 1e12) return n.toExponential(1).replace('e+', '×10^'); if (a >= 1e9) return (n / 1e9).toFixed(2) + ' billion'; if (a >= 1e6) return (n / 1e6).toFixed(a >= 1e7 ? 0 : 1) + ' million'; if (a >= 1e4) return Math.round(n).toLocaleString('en-US'); if (d != null) return n.toFixed(d); return a >= 100 ? String(Math.round(n)) : a >= 1 ? n.toFixed(1) : a === 0 ? '0' : a < 0.001 ? n.toExponential(0) : n.toPrecision(2); }
+const tempK = T => T >= 1e4 ? fmt(T) + ' K' : T >= 10 ? Math.round(T) + ' K' : T < 0.001 ? T.toExponential(0) + ' K' : T.toFixed(2) + ' K';
+
+async function boot() {
+  const src = await Promise.all(FILES.map(f => fetch(f, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(f); return r.text(); })));
+  const url = URL.createObjectURL(new Blob([src.join('\n;\n')], { type: 'application/javascript' }));
+  fetch('data/world.json').then(r => r.json()).then(d => { MAP = d.countries; dirty = true; }).catch(() => {});
+  buildCards();
+  worker = new Worker(url);
+  worker.onmessage = e => { const m = e.data;
+    if (m.type === 'meta') { META = m; start(); renderTabs(); }
+    else if (m.type === 'snap') { SNAP = m; for (const k in m.ev) if (m.ev[k].length) { EV[k].push(...m.ev[k]); EV[k].sorted = false; } for (const k in m.hist) if (m.hist[k].length) HIST[k].push(...m.hist[k]); GONE = m.gone; dirty = true; } };
+  worker.onerror = e => { $('status').innerHTML = '<span class="err">' + esc(e.message || 'The simulation stopped with an error') + '</span>'; };
+  requestAnimationFrame(frame);
+}
+function start() {
+  EV = { universe: [], world: [], people: [] }; HIST = { universe: [], world: [], people: [] }; SNAP = null; GONE = {}; playing = true; $('play').textContent = '⏸';
+  const num = v => v === '' || v == null ? null : +v;
+  worker.postMessage({ type: 'start', speeds: cfg.speeds, opts: { seed: +cfg.seed || 1, rules: cfg.rules,
+    universe: { settings: cfg.universe.settings, butterfly: num(cfg.universe.butterfly), prevent: cfg.universe.prevent },
+    world: { butterflyMa: num(cfg.world.butterflyMa), prevent: cfg.world.prevent },
+    people: { settings: cfg.people.settings, butterfly: num(cfg.people.butterfly), prevent: cfg.people.prevent } } });
+}
+function buildCards() {
+  $('cards').innerHTML = SIMS.map(([k, c, name, stepz]) => `<div class="sim ${c}" id="card-${k}"><div class="top"><span class="dot" id="dot-${k}"></span><span class="tag">${name}</span><span class="stepz">${stepz}</span>
+    <select id="spd-${k}" title="Speed">${[['slow', 'Slow'], ['auto', 'Normal'], ['fast', 'Fast'], ['max', 'Fastest']].map(([v, n]) => `<option value="${v}"${cfg.speeds[k] === v ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
+    <div class="when" id="when-${k}">—</div><div class="sub" id="sub-${k}"></div><div class="stats" id="stats-${k}"></div></div>`).join('');
+  for (const [k] of SIMS) {
+    $('card-' + k).onclick = e => { if (e.target.tagName === 'SELECT' || e.target.tagName === 'OPTION') return; sel = k; if (tab === 'map' && k !== 'people') tab = 'events'; renderTabs(); dirty = true; };
+    $('spd-' + k).onchange = e => { cfg.speeds[k] = e.target.value; save(); worker.postMessage({ type: 'speed', speeds: cfg.speeds }); };
+  }
+}
+function renderTabs() {
+  const c = SIMS.find(s => s[0] === sel)[1];
+  for (const [k] of SIMS) $('card-' + k).classList.toggle('sel', k === sel);
+  const list = [['events', 'Events'], ...(sel === 'people' ? [['map', 'Map']] : []), ['charts', 'Charts'], ['rules', 'Rules'], ['settings', 'Settings'], ['about', 'About']];
+  $('tabs').innerHTML = list.map(([id, n]) => `<button class="tab${tab === id ? ' on' : ''}" data-t="${id}" style="--c:var(--${c})">${n}</button>`).join('');
+  $('tabs').querySelectorAll('.tab').forEach(b => b.onclick = () => { tab = b.dataset.t; renderTabs(); });
+  $('pane').style.setProperty('--c', `var(--${c})`);
+  paneBuilt = null; dirty = true;
+}
+const stat = (l, v) => `<span class="stat"><i>${l}</i>${v}</span>`;
+function renderCards() {
+  const s = SNAP; if (!s) return;
+  const set = (k, when, sub, stats, state) => { $('when-' + k).textContent = when; $('sub-' + k).textContent = sub; $('stats-' + k).innerHTML = stats; $('dot-' + k).className = 'dot ' + state; };
+  const st = (k, ended) => ended ? 'end' : s.active === k && s.playing ? 'run' : '';
+  const U = s.U; set('universe', U.age + ' after the Big Bang', U.ended ? 'Ended: ' + U.ended : U.sunPhase ? 'The Sun: ' + U.sunPhase : 'No Sun yet',
+    stat('Space', tempK(U.T)) + stat('Size', (U.a >= 100 || U.a < 0.001 ? U.a.toExponential(1).replace('e+', '×10^').replace('e-', '×10^-') : U.a.toPrecision(3)) + '× today') + stat('Star birth', U.sfr > 0 ? (U.sfr * 100).toFixed(U.sfr < 0.1 ? 1 : 0) + '% of peak' : 'none') + (U.sunL != null ? stat('Sun', U.sunL.toFixed(2) + '× today') : ''), st('universe', U.ended));
+  const W = s.W; if (!W) set('world', 'Waiting', 'Starts when the Universe forms the Earth', '', ''); else set('world', W.when, W.ended ? 'Ended: ' + W.ended : W.stage[0].toUpperCase() + W.stage.slice(1),
+    stat('Temp', Math.round(W.T) + ' °C') + stat('CO₂', fmt(W.co2) + ' ppm') + stat('Oxygen', (W.o2 < 0.1 ? W.o2 < 0.001 ? '~0' : W.o2.toFixed(2) : W.o2.toFixed(1)) + '%') + stat('Diversity', Math.round(W.life)) + stat('Day', W.day.toFixed(1) + ' h'), st('world', W.ended));
+  const P = s.P; if (!P) set('people', 'Waiting', W && W.ended ? 'People never appeared on this Earth' : 'Starts when the World evolves Homo sapiens', '', ''); else set('people', P.when, P.alive ? fmt(P.pop) + ' people' : 'Ended. ' + (P.ended || ''),
+    P.alive ? stat('CO₂', Math.round(P.co2) + ' ppm') + stat('Temp', (P.temp >= 0 ? '+' : '') + P.temp.toFixed(1) + ' °C') + stat('Sea', (P.sea >= 0 ? '+' : '') + Math.round(P.sea) + ' m') + stat('Income', '$' + fmt(P.gdp)) + stat('Life', P.lifeExp.toFixed(0) + ' yr') : stat('Peak', fmt(P.peak) + ' in ' + P.peakWhen), st('people', !P.alive));
+  // overall
+  const divs = [['Universe', U.div], ['World', W && W.div], ['People', P && P.div]].filter(d => d[1]);
+  const el = $('status'); el.className = divs.length ? 'div' : '';
+  el.innerHTML = (divs.length ? `<b>Diverged from real history.</b> ${divs.map(([n, d]) => `${n}: ${esc(d.cause)} (${esc(d.when)})`).join('. ')}. From there chance falls differently.` : `<b>Following the real record.</b> Every event so far happened, at this date. Change a setting, prevent an event or add a rule and history will branch.`)
+    + (s.done ? ' <b>The run is complete.</b>' : '') + Object.entries(s.ruleErr || {}).map(([k, e]) => `<div class="err">Rule error in ${k}: ${esc(e)}</div>`).join('');
+}
+// ---------- panes ----------
+let paneBuilt = null, evCount = -1;
+function renderPane() {
+  const key = sel + ':' + tab;
+  if (tab === 'events') return paneEvents(key);
+  if (tab === 'charts') return paneCharts(key);
+  if (tab === 'map') return paneMap(key);
+  if (paneBuilt === key) return; paneBuilt = key;
+  if (tab === 'rules') paneRules(); else if (tab === 'settings') paneSettings(); else paneAbout();
+}
+function paneEvents(key) {
+  const list = EV[sel]; if (!list.sorted) { list.sort((a, b) => a.t - b.t); list.sorted = true; }
+  const sig = list.length + ':' + evAll + ':' + (GONE[sel] || []).length;
+  if (paneBuilt === key && evCount === sig) return; paneBuilt = key; evCount = sig;
+  const shown = (evAll ? list : list.filter(e => e.big || e.kind === 'rule')), cut = shown.slice(-300).reverse(), gone = GONE[sel] || [];
+  $('pane').innerHTML = `<div class="chips"><button class="chip${!evAll ? ' on' : ''}" id="evKey">Key events</button><button class="chip${evAll ? ' on' : ''}" id="evAll">All ${list.length}</button></div>
+    <div class="box">${cut.length ? cut.map(e => `<div class="ev${e.big ? ' big' : ''}"><div class="ic">${e.icon || '•'}</div><div class="tx"><div class="wh">${esc(e.when)}</div>${esc(e.text)}
+      <div class="mt">${e.kind === 'rule' ? '<em>your rule</em>' : e.gen ? '<b>not in the real record</b> · drawn from real-world rates' : e.kind === 'chance' ? '<em>chance</em> · it happened, but did not have to' : e.why.length ? '<em>because of:</em> ' + e.why.map(esc).join('; ') : ''}${e.late ? ` · <b>${esc(e.late)}</b>` : ''}${e.src ? ' · ' + esc(e.src) : ''}</div></div></div>`).join('') : '<p style="color:var(--dim);margin:4px 0">Nothing yet.</p>'}
+    ${shown.length > 300 ? `<p class="note">Showing the latest 300 of ${shown.length}.</p>` : ''}</div>
+    ${gone.length ? `<div class="box"><h3>In the real record, but not in this run</h3>${gone.slice(0, 80).map(g => `<div class="ev"><div class="ic">✖️</div><div class="tx">${esc(g.what)}<div class="mt">${esc(g.why)}</div></div></div>`).join('')}</div>` : ''}`;
+  $('evKey').onclick = () => { evAll = false; dirty = true; }; $('evAll').onclick = () => { evAll = true; dirty = true; };
+}
+const RANGES = {
+  universe: [['All of time', null], ['To today', h => h.t <= META.NOW * 1.02], ['Next 10 billion years', h => h.t >= META.NOW * 0.98 && h.t <= META.NOW + 1.05e10]],
+  world: [['All', null], ['Last 600 million years', h => h.ma <= 600 && h.ma >= -1], ['Last 70 million years', h => h.ma <= 70 && h.ma >= -0.5], ['The future', h => h.ma <= 1]],
+  people: [['All', null], ['Since farming', h => h.y >= -10000 && h.y <= 2400], ['1500 to 2300', h => h.y >= 1500 && h.y <= 2300], ['The future', h => h.y >= 1990]],
+};
+function chartDefs() {
+  const R = META.regions;
+  if (sel === 'universe') { const lx = range.universe === 0; const x = h => lx ? Math.log10(h.t) : h.t / 1e9, xf = lx ? v => '10^' + Math.round(v) + ' yr' : v => v.toFixed(1) + ' Gyr';
+    return [{ t: 'Temperature of space', u: 'kelvin', x, xf, s: [[h => h.T, '#b49cff']], log: true }, { t: 'Star birth', u: 'share of the peak rate', x, xf, s: [[h => h.sfr, '#ffd27a']] }, { t: 'Brightness of the Sun', u: 'today = 1', x, xf, s: [[h => h.sunL, '#ffb86b']], ymax: 3 }]; }
+  if (sel === 'world') { const x = h => -h.ma, xf = v => Math.abs(v) >= 1000 ? (v / 1000).toFixed(1) + ' Gyr' : Math.round(v) + ' Myr';
+    return [{ t: 'Average temperature', u: '°C', x, xf, s: [[h => h.T, '#ff8a65']], ymin: -30, ymax: 70 }, { t: 'Carbon dioxide', u: 'parts per million', x, xf, s: [[h => h.co2, '#9aa4bd']], log: true }, { t: 'Oxygen', u: '% of the air', x, xf, s: [[h => h.o2, '#6fb5ff']] }, { t: 'Diversity of animal life', u: 'today = 100', x, xf, s: [[h => h.life, '#5fd4a8']] }]; }
+  const x = h => h.y, xf = v => Math.abs(v) >= 20000 ? Math.round(v / 1000) + 'k' : String(Math.round(v)), lg = range.people < 2;
+  return [{ t: 'People', u: lg ? 'log scale' : 'billions', x, xf, s: [[h => lg ? h.pop : h.pop / 1e9, '#ffffff']], log: lg, ymin: lg ? 1e4 : 0 },
+    { t: 'People by region', u: lg ? 'log scale' : 'billions', x, xf, s: R.map((r, i) => [h => lg ? h.r[i] : h.r[i] / 1e9, r.color]), log: lg, ymin: lg ? 1e3 : 0, leg: R.map(r => [r.name, r.color]) },
+    { t: 'Carbon dioxide', u: 'parts per million', x, xf, s: [[h => h.co2, '#9aa4bd']] }, { t: 'Global temperature', u: '°C compared with 1750', x, xf, s: [[h => h.temp, '#ff8a65']] },
+    { t: 'Average income', u: '2011 dollars a year', x, xf, s: [[h => h.gdp, '#8fc45a']] }, { t: 'Life expectancy', u: 'years', x, xf, s: [[h => h.life, '#6fb5ff']] }];
+}
+function paneCharts(key) {
+  const defs = chartDefs();
+  if (paneBuilt !== key) { paneBuilt = key;
+    $('pane').innerHTML = `<div class="chips">${RANGES[sel].map((r, i) => `<button class="chip${range[sel] === i ? ' on' : ''}" data-r="${i}">${r[0]}</button>`).join('')}</div><div class="box">${defs.map((d, i) => `<div class="ch"><h4>${d.t} <span>${d.u}</span></h4><canvas id="ch${i}" height="130"></canvas>${d.leg ? `<div class="leg">${d.leg.map(([n, c]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>` : ''}</div>`).join('')}</div>`;
+    $('pane').querySelectorAll('.chip').forEach(b => b.onclick = () => { range[sel] = +b.dataset.r; paneBuilt = null; dirty = true; }); }
+  const f = RANGES[sel][range[sel]][1]; let h = f ? HIST[sel].filter(f) : HIST[sel];
+  if (h.length > 1500) { const k = Math.ceil(h.length / 1500); h = h.filter((_, i) => i % k === 0 || i === h.length - 1); }
+  defs.forEach((d, i) => drawChart($('ch' + i), d, h));
+}
+function drawChart(cv, d, h) {
+  const dpr = Math.min(2, devicePixelRatio || 1), W = cv.clientWidth, H = 130; if (!W) return;
+  if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + 'px'; }
+  const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  const L = 44, Rr = 6, T = 6, B = 18; g.font = '10px system-ui'; g.fillStyle = '#5a6178'; g.strokeStyle = '#252b3d'; g.lineWidth = 1;
+  if (h.length < 2) { g.fillText('Not reached yet', L, H / 2); return; }
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity; const ty = v => d.log ? Math.log10(Math.max(v, d.ymin || 1e-6)) : v;
+  for (const p of h) { const x = d.x(p); if (!isFinite(x)) continue; if (x < x0) x0 = x; if (x > x1) x1 = x; for (const [f] of d.s) { let v = f(p); if (v == null || !isFinite(v)) continue; if (d.ymax != null) v = Math.min(v, d.ymax); if (d.ymin != null && !d.log) v = Math.max(v, d.ymin); v = ty(v); if (v < y0) y0 = v; if (v > y1) y1 = v; } }
+  if (!isFinite(y0)) { g.fillText('Not reached yet', L, H / 2); return; }
+  if (y1 - y0 < 1e-9) { y1 += 1; y0 -= d.log ? 1 : 0; } if (x1 === x0) x1 = x0 + 1;
+  const pad = (y1 - y0) * 0.06; y1 += pad; if (y0 >= 0 && y0 < (y1 - y0) * 0.35 && !d.log) y0 = 0; else y0 -= pad;
+  const X = x => L + (x - x0) / (x1 - x0) * (W - L - Rr), Y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+  for (let i = 0; i <= 3; i++) { const v = y0 + (y1 - y0) * i / 3, y = Y(v); g.beginPath(); g.moveTo(L, y); g.lineTo(W - Rr, y); g.stroke(); g.textAlign = 'right'; g.fillText(d.log ? fmt(Math.pow(10, v)) : fmt(v), L - 4, y + 3); }
+  for (let i = 0; i <= 3; i++) { const x = x0 + (x1 - x0) * i / 3; g.textAlign = i === 0 ? 'left' : i === 3 ? 'right' : 'center'; g.fillText(d.xf(x), X(x), H - 4); }
+  for (const [f, col] of d.s) { g.strokeStyle = col; g.lineWidth = 1.6; g.beginPath(); let on = false;
+    for (const p of h) { let v = f(p); const x = d.x(p); if (v == null || !isFinite(v) || !isFinite(x) || (d.log && v <= 0)) { on = false; continue; } if (d.ymax != null) v = Math.min(v, d.ymax); if (d.ymin != null) v = Math.max(v, d.ymin); const px = X(x), py = Y(ty(v)); if (on) g.lineTo(px, py); else { g.moveTo(px, py); on = true; } }
+    g.stroke(); }
+}
+let mapPaths = null, mapW = 0;
+function paneMap(key) {
+  if (paneBuilt !== key) { paneBuilt = key; mapPaths = null; $('pane').innerHTML = `<div class="box"><canvas id="map"></canvas><div id="mapLeg" style="margin-top:8px"></div><p class="note">Coloured by the ten regions the record is kept for. Brighter means more people. Borders are today's, for orientation only.</p></div>`; }
+  const cv = $('map'), P = SNAP && SNAP.P; if (!MAP || !cv.clientWidth) return;
+  const dpr = Math.min(2, devicePixelRatio || 1), W = cv.clientWidth, H = Math.round(W * 0.5);
+  if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + 'px'; mapPaths = null; }
+  if (!mapPaths) { mapPaths = MAP.map(c => { const path = new Path2D(); for (const poly of c.poly) for (const ring of poly) { let pl = null; ring.forEach(([lon, lat], i) => { const x = (lon + 180) / 360 * W, y = (84 - lat) / 144 * H; if (i === 0 || (pl !== null && Math.abs(lon - pl) > 180)) path.moveTo(x, y); else path.lineTo(x, y); pl = lon; }); path.closePath(); } return [path, regionOf(c)]; }); }
+  const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#070a12'; g.fillRect(0, 0, W, H);
+  const col = {}; for (const r of META.regions) { const n = P ? P.regions[r.id] : 0; col[r.id] = n > 0 ? [r.color, Math.max(0.18, Math.min(1, (Math.log10(n) - 3) / 6.3))] : null; }
+  for (const [path, r] of mapPaths) { const c = col[r]; g.globalAlpha = 1; g.fillStyle = '#1a1f2e'; g.fill(path); if (c) { g.globalAlpha = c[1]; g.fillStyle = c[0]; g.fill(path); } g.globalAlpha = 1; g.strokeStyle = '#070a12'; g.lineWidth = 0.4; g.stroke(path); }
+  $('mapLeg').innerHTML = `<div class="leg" style="display:grid;grid-template-columns:1fr 1fr;gap:4px 10px">${META.regions.map(r => `<span><i style="background:${r.color}"></i>${r.name}: <b style="color:var(--text)">${P && P.regions[r.id] > 0 ? fmt(P.regions[r.id]) : 'nobody yet'}</b></span>`).join('')}</div>`;
+}
+function regionOf(c) { const s = c.sub || '', r = c.region || ''; if (s === 'Northern Africa' || s === 'Western Asia') return 'MEA'; if (r === 'Africa') return 'AFR'; if (r === 'Europe') return 'EUR'; if (s === 'Central Asia') return 'CAS'; if (s === 'Southern Asia') return 'SAS'; if (s === 'Eastern Asia') return 'EAS'; if (s === 'South-Eastern Asia') return 'SEA'; if (r === 'Oceania') return 'OCE'; if (s === 'South America') return 'SAM'; if (r === 'Americas') return 'NAM'; return null; }
+const EXAMPLES = {
+  universe: 'AT AGE 9 billion THEN sunBoost = 1.05\nIF sunPhase == "red giant" THEN log "The Sun is a red giant"',
+  world: 'AT YEAR -100 million THEN impact = 15\nAT YEAR -70 million THEN prevent = "Chicxulub impact"\nONCE IF oxygen > 25 THEN log "Oxygen above 25%: {oxygen}"',
+  people: 'AT YEAR 1340 THEN prevent = "Black Death"\nAT YEAR 2030 THEN plague = 0.1\nEACH REGION IF id == "EUR" AND year == 1600 THEN loss = 0.3\nONCE IF population > 5 billion THEN log "Five billion in {year}"',
+};
+function paneRules() {
+  const v = META.vocab[sel], row = ([k, d, w]) => `<tr><td>${k}${w ? ' ✎' : ''}</td><td>${esc(d)}</td></tr>`;
+  $('pane').innerHTML = `<div class="box"><h3>Rules for ${sel === 'universe' ? 'the Universe' : sel === 'world' ? 'the World' : 'People'}</h3>
+    <p>The simulation follows the real record by itself and needs no rules. A rule is a "what if": it changes something, and from that moment history branches.</p>
+    <textarea id="rulesTx" spellcheck="false" placeholder="${esc(EXAMPLES[sel])}">${esc(cfg.rules[sel] || '')}</textarea>
+    ${SNAP && SNAP.ruleErr && SNAP.ruleErr[sel] ? `<div class="err">${esc(SNAP.ruleErr[sel])}</div>` : ''}
+    <button class="go" id="rulesGo">Save and start again</button></div>
+    <div class="box"><h3>How to write one</h3><pre>${esc(EXAMPLES[sel])}</pre><p>Start with <code>IF</code>, <code>ONCE IF</code>, <code>AT ${v.timeVar.toUpperCase()}</code> (${esc(v.timeHelp)}), <code>EVERY n YEARS</code>${v.scopes.length ? ' or <code>EACH REGION</code>' : ''}, then <code>THEN</code> and what to do. Numbers can be words: <code>66 million</code>. <code>log "text"</code> writes to the events; <code>stop</code> pauses.</p></div>
+    <div class="box"><h3>What a rule can read (✎ = can also change)</h3><table class="v">${v.globals.map(row).join('')}</table>${v.scopes.map(([s, vars]) => `<h3 style="margin-top:10px">Inside EACH ${s.toUpperCase()}</h3><table class="v">${vars.map(row).join('')}</table>`).join('')}</div>`;
+  $('rulesGo').onclick = () => { cfg.rules[sel] = $('rulesTx').value; save(); start(); tab = 'events'; renderTabs(); };
+}
+function paneSettings() {
+  const names = META.names[sel], c = cfg[sel], prev = new Set(c.prevent || []);
+  let h = `<div class="box"><h3>Settings for ${sel === 'universe' ? 'the Universe' : sel === 'world' ? 'the World' : 'People'}</h3><p>The defaults are the measured values, and with them the run replays real history. Changing anything here is the first flap of a butterfly's wings.</p>`;
+  if (sel === 'universe') h += META.uSettings.map(([id, name, def, min, max, st, unit, note]) => `<label class="f">${name}${unit ? ' (' + unit + ')' : ''}</label><input type="number" data-set="${id}" value="${c.settings[id] ?? def}" min="${min}" max="${max}" step="${st}"><div class="note">${esc(note)}. Real value: ${def}</div>`).join('');
+  if (sel === 'people') h += META.pSettings.map(s => `<label class="f">${s.name} (${s.unit})</label><input type="number" data-set="${s.id}" value="${c.settings[s.id] ?? s.def}" min="${s.min}" max="${s.max}" step="any"><div class="note">${esc(s.note)} Default: ${s.def}</div>`).join('');
+  h += sel === 'universe' ? `<label class="f">A butterfly: one tiny difference at this age (years after the Big Bang)</label><input type="text" id="bf" value="${esc(c.butterfly ?? '')}" placeholder="none, e.g. 5000000000"><div class="note">Nothing visible changes at that moment, but chance events more than 100 million years later fall differently.</div>`
+    : sel === 'world' ? `<label class="f">A butterfly: one tiny difference this many million years ago</label><input type="text" id="bf" value="${esc(c.butterflyMa ?? '')}" placeholder="none, e.g. 300"><div class="note">Asteroid orbits and eruptions stay predictable for about 50 million years; after that, chance falls differently.</div>`
+    : `<label class="f">A butterfly: one tiny difference in this year (negative = BCE)</label><input type="text" id="bf" value="${esc(c.butterfly ?? '')}" placeholder="none, e.g. 1000"><div class="note">Within about 25 years, births, plagues and wars all fall differently.</div>`;
+  h += `<label class="f">Dice (shared by all three)</label><input type="number" id="seed" value="${cfg.seed}" min="1" step="1"><div class="note">Only matters once history has diverged, and for the future. Another number gives another roll of the same real-world odds.</div></div>`;
+  if (names.length) h += `<div class="box"><h3>Prevent a real event</h3><p>Tick one and it never happens. Everything that followed from it must find another cause, or never happen either.</p>${names.map(n => `<label class="ck"><input type="checkbox" data-prev="${esc(n.name)}"${prev.has(n.name) ? ' checked' : ''}><span>${esc(n.name)} <span class="note">${n.kind === 'chance' ? 'chance' : 'caused'}</span></span></label>`).join('')}</div>`;
+  h += `<button class="go" id="setGo">Save and start again</button><button class="go" id="setReset" style="background:var(--card);color:var(--text);border:1px solid var(--line)">Back to the real world (clear all changes)</button>`;
+  $('pane').innerHTML = h;
+  $('setGo').onclick = () => {
+    if (c.settings) $('pane').querySelectorAll('[data-set]').forEach(i => { const v = parseFloat(i.value); if (isFinite(v)) c.settings[i.dataset.set] = v; });
+    const b = $('bf').value.trim().replace(/,/g, ''), bv = b === '' || !isFinite(+b) ? '' : +b; if (sel === 'world') c.butterflyMa = bv; else c.butterfly = bv;
+    c.prevent = [...$('pane').querySelectorAll('[data-prev]')].filter(i => i.checked).map(i => i.dataset.prev);
+    cfg.seed = Math.max(1, Math.round(+$('seed').value) || 1); save(); start(); tab = 'events'; renderTabs();
+  };
+  $('setReset').onclick = () => { cfg.seed = 1; cfg.universe = { settings: {}, butterfly: '', prevent: [] }; cfg.world = { butterflyMa: '', prevent: [] }; cfg.people = { settings: {}, butterfly: '', prevent: [] }; cfg.rules = { universe: '', world: '', people: '' }; save(); start(); tab = 'events'; renderTabs(); };
+}
+function paneAbout() {
+  const what = { universe: 'The Universe is the main simulation. It runs from the Big Bang in steps of one million years (events inside the first million years are logged at their true times within the first step). After 200 billion years, when little changes, the steps lengthen. When the Earth forms, it starts the World.',
+    world: 'The World is the Earth, from its formation 4.54 billion years ago, in steps of 100,000 years. It takes the Sun\'s brightness from the Universe. When Homo sapiens has evolved, it starts People.',
+    people: 'People is humanity, in steps of one year, from the first Homo sapiens 300,000 years ago. It takes ice ages, eruptions and impacts from the World, and gives back the changes people make to the air.' }[sel];
+  $('pane').innerHTML = `<div class="box"><h3>What this is</h3><p>${what}</p><p>It holds ${META.counts[sel]} dated events from the real record, each marked as chance or as the result of earlier events.</p></div>
+  <div class="box"><h3>How it works</h3>
+    <p><b style="color:var(--text)">Real data.</b> Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</p>
+    <p><b style="color:var(--text)">Cause and effect.</b> Every event is either chance (an asteroid, a plague: it happened, but did not have to) or caused (it follows from earlier events after the real gap of time, once its conditions hold). If a cause comes late, so does everything after it. If a cause never comes, neither do its effects.</p>
+    <p><b style="color:var(--text)">The butterfly effect.</b> Once anything differs from the record, chance is only predictable for a while. Past that horizon the real chance events are dropped and new ones are drawn from measured rates (how often asteroids of each size strike, how often great plagues and wars have come), and the gaps between causes and effects are drawn afresh.</p>
+    <p><b style="color:var(--text)">The future.</b> After today there is no record. The run follows published projections and the same measured rates. It is one possible future, not a forecast, and it invents no technology.</p></div>
+  <div class="box"><h3>Limits you should know</h3><ul style="margin:0;padding-left:18px">
+    <li>Figures are rounded from published reconstructions. Older ones (early Earth, populations before 1800) are uncertain, and scholars disagree about some.</li>
+    <li>When history diverges, events keep their real names and descriptions (the "Industrial Revolution" still "begins in Britain"); only their timing and consequences change.</li>
+    <li>After 2100 the population figures simply hold near the last UN projection. Nobody knows better.</li>
+    <li>What a world without a given event would look like is modelled, not known.</li></ul></div>
+  <div class="box"><h3>Sources</h3><ul style="margin:0;padding-left:18px">${META.sources[sel].map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
+}
+function frame() { if (dirty && META) { dirty = false; try { renderCards(); renderPane(); } catch (e) { console.error(e); } } requestAnimationFrame(frame); }
+$('play').onclick = () => { playing = !playing; worker.postMessage({ type: playing ? 'play' : 'pause' }); $('play').textContent = playing ? '⏸' : '▶'; };
+$('restart').onclick = () => start();
+addEventListener('resize', () => { paneBuilt = null; dirty = true; });
+boot().catch(e => { $('status').innerHTML = '<span class="err">Could not load: ' + esc(e.message) + '</span>'; });
+</script>
+</body>
+</html>

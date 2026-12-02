@@ -1,4 +1,4 @@
-// Rule language shared by the Cosmos and Humanity simulations.
+// Rule language shared by the three simulations.
 //
 //   IF warming > 2 THEN cleanGrowth += 1
 //   AT YEAR 2040 THEN dust = 30; log "Asteroid!"          (Humanity: calendar year, negative = BCE)
@@ -136,7 +136,7 @@ function make(vocab) {
           next();
           if (is('id') && /^(year|age)$/i.test(peek().v)) {
             const w = next().v.toLowerCase();
-            if (w !== vocab.timeVar) throw new RuleError(vocab.timeVar === 'age' ? 'Cosmos rules use AT AGE (years since the Big Bang)' : 'Humanity rules use AT YEAR (calendar year)', line);
+            if (w !== vocab.timeVar) throw new RuleError('Rules here use AT ' + vocab.timeVar.toUpperCase() + (vocab.timeHelp ? ' (' + vocab.timeHelp + ')' : ''), line);
           }
           if (!is('num') && !is('op', '-')) throw new RuleError('Write AT ' + vocab.timeVar.toUpperCase() + ' <number>', line);
           const neg = is('op', '-') ? (next(), -1) : 1; r.at = neg * number(); head = true;

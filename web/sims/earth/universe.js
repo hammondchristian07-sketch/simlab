@@ -1,0 +1,196 @@
+// UNIVERSE — the main simulation. One step is one million years.
+//
+// Real physics and measured values only:
+//   • Expansion: the Friedmann equation with the Planck 2018 parameters (H0 67.66 km/s/Mpc, matter 31.11%,
+//     dark energy 68.89%, radiation 0.0092%), which gives an age today of 13.79 billion years.
+//   • Stars: the measured cosmic star-formation history (Madau & Dickinson 2014).
+//   • The Sun: born 4.567 billion years ago; its brightness follows the standard solar model
+//     (Sackmann, Boothroyd & Kraemer 1993; Schröder & Smith 2008 for the red-giant end).
+//   • The far future: Adams & Laughlin (1997). Those entries are theory, not observation, and say so.
+// Everything inside the first million years (the first second, the first atoms) happens inside step 1 and is
+// logged at its true time. After 200 billion years the steps lengthen (2% of the age each), because a
+// million-year step can never reach the end of the universe.
+// When the Earth forms, the Universe calls on the World simulation.
+(function (G) {
+'use strict';
+const { Graph } = G.Core;
+const YR = 3.15576e7, H0U = 1 / 3.0857e19 * YR;      // (km/s/Mpc) → 1/yr
+const STEP = 1e6, COARSE_AFTER = 2e11;
+const SETTINGS = [
+  ['H0', 'Hubble constant', 67.66, 40, 100, 0.01, 'km/s/Mpc', 'Measured (Planck 2018). How fast space expands today'],
+  ['omegaM', 'Matter', 0.3111, 0.05, 1.5, 0.0001, 'of critical density', 'Measured. Ordinary plus dark matter'],
+  ['omegaL', 'Dark energy', 0.6889, -0.5, 1.5, 0.0001, 'of critical density', 'Measured. Negative values make the universe collapse again'],
+  ['w', 'Dark energy pressure (w)', -1, -1.5, -0.5, 0.01, '', 'Measured to be about −1 (a cosmological constant). Below −1 ends in a Big Rip'],
+];
+const DEFAULTS = Object.fromEntries(SETTINGS.map(s => [s[0], s[2]]));
+const OMEGA_R = 9.15e-5;
+
+// The Sun's life (age in Gyr; luminosity and radius in today's Suns; mass in Suns)
+const SUN_TRACK = [
+  [0, 0.70, 0.89, 1, 'main sequence'], [1, 0.76, 0.91, 1, 'main sequence'], [2, 0.81, 0.93, 1, 'main sequence'], [3, 0.87, 0.95, 1, 'main sequence'],
+  [4.57, 1.00, 1.00, 1, 'main sequence'], [6, 1.13, 1.06, 1, 'main sequence'], [8, 1.37, 1.19, 1, 'main sequence'], [9, 1.55, 1.27, 1, 'main sequence'],
+  [10, 1.80, 1.37, 1, 'main sequence'], [10.9, 2.20, 1.60, 0.995, 'subgiant'], [11.6, 2.70, 2.30, 0.99, 'subgiant'],
+  [12.0, 34, 20, 0.95, 'red giant'], [12.1, 400, 90, 0.85, 'red giant'], [12.167, 2730, 256, 0.668, 'red giant'],
+  [12.168, 44, 10, 0.668, 'helium burning'], [12.28, 50, 11, 0.66, 'helium burning'], [12.31, 900, 70, 0.62, 'asymptotic giant'],
+  [12.33, 5200, 180, 0.56, 'asymptotic giant'], [12.3305, 3000, 0.1, 0.54, 'planetary nebula'], [12.335, 100, 0.012, 0.54, 'white dwarf'],
+  [12.4, 1, 0.012, 0.54, 'white dwarf'], [13.5, 0.01, 0.012, 0.54, 'white dwarf'], [20, 3e-4, 0.012, 0.54, 'white dwarf'],
+  [1000, 1e-5, 0.012, 0.54, 'white dwarf'], [1e6, 1e-9, 0.012, 0.54, 'black dwarf'],
+];
+function sunAt(ageYr) {
+  const u = ageYr / 1e9; let i = 1; while (i < SUN_TRACK.length - 1 && SUN_TRACK[i][0] < u) i++;
+  const a = SUN_TRACK[i - 1], b = SUN_TRACK[i], f = Math.max(0, Math.min(1, (u - a[0]) / (b[0] - a[0])));
+  const lg = (x, y) => Math.pow(10, Math.log10(x) + (Math.log10(y) - Math.log10(x)) * f);
+  return { L: lg(a[1], b[1]), R: lg(a[2], b[2]), M: a[3] + (b[3] - a[3]) * f, phase: f > 0.5 ? b[4] : a[4] };
+}
+
+function H2(c, x) { const e = k => Math.exp(Math.min(700, k * x)); return c.H0 * c.H0 * (OMEGA_R * e(-4) + c.oM * e(-3) + c.oK * e(-2) + c.oL * e(-3 * (1 + c.w))); }
+// measured star-formation rate density (solar masses per year per cubic megaparsec) at scale factor a
+function sfrAt(c, a) {
+  const z1 = 1 / a; if (z1 > 26) return 0;
+  let s = 0.015 * Math.pow(z1, 2.7) / (1 + Math.pow(z1 / 2.9, 5.6));
+  if (z1 > 21) s *= (26 - z1) / 5;
+  return s * c.galaxy;
+}
+// move the expansion forward by dt years (midpoint steps small enough that H·ds ≤ 0.01), noting crossings
+function expand(c, dt, onSub) {
+  let rem = dt;
+  while (rem > 0 && !c.ended) {
+    const h2 = H2(c, c.lna);
+    if (h2 <= 0 && c.sign > 0) { c.sign = -1; c.lna -= 1e-6; c.g.note(c.t, '↩️', 'The expansion stops. The universe begins to fall back on itself', { big: true }); }
+    const H = Math.max(Math.sqrt(Math.max(0, h2)), c.sign < 0 ? 1e-3 * c.H0 : 1e-30);
+    // once a cosmological constant is all that matters, the expansion is a pure exponential: no small steps needed
+    if (c.w === -1 && c.sign > 0 && c.oL > 0 && c.oL * c.H0 * c.H0 > 0.999999 * h2) { c.lna += H * rem; c.t += rem; rem = 0; break; }
+    const ds = Math.min(rem, 0.01 / H);
+    const mid = c.lna + c.sign * H * ds / 2, Hm = Math.max(Math.sqrt(Math.max(0, H2(c, mid))), c.sign < 0 ? 1e-3 * c.H0 : 1e-30);
+    const before = c.lna; c.lna += c.sign * Hm * ds; c.t += ds; rem -= ds;
+    if (onSub) onSub(before, c.lna, c.t - ds, c.t);
+    if (c.w < -1 && c.lna > 250) c.ended = 'Big Rip';
+    if (c.sign < 0 && c.lna < -45) c.ended = 'Big Crunch';
+  }
+}
+const SEC = 1 / YR, MIN = 60 / YR;
+// The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
+// universe reaches today's size), so the real "years ago" dates below can be placed.
+function record(NOW) {
+  const ago = y => NOW - y;
+  return [
+    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: 'The Big Bang. Before 10⁻⁴³ seconds physics as we know it does not apply', src: 'theory' },
+    { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', sigma: 0, icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
+    { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', sigma: 0, icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
+    { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', sigma: 0, icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
+    { id: 'neutrinos', t: 1 * SEC, kind: 'caused', after: 'hadrons', sigma: 0, icon: '👻', text: 'Neutrinos stop interacting and stream freely, as they still do' },
+    { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', sigma: 0, icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
+    // matter–radiation equality and the first atoms are found from the expansion itself (see step)
+    { id: 'firststars', t: 1.29e8, open: true, icon: '⭐', big: true, text: 'The first stars ignite: huge, hot and short-lived, made of hydrogen and helium only' },
+    { id: 'milkyway', t: ago(13.6e9), kind: 'caused', after: 'firststars', sigma: 0.3, icon: '🌀', text: 'The Milky Way begins to assemble: its oldest known stars date from this time' },
+    { id: 'galaxies', t: 2.9e8, kind: 'caused', after: 'firststars', sigma: 0.2, icon: '🌌', text: 'Bright galaxies already exist (the most distant confirmed by the James Webb telescope is seen at this age)', src: 'JADES-GS-z14-0' },
+    { id: 'reion', t: 6.91e8, open: true, icon: '💡', text: 'Starlight has stripped the electrons from half the hydrogen between the galaxies: the universe is becoming transparent again (reionisation)' },
+    { id: 'thickdisc', t: ago(12.8e9), kind: 'caused', after: 'milkyway', sigma: 0.2, icon: '🌀', text: 'The Milky Way\'s thick disc of stars forms' },
+    { id: 'noon', t: 3.51e9, open: true, icon: '🌞', big: true, text: 'Cosmic noon: stars are forming faster than at any time before or since' },
+    { id: 'gse', t: ago(10e9), kind: 'chance', name: 'Gaia-Enceladus merger', needs: ['milkyway'], icon: '💫', text: 'A dwarf galaxy (Gaia–Sausage–Enceladus) collides with the young Milky Way and is absorbed. Its stars still orbit in our halo' },
+    { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', sigma: 0.2, icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
+    { id: 'accel', t: 7.64e9, open: true, icon: '🚀', big: true, text: 'Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up' },
+    { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', sigma: 0.15, cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
+    { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', sigma: 0, icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
+    { id: 'lambda', t: 1.023e10, open: true, icon: '🌑', text: 'Dark energy now outweighs all the matter in the universe' },
+    { id: 'today', t: NOW, kind: 'caused', after: 'planck', sigma: 0, icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
+    { id: 'andromeda', t: NOW + 4.5e9, kind: 'caused', after: 'milkyway', needs: ['today'], sigma: 0.02, icon: '💞', text: 'The Milky Way and the Andromeda galaxy meet and begin to merge (the measured motions make this likely but not certain)', src: 'van der Marel et al. 2012; Sawala et al. 2025' },
+    { id: 'isolated', t: NOW + 1.5e11, kind: 'caused', after: 'accel', sigma: 0, icon: '🫥', text: 'Every galaxy beyond our own merged group has been carried out of sight by the expansion. The sky beyond is empty', src: 'Nagamine & Loeb 2003' },
+    { id: 'laststarform', t: 1e12, kind: 'caused', after: 'noon', sigma: 0, icon: '🕯️', text: 'The gas is running out: star formation has all but stopped', src: 'theory (Adams & Laughlin 1997)' },
+    { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', sigma: 0, icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
+    { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', sigma: 0, icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
+    { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', sigma: 0, icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
+    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', sigma: 0, icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing more can happen: the heat death of the universe', src: 'theory', fx: c => { c.ended = 'Heat death'; } },
+  ];
+}
+// find today's age for the default universe once (the age when the scale factor reaches 1)
+function ageOf(p) { const c = bare(p); c.g = { note() {} }; while (c.lna < 0 && c.t < 1e11) expand(c, 1e6); return c.t; }
+function bare(p) {
+  const H0 = p.H0 * H0U, c = { p, H0, oM: +p.omegaM, oL: +p.omegaL, w: +p.w, t: 1, sign: 1, ended: null };
+  c.oK = 1 - c.oM - c.oL - OMEGA_R;
+  c.lna = 0.5 * Math.log(2 * H0 * Math.sqrt(OMEGA_R) * c.t);       // radiation era
+  const aL = c.oL > 0 ? Math.pow(c.oM / c.oL, 1 / 3) : 10, ref = Math.pow(DEFAULTS.omegaM / DEFAULTS.omegaL, 1 / 3);
+  c.galaxy = Math.max(0, Math.min(1, (Math.log10(Math.min(1, aL / ref)) + 2.5) / 2.5)) * Math.min(3, c.oM / DEFAULTS.omegaM);   // galaxies need matter to win for long enough
+  return c;
+}
+let NOW = null, SUN_NEEDS = null, RHO_REION = null;
+function calibrate() {
+  if (NOW) return;
+  NOW = ageOf(DEFAULTS);
+  // how much star formation the real universe had seen when the Sun formed / when reionisation was half done
+  const c = bare(DEFAULTS); c.g = { note() {} }; let rho = 0;
+  while (c.t < NOW - 4.567e9) { const t0 = c.t; expand(c, 1e6); rho += sfrAt(c, Math.exp(c.lna)) * (c.t - t0) * 0.73; if (RHO_REION == null && c.t >= 6.9e8) RHO_REION = rho; }
+  SUN_NEEDS = rho * 0.999;
+}
+
+function create(settings, o) {
+  calibrate(); o = o || {};
+  const p = { ...DEFAULTS, ...settings }, c = bare(p);
+  Object.assign(c, { step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
+  c.g = Graph(c, record(NOW), { name: 'universe', seed: o.seed ?? 1, horizon: 1e8, prevent: o.prevent });
+  for (const k of Object.keys(DEFAULTS)) if (+p[k] !== DEFAULTS[k]) c.changed.push(k);
+  if (c.changed.length) c.g.diverge(0, 'the laws of this universe differ from ours (' + c.changed.join(', ') + ')');
+  if (o.butterfly != null) c.butterfly = +o.butterfly;
+  derive(c);
+  return c;
+}
+function derive(c) {
+  c.a = Math.exp(c.lna); c.T = 2.7255 / c.a;
+  c.Hkm = c.sign * Math.sqrt(Math.max(0, H2(c, c.lna))) / H0U;
+  if (c.sun) { const s = sunAt(c.t - c.sun.born); c.sun.L = s.L * (c.sunBoost || 1); c.sun.R = s.R; c.sun.M = s.M; c.sun.phase = s.phase; c.sun.age = c.t - c.sun.born; }
+}
+function fmtAge(y) {
+  const s = y * YR;
+  if (s < 1e-3) return '10^' + Math.round(Math.log10(s)) + ' s';
+  if (s < 60) return (s < 10 ? s.toPrecision(2) : Math.round(s)) + ' s';
+  if (s < 3600) return Math.round(s / 60) + ' min';
+  if (y < 1) return Math.round(s / 86400) + ' days';
+  if (y < 1e4) return Math.round(y).toLocaleString('en-US') + ' years';
+  if (y < 1e6) return Math.round(y / 1e3) + ' thousand years';
+  if (y < 1e9) return (y / 1e6).toFixed(y < 1e7 ? 1 : 0) + ' million years';
+  if (y < 1e12) return (y / 1e9).toFixed(y < 1e11 ? 2 : 0) + ' billion years';
+  if (y < 1e15) return (y / 1e12).toFixed(1) + ' trillion years';
+  return '10^' + Math.log10(y).toFixed(0) + ' years';
+}
+
+function step(c) {
+  if (c.ended) return;
+  const t0 = c.t, target = c.t < COARSE_AFTER ? (Math.floor(c.t / STEP + 1e-9) + 1) * STEP : c.t * 1.02;
+  if (c.butterfly != null && c.butterfly >= t0 && c.butterfly < target) c.g.diverge(c.butterfly, 'a butterfly: one tiny difference');
+  const g = c.g, eq = Math.log(OMEGA_R / c.oM), rec = Math.log(2.7255 / 3000);
+  expand(c, target - t0, (x0, x1, s0, s1) => {
+    // found inside the step from the expansion itself
+    if (x0 < eq && x1 >= eq && !g.fired.equality) { g.fired.equality = s1; g.note(s1, '⚖️', 'Matter now outweighs radiation. From here gravity can start pulling matter into clumps', { id: 'equality', kind: 'caused', causes: ['bbn'] }); }
+    if (x0 < rec && x1 >= rec && !g.fired.atoms) { g.fired.atoms = s1; g.note(s1, '🌕', 'The universe has cooled to 3,000 K. Electrons join nuclei to make the first atoms, and light travels freely for the first time: this glow is the cosmic microwave background we still see', { id: 'atoms', kind: 'caused', causes: ['bbn'], big: true }); g.note(s1 + 1, '🌑', 'The Dark Ages begin: atoms, but no stars yet', { id: 'darkages', kind: 'caused', causes: ['atoms'] }); }
+  });
+  c.step++;
+  derive(c);
+  const dt = c.t - t0, was = c.sfr;
+  c.sfr = sfrAt(c, c.a) * (c.starFormation ?? 1); c.rhoStar += c.sfr * dt * 0.73;
+  // events that follow from the state of the universe
+  if (c.sfr > 0 && g.fired.firststars == null) g.fire('firststars', c.t);
+  if (c.rhoStar >= RHO_REION && g.fired.reion == null) g.fire('reion', c.t);
+  if (c.sfr < was && was > 0 && c.t > 1e9 && g.fired.noon == null) g.fire('noon', t0);
+  const e = k => Math.exp(Math.min(700, k * c.lna)), rm = c.oM * e(-3), rl = c.oL * e(-3 * (1 + c.w)), rr = OMEGA_R * e(-4);
+  if (g.fired.accel == null && c.sign > 0 && rl > 0 && rm + 2 * rr + (1 + 3 * c.w) * rl < 0) g.fire('accel', c.t);
+  if (g.fired.lambda == null && rl > rm && c.t > 1e9) g.fire('lambda', c.t);
+  g.step(t0, c.t, c);
+  // the Sun's life
+  if (c.sun) {
+    const ph = c.sun.phase;
+    if (ph !== c.sunPhase) {
+      const say = { subgiant: ['🌅', 'The Sun has used up the hydrogen in its core and begins to swell'], 'red giant': ['🔴', 'The Sun becomes a red giant, hundreds of times its present size'], 'helium burning': ['🟠', 'The Sun ignites helium in its core and shrinks back for a while'], 'asymptotic giant': ['🔴', 'The Sun swells for the last time and blows its outer layers into space'], 'white dwarf': ['⚪', 'The Sun is a white dwarf: an Earth-sized ember that will cool for trillions of years'], 'black dwarf': ['⚫', 'The Sun has gone cold and dark'] }[ph];
+      if (say && c.sunPhase) g.note(c.t, say[0], say[1], { kind: 'caused', causes: ['sun'], big: ph === 'red giant' || ph === 'white dwarf' });
+      c.sunPhase = ph;
+    }
+  }
+  if (c.ended === 'Big Rip') g.note(c.t, '💥', 'The Big Rip: runaway dark energy tears apart galaxies, stars, planets and finally atoms', { big: true });
+  if (c.ended === 'Big Crunch') g.note(c.t, '💥', 'The Big Crunch: everything falls back into a single point', { big: true });
+  if (c.step < 21000 || c.step % 50 === 0 || c.t >= COARSE_AFTER) c.history.push({ t: c.t, T: c.T, a: c.lna, sfr: c.sfr, sunL: c.sun ? c.sun.L : null, H: c.Hkm });
+}
+// the Sun's brightness at a time (for the World, which reads dated values, never the future)
+function sunLAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born).L * (c.sunBoost || 1) : 0; }
+function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born) : null; }
+
+G.Universe = { create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+})(typeof window !== 'undefined' ? window : self);

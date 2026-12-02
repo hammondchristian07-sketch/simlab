@@ -41,156 +41,77 @@ function varRows(sim, V) {
   return rows;
 }
 function book(sheets) { const wb = XLSX.utils.book_new(); for (const [name, rows] of sheets) { const ws = XLSX.utils.json_to_sheet(rows.length ? rows : [{ '': 'nothing yet' }]); ws['!cols'] = Object.keys(rows[0] || { '': 1 }).map(k => ({ wch: Math.min(80, Math.max(10, k.length + 2, ...rows.slice(0, 200).map(r => String(r[k] ?? '').length * 0.9))) })); XLSX.utils.book_append_sheet(wb, ws, name.slice(0, 31)); } return wb; }
-// feed a civilisation from a finished cosmos run, the way the worker does live
-function runPeople(Hm, cz, call, h, maxSteps) {
-  const toYear = t => Hm.START_YEAR + (t - call);
-  const samples = cz.envOut.filter(e => e.t >= call - 2e6);
-  h.cosmicEvents = cz.evtOut.filter(e => e.t >= call).map(e => ({ ...e, year: toYear(e.t) }));
-  const end = cz.events.find(e => /Big Rip|Big Crunch|maximum entropy/.test(e.text)); if (end) h.cosmicEnd = { year: toYear(end.t), cause: end.text.split(':')[0] };
-  const so = cz.events.find(e => /last star fades/.test(e.text)); if (so) h.cosmicStarsOut = toYear(so.t);
-  let si = 0, Lref = null; const tl = [];
-  let next = h.year;
-  while (h.alive && h.steps < maxSteps) {
-    const tc = call + (h.year - Hm.START_YEAR);
-    while (si < samples.length - 1 && samples[si + 1].t <= tc) si++;
-    const s = samples[si]; if (s && Lref == null && s.L) Lref = s.L;
-    const last = samples[samples.length - 1];
-    h.env = last && last.gone && tc >= last.t ? { gone: true, Ts: 3000 } : s;
-    if (s && s.L && Lref) h.sunlight = s.L / Lref;
-    Hm.step(h, Infinity);
-    if (h.year >= next) { tl.push({ ...h }); next = h.year < 0 ? h.year + 5000 : h.year < 3000 ? h.year + 50 : h.year * 2; }
-  }
-  return tl;
-}
-
 // =====================================================================================
-// VERYA
-function veyra() {
-  const D = path.join(WEB, 'sims', 'fiction');
-  const lore = JSON.parse(fs.readFileSync(path.join(D, 'lore.json'), 'utf8'));
-  const X = sandbox(D, ['myth.js', 'tectonics.js', 'planet.js', 'cosmos.js', 'civ.js', 'vocab.js']);
-  const fmtAge = X.Cosmos.fmtAge;
-  const t0 = Date.now();
-  const out = X.Planet.build({ ...lore.planet, untilMyr: 7000 });
-  const M = out.myth;
-  const cz = X.Cosmos.create({ names: lore.names }); X.Cosmos.setMyth(cz, { ripples: M.ripples, starAt: M.starAt });
-  let call = null; while (!cz.ended) { X.Cosmos.step(cz); if (cz.humanityCall && call == null) call = cz.humanityCall.t; }
-  let h = null, tl = [];
-  if (call != null) {
-    let hv = null; for (const x of M.heaven) if (x.t <= call) hv = x;
-    X.Humanity.usePlanet({ regions: out.planet.regions, links: out.planet.links, origin: out.planet.origin, heaven: hv ? { heads: hv.heads, houses: hv.houses, demons: hv.demons, demonsAt: M.demonsBy && M.demonsBy <= call ? M.demonsBy : null, underRuler: hv.underRuler } : null });
-    X.Humanity.calibrateRef({}, lore.planet.seed, lore.names);
-    h = X.Humanity.create({}, lore.planet.seed, lore.names);
-    tl = runPeople(X.Humanity, cz, call, h, 60000);
-  }
-  console.log('Veyra run', Date.now() - t0, 'ms');
-  const S = M.summary, yearT = y => call + (y - X.Humanity.START_YEAR);
-  // one merged timeline: the gods, the cosmos, the plates, the people
-  const all = [];
-  for (const e of M.ledger) all.push({ t: e.t, when: fmtAge(e.t), src: { founding: 'Founding Gods', heaven: 'Heaven', world: 'The world', underworld: 'The underworld' }[e.area] || 'Gods', icon: e.icon, text: e.text, major: e.major });
-  for (const e of cz.events) if (e.kind !== 'earth' || /humans|appear/.test(e.text)) all.push({ t: e.t, when: fmtAge(e.t), src: 'Cosmos', icon: e.icon, text: e.text, major: e.kind === 'era' });
-  for (const e of out.events) all.push({ t: out.formAt + e.age * 1e6, when: fmtAge(out.formAt + e.age * 1e6), src: 'Geology', icon: e.icon, text: e.text, major: false });
-  if (h) for (const e of h.events) all.push({ t: yearT(e.year), when: X.Humanity.fmtYear(e.year), src: 'Humans', icon: e.icon, text: e.text, major: ['🧍', '👹', '⛓️', '👶', '🪦', '🏭', '🪐', '🙏'].includes(e.icon) });
-  all.sort((a, b) => a.t - b.t);
-  const war = S.war, eras = [
-    ['The waking', 0, S.founding.find(f => f.name === 'the Gentle One').settled],
-    ['The Great Gods and the forging', S.founding.find(f => f.name === 'the Gentle One').settled, M.formAt],
-    ['A young world, and Heaven', M.formAt, war ? war.start : Infinity],
-    ['The War in Heaven', war ? war.start : Infinity, war ? war.end + 3e6 : Infinity],
-    ['The reign of Time', war ? war.end + 3e6 : Infinity, call || Infinity],
-    ['The humans', call || Infinity, Infinity]];
-  // ---- the chronicle (HTML + Markdown) ----
-  const key = [
-    ['The world forms', fmtAge(M.formAt)], ['Heaven is made', S.heavenMade ? fmtAge(S.heavenMade) : '—'], ['The War in Heaven', war ? `${fmtAge(war.start)}, ${Math.round((war.end - war.start) / 1e6)} million years, ${war.battles} battles` : 'never'],
-    ['Order the Great Gods fell', war ? war.dead.join(', ') : '—'], ['The Twelve made', S.twelveAt ? fmtAge(S.twelveAt) : '—'], ['Civil wars of Heaven (whole run)', S.civilWars.length],
-    ['The underworld', S.under.ruler ? `${S.under.ruler}, from ${fmtAge(S.under.since)}` : 'never entered'], ['First demons', S.under.demonsAt ? fmtAge(S.under.demonsAt) : '—'],
-    ['First humans', call ? fmtAge(call) : 'never'], ['The line of daughters', h && h.line ? `${h.line.mother} and the demon ${h.line.demon}, ${X.Humanity.fmtYear(h.line.start)}` : '—'],
-    ['Kael', h && h.line && h.line.kael ? `born ${X.Humanity.fmtYear(h.line.kael)} after ${h.line.gen} generations` : 'not born'], ['The humans', h ? (h.alive ? 'still alive when the run stopped' : `last of them ${X.Humanity.fmtYear(h.year)} — ${h.cause}`) : '—']];
-  let body = `<p class="meta">The default history of Veyra (seed ${lore.planet.seed}, default settings, no rules), told event by event from the simulation's ledger.</p>` + table(['', 'Default run'], key) +
-    `<div class="toc">${eras.map((e, i) => `<a href="#era${i}">${esc(e[0])}</a>`).join('')}</div>`;
-  let md = `# Veyra — the chronicle\n\nThe default history (seed ${lore.planet.seed}, default settings, no rules). Generated ${when} from commit ${commit}.\n\n| | Default run |\n|---|---|\n${key.map(([a, b]) => `| ${a} | ${b} |`).join('\n')}\n`;
-  eras.forEach(([name, a, b], i) => {
-    const evs = all.filter(e => e.t >= a && e.t < b && !(e.src === 'Geology' && /mountain range|weld together/.test(e.text)));
-    body += `<h2 id="era${i}">${esc(name)}</h2>` + evs.map(e => evRow(e.when, e.icon, (e.src === 'Humans' || e.src === 'Cosmos' || e.src === 'Geology' ? '' : '') + e.text, e.major)).join('');
-    md += `\n## ${name}\n\n` + evs.map(e => `- **${e.when}** ${e.icon} ${e.major ? '**' + e.text + '**' : e.text}`).join('\n') + '\n';
-  });
-  fs.writeFileSync(path.join(OUT, 'veyra-chronicle.html'), page('Veyra — the chronicle', body));
-  fs.writeFileSync(path.join(OUT, 'veyra-chronicle.md'), md);
-  // ---- the handbook ----
-  const setRows = [...settingsRows('Cosmos', X.Cosmos.CONSTANTS), ...settingsRows('Gods', X.Myth.SETTINGS.map(([k, l, d, a, b, st, u, hp]) => [k, l, d, a, b, st, u, 'Steps', hp])), ...settingsRows('People', X.Humanity.CONSTANTS)];
-  const vRows = [...varRows('Cosmos', X.Vocab.COSMOS), ...varRows('People', X.Vocab.HUMANITY)];
-  let hb = `<p class="meta">Everything about how Veyra works: the rules added to the world, every setting, and every value a rule can read or change.</p><div class="toc"><a href="#notes">World notes</a><a href="#settings">Settings</a><a href="#vars">Rule values</a><a href="#lang">Writing rules</a><a href="#files">How it is built</a></div>`;
-  hb += `<h2 id="notes">World notes — every rule added, newest first</h2>` + lore.notes.slice().reverse().map(n => `<div class="note"><b>${esc(n.title)}</b><small>${esc(n.date)}</small><div>${esc(n.text)}</div></div>`).join('');
-  hb += `<h2 id="settings">Settings</h2>` + table(['Simulation', 'Group', 'Setting', 'Default', 'Range', 'What it does'], setRows.map(r => [r.simulation, r.group, r.setting, `${r.default} ${r.unit}`, `${r.min} – ${r.max}`, r.help]));
-  hb += `<h2 id="vars">Values rules can use</h2>` + table(['Simulation', 'Scope', 'Name', 'Meaning', 'Can change'], vRows.map(r => [r.simulation, r.scope, r.name, r.meaning, r['rules can change it']]));
-  hb += `<h2 id="lang">Writing rules</h2><p>Each rule starts with <code>IF</code>, <code>WHEN</code>, <code>AT AGE</code> (Cosmos), <code>AT YEAR</code> (people), <code>EVERY n YEARS</code>, <code>ONCE</code> or <code>EACH REGION</code>, then <code>THEN</code> and actions separated by <code>;</code> or new lines, for example <code>ONCE IF tech &gt;= 2.8 THEN beliefPush = 0.5; log "The age of doubt"</code>. Number words (thousand, million, billion) work.</p>`;
-  hb += `<h2 id="files">How it is built</h2>` + table(['File', 'What it does'], [['myth.js', 'The gods\' history: a ledger with named causes, character sheets, keyed dice, the War in Heaven, Heaven, the underworld; ripples to the other sims'], ['tectonics.js', 'Plate tectonics on a 2° grid, 10-million-year steps; the gods can steer it'], ['planet.js', 'Runs the myth and the plates together and turns the result into the world\'s regions'], ['cosmos.js', 'The universe from the Big Bang: expansion, mana, stars, the forged star and world, climate, life'], ['civ.js', 'Human history: regions, technology, people, belief, souls, demons, false gods, the line of daughters'], ['vocab.js / rules.js', 'The values rules can use, and the rule language'], ['lore.json', 'Names, the world seed and the World notes']]);
-  fs.writeFileSync(path.join(OUT, 'veyra-handbook.html'), page('Veyra — the handbook', hb));
-  // ---- the spreadsheet ----
-  const sheets = [
-    ['Summary', [...key.map(([a, b]) => ({ item: a, 'default run': b })), { item: 'Generated', 'default run': when }, { item: 'Commit', 'default run': commit }]],
-    ['Timeline', all.map(e => ({ 'years since the Big Bang': Math.round(e.t), when: e.when, source: e.src, icon: e.icon, event: e.text, major: e.major ? 'yes' : '' }))],
-    ['Founding Gods', S.founding.map(f => ({ name: f.name, nature: f.traits.join(', '), woke: fmtAge(f.wake), settled: f.settled ? fmtAge(f.settled) : '', where: f.place || '', rule: f.alone ? 'alone' : f.children.length ? 'with lesser gods: ' + f.children.map(c => `${c.name} (${c.role}; ${c.fate || ''})`).join('; ') : '', 'forbade dark energy': f.banned ? fmtAge(f.banned) : 'never', 'secretly used it': f.darkTouched ? fmtAge(f.darkTouched) : '', friends: f.friends.join(', '), grudges: f.enemies.join(', '), purposes: f.goals.map(g => `${g.state === 'achieved' ? '✓' : g.state === 'failed' ? '✗' : '…'} ${g.what}`).join('; '), works: f.made.join(', ') }))],
-    ['Great Gods', S.great.map(g => ({ god: g.the, nature: g.traits.join(', '), servants: g.servants, champion: g.champion, fate: g.alive ? 'lives' : `killed by ${g.killedBy || 'Time'}`, when: g.died ? fmtAge(g.died) : '' }))],
-    ['Heads of Heaven', S.heads.map(x => ({ name: x.name, domain: x.domain, sex: x.sex === 'f' ? 'goddess' : 'god', house: x.house || '', origin: x.raised ? 'the Raised' : 'made by Time', from: fmtAge(x.born), fate: x.cast ? 'cast down' : x.alive ? 'holds the seat' : 'dead', when: x.cast ? fmtAge(x.cast) : !x.alive && x.died ? fmtAge(x.died) : '', nature: x.traits.join(', ') }))],
-    ['Heaven over time', M.heaven.filter((s, i) => i % 10 === 0).map(s => { const by = id => (s.heads.find(x => x.id === id) || {}).name || ''; const tot = s.houses.reduce((a, x) => a + x.share, 0) || 1; const r = { when: fmtAge(s.t), 'right hand': by(s.right), 'high circle': s.high.map(by).join(', '), 'keepers of the law': s.keepers || '', 'Kiviin chapters': s.chapters, demons: s.demons, 'ruler below': s.underRuler || '' }; for (const x of s.houses) r[x.name + ' %'] = Math.round(x.share / tot * 100); return r; })],
-    ['Civil wars', S.civilWars.map(c => ({ n: c.n, began: fmtAge(c.at), rebel: c.rebel, domain: c.rebelDomain, 'rose with': c.rebels.join(', '), 'stood with Time': c.loyal.join(', '), winner: c.won, 'rebel\'s fate': c.fate || '', 'Heads killed': c.killed.join(', ') }))],
-    ['Kiviin', [...S.kiviin.map(k => ({ type: 'chapter', name: k.name, text: '', added: fmtAge(k.at), broken: '' })), ...S.laws.map(l => ({ type: 'law', name: l.name, text: l.text, added: '', broken: l.broken }))]],
-    ['Regions', out.planet.regions.map(g => ({ region: g.name, 'area (million km²)': +g.area.toFixed(1), latitude: +g.lat.toFixed(0), farmland: +g.fert.toFixed(2), mountains: +g.mount.toFixed(2), mana: +(g.mana || 0).toFixed(2), coast: +g.coast.toFixed(2), origin: g.idx === out.planet.origin ? 'first humans' : '' }))],
-    ['Humans over time', tl.map(x => ({ year: X.Humanity.fmtYear(x.year), era: x.era, people: Math.round(x.people), technology: +x.techLevel.toFixed(2), 'warming °C': +(x.warming || 0).toFixed(2), 'CO2 ppm': Math.round(x.co2 || 0), belief: +(x.belief || 0).toFixed(2), 'false faith': +(x.falseShare || 0).toFixed(3), 'souls in Heaven': Math.round(x.heaven || 0), 'souls in the underworld': Math.round(x.hell || 0) }))],
-    ['Human wars', h ? (h.wars || []).map(w => ({ year: X.Humanity.fmtYear(w.year), attacker: w.a, defender: w.b, winner: w.winner, cause: w.why, dead: w.dead })) : []],
-    ['Settings', setRows], ['Rule values', vRows],
-    ['World notes', lore.notes.map(n => ({ date: n.date, rule: n.title, text: n.text }))],
-    ['Changelog', changelog.map(c => ({ date: c.date, commit: c.hash, change: c.msg }))]];
-  XLSX.writeFile(book(sheets), path.join(OUT, 'veyra-data.xlsx'));
-  return { events: all.length, kael: h && h.line && h.line.kael, humans: call };
+// EARTH: run the default history (the real record, then one possible future) and write it all down
+const DIR = path.join(WEB, 'sims/earth');
+const X = sandbox(DIR, ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js']);
+const E = X.Engine.create({ seed: 1 });
+{ const t0 = Date.now(); while (X.Engine.step(E)) if (Date.now() - t0 > 600000) throw new Error('The default run did not finish'); }
+const { U, W, P } = E;
+const kind = e => e.kind === 'rule' ? 'rule' : e.gen ? 'chance (drawn from real rates; not in the record)' : e.kind === 'chance' ? 'chance' : 'caused';
+const short = t => { t = String(t).split(/[:.(]/)[0]; return t.length > 70 ? t.slice(0, 67) + '…' : t; };
+const why = (sim, e) => (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : '').filter(Boolean).join('; ');
+const sims = [
+  ['universe', 'Universe', '🌌', U, t => X.Universe.fmtAge(t) + ' after the Big Bang', 'One step is one million years. From the Big Bang to the heat death.'],
+  ['world', 'World', '🌍', W, t => X.World.fmtMa(W.ma(t)), 'One step is 100,000 years. The Earth, from its formation to its end. Started by the Universe.'],
+  ['people', 'People', '🧍', P, y => P.label(y), 'One step is one year. Humanity, from the first Homo sapiens. Started by the World.'],
+];
+const logs = {};
+for (const [k, , , sim] of sims) logs[k] = sim.g.log.slice().sort((a, b) => a.t - b.t);
+const todayOf = { universe: U.NOW, world: U.NOW, people: X.People.TODAY };
+// the chronicle
+let body = `<p class="meta">The default run: every setting at its measured value, no rules, dice 1. Up to today each event is from the real record, at its real date. After today there is no record; what follows is one possible future, drawn from published projections and measured rates of chance events.</p><p class="toc">${sims.map(s => `<a href="#${s[0]}">${s[2]} ${s[1]}</a>`).join('')}</p>`;
+let md = `# Earth: the default run\n\nEvery setting at its measured value, no rules, dice 1. Up to today each event is from the real record. After today: one possible future.\n\n_Generated ${when} from commit ${commit}._\n`;
+for (const [k, name, icon, sim, lab, blurb] of sims) {
+  const past = logs[k].filter(e => e.t <= todayOf[k]), fut = logs[k].filter(e => e.t > todayOf[k]);
+  const futShown = fut.filter(e => e.big || !e.gen).slice(0, 250);
+  body += `<h2 id="${k}">${icon} ${name}</h2><p class="meta">${blurb} ${past.length} events up to today; ${fut.length} after.</p><h3>The record</h3>${past.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('')}<h3>One possible future</h3>${futShown.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('') || '<p class="meta">Nothing.</p>'}${fut.length > futShown.length ? `<p class="meta">${fut.length - futShown.length} smaller chance events are in the spreadsheet.</p>` : ''}`;
+  md += `\n## ${name}\n\n${blurb}\n\n### The record\n\n${past.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n\n### One possible future\n\n${futShown.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n`;
 }
-
-// =====================================================================================
-// UNIVERSE (the real Earth)
-function universe() {
-  const D = path.join(WEB, 'sims', 'universe');
-  const X = sandbox(D, ['cosmos.js', 'nations.js', 'humanity.js', 'vocab.js']);
-  const fmtAge = X.Cosmos.fmtAge;
-  X.Humanity.setNationData(JSON.parse(fs.readFileSync(path.join(D, 'data', 'world.json'), 'utf8')));
-  const t0 = Date.now();
-  const cz = X.Cosmos.create({}); let call = null; while (!cz.ended) { X.Cosmos.step(cz); if (cz.humanityCall && call == null) call = cz.humanityCall.t; }
-  let h = null, tl = [];
-  if (call != null) { h = X.Humanity.create({}, 42); tl = runPeople(X.Humanity, cz, call, h, 200000); }
-  console.log('Universe run', Date.now() - t0, 'ms');
-  const yearT = y => call + (y - X.Humanity.START_YEAR);
-  const all = cz.events.filter(e => e.kind !== 'earth').map(e => ({ t: e.t, when: fmtAge(e.t), src: 'Cosmos', icon: e.icon, text: e.text, major: e.kind === 'era' }));
-  if (h) for (const e of h.events) if (!/eruption|asteroid/.test(e.text)) all.push({ t: yearT(e.year), when: X.Humanity.fmtYear(e.year), src: 'Humanity', icon: e.icon, text: e.text, major: ['🪦', '🏭', '🪐', '🌾'].includes(e.icon) });
-  all.sort((a, b) => a.t - b.t);
-  const setRows = [...settingsRows('Cosmos', X.Cosmos.CONSTANTS), ...settingsRows('Humanity', X.Humanity.CONSTANTS)];
-  const vRows = [...varRows('Cosmos', X.Vocab.COSMOS), ...varRows('Humanity', X.Vocab.HUMANITY)];
-  let body = `<p class="meta">The default run of the Universe sim (no rules): the real cosmos and Earth, with humanity inside it.</p><div class="toc"><a href="#cos">The cosmos</a><a href="#hum">Humanity</a><a href="#settings">Settings</a><a href="#vars">Rule values</a></div>`;
-  body += `<h2 id="cos">The cosmos</h2>` + all.filter(e => e.src === 'Cosmos').map(e => evRow(e.when, e.icon, e.text, e.major)).join('');
-  body += `<h2 id="hum">Humanity</h2>` + all.filter(e => e.src === 'Humanity').slice(0, 400).map(e => evRow(e.when, e.icon, e.text, e.major)).join('');
-  body += `<h2 id="settings">Settings</h2>` + table(['Simulation', 'Group', 'Setting', 'Default', 'Range', 'What it does'], setRows.map(r => [r.simulation, r.group, r.setting, `${r.default} ${r.unit}`, `${r.min} – ${r.max}`, r.help]));
-  body += `<h2 id="vars">Values rules can use</h2>` + table(['Simulation', 'Scope', 'Name', 'Meaning', 'Can change'], vRows.map(r => [r.simulation, r.scope, r.name, r.meaning, r['rules can change it']]));
-  fs.writeFileSync(path.join(OUT, 'universe-handbook.html'), page('Universe — the default run and handbook', body));
-  XLSX.writeFile(book([
-    ['Summary', [{ item: 'Humans appear', value: call ? fmtAge(call) : 'never' }, { item: 'Humanity ends', value: h ? (h.alive ? 'still alive at the end of the run' : `${X.Humanity.fmtYear(h.year)} — ${h.cause}`) : '—' }, { item: 'Universe ends', value: cz.ended }, { item: 'Generated', value: when }, { item: 'Commit', value: commit }]],
-    ['Timeline', all.map(e => ({ 'years since the Big Bang': Math.round(e.t), when: e.when, source: e.src, icon: e.icon, event: e.text }))],
-    ['Humanity over time', tl.map(x => ({ year: X.Humanity.fmtYear(x.year), phase: x.phase, era: x.era, people: Math.round(x.people), technology: +x.techLevel.toFixed(2), 'warming °C': +(x.warming || 0).toFixed(2), 'CO2 ppm': Math.round(x.co2 || 0), colonies: Math.round(x.colonies || 0) }))],
-    ['Settings', setRows], ['Rule values', vRows],
-    ['Changelog', changelog.map(c => ({ date: c.date, commit: c.hash, change: c.msg }))]]), path.join(OUT, 'universe-data.xlsx'));
-}
-
-// =====================================================================================
-const v = veyra(); universe();
+fs.writeFileSync(path.join(OUT, 'earth-chronicle.html'), page('Earth: the default run', body));
+fs.writeFileSync(path.join(OUT, 'earth-chronicle.md'), md);
+// the handbook: the record itself, causes, settings, rule values, sources
+const recs = { universe: U.g.defs, world: W.g.defs, people: P.g.defs };
+const SRC = { universe: ['Cosmology: Planck Collaboration 2018', 'Star formation history: Madau & Dickinson 2014', 'Milky Way: Xiang & Rix 2022; Helmi et al. 2018', 'The Sun: Sackmann, Boothroyd & Kraemer 1993; Schröder & Smith 2008', 'Andromeda: van der Marel et al. 2019', 'Far future: Adams & Laughlin 1997'], world: X.World.SOURCES, people: X.People.SOURCES };
+const recRows = (k, sim, lab) => recs[k].map(d => ({ simulation: k, event: short(typeof d.text === 'function' ? (d.name || d.id) : d.text), 'real date': lab(d.t), type: d.open ? 'arises from the state of the simulation' : d.kind, 'caused by': [d.after, ...(d.needs || [])].filter(Boolean).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : id).join('; '), 'can be prevented by name': d.name || '', source: d.src || '' }));
+const allRec = sims.flatMap(([k, , , sim, lab]) => recRows(k, sim, lab));
+const setRows = [...X.Universe.SETTINGS.map(c => ({ simulation: 'universe', setting: c[1], 'real value': c[2], min: c[3], max: c[4], unit: c[6], note: c[7] })), ...X.People.SETTINGS.map(s => ({ simulation: 'people', setting: s.name, 'real value': s.def, min: s.min, max: s.max, unit: s.unit, note: s.note }))];
+const vRows = [...varRows('universe', X.Vocab.UNIVERSE), ...varRows('world', X.Vocab.WORLD), ...varRows('people', X.Vocab.PEOPLE)];
+let hb = `<p class="meta">How the three simulations work, the record they hold, and everything you can change.</p>
+<h2>How it works</h2>
+<div class="note"><b>Real data</b><small>Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</small></div>
+<div class="note"><b>Cause and effect</b><small>Every event is either chance (it happened, but did not have to) or caused (it follows from earlier events after the real gap of time, once its conditions hold). A late cause makes everything after it late; a cause that never comes takes its effects with it.</small></div>
+<div class="note"><b>The butterfly effect</b><small>Once anything differs from the record, chance stays predictable only for a while: 100 million years in the Universe, 50 million years in the World, 25 years among People. Past that, the real chance events are dropped, new ones are drawn from measured rates, and the gaps between causes and effects are drawn afresh.</small></div>
+<div class="note"><b>Three simulations</b><small>The Universe (1-million-year steps) starts the World (100,000-year steps) when the Earth forms; the World starts People (1-year steps) when Homo sapiens evolves. A child never runs ahead of its parent.</small></div>
+<h2>The record</h2>${sims.map(([k, name, icon, sim, lab]) => `<h3>${icon} ${name}: ${recs[k].length} events</h3>${table(['Real date', 'Event', 'Type', 'Caused by'], recRows(k, sim, lab).map(r => [r['real date'], r.event, r.type, r['caused by']]))}`).join('')}
+<h2>Settings</h2>${table(['Simulation', 'Setting', 'Real value', 'Unit', 'Note'], setRows.map(r => [r.simulation, r.setting, r['real value'], r.unit, r.note]))}
+<h2>Values rules can use</h2>${table(['Simulation', 'Scope', 'Name', 'Meaning', 'Can change'], vRows.map(r => Object.values(r)))}
+<h2>Sources</h2>${sims.map(([k, name]) => `<h3>${name}</h3><ul>${SRC[k].map(s => `<li>${esc(s)}</li>`).join('')}</ul>`).join('')}`;
+fs.writeFileSync(path.join(OUT, 'earth-handbook.html'), page('Earth: the handbook', hb));
+// the spreadsheet
+const r3 = v => v == null || !isFinite(v) ? '' : +v.toPrecision(4);
+const evSheet = (k, sim, lab) => logs[k].filter(e => e.big || !e.gen || e.t <= todayOf[k]).slice(0, 2000).map(e => ({ when: lab(e.t), event: e.text, type: kind(e), 'because of': why(sim, e), key: e.big ? 'yes' : '' }));
+const RID = X.People.RID, YEARS = X.People.YEARS, POP = X.People.POP;
+XLSX.writeFile(book([
+  ['Universe events', evSheet('universe', U, sims[0][4])], ['World events', evSheet('world', W, sims[1][4])], ['People events', evSheet('people', P, sims[2][4])],
+  ['Universe over time', U.history.filter((h, i) => (h.t <= 2e11 ? i % 50 : i % 20) === 0).map(h => ({ 'age (years)': h.t, 'temperature K': r3(h.T), 'star birth (peak = 1)': r3(h.sfr), 'Sun brightness': r3(h.sunL) }))],
+  ['World over time', W.history.filter((h, i) => i % 6 === 0 || Math.abs(h.ma) < 3).map(h => ({ 'million years ago': r3(h.ma), 'temperature °C': r3(h.T), 'CO2 ppm': r3(h.co2), 'oxygen %': r3(h.o2), 'diversity (today = 100)': r3(h.life), 'Sun brightness': r3(h.L), 'day length h': r3(h.day) }))],
+  ['People over time', P.history.map(h => ({ year: Math.round(h.y), people: Math.round(h.pop), ...Object.fromEntries(RID.map((r, i) => [r, Math.round(h.r[i])])), 'CO2 ppm': r3(h.co2), 'temperature vs 1750 °C': r3(h.temp), 'income $': Math.round(h.gdp), 'life expectancy': r3(h.life) }))],
+  ['Population record', YEARS.map((y, i) => ({ year: y, ...Object.fromEntries(RID.map(r => [r + ' (millions)', POP[r][i]])), 'world (millions)': +RID.reduce((s, r) => s + POP[r][i], 0).toFixed(1), note: y > 2025 ? (y > 2100 ? 'held near the last projection' : 'UN projection') : 'record' }))],
+  ['The record', allRec], ['Settings', setRows], ['Rule values', vRows],
+  ['Sources', sims.flatMap(([k, name]) => SRC[k].map(s => ({ simulation: name, source: s })))],
+  ['Changelog', changelog.map(c => ({ date: c.date, commit: c.hash, change: c.msg }))]]), path.join(OUT, 'earth-data.xlsx'));
+// remove documents of simulations that no longer exist
+for (const f of fs.readdirSync(OUT)) if (/^(veyra|universe)-/.test(f)) fs.unlinkSync(path.join(OUT, f));
 // the index page, opened from the SimLab launcher
 const raw = f => `https://github.com/${REPO}/raw/main/web/docs/${f}`;
-const idx = `<p class="meta">Documents and spreadsheets for every simulation, rebuilt automatically whenever a simulation changes. Pages open here; spreadsheets open in your phone's browser or spreadsheet app.</p>
-<h2>Veyra</h2>
-<a class="card" href="veyra-chronicle.html"><b>📜 The chronicle</b><p>The whole default history, from the black ocean to the humans: ${v.events.toLocaleString('en-US')} events in order${v.kael ? ', down to Kael' : ''}.</p></a>
-<a class="card" href="veyra-handbook.html"><b>📘 The handbook</b><p>Every rule you have added (the World notes), every setting and every value rules can use.</p></a>
-<a class="card" href="${raw('veyra-data.xlsx')}"><b>📊 Veyra data (spreadsheet)</b><p>Timeline, Founding Gods, Great Gods, Heads of Heaven, Heaven over time, civil wars, the Kiviin, regions, humans over time, settings, rule values, World notes, changelog.</p></a>
-<a class="card" href="https://github.com/${REPO}/blob/main/web/docs/veyra-chronicle.md"><b>📝 The chronicle as Markdown</b><p>The same chronicle on GitHub, for copying into notes.</p></a>
-<h2>Universe</h2>
-<a class="card" href="universe-handbook.html"><b>🌌 The default run and handbook</b><p>The cosmos and humanity in the default run, every setting and every value rules can use.</p></a>
-<a class="card" href="${raw('universe-data.xlsx')}"><b>📊 Universe data (spreadsheet)</b><p>Timeline, humanity over time, settings, rule values, changelog.</p></a>
+const n = k => logs[k].filter(e => e.t <= todayOf[k]).length;
+const idx = `<p class="meta">Documents and spreadsheets for the simulation, rebuilt automatically whenever it changes. Pages open here; spreadsheets open in your phone's browser or spreadsheet app.</p>
+<h2>Earth</h2>
+<a class="card" href="earth-chronicle.html"><b>📜 The default run</b><p>The Universe (${n('universe')} events to today), the World (${n('world')}) and People (${n('people')}), in order, then one possible future. People peak at ${X.People.fmtPop(P.peak)} in ${P.label(P.peakY)}.</p></a>
+<a class="card" href="earth-handbook.html"><b>📘 The handbook</b><p>How cause and effect and the butterfly effect work, every event in the record with its causes, every setting, every value rules can use, and the sources.</p></a>
+<a class="card" href="${raw('earth-data.xlsx')}"><b>📊 Earth data (spreadsheet)</b><p>Events of all three simulations, each one over time, the population record, the causal record, settings, rule values, sources, changelog.</p></a>
+<a class="card" href="https://github.com/${REPO}/blob/main/web/docs/earth-chronicle.md"><b>📝 The default run as Markdown</b><p>The same chronicle on GitHub, for copying into notes.</p></a>
 <h2>Changes</h2>${table(['Date', 'Change'], changelog.slice(0, 40).map(c => [c.date, c.msg]))}`;
 fs.writeFileSync(path.join(OUT, 'index.html'), page('SimLab documents', idx).replace('<a href="./">‹</a>', '<a href="../">‹</a>'));
 console.log('Documents written to web/docs');
