@@ -292,12 +292,31 @@ function meeting(W, a, b, at) {
   const pQuarrel = Math.min(0.9, 0.12 + 0.22 * (hot(ta) + hot(tb)) + 0.15 * old - 0.1 * (warm(ta) + warm(tb)));
   const pFriend = Math.max(0, 0.08 + 0.18 * (warm(ta) + warm(tb)) - 0.2 * old - 0.1 * (hot(ta) + hot(tb)));
   const pair = [a.id, b.id].sort().join('|'); W.met = W.met || {}; const first = !W.met[pair]; W.met[pair] = (W.met[pair] || 0) + 1;
+  // ESTRANGEMENT: gods who have quarrelled too often swear never to speak, and turn their backs when they pass.
+  // It lasts until the grudges have faded and one of them is of a nature to make peace.
+  W.estranged = W.estranged || {}; W.quarrels = W.quarrels || {};
+  const es = W.estranged[pair];
+  if (es) {
+    const peacemaker = [a, b].find(x => { const tx = x === a ? ta : tb; return tx.has('forgiving') || tx.has('generous') || tx.has('gentle'); });
+    if (old < 1.5 && peacemaker && D.u('mend:' + pair, at) < 0.5) {
+      const other = peacemaker === a ? b : a;
+      delete W.estranged[pair]; W.quarrels[pair] = [];
+      L.ev(at, '🕊️', 'founding', `After ${tf(at - es.at)} of silence, ${peacemaker.name} speaks ${other.name}'s name again, and the two are reconciled`, { causes: [es.ev], actors: [a.id, b.id] });
+      feel(a, b.id, 'fond', 0.8, at, 'reconciled', 3000); feel(b, a.id, 'fond', 0.8, at, 'reconciled', 3000);
+    }
+    return;
+  }
   if (r < pQuarrel) {
     const topic = old > 0.5 && a.lastTopic && a.lastTopic[b.id] ? a.lastTopic[b.id] : D.pick('topic:' + pair, QUARREL_TOPICS, at);
     a.lastTopic = a.lastTopic || {}; a.lastTopic[b.id] = topic;
     const id = L.ev(at, '⚡', 'founding', `${cap(a.name)} and ${b.name} ${old > 0.5 ? 'meet again and quarrel again' : 'meet and quarrel'} over ${topic}, and part in anger`, { actors: [a.id, b.id] });
+    (W.quarrels[pair] = W.quarrels[pair] || []).push(id);
     feel(a, b.id, 'grudge', 1 + (ta.has('vengeful') ? 1 : 0), at, 'quarrel over ' + topic, ta.has('vengeful') ? 6000 : 2500);
     feel(b, a.id, 'grudge', 1 + (tb.has('vengeful') ? 1 : 0), at, 'quarrel over ' + topic, tb.has('vengeful') ? 6000 : 2500);
+    if (W.quarrels[pair].length >= 3 && old > 2.5) {
+      const sw = stat(a, 'temper', at) + (ta.has('proud') ? 2 : 0) >= stat(b, 'temper', at) + (tb.has('proud') ? 2 : 0) ? a : b, ot = sw === a ? b : a;
+      W.estranged[pair] = { at, ev: L.ev(at + 2, '🚫', 'founding', `After ${W.quarrels[pair].length} quarrels, ${sw.name} swears never to speak ${ot.name}'s name again. From now on the two turn their backs when they pass`, { causes: W.quarrels[pair].slice(-3), actors: [a.id, b.id] }) };
+    }
     // pressure released: a grudge that has grown large enough may be paid back
     for (const [x, y, tx] of [[a, b, ta], [b, a, tb]]) {
       const g = feeling(x, y.id, 'grudge', at);
