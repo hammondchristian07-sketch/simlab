@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-02 22:51 UTC from commit c2be1f3._
+_Generated 2026-12-02 23:12 UTC from commit dc2212c._
 
 ## Universe
 
@@ -159,9 +159,11 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **3,000 BCE** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
 - **2,600 BCE** 🏛️ Planned cities with drains and standard weights rise along the Indus
 - **2,560 BCE** 🔺 The Great Pyramid of Giza is completed
+- **2,200 BCE** 🏜️ A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt's Old Kingdom fall apart
 - **1,600 BCE** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
 - **1,200 BCE** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
 - **1,200 BCE** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
+- **1,200 BCE** 🏜️ The eastern Mediterranean turns drier for more than a century
 - **1,177 BCE** 🔥 Within a few decades the Bronze Age kingdoms of the eastern Mediterranean fall: drought, earthquakes, raids and broken trade
 - **1,050 BCE** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
 - **500 BCE** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
@@ -171,23 +173,30 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **105** 📄 Paper-making is recorded at the Han court
 - **165** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
 - **476** 🏚️ The western Roman Empire ends
+- **536** 🌫️ A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north
 - **541** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
 - **622** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
 - **755** ⚔️ The An Lushan Rebellion tears Tang China apart; millions die of war and famine
 - **850** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
 - **1206** 🏹 Genghis Khan unites the Mongols. Their conquests, from Korea to Hungary, kill perhaps 40 million
+- **1257** 🌋 The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide
+- **1315** 🌧️ Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies
 - **1347** ☠️ The Black Death: plague kills between a third and a half of Europe and the Middle East within six years
 - **1450** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
 - **1492** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
 - **1543** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
+- **1590** ❄️ The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations
 - **1618** ⚔️ The Thirty Years' War: about 8 million die in central Europe
 - **1630** ⚔️ Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die
 - **1760** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
+- **1783** 🌋 The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe
 - **1796** 💉 The first vaccine (Jenner, against smallpox)
 - **1815** 👥 There are 1 billion people
+- **1815** 🌋 Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"
 - **1825** 🚂 The first public steam railway
 - **1850** ⚔️ The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history
 - **1861** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
+- **1876** 🏜️ A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve
 - **1879** 💡 Electric light and power; within a decade the petrol engine and the car
 - **1903** ✈️ The first powered aeroplane flight (the Wright brothers)
 - **1909** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
