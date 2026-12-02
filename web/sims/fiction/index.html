@@ -180,6 +180,7 @@ input[type=text] { width:100%; height:40px; background:#0b0e17; color:var(--text
   <h3>The gods</h3><div id="godList"></div>
   <h3>False gods</h3><div class="help" style="margin:0 0 6px">Demons of the underworld posing as gods. Their followers believe, but the demon claims their souls for the underworld.</div><div id="falseGods"></div>
   <h3>The line of daughters</h3><div id="lineView"></div>
+  <h3>Wars between regions</h3><div id="warView"></div>
   <h3>Regions</h3><div id="regionList"></div>
   <h3>World notes — what's been added</h3><div id="notes"></div>
 </div>
@@ -445,6 +446,7 @@ function drawHumanChips() {
     ['🌡️', H.warming > 60 ? LORE.names.planet + ' uninhabitable' : (H.warming >= 0 ? '+' : '') + H.warming.toFixed(1) + ' °C', ''], ['🏭', Math.round(H.co2) + ' ppm', ''],
     H.warming > 60 ? null : ['🌊', (H.sea >= 0 ? '+' : '') + Math.round(H.sea) + ' m', 'sea'], ['🧊', Math.round(H.ice * 100) + '%', 'ice age'],
     H.phase === 'regions' ? ['🗺️', H.settled + '/' + H.regions.length, 'regions'] : null,
+    H.warCount ? ['⚔️', H.warCount, 'wars · ' + fmtPeople(H.warDead || 0) + ' dead'] : null,
     ['🙏', Math.round((H.belief || 0) * 100) + '%', 'believe'], H.demons ? ['😈', H.demons.toLocaleString('en-US'), 'demons'] : null,
     H.falseShare > 0.001 ? ['🕯️', (H.falseShare * 100).toFixed(H.falseShare < 0.1 ? 1 : 0) + '%', 'follow false gods'] : null, ['😇', fmtPeople(H.heaven || 0), 'souls in Heaven'], ['🔥', fmtPeople(H.hell || 0), 'souls in Hell'],
     H.colonies >= 1 ? ['🪐', fmtPeople(H.colonies), 'colonies'] : null,
@@ -657,6 +659,8 @@ function drawRealms() {
   const rn = id => (PL.regions.find(r => r.id === id) || {}).name || '?';
   $('falseGods').innerHTML = !fs.length ? `<div style="color:var(--dim)">No demon has posed as a god yet.</div>` : fs.slice(0, 40).map(f => `<div class="ev"><span class="y">${f.ended ? '💀' : '😈'}</span><span><b>${esc(f.god)}</b>, "god of ${esc(f.claim)}" — really the demon ${esc(f.demon)}<br><span style="color:var(--dim)">began in ${esc(rn(f.home))}, ${Humanity.fmtYear(f.founded)} · reached ${f.reached.map(rn).map(esc).join(', ')} · ${f.ended ? (f.fate === 'died out' ? 'died out' : esc(f.fate)) + ', ' + Humanity.fmtYear(f.ended) + ' · peak ' + fmtPeople(f.peak) + ' followers' : fmtPeople(f.followers || 0) + ' followers now'}</span></span></div>`).join('');
   drawLine();
+  const ws = H && H.wars ? H.wars.slice().reverse() : [];
+  $('warView').innerHTML = !ws.length ? `<div style="color:var(--dim)">No wars yet.</div>` : `<div class="help" style="margin:0 0 6px">${H.warCount} wars so far, ${fmtPeople(H.warDead || 0)} dead. Latest first.</div>` + ws.map(w => `<div class="ev"><span class="y">${Humanity.fmtYear(w.year)}</span><span><b>${esc(w.a)}</b> against <b>${esc(w.b)}</b> — ${esc(w.winner)} won<br><span style="color:var(--dim)">cause: ${esc(w.why)} · ${fmtPeople(w.dead)} dead</span></span></div>`).join('');
 }
 const list2 = a => a.length <= 1 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 function drawLine() {

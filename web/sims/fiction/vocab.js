@@ -67,6 +67,8 @@ const HUMANITY = {
     sunlight:      ['Starlight vs when they appeared (from the Cosmos)', h => h.sunlight],
     mana:          ['Strength of mana on the home world (1 = normal; set by the Cosmos)', h => h.env && h.env.mana != null ? h.env.mana : 1],
     belief:        ['Share of the living who believe in the gods (0–1)', h => h.belief],
+    wars:          ['Wars fought between regions so far', h => h.warCount || 0],
+    warDead:       ['People killed in wars so far (millions)', h => (h.warDead || 0) / 1e6],
     beliefPush:    ['How strongly the living are drawn to belief (multiplier)', h => h.beliefPush, (h, v) => h.beliefPush = Math.max(0, v)],
     heavenChance:  ['Share of believers\' souls taken into Heaven (0–1)', h => h.heavenChance, (h, v) => h.heavenChance = Math.max(0, Math.min(1, v))],
     heaven:        ['Souls in Heaven (billions)', h => h.heaven / 1e9],

@@ -21,10 +21,12 @@ const DEFAULTS = Object.fromEntries(CONSTANTS.map(c => [c[0], c[2]]));
 
 // ---------- regions & routes come from the generated planet ----------
 let REGIONS = [], LINKS = [], RIDX = {}, ORIGIN = null, ORIGIN_COMP = null;
+let LAND = 1;
 let HEAVEN = null;   // Heaven and the underworld as they stood when the first humans appeared (from the myth)
 function usePlanet(pl) {
   const mMean = pl.regions.reduce((a, g) => a + (g.mana || 0) * g.area, 0) / (pl.regions.reduce((a, g) => a + g.area, 0) || 1) || 1;
   HEAVEN = pl.heaven || null;
+  LAND = pl.regions.reduce((a, g) => a + g.area * Math.min(1.5, g.fert), 0) / 149;
   REGIONS = pl.regions.map(g => ({ id: g.id, name: g.name, area: g.area, mana: (g.mana || mMean) / mMean, fert: g.fert, idea: g.idea, ideaEarly: g.ideaEarly, ice: g.ice, dom: g.dom, inst: g.inst, comp: g.comp, cold: g.cold }));
   RIDX = Object.fromEntries(REGIONS.map((r, i) => [r.id, i]));
   ORIGIN = REGIONS[pl.origin].id; ORIGIN_COMP = REGIONS[pl.origin].comp;
@@ -89,7 +91,7 @@ function create(constants, seed, names) {
     p, names: names || { species: 'people' }, rand: rng((seed | 0) + 7), iceShift: Math.round((rng(seed | 0)() - 0.5) * 12000), year: START_YEAR, phase: 'regions', alive: true, cause: null,
     techGrowth: 1, birthMult: 1, deathMult: 1, risk: +p.risk, spaceDrive: +p.spaceDrive, dust: 0, co2: 280,
     ice: 0.5, seaLevel: -60, warming: 0, sunlight: 1, colonies: 0, spacePeople: 0, events: [], history: [], flags: {},
-    belief: 0, heaven: 0, hell: 0, demons: [], demonCount: HEAVEN ? HEAVEN.demons || 0 : 0, faiths: [], falseShare: 0, claimed: 0, demonHunger: +p.demonHunger, deceit: +p.deceit, drand: rng((seed | 0) + 666), lrand: rng((seed | 0) + 1987), line: null, dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, lastPop: 0,
+    belief: 0, heaven: 0, hell: 0, demons: [], demonCount: HEAVEN ? HEAVEN.demons || 0 : 0, faiths: [], falseShare: 0, claimed: 0, demonHunger: +p.demonHunger, deceit: +p.deceit, drand: rng((seed | 0) + 666), wrand: rng((seed | 0) + 404), wars: [], lrand: rng((seed | 0) + 1987), line: null, dead: 0, heavenChance: +p.heavenChance, beliefPush: +p.beliefPush, lastPop: 0,
     contactEra: false, industrialAny: false, cosmicEvents: [], env: null, steps: 0, calib: [], ideaBoost: 1,
     regions: REGIONS.map(r => ({ id: r.id, name: r.name, area: r.area, def: r, pop: r.id === ORIGIN ? 1e5 : 0, tech: 0, farming: 0,
       settled: r.id === ORIGIN, industrial: false, tau: START_YEAR, belief: 0.2, faiths: {}, income: 900, contacted: r.comp === ORIGIN_COMP,
@@ -127,7 +129,7 @@ function stepRegions(h, dt) {
     for (const r of h.regions) if (!r.contacted && r.pop > 0) {
       r.contacted = true; r.epidemic = 0.75;                           // diseases meet populations that never met them
       ev(h, '🦠', `Diseases carried from ${frontier.name} devastate ${r.name}`, r.id);
-    } else if (!r.settled) { r.settled = true; r.contacted = true; r.pop = 5e4; r.tau = Math.max(r.tau, frontier.tau - 200); r.tech = techAtTau(r.tau); ev(h, '🚢', `Colonists from ${frontier.name} settle the empty land of ${r.name}`, r.id); }
+    } else if (!r.settled) { r.settled = true; r.contacted = true; r.farming = 1; r.pop = 5e4; r.tau = Math.max(r.tau, frontier.tau - 200); r.tech = techAtTau(r.tau); ev(h, '🚢', `Colonists from ${frontier.name} settle the empty land of ${r.name}`, r.id); }
   }
   // Pandemics in the connected, crowded Old World
   if (h.year > -3000 && R() < dt / 1500 * Math.min(2, h.popWorld / 2e8)) {
@@ -144,7 +146,8 @@ function stepRegions(h, dt) {
     const dens = r.farming ? 0.11 * Math.pow(A, 0.9) * d.fert * (r.industrial ? 3 : 1) : 0.01 * Math.sqrt(A);
     const green = 1 + 30 * Math.max(0, Math.min(1, (h.year - 1900) / 80)) * (h.industrialAny ? 1 : 0); // modern farming spreads worldwide
     const newCrops = h.contactEra ? 1 + 0.9 * Math.max(0, Math.min(1, (h.year - h.contactYear - 50) / 250)) : 1; // maize, potatoes, cassava spread
-    r.K = r.area * 1e6 * dens * climate * green * newCrops;
+    // however clever the farming, a land can only feed so many: about 75 people per km² of good land (Earth: ~11 billion)
+    r.K = Math.min(r.area * 1e6 * dens * climate * green * newCrops, r.area * 1e6 * 75 * Math.min(1.5, d.fert) * climate);
     // ideas: the real historical pace at this level, faster or slower with √(population in reach / historical)
     let reach = r.pop;
     for (const [a, b] of LINKS) { const o = a === r.id ? b : b === r.id ? a : null; if (o) { const q = h.regions[RIDX[o]]; if (q.settled) reach += 0.3 * q.pop; } }
@@ -165,10 +168,12 @@ function stepRegions(h, dt) {
       if (q.settled && q.tau > r.tau && !r.industrial) { r.tau += (q.tau - r.tau) * Math.min(1, dt * 0.0004); r.tech = techAtTau(r.tau); }
     }
     // farming
-    if (!r.farming && r.tech >= 1.0 + (1.3 - d.dom) * 0.2 && (h.ice < 0.15 || (h.ice < 0.4 && r.tau >= -9500))) {
+    // farming neighbours within reach: their crops and animals can be borrowed, so no local wild crops are needed
+    let teachers = 0;
+    if (!r.farming) for (const [a, b, cond] of LINKS) { const o = a === r.id ? b : b === r.id ? a : null; const q = o && h.regions[RIDX[o]]; if (q && q.farming && (cond(h, q, r) || (h.contactEra && r.contacted))) teachers++; }
+    if (!r.farming && r.tech >= (teachers ? 0.85 : 1.0 + (1.3 - d.dom) * 0.2) && (h.ice < 0.15 || (h.ice < 0.4 && r.tau >= -9500) || teachers)) {
       // plants and animals worth domesticating + a warm, stable climate; or learning from farming neighbours
-      let rate = Math.pow(d.dom, 4) / 3000;
-      for (const [a, b, cond] of LINKS) { const o = a === r.id ? b : b === r.id ? a : null; const q = o && h.regions[RIDX[o]]; if (q && q.farming && cond(h, q, r)) rate += 1 / 3000; }
+      let rate = Math.pow(d.dom, 4) / 3000 + teachers / 1500 + (h.contactEra && r.contacted ? 1 / 200 : 0);
       if (R() < 1 - Math.exp(-rate * dt)) { r.farming = 1; ev(h, '🌾', `Farming begins in ${r.name}`, r.id); }
     }
     // industrial revolution and catching up
@@ -213,6 +218,7 @@ function stepRegions(h, dt) {
       ev(h, '👣', `The ${h.names.species} reach ${B.name}` + (h.seaLevel < -50 && LINKS.find(l => (l[0] === from && l[1] === to || l[1] === from && l[0] === to) && l[3] > 0) ? ' while the sea is low' : ''), B.id);
     }
   }
+  stepWars(h, dt);
   // colonial migration after contact
   if (h.contactEra) {
     const src = h.regions[RIDX[h.explorers]];
@@ -227,6 +233,79 @@ function stepRegions(h, dt) {
   h.emissions = gdp * intensity * (h.industrialAny ? 1 : 0) * Math.min(1, gdp / 5e12) * (1 - h.clean);
   h.co2 += (h.emissions / 7.82 - 0.0215 * (h.co2 - 280) * (h.industrialAny ? 1 : 0.02) - (h.carbonCapture || 0) / 7.82) * dt;
   h.co2 = Math.max(180, h.co2);
+}
+
+// ---------- wars between regions ----------
+// Wars have causes. Between two neighbouring farming peoples, TENSION builds from named pressures: hunger
+// (a land near the limit of what it can feed), rival faiths (different false gods, or believers against
+// non-believers), an old defeat not yet avenged, and a strong neighbour's temptation. Tension fades in
+// peace. Only when it is past bearing can a war break out; chance only tips what is already loaded.
+// The outcome is decided by real strength (people × technology) with some luck, and it leaves memory:
+// the loser's dead, a grudge that feeds the next war, and sometimes the winner's faith forced on the loser.
+function topFaith(r) { let k = null, v = 0.15; for (const [id, sh] of Object.entries(r.faiths)) if (sh > v) { v = sh; k = +id; } return k; }
+function stepWars(h, dt) {
+  const R = h.wrand; h.tension = h.tension || {}; h.grudges = h.grudges || {}; h.warCount = h.warCount || 0;
+  const fade = Math.pow(0.5, dt / 100);
+  for (const [a, b, cond, km] of LINKS) {
+    const A = h.regions[RIDX[a]], B = h.regions[RIDX[b]], key = a + '|' + b;
+    if (!A.settled || !B.settled || !A.farming || !B.farming || A.pop < 5e4 || B.pop < 5e4) continue;
+    if (!(cond(h, A, B) || cond(h, B, A) || h.contactEra)) continue;                 // they must be able to reach each other
+    const hung = r => r.industrial && r.income > 8000 ? 0 : Math.max(0, r.pop / Math.max(1, r.K) - 0.9) * 5;     // the rich trade for food instead
+    const hunger = Math.max(hung(A), hung(B));
+    const fa = topFaith(A), fb = topFaith(B);
+    const faith = fa !== fb ? 0.8 : Math.abs(A.belief - B.belief) > 0.3 ? 0.4 : 0;
+    const sA = A.pop * Math.pow(10, 1.5 * A.tech), sB = B.pop * Math.pow(10, 1.5 * B.tech);
+    // a beaten people nurses its grudge, but only seeks revenge once it is strong enough to hope to win
+    const gAB = (h.grudges[a + '>' + b] || 0), gBA = (h.grudges[b + '>' + a] || 0), revenge = Math.max(sA > 0.6 * sB ? gAB : 0, sB > 0.6 * sA ? gBA : 0);
+    const tempt = Math.min(1, Math.abs(Math.log10(sA / sB)) / 2) * 0.5;
+    const deterrence = Math.min(A.tech, B.tech) >= 4.2 ? 0.15 : 1;                    // weapons too terrible to use
+    const far = km > 0 ? 0.5 : 1;
+    // OVERLORDS: a people beaten three times running by the same neighbour submits and pays tribute. There is
+    // peace between them, and the vassal learns from its overlord, until it is strong enough to rise.
+    h.vassal = h.vassal || {};
+    const vOf = h.vassal[a] === b ? [A, B] : h.vassal[b] === a ? [B, A] : null;
+    if (vOf) {
+      const [v, lord] = vOf, sv = v === A ? sA : sB, sl = v === A ? sB : sA;
+      if (!v.industrial && lord.tau > v.tau) { v.tau += (lord.tau - v.tau) * Math.min(1, dt * 0.001); }
+      if (sv > 0.7 * sl && R() < 1 - Math.exp(-dt / 80)) {
+        const wins = Math.log10(sv / sl) + (R() - 0.5) * 1.2 + 0.15 > 0, lossV = 0.05 + R() * 0.1, lossL2 = 0.03 + R() * 0.08, dead = v.pop * lossV + lord.pop * lossL2;
+        v.pop *= 1 - lossV; lord.pop *= 1 - lossL2; h.warCount++; h.warDead = (h.warDead || 0) + dead; h.tension[key] = -2;
+        if (wins) { delete h.vassal[v.id]; h.streak[v.id + '<' + lord.id] = 0; }
+        if (h.wars.length < 400) h.wars.push({ year: h.year, a: v.name, b: lord.name, winner: wins ? v.name : lord.name, why: 'a vassal rising against its overlord', dead: Math.round(dead) });
+        ev(h, '⚔️', `${v.name} rises against its overlord ${lord.name}. ` + (wins ? `It wins its freedom` : `The rising is put down`) + `; about ${fmtSouls(dead)} die`, v.id);
+      }
+      continue;
+    }
+    const rivalry = Math.min(A.tech, B.tech) >= 1.5 && Math.abs(Math.log10(sA / sB)) < 0.5 ? 0.5 : 0;   // two powers of like strength, each wanting to be first
+    const build = (hunger + faith + revenge + tempt + rivalry) * far * deterrence;
+    const t0 = h.tension[key] || 0;
+    h.tension[key] = (t0 < 0 ? Math.min(0, t0 + dt / 60) : t0 * fade) + (t0 < 0 ? 0 : build * dt / 130);   // below zero = exhausted by the last war
+    h.grudges[a + '>' + b] = gAB * Math.pow(0.5, dt / 300); h.grudges[b + '>' + a] = gBA * Math.pow(0.5, dt / 300);
+    if (h.tension[key] < 1 || R() >= 1 - Math.exp(-dt / 60)) continue;
+    // ---- war ----
+    const reasons = [[hunger, 'hunger: too many mouths for the land'], [faith, fa !== fb ? 'rival faiths' : 'believers against unbelievers'], [revenge, 'an old defeat not yet avenged'], [tempt, 'a strong neighbour\'s ambition'], [rivalry, 'two rival powers, each wanting to be first']].sort((x, y) => y[0] - x[0]);
+    const why = reasons[0][1] + (reasons[1][0] > 0.3 ? ' and ' + reasons[1][1] : '');
+    const attacker = revenge > 0.5 ? (gAB >= gBA ? A : B) : sA >= sB ? A : B, defender = attacker === A ? B : A;
+    const sAtt = attacker === A ? sA : sB, sDef = (attacker === A ? sB : sA) * 1.3;   // defenders fight at home
+    const win = Math.log10(sAtt / sDef) + (R() - 0.5) * 1.2 > 0 ? attacker : defender, lose = win === attacker ? defender : attacker;
+    const deadly = Math.min(A.tech, B.tech) >= 2.8 ? 1.6 : 1;
+    const lossL = Math.min(0.5, (0.06 + R() * 0.14) * deadly), lossW = Math.min(0.3, (0.02 + R() * 0.05) * deadly);
+    const dead = lose.pop * lossL + win.pop * lossW;
+    lose.pop *= 1 - lossL; win.pop *= 1 - lossW;
+    h.grudges[lose.id + '>' + win.id] = (h.grudges[lose.id + '>' + win.id] || 0) * 0.3 + 1;
+    h.grudges[win.id + '>' + lose.id] = 0;
+    h.streak = h.streak || {}; const sk = lose.id + '<' + win.id; h.streak[sk] = (h.streak[sk] || 0) + 1; h.streak[win.id + '<' + lose.id] = 0;
+    // both sides are spent; the bloodier the war, the longer the peace
+    h.tension[key] = -1 - 3 * lossL; h.warCount++; h.warDead = (h.warDead || 0) + dead;
+    let after = '';
+    const wf = topFaith(win);
+    if (faith >= 0.8 && wf != null && R() < 0.5) { lose.faiths[wf] = Math.max(lose.faiths[wf] || 0, 0.25); const f = h.faiths.find(x => x.id === wf); if (f) { after = `. The victors force the faith of ${f.god} on the defeated`; if (!f.reached.includes(lose.id)) f.reached.push(lose.id); } }
+    else if (!lose.industrial && win.tau > lose.tau && R() < 0.5) { lose.tau += (win.tau - lose.tau) * 0.15; after = `. The defeated learn the victors' ways of war`; }
+    h.wars = h.wars || []; if (h.wars.length < 400) h.wars.push({ year: h.year, a: attacker.name, b: defender.name, winner: win.name, why, dead: Math.round(dead) });
+    if (h.streak[sk] >= 3 && !h.vassal[win.id]) { h.vassal[lose.id] = win.id; h.streak[sk] = 0; after += `. Beaten three times running, ${lose.name} submits and pays tribute to ${win.name}`; }
+    const big = after.includes('submits') || dead > 0.03 * h.popWorld || h.warCount <= 2 || (revenge > 0.5 && win === attacker && R() < 0.3);
+    if (big || h.warCount % 15 === 0) ev(h, '⚔️', `${h.warCount === 1 ? 'The first war: ' : ''}${attacker.name} goes to war with ${defender.name}. Cause: ${why}. ${win.name} wins; about ${fmtSouls(dead)} die${after}`, lose.id);
+  }
 }
 
 // ---------- phase 3: deep future ----------
@@ -248,7 +327,7 @@ function stepFuture(h, dt) {
   h.seaLevel = Math.max(-130, Math.min(70, -125 * h.ice + 8 * Math.max(0, h.warming)));
   h.dust = Math.min(60, h.dust * Math.pow(0.6, Math.min(dt, 50)));
   const habit = env.gone || !env.oceans && env.Ts ? 0 : Math.max(0, Math.min(1, 1 - Math.max(0, h.warming - 4) / 18)) * Math.max(0.2, 1 - Math.max(0, -h.warming - 4) / 10) * Math.max(0.02, 1 - h.dust / 40);
-  const K = 9e9 * habit * (h.techLevel > 6 ? 1.5 : 1);
+  const K = 9e9 * LAND * habit * (h.techLevel > 6 ? 1.5 : 1);   // scaled to this world's land (Earth = 1)
   const r = 0.002 * h.birthMult / Math.max(0.3, h.deathMult);
   h.earthPop = Math.max(0, h.earthPop + (K - h.earthPop) * (1 - Math.exp(-r * dt)) * (K < h.earthPop ? 3 : 1));
   if (habit === 0 && h.earthPop > 0) { h.earthPop = 0; ev(h, env.gone ? '🔥' : '♨️', env.gone ? 'The home world is gone — swallowed by its star' : 'The home world becomes uninhabitable'); }

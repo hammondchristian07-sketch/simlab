@@ -1,6 +1,6 @@
 # Veyra — the chronicle
 
-The default history (seed 7, default settings, no rules). Generated 2026-12-02 19:53 UTC from commit fbe1257.
+The default history (seed 7, default settings, no rules). Generated 2026-12-02 20:01 UTC from commit fbe1257.
 
 | | Default run |
 |---|---|
@@ -641,396 +641,409 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 1
 - **Year 290,401** 😈 The faith of Zebel, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
 - **Year 290,481** 🌫️ The faith of Ashvel dies out — its demon Khmor goes back down into the underworld
 - **Year 290,501** 😈 The faith of Belbel, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Drakul
+- **Year 290,551** 🌾 Farming begins in Sinulish
+- **Year 290,671** 🌾 Farming begins in Nudor
 - **Year 290,721** 🌫️ The faith of Goyu dies out — its demon Urug goes back down into the underworld
-- **Year 290,871** 😈 The faith of Zarom, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 290,861** 😈 The faith of Zarom, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
 - **Year 290,971** 🌫️ The faith of Yuom dies out — its demon Drakbaloz goes back down into the underworld
-- **Year 291,081** ⚡ Lalimaa, Goddess of Souls, unmasks Zarom: it was the demon Gorbal all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 291,201** ⚔️ The first war: Sinulish goes to war with Nudor. Cause: a strong neighbour's ambition and hunger: too many mouths for the land. Sinulish wins; about 2.47 million die. The defeated learn the victors' ways of war
+- **Year 291,331** ⚡ Lalimaa, Goddess of Souls, unmasks Zarom: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 291,341** 🌫️ The faith of Zebel dies out — its demon Zarra goes back down into the underworld
-- **Year 291,351** 😈 The faith of Kidra, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Raug
-- **Year 291,441** 😈 The faith of Velzar, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Thakur
-- **Year 291,471** 😈 The faith of Akash, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 291,431** 😈 The faith of Velzar, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
+- **Year 291,451** 😈 The faith of Akash, "god of kings", passes ten thousand followers — it was begun in Sinulish by the demon Balthakmor
 - **Year 291,491** 🌫️ The faith of Belbel dies out — its demon Drakul goes back down into the underworld
-- **Year 291,911** 🌫️ The faith of Kidra dies out — its demon Raug goes back down into the underworld
-- **Year 292,041** 🌫️ The faith of Velzar dies out — its demon Thakur goes back down into the underworld
-- **Year 292,071** 😈 The faith of Molom, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
-- **Year 292,151** 🌫️ The faith of Akash dies out — its demon Nekmor goes back down into the underworld
-- **Year 292,581** 🌫️ The faith of Molom dies out — its demon Zargorra goes back down into the underworld
-- **Year 292,621** 😈 The faith of Omak, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
-- **Year 292,731** 😈 The faith of Zaresh, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
-- **Year 292,791** 😈 The faith of Belmol, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
-- **Year 293,211** 🌫️ The faith of Omak dies out — its demon Shrara goes back down into the underworld
-- **Year 293,561** 😈 The faith of Teze, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
-- **Year 293,721** 😈 The faith of Molmol, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
-- **Year 293,781** 🌫️ The faith of Belmol dies out — its demon Gorbal goes back down into the underworld
-- **Year 293,801** 🌫️ The faith of Zaresh dies out — its demon Zarurbal goes back down into the underworld
-- **Year 293,851** 😈 The faith of Narur, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Ugbal
-- **Year 293,921** 😈 The faith of Akbel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
-- **Year 294,071** 🌫️ The faith of Teze dies out — its demon Balgul goes back down into the underworld
-- **Year 294,231** 😈 The faith of Omlis, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
-- **Year 294,411** 🌫️ The faith of Narur dies out — its demon Ugbal goes back down into the underworld
-- **Year 294,441** 🌫️ The faith of Molmol dies out — its demon Gulthakgul goes back down into the underworld
-- **Year 294,471** 🌫️ The faith of Akbel dies out — its demon Ugnek goes back down into the underworld
-- **Year 294,531** 😈 The faith of Nargo, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Urug
-- **Year 294,591** 😈 The faith of Belnar, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
-- **Year 294,831** 🌫️ The faith of Omlis dies out — its demon Ulbal goes back down into the underworld
-- **Year 294,831** 😈 The faith of Zarba, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Raug
-- **Year 295,101** 🌫️ The faith of Belnar dies out — its demon Balgul goes back down into the underworld
-- **Year 295,201** 🌫️ The faith of Nargo dies out — its demon Urug goes back down into the underworld
-- **Year 295,441** 🌫️ The faith of Zarba dies out — its demon Raug goes back down into the underworld
-- **Year 295,461** 😈 The faith of Omzar, "god of the hearth", passes ten thousand followers — it was begun in Sinulish by the demon Nekugzar
-- **Year 295,541** 😈 The faith of Omur, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Shrara
-- **Year 295,931** 😈 The faith of Dranar, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Drakul
-- **Year 295,951** 😈 The faith of Gozar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
-- **Year 296,011** 🌫️ The faith of Omzar dies out — its demon Nekugzar goes back down into the underworld
-- **Year 296,021** 😈 The faith of Thasnar, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
-- **Year 296,101** 🌫️ The faith of Omur dies out — its demon Shrara goes back down into the underworld
-- **Year 296,191** 😈 The faith of Yuash, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
-- **Year 296,341** ⚡ Lalimaa, Goddess of Souls, unmasks Yuash: it was the demon Balbal all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 296,351** 😈 The faith of Belte, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Thakur
-- **Year 296,521** 🌫️ The faith of Dranar dies out — its demon Drakul goes back down into the underworld
-- **Year 296,611** 🌫️ The faith of Gozar dies out — its demon Ulbal goes back down into the underworld
-- **Year 296,621** 🌫️ The faith of Thasnar dies out — its demon Zarra goes back down into the underworld
-- **Year 296,691** 😈 The faith of Zarba, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Gulshra
-- **Year 297,161** 😈 The faith of Velvel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
-- **Year 297,281** 😈 The faith of Nardra, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Ugur
-- **Year 297,301** 🌫️ The faith of Belte dies out — its demon Thakur goes back down into the underworld
-- **Year 297,331** 😈 The faith of Thasnar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Khmor
-- **Year 297,601** ⚡ Lalimaa, Goddess of Souls, unmasks Thasnar: it was the demon Khmor all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 297,621** 🌫️ The faith of Zarba dies out — its demon Gulshra goes back down into the underworld
-- **Year 297,651** 🌫️ The faith of Velvel dies out — its demon Ugnek goes back down into the underworld
-- **Year 297,771** 🌫️ The faith of Nardra dies out — its demon Ugur goes back down into the underworld
-- **Year 297,791** 😈 The faith of Eshmol, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
-- **Year 297,861** 😈 The faith of Gothas, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
-- **Year 298,361** 🌫️ The faith of Gothas dies out — its demon Zarurbal goes back down into the underworld
-- **Year 298,441** 🌫️ The faith of Eshmol dies out — its demon Zargorra goes back down into the underworld
-- **Year 299,201** 😈 The faith of Omri, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
-- **Year 299,321** 😈 The faith of Yuthas, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Ugthakvesh
-- **Year 299,481** 😈 The faith of Velvel, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
-- **Year 299,711** ⚡ Lalimaa, Goddess of Souls, unmasks Velvel: it was the demon Nekmorur all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 299,781** 🌫️ The faith of Omri dies out — its demon Ugnek goes back down into the underworld
-- **Year 299,921** 🏛️ Cities and writing — Ethnu
-- **Year 299,951** 😈 The faith of Balis, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
-- **Year 300,021** 😈 The faith of Omki, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Urmor
-- **Year 300,091** ⚡ Lalimaa, Goddess of Souls, unmasks Omki: it was the demon Urmor all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 300,201** 🌫️ The faith of Yuthas dies out — its demon Ugthakvesh goes back down into the underworld
-- **Year 300,531** 😈 The faith of Baki, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
-- **Year 300,601** 😈 The faith of Omki, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Nekmorur
-- **Year 300,621** 🌫️ The faith of Balis dies out — its demon Balbal goes back down into the underworld
-- **Year 300,931** 😈 The faith of Kite, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
-- **Year 301,061** 🌫️ The faith of Baki dies out — its demon Ugnek goes back down into the underworld
-- **Year 301,151** 😈 The faith of Govel, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Nekugzar
-- **Year 301,221** 🌫️ The faith of Omki dies out — its demon Nekmorur goes back down into the underworld
-- **Year 301,431** 🌫️ The faith of Kite dies out — its demon Ulbal goes back down into the underworld
-- **Year 301,631** 🌫️ The faith of Govel dies out — its demon Nekugzar goes back down into the underworld
-- **Year 301,891** 😈 The faith of Kiash, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Urthak
-- **Year 302,191** 😈 The faith of Akbel, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Raug
-- **Year 302,231** ⚡ Lalimaa, Goddess of Souls, unmasks Akbel: it was the demon Raug all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 302,501** 🌫️ The faith of Kiash dies out — its demon Urthak goes back down into the underworld
-- **Year 302,821** 😈 The faith of Listhas, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
-- **Year 302,821** 😈 The faith of Liste, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
-- **Year 302,831** ⚔️ Iron working and empires — Ethnu
-- **Year 302,871** ⚡ Lalimaa, Goddess of Souls, unmasks Liste: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
-- **Year 302,961** ☠️ A great pandemic kills 31% across Ethnu
-- **Year 303,011** 😈 The faith of Ashbel, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
-- **Year 303,161** 😈 The faith of Thasze, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Thakul
-- **Year 303,281** 😈 The faith of Zarri, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Urug
-- **Year 303,301** 🌫️ The faith of Listhas dies out — its demon Balgul goes back down into the underworld
-- **Year 303,481** 😈 The faith of Ashdra, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
-- **Year 303,651** 🌫️ The faith of Ashbel dies out — its demon Zarra goes back down into the underworld
-- **Year 303,831** 🌫️ The faith of Zarri dies out — its demon Urug goes back down into the underworld
-- **Year 303,831** 😈 The faith of Molki, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
-- **Year 303,971** 🌫️ The faith of Thasze dies out — its demon Thakul goes back down into the underworld
-- **Year 303,971** 😈 The faith of Velba, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
-- **Year 304,091** 🌫️ The faith of Ashdra dies out — its demon Ulbal goes back down into the underworld
-- **Year 304,091** 😈 The faith of Temol, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Balthakmor
-- **Year 304,131** 😈 The faith of Zeom, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Raug
-- **Year 304,151** ☠️ A great pandemic kills 19% across Ethnu
-- **Year 304,321** 🌫️ The faith of Molki dies out — its demon Drakbaloz goes back down into the underworld
-- **Year 304,371** 😈 The faith of Ommol, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
-- **Year 304,561** 🌫️ The faith of Velba dies out — its demon Shraul goes back down into the underworld
-- **Year 304,601** 😈 The faith of Akgo, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
-- **Year 304,681** ☠️ A great pandemic kills 35% across Ethnu
-- **Year 304,821** 🌫️ The faith of Temol dies out — its demon Balthakmor goes back down into the underworld
-- **Year 304,941** 🌫️ The faith of Zeom dies out — its demon Raug goes back down into the underworld
-- **Year 304,971** ☠️ A great pandemic kills 26% across Ethnu
-- **Year 305,041** 🌫️ The faith of Ommol dies out — its demon Zargorra goes back down into the underworld
-- **Year 305,081** ⚙️ Medieval engineering: mills, compasses and paper — Ethnu
-- **Year 305,111** 🌫️ The faith of Akgo dies out — its demon Zarurbal goes back down into the underworld
-- **Year 305,361** ⛵ Ocean-going ships — Ethnu
-- **Year 305,371** ⛵ Age of Exploration: ships from Ethnu link the world's continents
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Taleth
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Morcavo
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Morello
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Ulmi
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Mimor
-- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Aeishsin
-- **Year 305,456** 🔭 The Scientific Revolution — Ethnu
-- **Year 305,535** 🏭 **The Industrial Revolution begins in Ethnu**
-- **Year 305,563** 🌾 Farming begins in Aeishsin
-- **Year 305,632** 😈 The faith of Yuze, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
-- **Year 305,633** 😈 The false god Yuze has ten million followers
-- **Year 305,648** 💡 Electricity — Ethnu
-- **Year 305,674** ✈️ Powered flight — Ethnu
-- **Year 305,716** 💻 Computers — Ethnu
-- **Year 305,760** 😇 Heaven now holds a hundred billion souls of the dead
-- **Year 305,762** 🌐 The internet — Ethnu
-- **Year 305,808** 🤖 Advanced AI
-- **Year 305,875** 🌾 Farming begins in Ulmi
-- **Year 305,895** 🌾 Farming begins in Morcavo
-- **Year 305,899** 🚀 Self-sufficient settlements beyond the home world become possible
-- **Year 305,910** 😈 The faith of Narlis, "god of fortune", passes ten thousand followers — it was begun in Aeishsin by the demon Nekmor
-- **Year 305,914** 🌫️ The faith of Yuze dies out — its demon Nekmorur goes back down into the underworld
-- **Year 305,943** 😈 The false god Narlis has ten million followers
-- **Year 306,033** 🏭 **Aeishsin industrialises**
-- **Year 306,036** 🪐 **The first self-sufficient colony beyond the home world is founded**
-- **Year 306,049** 🔥 The underworld now holds a hundred billion souls of the dead
-- **Year 306,054** 🏭 **Morcavo industrialises**
-- **Year 306,068** 🌾 Farming begins in Taleth
-- **Year 306,096** 🌌 Interstellar travel
-- **Year 306,128** 🏭 **Ulmi industrialises**
-- **Year 306,223** 😈 The faith of Eshash, "god of fortune", passes ten thousand followers — it was begun in Ulmi by the demon Drakul
-- **Year 306,224** 😈 The false god Eshash has ten million followers
-- **Year 306,283** 😈 The faith of Molki, "god of wisdom", passes ten thousand followers — it was begun in Ulmi by the demon Khmor
-- **Year 306,284** 😈 The false god Molki has ten million followers
-- **Year 306,300** ⏩ The regions blur into one planetary civilisation — simulating the deep future
-- **Year 317,862** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 333,380** 🔥 The underworld now holds ten trillion souls of the dead
-- **Year 335,428** 😇 Heaven now holds ten trillion souls of the dead
-- **Year 341,115** ✨ The humans span a thousand star systems
-- **Year 409,839** 🌌 The humans have settled their galaxy
+- **Year 291,521** 🌾 Farming begins in Venullo
+- **Year 291,691** ⚔️ Sinulish goes to war with Nudor. Cause: a strong neighbour's ambition and hunger: too many mouths for the land. Sinulish wins; about 3.25 million die. The defeated learn the victors' ways of war
+- **Year 292,021** 😈 The faith of Molom, "god of wisdom", passes ten thousand followers — it was begun in Sinulish by the demon Zargorra
+- **Year 292,041** 🌫️ The faith of Velzar dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 292,151** 🌫️ The faith of Akash dies out — its demon Balthakmor goes back down into the underworld
+- **Year 292,181** ⚔️ Sinulish goes to war with Nudor. Cause: a strong neighbour's ambition and hunger: too many mouths for the land. Sinulish wins; about 3.05 million die. The defeated learn the victors' ways of war. Beaten three times running, Nudor submits and pays tribute to Sinulish
+- **Year 292,531** 🌫️ The faith of Molom dies out — its demon Zargorra goes back down into the underworld
+- **Year 292,561** 😈 The faith of Omak, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Khbal
+- **Year 292,661** ⚡ Lalimaa, Goddess of Souls, unmasks Omak: it was the demon Khbal all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 292,721** 😈 The faith of Belmol, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Ozkhzar
+- **Year 293,471** 😈 The faith of Teze, "god of rain and rivers", passes ten thousand followers — it was begun in Venullo by the demon Zarra
+- **Year 293,621** 😈 The faith of Molmol, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Khmor
+- **Year 293,691** 😈 The faith of Narur, "god of fortune", passes ten thousand followers — it was begun in Sinulish by the demon Gorbal
+- **Year 293,731** 🌫️ The faith of Belmol dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 293,801** 😈 The faith of Akbel, "god of the hunt", passes ten thousand followers — it was begun in Sinulish by the demon Thakzarvesh
+- **Year 293,951** 🌫️ The faith of Teze dies out — its demon Zarra goes back down into the underworld
+- **Year 294,101** 😈 The faith of Omlis, "god of kings", passes ten thousand followers — it was begun in Sinulish by the demon Ugur
+- **Year 294,261** 🌫️ The faith of Narur dies out — its demon Gorbal goes back down into the underworld
+- **Year 294,281** 🌫️ The faith of Molmol dies out — its demon Khmor goes back down into the underworld
+- **Year 294,361** 🌫️ The faith of Akbel dies out — its demon Thakzarvesh goes back down into the underworld
+- **Year 294,371** 😈 The faith of Nargo, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 294,441** 😈 The faith of Belnar, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Urug
+- **Year 294,671** 😈 The faith of Zarba, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Zargorra
+- **Year 294,711** 🌫️ The faith of Omlis dies out — its demon Ugur goes back down into the underworld
+- **Year 294,911** 🌫️ The faith of Belnar dies out — its demon Urug goes back down into the underworld
+- **Year 295,041** 🌫️ The faith of Nargo dies out — its demon Ugnek goes back down into the underworld
+- **Year 295,231** 🌫️ The faith of Zarba dies out — its demon Zargorra goes back down into the underworld
+- **Year 295,311** 😈 The faith of Omzar, "god of the hearth", passes ten thousand followers — it was begun in Sinulish by the demon Drakbaloz
+- **Year 295,391** 😈 The faith of Omur, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Nekmorur
+- **Year 295,731** 😈 The faith of Dranar, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
+- **Year 295,741** 😈 The faith of Gozar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Gorveshnek
+- **Year 295,781** ⚡ Lalimaa, Goddess of Souls, unmasks Dranar: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 295,841** 🌫️ The faith of Omzar dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 295,881** 😈 The faith of Yuash, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 295,901** 😈 The faith of Belte, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 295,921** 🌫️ The faith of Omur dies out — its demon Nekmorur goes back down into the underworld
+- **Year 295,931** 😈 The faith of Belte, "god of healing", passes ten thousand followers — it was begun in Venullo by the demon Gulthakgul
+- **Year 296,391** 🌫️ The faith of Yuash dies out — its demon Zarra goes back down into the underworld
+- **Year 296,401** 🌫️ The faith of Gozar dies out — its demon Gorveshnek goes back down into the underworld
+- **Year 296,441** 🌫️ The faith of Belte dies out — its demon Gorbal goes back down into the underworld
+- **Year 296,521** 😈 The faith of Zarba, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
+- **Year 296,761** 🌫️ The faith of Belte dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 296,961** 😈 The faith of Velvel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
+- **Year 297,071** ⚡ Lalimaa, Goddess of Souls, unmasks Zarba: it was the demon Shraul all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 297,111** 😈 The faith of Thasnar, "god of the sun", passes ten thousand followers — it was begun in Sinulish by the demon Ulbal
+- **Year 297,141** 😈 The faith of Urze, "god of fortune", passes ten thousand followers — it was begun in Sinulish by the demon Ozkhzar
+- **Year 297,311** 😈 The faith of Eshmol, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
+- **Year 297,451** 🌫️ The faith of Velvel dies out — its demon Shrara goes back down into the underworld
+- **Year 297,511** 😈 The faith of Gothas, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Ugur
+- **Year 297,651** 🌫️ The faith of Thasnar dies out — its demon Ulbal goes back down into the underworld
+- **Year 297,931** 🌫️ The faith of Urze dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 297,961** 🌫️ The faith of Eshmol dies out — its demon Nekmorur goes back down into the underworld
+- **Year 298,011** 🌫️ The faith of Gothas dies out — its demon Ugur goes back down into the underworld
+- **Year 298,401** 🏛️ Cities and writing — Venullo
+- **Year 298,871** ☠️ A great pandemic kills 24% across Nudor, Ethnu, Venullo
+- **Year 298,941** 😈 The faith of Omri, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Balthakmor
+- **Year 298,961** ⚔️ Venullo goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Sinulish wins; about 25.5 million die
+- **Year 299,051** ⚡ Lalimaa, Goddess of Souls, unmasks Omri: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 299,171** ⚔️ Ethnu goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Sinulish wins; about 56.4 million die. The defeated learn the victors' ways of war
+- **Year 299,211** 😈 The faith of Velvel, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 299,221** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 20.7 million die
+- **Year 299,401** ⚔️ Ethnu goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Ethnu wins; about 26.0 million die
+- **Year 299,441** 😈 The faith of Yuom, "god of the hunt", passes ten thousand followers — it was begun in Sinulish by the demon Raug
+- **Year 299,661** 😈 The faith of Balis, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
+- **Year 299,711** 🌫️ The faith of Velvel dies out — its demon Ugnek goes back down into the underworld
+- **Year 299,731** 😈 The faith of Omki, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Drakmornek
+- **Year 299,761** ⚔️ Sinulish goes to war with Venullo. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 30.7 million die. The defeated learn the victors' ways of war. Beaten three times running, Sinulish submits and pays tribute to Venullo
+- **Year 299,791** ⚡ Lalimaa, Goddess of Souls, unmasks Yuom: it was the demon Raug all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 299,851** ⚔️ Ethnu goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Ethnu wins; about 30.0 million die
+- **Year 300,051** ⚔️ Sinulish rises against its overlord Venullo. It wins its freedom; about 29.4 million die
+- **Year 300,061** ☠️ A great pandemic kills 16% across Sinulish, Venullo
+- **Year 300,211** 😈 The faith of Baki, "god of beasts", passes ten thousand followers — it was begun in Nudor by the demon Urug
+- **Year 300,271** 😈 The faith of Omki, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Balthakmor
+- **Year 300,321** ⚔️ Ethnu goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Ethnu wins; about 31.3 million die. Beaten three times running, Sinulish submits and pays tribute to Ethnu
+- **Year 300,331** 🌫️ The faith of Balis dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 300,341** ⚔️ Sinulish goes to war with Venullo. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 50.7 million die
+- **Year 300,361** 🌫️ The faith of Omki dies out — its demon Drakmornek goes back down into the underworld
+- **Year 300,591** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 60.5 million die
+- **Year 300,641** 😈 The faith of Kite, "god of kings", passes ten thousand followers — it was begun in Venullo by the demon Gorbal
+- **Year 300,761** ⚔️ Iron working and empires — Venullo
+- **Year 300,801** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 25.4 million die. The defeated learn the victors' ways of war
+- **Year 300,811** 🌫️ The faith of Baki dies out — its demon Urug goes back down into the underworld
+- **Year 300,821** 🌫️ The faith of Omki dies out — its demon Balthakmor goes back down into the underworld
+- **Year 300,841** 😈 The faith of Govel, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Thakur
+- **Year 301,101** 🌫️ The faith of Kite dies out — its demon Gorbal goes back down into the underworld
+- **Year 301,141** ⚔️ Venullo goes to war with Sinulish. Cause: two rival powers, each wanting to be first and an old defeat not yet avenged. Sinulish wins; about 61.5 million die
+- **Year 301,321** 🌫️ The faith of Govel dies out — its demon Thakur goes back down into the underworld
+- **Year 301,461** ⚔️ Venullo goes to war with Sinulish. Cause: two rival powers, each wanting to be first and an old defeat not yet avenged. Venullo wins; about 57.2 million die
+- **Year 301,511** ☠️ A great pandemic kills 31% across Sinulish, Ethnu, Venullo
+- **Year 301,551** 😈 The faith of Kiash, "god of fortune", passes ten thousand followers — it was begun in Venullo by the demon Ozkhzar
+- **Year 301,831** 😈 The faith of Akbel, "god of fortune", passes ten thousand followers — it was begun in Venullo by the demon Nekmorur
+- **Year 301,841** 😇 Heaven now holds a hundred billion souls of the dead
+- **Year 301,931** ⚔️ Sinulish goes to war with Venullo. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 69.8 million die
+- **Year 302,111** 🌫️ The faith of Kiash dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 302,211** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 52.8 million die
+- **Year 302,331** ☠️ A great pandemic kills 19% across Sinulish, Ethnu
+- **Year 302,401** 🌫️ The faith of Akbel dies out — its demon Nekmorur goes back down into the underworld
+- **Year 302,421** 😈 The faith of Listhas, "god of death", passes ten thousand followers — it was begun in Venullo by the demon Nekmor
+- **Year 302,431** 😈 The faith of Liste, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Zarra
+- **Year 302,441** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 65.8 million die
+- **Year 302,581** ☠️ A great pandemic kills 35% across Sinulish, Venullo
+- **Year 302,601** 😈 The faith of Ashbel, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Gulshra
+- **Year 302,671** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 42.7 million die. The defeated learn the victors' ways of war
+- **Year 302,711** ☠️ A great pandemic kills 26% across Sinulish, Nudor
+- **Year 302,751** 😈 The faith of Thasze, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 302,871** 🌫️ The faith of Listhas dies out — its demon Nekmor goes back down into the underworld
+- **Year 302,901** 🌫️ The faith of Liste dies out — its demon Zarra goes back down into the underworld
+- **Year 302,971** 😈 The faith of Zarri, "god of the hunt", passes ten thousand followers — it was begun in Venullo by the demon Ugur
+- **Year 303,021** ⚙️ Medieval engineering: mills, compasses and paper — Venullo
+- **Year 303,101** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Sinulish wins; about 58.8 million die
+- **Year 303,131** 😈 The faith of Ashdra, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
+- **Year 303,241** ⚔️ Sinulish rises against its overlord Ethnu. It wins its freedom; about 88.2 million die
+- **Year 303,241** 🌫️ The faith of Ashbel dies out — its demon Gulshra goes back down into the underworld
+- **Year 303,301** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 62.2 million die
+- **Year 303,371** ⛵ Ocean-going ships — Venullo
+- **Year 303,381** ⛵ Age of Exploration: ships from Venullo link the world's continents
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Taleth
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Morcavo
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Morello
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Ulmi
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Mimor
+- **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Aeishsin
+- **Year 303,435** 🔥 The underworld now holds a hundred billion souls of the dead
+- **Year 303,439** ⚡ Lalimaa, Goddess of Souls, unmasks Ashdra: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 303,476** 🌫️ The faith of Zarri dies out — its demon Ugur goes back down into the underworld
+- **Year 303,483** 🔭 The Scientific Revolution — Venullo
+- **Year 303,562** 🌫️ The faith of Thasze dies out — its demon Balgul goes back down into the underworld
+- **Year 303,563** 🏭 **The Industrial Revolution begins in Venullo**
+- **Year 303,584** 🏭 **Sinulish industrialises**
+- **Year 303,614** 🏭 **Morcavo industrialises**
+- **Year 303,632** 🏭 **Ulmi industrialises**
+- **Year 303,635** 🏭 **Ethnu industrialises**
+- **Year 303,637** 🏭 **Nudor industrialises**
+- **Year 303,643** 🏭 **Morello industrialises**
+- **Year 303,649** ⚔️ Sinulish goes to war with Ethnu. Cause: two rival powers, each wanting to be first and an old defeat not yet avenged. Ethnu wins; about 447 million die
+- **Year 303,656** 🏭 **Taleth industrialises**
+- **Year 303,663** 🏭 **Mimor industrialises**
+- **Year 303,663** 🏭 **Aeishsin industrialises**
+- **Year 303,676** 💡 Electricity — Venullo
+- **Year 303,702** ✈️ Powered flight — Venullo
+- **Year 303,738** 😈 The faith of Yuze, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Khugug
+- **Year 303,739** 😈 The false god Yuze has ten million followers
+- **Year 303,744** 💻 Computers — Venullo
+- **Year 303,790** 🌐 The internet — Venullo
+- **Year 303,836** 🤖 Advanced AI
+- **Year 303,927** 🚀 Self-sufficient settlements beyond the home world become possible
+- **Year 303,974** 🪐 **The first self-sufficient colony beyond the home world is founded**
+- **Year 303,996** 🌫️ The faith of Yuze dies out — its demon Khugug goes back down into the underworld
+- **Year 304,007** 😈 The faith of Narlis, "god of fortune", passes ten thousand followers — it was begun in Venullo by the demon Thakzarvesh
+- **Year 304,008** 😈 The false god Narlis has ten million followers
+- **Year 304,124** 🌌 Interstellar travel
+- **Year 304,183** 🌫️ The faith of Narlis dies out — its demon Thakzarvesh goes back down into the underworld
+- **Year 304,328** ⏩ The regions blur into one planetary civilisation — simulating the deep future
+- **Year 318,070** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 330,883** 🔥 The underworld now holds ten trillion souls of the dead
+- **Year 333,270** 😇 Heaven now holds ten trillion souls of the dead
+- **Year 339,190** ✨ The humans span a thousand star systems
+- **Year 407,859** 🌌 The humans have settled their galaxy
 - **Year 1.04 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 2.00 million** ☄️ 9.7 km asteroid — 94% of the people on the home world die
-- **Year 2.16 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 3.53 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 4.71 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 5.89 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 6.15 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 9.72 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 10.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 11.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 12.1 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 13.2 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 15.7 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 16.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 17.4 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 1.99 million** ☄️ 9.7 km asteroid — 94% of the people on the home world die
+- **Year 2.18 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 3.56 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 4.69 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 5.88 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 6.22 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 9.83 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 10.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 11.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 12.0 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 13.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 15.6 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 16.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 17.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
 - **7.45 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **Year 19.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 18.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 19.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **Year 20.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 21.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 21.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 22.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 23.7 million** ☄️ 10 km asteroid — 100% of the people on the home world die
-- **Year 24.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 26.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 26.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 27.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 29.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 30.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 32.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 32.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 34.2 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 35.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 36.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 37.9 million** ☄️ 6.4 km asteroid — 41% of the people on the home world die
-- **Year 39.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 39.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 40.2 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 41.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 42.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 44.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 45.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 46.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 48.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 48.8 million** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 49.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 51.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 51.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 53.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 56.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 57.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 59.1 million** 🌋 32 super-eruptions — 77% of the people on the home world die
-- **Year 60.0 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 60.9 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 61.8 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 62.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 63.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 23.9 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 24.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 26.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 26.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 27.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 29.8 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 30.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 32.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 32.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 34.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 35.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 36.2 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 37.8 million** ☄️ 6.4 km asteroid — 41% of the people on the home world die
+- **Year 38.9 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 39.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 40.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 41.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 42.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 43.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 45.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 46.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 47.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 48.6 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 50.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 50.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 51.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 53.1 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 53.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 55.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 56.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 57.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 58.9 million** 🌋 32 super-eruptions — 77% of the people on the home world die
+- **Year 59.8 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 61.6 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 63.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **7.50 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
-- **Year 64.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 66.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 67.5 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 69.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 70.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 71.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 72.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 74.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 76.0 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 77.2 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 65.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 66.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 67.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 69.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 70.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 71.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 72.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 74.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 75.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 76.9 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 78.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **7.51 billion years** ⚔️ Legends and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 78.3 million** ☄️ 6.1 km asteroid — 37% of the people on the home world die
-- **Year 79.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 80.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 81.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 83.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 84.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 85.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 86.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 88.2 million** 🌋 9 super-eruptions — 34% of the people on the home world die
-- **Year 89.5 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 90.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 79.2 million** ☄️ 6.1 km asteroid — 37% of the people on the home world die
+- **Year 80.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 81.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 82.8 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 84.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 85.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 86.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 87.9 million** 🌋 9 super-eruptions — 34% of the people on the home world die
+- **Year 89.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 90.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **7.52 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
-- **Year 92.2 million** ☄️ 9.0 km asteroid — 80% of the people on the home world die
-- **Year 93.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 95.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 96.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 97.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 99.3 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 100.8 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 102.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 103.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 105.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 107.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 108.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 110.2 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 111.8 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 91.9 million** ☄️ 9.0 km asteroid — 80% of the people on the home world die
+- **Year 93.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 94.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 96.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 97.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 99.0 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 100.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 102.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 103.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 105.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 106.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 108.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 109.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 111.5 million** 🌋 12 super-eruptions — 42% of the people on the home world die
 - **7.54 billion years** 🌑 With dark energy Isiivi sealed the underworld's roof, so that Heaven could no longer see in
-- **Year 113.5 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 115.2 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 116.9 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 118.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 120.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 122.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 124.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 126.0 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 127.8 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 129.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 113.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 114.8 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 116.6 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 118.3 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 120.1 million** ✴️ Gamma-ray burst — 30% of the people on the home world die
+- **Year 121.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 123.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 125.5 million** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 127.4 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 129.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 131.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **7.56 billion years** 🌑 With dark energy Isiivi built a gate that only the fallen could pass
-- **Year 131.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 133.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 135.7 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 137.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 139.8 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 133.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 135.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 137.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 139.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 141.4 million** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **7.57 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
 - **7.57 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
-- **Year 141.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 144.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 146.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 148.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 150.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 152.8 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 155.1 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 157.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 159.8 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 162.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 164.6 million** ☄️ 9.5 km asteroid — 90% of the people on the home world die
-- **Year 167.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 169.5 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 172.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 174.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 177.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 179.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 182.6 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 185.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 188.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 143.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 145.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 147.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 150.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 152.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 154.6 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 156.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 159.2 million** ☄️ 19 km asteroid — 100% of the people on the home world die
+- **Year 161.6 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 164.0 million** ☄️ 9.5 km asteroid — 90% of the people on the home world die
+- **Year 166.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 169.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 171.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 174.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 176.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 179.3 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 182.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 184.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 187.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 190.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **7.62 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Winds — the 275th judgment
-- **Year 191.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **7.62 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 193.8 million** 🌋 31 super-eruptions — 76% of the people on the home world die
-- **Year 196.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 199.7 million** 🌋 30 super-eruptions — 75% of the people on the home world die
-- **Year 202.6 million** ☄️ 5.8 km asteroid — 34% of the people on the home world die
-- **Year 205.7 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 208.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 193.2 million** 🌋 31 super-eruptions — 76% of the people on the home world die
+- **Year 196.1 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 199.0 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 202.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 205.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 208.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 211.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **7.64 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Crossing's gods fall
-- **Year 211.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 215.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 218.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 221.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 224.9 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 228.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 231.7 million** 🌋 33 super-eruptions — 78% of the people on the home world die
-- **Year 235.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 238.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 242.2 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 245.9 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 249.5 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 253.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 257.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 214.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 217.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 220.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 224.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 227.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 230.9 million** 🌋 33 super-eruptions — 78% of the people on the home world die
+- **Year 234.4 million** 🌋 35 super-eruptions — 80% of the people on the home world die
+- **Year 237.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 241.4 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 245.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 248.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 252.5 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 256.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **7.69 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
-- **Year 260.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 264.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 268.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 272.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 260.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 264.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 267.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 271.9 million** 🌋 30 super-eruptions — 75% of the people on the home world die
 - **7.71 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
-- **Year 276.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 281.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 285.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 289.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 293.9 million** ✴️ Gamma-ray burst — 30% of the people on the home world die
-- **Year 298.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 302.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 307.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 311.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 316.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 321.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 326.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 331.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 336.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 341.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 346.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 351.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 356.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 361.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 367.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 372.9 million** 🌋 34 super-eruptions — 79% of the people on the home world die
+- **Year 276.0 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 280.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 284.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 288.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 292.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 297.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 301.8 million** 🌋 8 super-eruptions — 31% of the people on the home world die
+- **Year 306.3 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 310.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 315.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 320.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 325.1 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 329.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 334.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 339.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 345.0 million** ☄️ 8.8 km asteroid — 78% of the people on the home world die
+- **Year 350.2 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 355.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 360.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 366.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 371.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **7.81 billion years** ⚡ The Patient One and the Fierce One meet again and quarrel again over whose light was older, and part in anger
-- **Year 378.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 384.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 389.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 395.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 401.7 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 407.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 413.8 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 420.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 426.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 432.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 439.2 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 445.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 452.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 459.2 million** ☄️ 6.2 km asteroid — 38% of the people on the home world die
-- **Year 466.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 473.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 480.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 487.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 494.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 502.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 509.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 517.3 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 525.0 million** ☄️ 21 km asteroid — 100% of the people on the home world die
-- **Year 532.9 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 540.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 377.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 382.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 388.6 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 394.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 400.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 406.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 412.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 418.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 424.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 431.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 437.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 444.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 450.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 457.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 464.6 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 471.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 478.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 485.8 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 493.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 500.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 507.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 515.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 523.3 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 531.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 539.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 547.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **7.98 billion years** ⬆️ Ivediiri of Light rises into the high circle
 - **7.98 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
-- **Year 549.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 557.2 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 565.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 574.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 582.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 591.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 555.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 563.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 572.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 580.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 589.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **8.03 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a killing no one would own. Twilight wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 600.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 609.3 million** 🌋 9 super-eruptions — 34% of the people on the home world die
-- **Year 618.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 598.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 607.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 616.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **8.06 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Winds — the 300th judgment
-- **Year 627.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 637.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 646.6 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 656.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 666.2 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 676.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 686.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 696.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 707.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 625.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 635.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 644.5 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 654.2 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 664.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 673.9 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 684.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 694.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 704.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **8.15 billion years** 🔥 **Heaven breaks in two for the fourth time. Ivediiri, God of Light, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight, Legends, the Shore and the Hearth rise with him; only Time's right hand stands with Time**
-- **Year 717.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 715.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **8.16 billion years** ⚔️ The Crossing and Twilight fall into a long feud over a broken oath. Twilight wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **8.16 billion years** ⚖️ **After 11 million years Time wins. Ivediiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods. Skaal is killed in the war**
 - **8.16 billion years** 🕳️ Ivediiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
@@ -1039,144 +1052,144 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 1
 - **8.16 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
 - **8.16 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
 - **8.16 billion years** ⬆️ Sukuukur of Light rises into the high circle
-- **Year 728.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 739.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 750.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 761.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 773.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 784.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 796.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 808.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 820.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 832.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 726.0 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 736.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 747.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 759.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 770.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 782.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 793.8 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 805.7 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 817.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 830.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **8.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **Year 845.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 857.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 870.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 883.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 897.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 842.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 855.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 867.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 881.0 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 894.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 907.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **8.34 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 910.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 924.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 938.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 952.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 966.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 921.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 935.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 949.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 963.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
 - **8.40 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
-- **Year 980.9 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 995.6 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 1.01 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 1.03 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 977.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 992.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 1.01 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.02 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
 - **8.47 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **Year 1.04 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.04 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **8.48 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
-- **Year 1.06 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 1.07 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.09 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **8.53 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Stairs — the 325th judgment
+- **Year 1.05 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 1.07 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.09 billion** 🌋 29 super-eruptions — 74% of the people on the home world die
 - **Year 1.10 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.12 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 1.14 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.53 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Stairs — the 325th judgment
+- **Year 1.12 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.13 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
 - **8.58 billion years** ⚡ The Patient One and the Solemn One meet and quarrel over a broken promise of passage, and part in anger
-- **Year 1.16 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.17 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.19 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 1.21 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.23 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 1.24 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.26 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 1.15 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.17 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 1.19 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.20 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.24 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.26 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 1.28 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
 - **8.71 billion years** ⚔️ The Crossing and Legends fall into a war in the halls of Heaven over a killing no one would own. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.28 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **8.73 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
-- **8.73 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: news of far places
 - **Year 1.30 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 1.32 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.73 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: news of far places
+- **Year 1.32 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **8.76 billion years** ⚔️ Twilight and Legends fall into a long feud over an insult at a wedding. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.34 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 1.36 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 1.38 billion** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 1.40 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 1.42 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 1.44 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 1.47 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.34 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.36 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.38 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.40 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 1.42 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 1.44 billion** ☄️ 5.6 km asteroid — 32% of the people on the home world die
+- **Year 1.46 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **8.91 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **8.91 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
-- **Year 1.49 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.48 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
 - **8.93 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
-- **Year 1.51 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 1.51 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **8.95 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a broken oath. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.53 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 1.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.55 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **8.99 billion years** 🗝️ It comes out that the Proud One had failed to outshine the Solemn One. The others laugh, though not to its face
-- **Year 1.56 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **8.99 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Stairs — the 350th judgment
 - **8.99 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **9.00 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.58 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.57 billion** ☄️ 5.9 km asteroid — 34% of the people on the home world die
 - **9.01 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Shore's gods fall
 - **9.03 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **9.03 billion years** 🚫 After 4 quarrels, the Patient One swears never to speak the Curious One's name again. From now on the two turn their backs when they pass
-- **Year 1.60 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 1.63 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 1.65 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 1.68 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 1.70 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 1.73 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
-- **Year 1.75 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 1.78 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.60 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.62 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.65 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.67 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 1.70 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.72 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.75 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 1.77 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.80 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
 - **9.24 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
 - **9.24 billion years** 🚫 After 3 quarrels, the Patient One swears never to speak the Solemn One's name again. From now on the two turn their backs when they pass
-- **Year 1.81 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **9.24 billion years** ⚔️ The Crossing and Legends fall into a long feud over an insult at a wedding. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **9.25 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
-- **Year 1.83 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 1.86 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 1.89 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.83 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 1.85 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 1.88 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **9.32 billion years** 🍂 CO₂ falls too low for most plants — forests die out
-- **Year 1.92 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 1.95 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 1.97 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 2.00 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 2.03 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 2.06 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 2.10 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 2.13 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 2.16 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 2.19 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 2.22 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
-- **Year 2.26 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 2.29 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 2.33 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 2.36 billion** ☄️ 8.0 km asteroid — 63% of the people on the home world die
-- **Year 2.40 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 2.43 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 2.47 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 2.51 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 2.54 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 2.58 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.91 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.94 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.97 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.00 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.03 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 2.06 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.09 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.12 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 2.15 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 2.18 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.25 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 2.28 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.32 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.35 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.39 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 2.42 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 2.46 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 2.50 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 2.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.57 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **10.03 billion years** 🚀 Dark energy takes over: expansion starts accelerating
-- **Year 2.62 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 2.66 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 2.70 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 2.74 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 2.78 billion** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 2.82 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 2.86 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 2.91 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 2.95 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 3.00 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 3.04 billion** ☄️ 6.7 km asteroid — 44% of the people on the home world die
-- **Year 3.09 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.61 billion** ☄️ 8.1 km asteroid — 66% of the people on the home world die
+- **Year 2.65 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 2.69 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.73 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 2.77 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 2.81 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 2.86 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.90 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.94 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.99 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 3.03 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 3.08 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 3.12 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **10.55 billion years** 🥀 The last plants die; oxygen begins to vanish
-- **Year 3.13 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 3.18 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 3.23 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 3.28 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 3.32 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 3.17 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 3.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 3.26 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 3.31 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
 - **10.79 billion years** 🦴 Veyra is too hot for animals — only microbes remain
-- **Year 3.37 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 3.43 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 3.48 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 3.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 3.58 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 3.36 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 3.41 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 3.47 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 3.52 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 3.57 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **11.07 billion years** ♨️ Runaway greenhouse: Veyra's oceans boil away
 - **11.07 billion years** 💀 The last life on Veyra dies
 - **11.35 billion years** 💞 the Gentle One's galaxy collides and merges with the Tessaly Cloud

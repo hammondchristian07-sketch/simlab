@@ -62,6 +62,16 @@
       "title": "Rule: Step sizes change history",
       "date": "2026-12-01",
       "text": "Step size now matters, because finer steps give events more chances to happen. Every step, each rule of the gods' history (meetings, quarrels, bans, works, Heaven's seats, house feuds, risings, rifts, the underworld's works) gets its own chance, and every step of the War in Heaven gives the war a chance at battles, betrayals and rumours. Slow processes that are not chances still run on real time: the Great Gods' forging skill, the thinner gods and demons breeding. Two new settings under Gods: the gods' step (default 1 million years) and the War in Heaven step (default 100,000 years). Changing either re-runs the whole history when you rerun. With the default seed: at 1 million years there are about 440 events, 31 house wars and 4 civil wars. At 250,000 years there are about 1,400 events, 217 house wars and 7 civil wars, and the War in Heaven starts earlier. At 100,000 years there are about 3,200 events, over 500 house wars and 12 civil wars. At 10 million years Heaven is almost quiet: no house wars, no civil wars, and the War in Heaven waits until 6.2 billion years. The same seed and the same steps always give the same history."
+    },
+    {
+      "title": "Improvement: farming spreads, and the land has a limit",
+      "date": "2026-12-02",
+      "text": "Three fixes to human history. Farming can now be learned from a farming neighbour within reach, so a land without good wild crops is no longer stuck as hunter-gatherers for ever; in the default run four lands farm before the Age of Exploration instead of one. Colonists now bring farming with them to empty lands. And however good the farming, a land can feed only about 75 people per km² of good land (Earth's equivalent is about 11 billion): single regions used to swell to hundreds of billions after industry. The far-future home world's limit is scaled to Veyra's land, about three times Earth's."
+    },
+    {
+      "title": "Improvement: wars between regions, with causes",
+      "date": "2026-12-02",
+      "text": "Neighbouring farming peoples can now go to war. Tension builds from named pressures: hunger when a land is near the limit of what it can feed, rival faiths, an old defeat not yet avenged, a much stronger neighbour's ambition, and two powers of like strength each wanting to be first. It fades in peace, and a war can only break out when it is past bearing, which takes at least two pressures at once. Real strength (people and technology, with the defender at an advantage) and some luck decide the outcome. Wars leave memory: both sides are spent for a time, the loser nurses a grudge and seeks revenge once it is strong enough, the defeated may learn the victors' ways or have the victors' false god forced on them, and a people beaten three times running submits as a vassal and pays tribute until it is strong enough to rise. Rich industrial lands no longer fight over food, and very advanced neighbours rarely fight at all. The default run has 27 wars before industry, from the first, Sinulish against Nudor, to the long rivalry of Venullo and Sinulish. Rules can read wars and warDead; the World tab lists the wars."
     }
   ]
 }

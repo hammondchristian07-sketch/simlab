@@ -138,6 +138,7 @@ function veyra() {
     ['Kiviin', [...S.kiviin.map(k => ({ type: 'chapter', name: k.name, text: '', added: fmtAge(k.at), broken: '' })), ...S.laws.map(l => ({ type: 'law', name: l.name, text: l.text, added: '', broken: l.broken }))]],
     ['Regions', out.planet.regions.map(g => ({ region: g.name, 'area (million km²)': +g.area.toFixed(1), latitude: +g.lat.toFixed(0), farmland: +g.fert.toFixed(2), mountains: +g.mount.toFixed(2), mana: +(g.mana || 0).toFixed(2), coast: +g.coast.toFixed(2), origin: g.idx === out.planet.origin ? 'first humans' : '' }))],
     ['Humans over time', tl.map(x => ({ year: X.Humanity.fmtYear(x.year), era: x.era, people: Math.round(x.people), technology: +x.techLevel.toFixed(2), 'warming °C': +(x.warming || 0).toFixed(2), 'CO2 ppm': Math.round(x.co2 || 0), belief: +(x.belief || 0).toFixed(2), 'false faith': +(x.falseShare || 0).toFixed(3), 'souls in Heaven': Math.round(x.heaven || 0), 'souls in the underworld': Math.round(x.hell || 0) }))],
+    ['Human wars', h ? (h.wars || []).map(w => ({ year: X.Humanity.fmtYear(w.year), attacker: w.a, defender: w.b, winner: w.winner, cause: w.why, dead: w.dead })) : []],
     ['Settings', setRows], ['Rule values', vRows],
     ['World notes', lore.notes.map(n => ({ date: n.date, rule: n.title, text: n.text }))],
     ['Changelog', changelog.map(c => ({ date: c.date, commit: c.hash, change: c.msg }))]];
