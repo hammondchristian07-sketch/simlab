@@ -469,7 +469,7 @@ function startWar(W, striker, struck, at) {
   const { D, L } = W, time = A(W, 'gg:Time');
   const cause = L.ev(at, '⚔️', 'heaven', `At the Gathering, before the empty throne, ${striker.the} strikes ${struck.the}. Their quarrel is old; the blow is new. It is the first time one Great God has raised a hand against another, and the Gentle One's last law breaks with it. Within the hour Heaven is at war`, { causes: [W.vow.ev], actors: [striker.id, struck.id], major: true });
   const war = W.war = { start: at, cause, sides: { A: [striker.id], B: [struck.id] }, battles: 0, dead: [], log: [], truce: null, cell: Math.floor(at / W.warStep), over: false, rumours: 0, found: 0 };
-  striker.side = 'A'; struck.side = 'B';
+  striker.side = 'A'; struck.side = 'B'; war.shift = { at, ev: cause };
   for (const g of W.great) {
     if (g === striker || g === struck) continue;
     if (g === time) { g.side = 'count'; continue; }   // Time keeps the count; he takes no side, so every side thinks he might yet be won
@@ -503,16 +503,23 @@ function warRules(W, t0, t1) {
       const captor = A(W, g.captor); g.side = captor.side; g.captive = null; feel(g, captor.id, 'trust', 2, at, 'came to see the war as its captor did', 5000);
       L.ev(at, '🔄', 'heaven', `Long held by ${captor.the}, ${g.the} comes to see the war as ${captor.the} sees it, and fights for it after that`, { actors: [g.id, captor.id] });
     }
-    // Time's hidden hand: a false report that an ally means to betray (beliefs, not truth)
-    if (war.rumours < 4 && D.u('rumour', c) < 0.006 / (1 + war.found * 2) && stat(time, 'cunning', at) >= 6) {
-      const target = fighters[Math.floor(D.u('rumT', c) * fighters.length)], allies = fighters.filter(g => g !== target && g.side === target.side);
-      if (allies.length) {
-        const ally = allies[Math.floor(D.u('rumA', c) * allies.length)];
+    // Time's hidden hand: a false report that an ally means to betray (beliefs, not truth). He never acts
+    // at random: he moves when the balance of the war has just shifted (a death, a capture, the first blow)
+    // and one side looks like winning, and he aims at the weakest bond inside that side.
+    if (war.shift && !war.shift.used && at >= war.shift.at + 2e5 && war.rumours < 4 && war.found < 2 && stat(time, 'cunning', at) >= 6) {
+      war.shift.used = true;
+      const sidesNow = {}; for (const g of fighters) if (!g.captive) (sidesNow[g.side] = sidesNow[g.side] || []).push(g);
+      const pw = l => l.reduce((x, g) => x + power(W, g, at), 0);
+      const lead = Object.values(sidesNow).sort((x, y) => pw(y) - pw(x))[0] || [];
+      let target = null, ally = null, low = Infinity;
+      if (Object.keys(sidesNow).length >= 2 && lead.length >= 2) for (const x of lead) for (const y of lead) if (x !== y) { const r = regard(x, y.id, at); if (r < low) { low = r; target = x; ally = y; } }
+      if (target) {
+        const shiftEv = war.shift.ev;
         war.rumours++;
         const believes = regard(target, ally.id, at) < 1.5 || has(target, at, 'rash');
         target.beliefs.push({ about: ally.id, claim: 'means to betray', at, src: 'rumour', true: false, conf: believes ? 0.8 : 0.2 });
         if (believes) feel(target, ally.id, 'distrust', 2, at, 'a rumour that it meant to betray', 1500);
-        const rid = L.ev(at, '🕰️', 'heaven', `A rumour reaches ${target.the} that ${ally.the} means to betray it. No one sees whose hand is in it` + (believes ? `; ${target.the} believes it` : `; ${target.the} does not believe it`), { actors: [target.id, ally.id] });
+        const rid = L.ev(at, '🕰️', 'heaven', `${cap(list(lead.map(g => g.the)))} are gaining the upper hand. A rumour reaches ${target.the} that ${ally.the} means to betray it. No one sees whose hand is in it` + (believes ? `; ${target.the} believes it` : `; ${target.the} does not believe it`), { causes: [shiftEv], actors: [target.id, ally.id] });
         // the rumour can be traced back: by the Seas' sea of glass, or by a cunning god
         const seer = fighters.find(g => (g.domain === 'Seas' || stat(g, 'cunning', at) >= 8) && D.u('trace:' + g.id, c) < 0.35);
         if (seer) { war.found++; for (const g of fighters) feel(g, time.id, 'distrust', 1.5, at + 1, 'found Time\'s hand in a rumour', 5000);
@@ -588,7 +595,7 @@ function battle(W, att, def, at, c) {
   if (lose.wounds >= 3) {
     const hate = feeling(win, lose.id, 'grudge', at) + stat(win, 'ambition', at) / 4 + (has(win, at, 'cruel') || has(win, at, 'vengeful') ? 2 : 0);
     if (hate > 2.5 || war.broken || D.u('mercy', c) < 0.3) kill(W, lose, win, at + 1, id, `killed by ${win.the} at ${where}`);
-    else { lose.captive = PLACE(win.domain); lose.captor = win.id; L.ev(at + 1, '⛓️', 'heaven', `${cap(win.the)} beats ${lose.the} to its knees and takes it captive in ${lose.captive}. ${cap(lose.the)}'s ${GREAT.find(x => x.d === lose.domain).servants} slip away in the night`, { causes: [id], actors: [win.id, lose.id] }); L.send('captive', at + 1, { domain: lose.domain, sev: 0.6 }, id); }
+    else { lose.captive = PLACE(win.domain); lose.captor = win.id; L.ev(at + 1, '⛓️', 'heaven', `${cap(win.the)} beats ${lose.the} to its knees and takes it captive in ${lose.captive}. ${cap(lose.the)}'s ${GREAT.find(x => x.d === lose.domain).servants} slip away in the night`, { causes: [id], actors: [win.id, lose.id] }); L.send('captive', at + 1, { domain: lose.domain, sev: 0.6 }, id); war.shift = { at: at + 1, ev: id }; }
   } else if (margin > 6 && lose.domain === 'Worlds' && D.u('flee', c) < 0.6) {
     L.ev(at + 1, '🚪', 'heaven', `${cap(lose.the)} flees through its own gates into the world below, where no other god can follow, and comes back only when its wounds have closed a little`, { causes: [id] }); lose.wounds = Math.max(0, lose.wounds - 1);
   }
@@ -601,6 +608,7 @@ function kill(W, g, by, at, cause, how) {
   for (const o of W.great) if (o.alive && o.domain !== 'Time' && feeling(o, g.id, 'fond', at) > 1) { feel(o, (by || {}).id, 'grudge', 5, at, `killed ${g.the}`, 20000); L.ev(at + 1, '🩸', 'heaven', `${cap(o.the)} had meant to keep ${g.the} alive, and failed. It swears over the death that ${by ? by.the : 'Time'} will answer for it`, { causes: [id], actors: [o.id] }); }
   feel(A(W, 'gentle'), 'grief', 'grief', 1, at, 'lost a god he made', 30000);
   L.send('greatDeath', at, { domain: g.domain, sev: 1 }, id);
+  W.war.shift = { at, ev: id };
   return id;
 }
 // what Heaven's wounds do to the world below
@@ -646,22 +654,46 @@ function heavenRules(W, t0, t1) {
   const t = Math.max(t0, W.twelveAt + 1);
   // the thinner gods: born and fade; Heaven holds as many as the dead gods' energy can hold
   for (const h of W.houses) h.gens = Math.floor((t1 - W.twelveAt) / 8806);
-  // seats: Time names seats by his regard; whoever is passed over remembers
-  for (const at of D.windows('seat', t, t1, W.step, 0.6 * W.step / 8e7)) reorder(W, at);
-  // the Kiviin grows as Heaven needs it; the keepers judge lesser gods who break it
+  // SEATS are not reshuffled on a timer: Time's regard for a Head changes only through events (its house is
+  // judged, breaks the peace, stands with him or against him), and reorder() is called when that happens.
+  const headsOf = hs => W.heads.filter(h => h.alive && !h.cast && h.house === hs.name);
+  // the Kiviin: the keepers judge lesser gods who break it; a judged house may call the judgment unjust
   for (const at of D.windows('case', t, t1, W.step, 0.06)) {
     if (!W.keepers) break;
     const [law] = LAWS[1 + Math.floor(D.u('caseLaw', at) * (LAWS.length - 1))], house = W.houses[Math.floor(D.u('caseH', at) * W.houses.length)];
     W.cases++; W.lawBroken = W.lawBroken || {}; W.lawBroken[law] = (W.lawBroken[law] || 0) + 1;
-    if (W.cases <= 3 || W.cases % 25 === 0) L.ev(at, '⚖️', 'heaven', `The keepers of the law, ${W.keepers.name}, judge a god of ${house.name} under ${law}${W.cases % 25 === 0 ? ` — the ${W.cases}th judgment` : ''}`, {});
-  }
-  // feuds and wars between houses: grievances build from rivalry, marriages, insults and old losses
-  for (let i = 0; i < W.houses.length; i++) for (let j = i + 1; j < W.houses.length; j++) {
-    const a = W.houses[i], b = W.houses[j], key = a.name + '|' + b.name;
-    for (const at of D.windows('grieve:' + key, t, t1, W.step, 0.005)) {
-      W.grief = W.grief || {}; W.grief[key] = (W.grief[key] || 0) * Math.pow(0.5, (at - (W.griefAt || {})[key] || 0) / 4e8) + 1; (W.griefAt = W.griefAt || {})[key] = at;
-      if (W.grief[key] >= 3 && D.u('fight:' + key, at) < 0.5) { houseWar(W, a, b, at); W.grief[key] = 0; }
+    const unjust = house !== W.keepers && D.u('unjust', at) < 0.08 + 0.2 * Math.min(1, tension(W, house.name, W.keepers.name, at));
+    let id = null;
+    if (W.cases <= 3 || W.cases % 25 === 0 || unjust) id = L.ev(at, '⚖️', 'heaven', `The keepers of the law, ${W.keepers.name}, judge a god of ${house.name} under ${law}${W.cases % 25 === 0 ? ` — the ${W.cases}th judgment` : ''}` + (unjust ? `. ${cap(house.name)} calls the judgment unjust` : ''), {});
+    if (unjust) {
+      grievance(W, house.name, W.keepers.name, 0.7, 'a judgment its gods called unjust', id, at);
+      for (const h of headsOf(house)) feel(time, h.id, 'distrust', 0.6, at, 'its house was judged under the Kiviin', 1500);
+      for (const h of headsOf(W.keepers)) feel(time, h.id, 'trust', 0.2, at, 'its house kept the law', 1500);
+      reorder(W, at + 1, false, id);
     }
+  }
+  // GRIEVANCES BETWEEN HOUSES. Every one comes from a real, dated event: a judgment called unjust, a seat
+  // lost to a rival house, a marriage forbidden, an insult at a wedding, work taken over, the dead of the
+  // last war. They fade over ages; a good marriage eases them. War comes only when they are past bearing.
+  for (let i = 0; i < W.houses.length; i++) for (let j = i + 1; j < W.houses.length; j++) {
+    const a = W.houses[i], b = W.houses[j], key = hkey(a.name, b.name);
+    const big = a.share >= b.share ? a : b, small = big === a ? b : a;
+    for (const at of D.windows('wed:' + key, t, t1, W.step, 0.003)) {          // two of their gods mean to marry
+      const ten = tension(W, a.name, b.name, at);
+      if (ten > 1.2 || (big.share > 4 * small.share && ten < 0.5)) {
+        const id = L.ev(at, '💔', 'heaven', `A god of ${small.name} and a goddess of ${big.name} mean to marry. ${cap(big.name)} forbids it, ${ten > 1.2 ? 'for the bad blood between the two houses' : 'thinking the match beneath it'}`, { causes: topGrief(W, key, at).map(g => g.ev).filter(Boolean) });
+        grievance(W, small.name, big.name, 1, 'a marriage one house forbade', id, at);
+      } else if (ten > 0.3) {
+        const id = L.ev(at, '🍷', 'heaven', `At a wedding between ${a.name} and ${b.name}, old grievances come out, and a god of ${big.name} insults ${small.name} before the guests`, { causes: topGrief(W, key, at).map(g => g.ev).filter(Boolean) });
+        grievance(W, small.name, big.name, 0.8, 'an insult at a wedding', id, at);
+      } else for (const g of (W.grief || {})[key] || []) g.w *= 0.6;                 // a good marriage binds the houses
+    }
+    if (small.share < 0.07 && big === W.houses.reduce((x, y) => y.share > x.share ? y : x) && !topGrief(W, key, t).some(g => g.what.startsWith('work'))) for (const at of D.windows('work:' + key, t, t1, W.step, 0.002)) {
+      const id = L.ev(at, '🧹', 'heaven', `${cap(small.name)}, brought low, can no longer do all its work. ${cap(big.name)} takes up part of it without Time's word, against the Law of Kept Work`, {});
+      W.lawBroken = W.lawBroken || {}; W.lawBroken['the Law of Kept Work'] = (W.lawBroken['the Law of Kept Work'] || 0) + 1;
+      grievance(W, small.name, big.name, 1, 'work taken from it without Time\'s word', id, at);
+    }
+    if (tension(W, a.name, b.name, t) >= 2.6) for (const at of D.windows('fight:' + key, t, t1, W.step, 0.03)) { if (tension(W, a.name, b.name, at) >= 2.6) houseWar(W, a, b, at); break; }
   }
   // civil wars: a Head rises against Time when its grievances are past bearing
   for (const h of W.heads) if (h.alive && !h.cast) {
@@ -738,37 +770,56 @@ function addChapters(W, at, trig) {
     else if (trig !== 'twelve') W.L.ev(at, '📜', 'heaven', `Time adds a chapter to the Kiviin: ${name}`, {});
   }
 }
+const hkey = (a, b) => [a, b].sort().join('|');
+function grievance(W, by, against, w, what, ev, at) { if (!by || !against || by === against) return; W.grief = W.grief || {}; (W.grief[hkey(by, against)] = W.grief[hkey(by, against)] || []).push({ at, w, what, ev, by }); }
+const gw = (g, t) => g.w * Math.pow(0.5, Math.max(0, t - g.at) / 4e8);
+function tension(W, a, b, t) { return ((W.grief || {})[hkey(a, b)] || []).reduce((s, g) => s + (g.at <= t ? gw(g, t) : 0), 0); }
+function topGrief(W, key, t) { return ((W.grief || {})[key] || []).filter(g => g.at <= t && gw(g, t) > 0.1).sort((x, y) => gw(y, t) - gw(x, t)).slice(0, 3); }
 function houseFavor(W, h, t) { return h.founders.reduce((a, id) => { const x = A(W, id); return a + (x.alive ? regard(A(W, 'gg:Time'), id, t) + stat(x, 'loyalty', t) : 0); }, 0); }
-function favor(W, h, t) { const time = A(W, 'gg:Time'); return (h.seat === 'right' ? 2 : h.seat === 'high' ? 1 : 0) + stat(h, 'loyalty', t) + stat(h, 'wisdom', t) * 0.5 + regard(time, h.id, t) + regard(h, time.id, t) * 0.5 + W.D.u('fav:' + h.id, Math.floor(t / 3e7)) * 3; }
-function reorder(W, at, first) {
+// Time's regard for a Head: its nature, what he feels toward it and it toward him (both changed only by events), and the seat it already holds
+function favor(W, h, t) { const time = A(W, 'gg:Time'); return (h.seat === 'right' ? 1.2 : h.seat === 'high' ? 0.6 : 0) + stat(h, 'loyalty', t) + stat(h, 'wisdom', t) * 0.5 + regard(time, h.id, t) + regard(h, time.id, t) * 0.5; }
+function reorder(W, at, first, cause) {
   const { L } = W, live = W.heads.filter(h => h.alive && !h.cast);
-  const ranked = live.slice().sort((a, b) => favor(W, b, at) - favor(W, a, at));
+  const ranked = live.slice().sort((a, b) => favor(W, b, at) - favor(W, a, at) || (a.id < b.id ? -1 : 1));
   const right = ranked[0], high = ranked.slice(1, 4);
   const before = { right: W.rightHand, high: W.high.slice() };
   W.rightHand = right.id; W.high = high.map(h => h.id); W.low = ranked.slice(4).map(h => h.id);
   for (const h of live) h.seat = h.id === W.rightHand ? 'right' : W.high.includes(h.id) ? 'high' : 'low';
   if (first) { W.orderEv = L.ev(at, '🪜', 'heaven', `Time does not leave them equal. He names ${right.name} of ${DOM(right.domain)} his right hand, second only to himself. ${list(high.map(h => `${h.name} of ${DOM(h.domain)}`))} form a high circle beneath them, and the other ${ranked.length - 4} take the lower seats. Heaven has a hierarchy for the first time, and it never stands still`, { major: true }); return; }
-  // whoever fell is passed over, and remembers it against Time
-  const time = A(W, 'gg:Time');
+  // whoever fell is passed over, and remembers it against Time — and its house against the house that rose
+  const time = A(W, 'gg:Time'), causes = cause ? [cause] : [], rose = [], fell = [];
   for (const h of live) {
     const was = before.right === h.id ? 2 : before.high.includes(h.id) ? 1 : 0, now = h.seat === 'right' ? 2 : h.seat === 'high' ? 1 : 0;
-    if (now < was) { feel(h, time.id, 'grudge', 1.5 + (has(h, at, 'proud') ? 1 : 0), at, 'passed over for a seat', 3000); L.ev(at, '⬇️', 'heaven', `${h.name} of ${DOM(h.domain)} is pushed down ${was === 2 ? 'from Time\'s right hand' : 'out of the high circle'}`, {}); }
-    else if (now > was) L.ev(at, '⬆️', 'heaven', `${h.name} of ${DOM(h.domain)} rises ${now === 2 ? 'to Time\'s right hand' : 'into the high circle'}`, {});
+    if (now < was) { feel(h, time.id, 'grudge', 1.5 + (has(h, at, 'proud') ? 1 : 0), at, 'passed over for a seat', 3000); fell.push([h, L.ev(at, '⬇️', 'heaven', `Time names a new seat: ${h.name} of ${DOM(h.domain)} is pushed down ${was === 2 ? 'from his right hand' : 'out of the high circle'}`, { causes, actors: [h.id] })]); }
+    else if (now > was) { rose.push(h); L.ev(at, '⬆️', 'heaven', `${h.name} of ${DOM(h.domain)} rises ${now === 2 ? 'to Time\'s right hand' : 'into the high circle'}`, { causes, actors: [h.id] }); }
   }
+  for (const [f, id] of fell) for (const r of rose) if (f.house && r.house && f.house !== r.house) grievance(W, f.house, r.house, 1, 'who would stand nearest to Time', id, at);
 }
 function houseWar(W, a, b, at) {
-  const { D, L } = W;
-  const cause = D.pick('feudCause', FEUD_CAUSES, Math.floor(at / MY));
+  const { D, L } = W, key = hkey(a.name, b.name), time = A(W, 'gg:Time');
+  const top = topGrief(W, key, at); if (!top.length) return;
+  // the house with the heavier grievances starts it
+  const wt = n => ((W.grief || {})[key] || []).reduce((s2, g) => s2 + (g.by === n ? gw(g, at) : 0), 0);
+  const starter = wt(a.name) >= wt(b.name) ? a : b, other = starter === a ? b : a;
+  const whats = [...new Set(top.map(g => g.what))].slice(0, 2);
+  W.lastHW = W.lastHW || {}; const oath = W.lastHW[key] && at - W.lastHW[key] < 3e8;
+  const cause = whats.join(' and ') + (oath ? ', breaking the oath of peace sworn after their last war' : '');
   const pa = a.share + D.u('hwa', at) * 0.25, pb = b.share + D.u('hwb', at) * 0.25;
   const [win, lose] = pa >= pb ? [a, b] : [b, a];
   const loss = Math.min(lose.share - 0.02, lose.share * (0.15 + D.u('hwl', at) * 0.3));
   lose.share -= loss; win.share += loss; win.wars++; lose.wars++; lose.dead = (lose.dead || 0) + 1; lose.lastLoss = at;
-  const kind = D.u('hwk', at) < 0.5 ? 'a war in the halls of Heaven' : 'a long feud';
   if (!W.flags.houseWar) { W.flags.houseWar = 1; addChapters(W, at, 'houseWar'); }
-  const id = L.ev(at, '⚔️', 'heaven', `${cap(a.name)} and ${b.name} fall into ${kind} over ${cause}. ${cap(win.name)} wins${lose.share < 0.04 ? `; ${lose.name} is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out` : `, and many of ${lose.name}'s gods fall`}`, {});
-  W.feuds.push({ at, a: a.name, b: b.name, cause, winner: win.name, kind });
-  // the losing house's founders now carry unavenged dead — a grievance against Time, who let it happen
-  for (const id2 of lose.founders) { const h = A(W, id2); if (h.alive) feel(h, 'gg:Time', 'grudge', 1.0, at, 'the war-dead of its house went unavenged', 2500); }
+  const id = L.ev(at, '⚔️', 'heaven', `${cap(starter.name)} goes to war with ${other.name} in the halls of Heaven over ${cause}. ${cap(win.name)} wins${lose.share < 0.04 ? `; ${lose.name} is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out` : `, and many of ${lose.name}'s gods fall`}. The two houses swear peace before the empty throne`, { causes: top.map(g => g.ev).filter(Boolean) });
+  W.feuds.push({ at, a: starter.name, b: other.name, cause, winner: win.name });
+  W.lastHW[key] = at; W.grief[key] = [];
+  grievance(W, lose.name, win.name, 1.0, 'its dead in the last war, never avenged', id, at);
+  // the losing house's Heads carry unavenged dead — a grievance against Time, who let it happen;
+  // and Time thinks less of the house that broke the peace of Heaven
+  for (const h of W.heads) if (h.alive && !h.cast) {
+    if (h.house === lose.name) feel(h, 'gg:Time', 'grudge', 1.0, at, 'the war-dead of its house went unavenged', 2500);
+    if (h.house === starter.name) feel(time, h.id, 'distrust', 1.5, at, 'its house broke the peace of Heaven', 1500);
+  }
+  reorder(W, at + 2, false, id);
   return id;
 }
 function civilWar(W, rebel, at) {
@@ -792,7 +843,8 @@ function civilWar(W, rebel, at) {
   for (const hs of rebelsH) { const l = Math.min(hs.share - 0.02, hs.share * 0.3); hs.share -= l; loyalH.length && loyalH.forEach(x => x.share += l / loyalH.length); }
   if (cw.won === 'Time') {
     // judged before the empty throne under the Law Against Rising
-    const death = has(rebel, end, 'vengeful') || D.u('judge' + n) < 0.4;
+    // the judgment follows from the war: a rebel with a Head's blood on its hands, or one Time judges would only rise again, dies
+    const death = cw.killed.length > 0 || has(rebel, end, 'vengeful');
     if (death) { rebel.alive = false; rebel.died = end; cw.fate = 'put to death'; }
     else castDown(W, rebel, end, cw);
     L.ev(end, '⚖️', 'heaven', `After ${dur} million years Time wins. ${rebel.name} is judged before the empty throne under the Law Against Rising and ${death ? 'put to death' : cw.fate}, and the rebel houses pay for it in seats and in gods` + (cw.killed.length ? `. ${list(cw.killed)} ${cw.killed.length > 1 ? 'are' : 'is'} killed in the war${W.flags.headDied ? '' : ' — the first Head of Heaven ever to die. A Head cannot fade, but it can die'}` : ''), { causes: [start], major: true });
@@ -817,7 +869,8 @@ function castDown(W, h, at, cw) {
   const { L, D } = W;
   h.cast = at; W.fallen.push(h.id);
   // the proud and the vengeful go deeper, into the dark beneath the world; others fall to the world as mortals
-  const deeper = (has(h, at, 'vengeful') || has(h, at, 'proud') || has(h, at, 'fierce') || W.under.ruler) && D.u('deeper:' + h.id) < 0.8;
+  // a cast-down god chooses: one still burning against Time will not die a mortal, and goes down into the dark instead
+  const deeper = feeling(h, 'gg:Time', 'grudge', at) >= 3 || has(h, at, 'proud') || has(h, at, 'fierce');
   if (deeper) {
     cw.fate = 'cast down into the underworld';
     if (!W.under.ruler) {
