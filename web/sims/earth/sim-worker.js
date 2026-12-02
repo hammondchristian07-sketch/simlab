@@ -18,7 +18,7 @@ function meta() {
 function evs(k, sim, when) {
   const log = sim.g.log, out = [];
   for (let i = sent[k] || 0; i < log.length; i++) { const e = log[i];
-    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, gen: !!e.gen, late: e.late && Math.abs(e.late) >= (k === 'people' ? 1 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
+    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, late: e.late && Math.abs(e.late) >= (k === 'people' ? 0.5 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
   sent[k] = log.length; return out;
 }
 function hist(k, sim) { const h = sim.history.slice(hsent[k] || 0); hsent[k] = sim.history.length; return h; }

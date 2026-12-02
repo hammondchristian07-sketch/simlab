@@ -18,7 +18,7 @@ const SCALE = { thousand: 1e3, million: 1e6, billion: 1e9, trillion: 1e12 };
 const FUNCS = {
   min: Math.min, max: Math.max, abs: Math.abs, sqrt: Math.sqrt, log: Math.log, log10: Math.log10, exp: Math.exp,
   round: Math.round, floor: Math.floor, ceil: Math.ceil, sin: Math.sin, cos: Math.cos, pow: Math.pow,
-  clamp: (x, a, b) => Math.max(a, Math.min(b, x)), random: (a = 0, b = 1) => a + Math.random() * (b - a), chance: p => Math.random() < p,
+  clamp: (x, a, b) => Math.max(a, Math.min(b, x)),
 };
 
 function tokenize(src) {

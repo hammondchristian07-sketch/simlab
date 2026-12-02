@@ -45,10 +45,10 @@ function book(sheets) { const wb = XLSX.utils.book_new(); for (const [name, rows
 // EARTH: run the default history (the real record, then one possible future) and write it all down
 const DIR = path.join(WEB, 'sims/earth');
 const X = sandbox(DIR, ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js']);
-const E = X.Engine.create({ seed: 1 });
+const E = X.Engine.create({});
 { const t0 = Date.now(); while (X.Engine.step(E)) if (Date.now() - t0 > 600000) throw new Error('The default run did not finish'); }
 const { U, W, P } = E;
-const kind = e => e.kind === 'rule' ? 'rule' : e.gen ? 'chance (drawn from real rates; not in the record)' : e.kind === 'chance' ? 'chance' : 'caused';
+const kind = e => e.kind === 'rule' ? 'rule' : e.kind === 'chance' ? 'cause outside the simulation' : 'caused';
 const short = t => { t = String(t).split(/[:.(]/)[0]; return t.length > 70 ? t.slice(0, 67) + '…' : t; };
 const why = (sim, e) => (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : '').filter(Boolean).join('; ');
 const sims = [
@@ -60,28 +60,29 @@ const logs = {};
 for (const [k, , , sim] of sims) logs[k] = sim.g.log.slice().sort((a, b) => a.t - b.t);
 const todayOf = { universe: U.NOW, world: U.NOW, people: X.People.TODAY };
 // the chronicle
-let body = `<p class="meta">The default run: every setting at its measured value, no rules, dice 1. Up to today each event is from the real record, at its real date. After today there is no record; what follows is one possible future, drawn from published projections and measured rates of chance events.</p><p class="toc">${sims.map(s => `<a href="#${s[0]}">${s[2]} ${s[1]}</a>`).join('')}</p>`;
-let md = `# Earth: the default run\n\nEvery setting at its measured value, no rules, dice 1. Up to today each event is from the real record. After today: one possible future.\n\n_Generated ${when} from commit ${commit}._\n`;
+let body = `<p class="meta">The default run: every setting at its measured value, no rules. Up to today each event is from the real record, at its real date. After today there is no record; what follows comes from published projections alone. Nothing is random.</p><p class="toc">${sims.map(s => `<a href="#${s[0]}">${s[2]} ${s[1]}</a>`).join('')}</p>`;
+let md = `# Earth: the default run\n\nEvery setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.\n\n_Generated ${when} from commit ${commit}._\n`;
 for (const [k, name, icon, sim, lab, blurb] of sims) {
   const past = logs[k].filter(e => e.t <= todayOf[k]), fut = logs[k].filter(e => e.t > todayOf[k]);
-  const futShown = fut.filter(e => e.big || !e.gen).slice(0, 250);
-  body += `<h2 id="${k}">${icon} ${name}</h2><p class="meta">${blurb} ${past.length} events up to today; ${fut.length} after.</p><h3>The record</h3>${past.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('')}<h3>One possible future</h3>${futShown.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('') || '<p class="meta">Nothing.</p>'}${fut.length > futShown.length ? `<p class="meta">${fut.length - futShown.length} smaller chance events are in the spreadsheet.</p>` : ''}`;
-  md += `\n## ${name}\n\n${blurb}\n\n### The record\n\n${past.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n\n### One possible future\n\n${futShown.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n`;
+  const futShown = fut.slice(0, 250);
+  body += `<h2 id="${k}">${icon} ${name}</h2><p class="meta">${blurb} ${past.length} events up to today; ${fut.length} after.</p><h3>The record</h3>${past.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('')}<h3>After today (projections)</h3>${futShown.map(e => evRow(lab(e.t), e.icon, e.text, e.big)).join('') || '<p class="meta">Nothing.</p>'}${fut.length > futShown.length ? `<p class="meta">${fut.length - futShown.length} smaller chance events are in the spreadsheet.</p>` : ''}`;
+  md += `\n## ${name}\n\n${blurb}\n\n### The record\n\n${past.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n\n### After today (projections)\n\n${futShown.map(e => `- **${lab(e.t)}** ${e.icon || ''} ${e.text}`).join('\n')}\n`;
 }
 fs.writeFileSync(path.join(OUT, 'earth-chronicle.html'), page('Earth: the default run', body));
 fs.writeFileSync(path.join(OUT, 'earth-chronicle.md'), md);
 // the handbook: the record itself, causes, settings, rule values, sources
 const recs = { universe: U.g.defs, world: W.g.defs, people: P.g.defs };
 const SRC = { universe: ['Cosmology: Planck Collaboration 2018', 'Star formation history: Madau & Dickinson 2014', 'Milky Way: Xiang & Rix 2022; Helmi et al. 2018', 'The Sun: Sackmann, Boothroyd & Kraemer 1993; Schröder & Smith 2008', 'Andromeda: van der Marel et al. 2019', 'Far future: Adams & Laughlin 1997'], world: X.World.SOURCES, people: X.People.SOURCES };
-const recRows = (k, sim, lab) => recs[k].map(d => ({ simulation: k, event: short(typeof d.text === 'function' ? (d.name || d.id) : d.text), 'real date': lab(d.t), type: d.open ? 'arises from the state of the simulation' : d.kind, 'caused by': [d.after, ...(d.needs || [])].filter(Boolean).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : id).join('; '), 'can be prevented by name': d.name || '', source: d.src || '' }));
+const recRows = (k, sim, lab) => recs[k].map(d => ({ simulation: k, event: short(typeof d.text === 'function' ? (d.name || d.id) : d.text), 'real date': lab(d.t), type: d.open ? 'arises from the state of the simulation' : d.kind === 'chance' ? 'cause outside the simulation' : 'caused', 'caused by': [d.after, ...(d.needs || [])].filter(Boolean).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : id).join('; '), 'can be prevented by name': d.name || '', source: d.src || '' }));
 const allRec = sims.flatMap(([k, , , sim, lab]) => recRows(k, sim, lab));
 const setRows = [...X.Universe.SETTINGS.map(c => ({ simulation: 'universe', setting: c[1], 'real value': c[2], min: c[3], max: c[4], unit: c[6], note: c[7] })), ...X.People.SETTINGS.map(s => ({ simulation: 'people', setting: s.name, 'real value': s.def, min: s.min, max: s.max, unit: s.unit, note: s.note }))];
 const vRows = [...varRows('universe', X.Vocab.UNIVERSE), ...varRows('world', X.Vocab.WORLD), ...varRows('people', X.Vocab.PEOPLE)];
 let hb = `<p class="meta">How the three simulations work, the record they hold, and everything you can change.</p>
 <h2>How it works</h2>
 <div class="note"><b>Real data</b><small>Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</small></div>
-<div class="note"><b>Cause and effect</b><small>Every event is either chance (it happened, but did not have to) or caused (it follows from earlier events after the real gap of time, once its conditions hold). A late cause makes everything after it late; a cause that never comes takes its effects with it.</small></div>
-<div class="note"><b>The butterfly effect</b><small>Once anything differs from the record, chance stays predictable only for a while: 100 million years in the Universe, 50 million years in the World, 25 years among People. Past that, the real chance events are dropped, new ones are drawn from measured rates, and the gaps between causes and effects are drawn afresh.</small></div>
+<div class="note"><b>Cause and effect</b><small>Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. A late cause makes everything after it late; a cause that never comes takes its effects with it. A few events have causes outside what is simulated (an asteroid's orbit, a mantle plume) and keep their real dates.</small></div>
+<div class="note"><b>The butterfly effect</b><small>Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. The same change always gives the same history.</small></div>
+<div class="note"><b>The pace of history</b><small>Among People, the time from a cause to its effect shortens when there are more people than there really were and lengthens when there are fewer (Kremer 1993).</small></div>
 <div class="note"><b>Three simulations</b><small>The Universe (1-million-year steps) starts the World (100,000-year steps) when the Earth forms; the World starts People (1-year steps) when Homo sapiens evolves. A child never runs ahead of its parent.</small></div>
 <h2>The record</h2>${sims.map(([k, name, icon, sim, lab]) => `<h3>${icon} ${name}: ${recs[k].length} events</h3>${table(['Real date', 'Event', 'Type', 'Caused by'], recRows(k, sim, lab).map(r => [r['real date'], r.event, r.type, r['caused by']]))}`).join('')}
 <h2>Settings</h2>${table(['Simulation', 'Setting', 'Real value', 'Unit', 'Note'], setRows.map(r => [r.simulation, r.setting, r['real value'], r.unit, r.note]))}
@@ -90,7 +91,7 @@ let hb = `<p class="meta">How the three simulations work, the record they hold, 
 fs.writeFileSync(path.join(OUT, 'earth-handbook.html'), page('Earth: the handbook', hb));
 // the spreadsheet
 const r3 = v => v == null || !isFinite(v) ? '' : +v.toPrecision(4);
-const evSheet = (k, sim, lab) => logs[k].filter(e => e.big || !e.gen || e.t <= todayOf[k]).slice(0, 2000).map(e => ({ when: lab(e.t), event: e.text, type: kind(e), 'because of': why(sim, e), key: e.big ? 'yes' : '' }));
+const evSheet = (k, sim, lab) => logs[k].slice(0, 2000).map(e => ({ when: lab(e.t), event: e.text, type: kind(e), 'because of': why(sim, e), key: e.big ? 'yes' : '' }));
 const RID = X.People.RID, YEARS = X.People.YEARS, POP = X.People.POP;
 XLSX.writeFile(book([
   ['Universe events', evSheet('universe', U, sims[0][4])], ['World events', evSheet('world', W, sims[1][4])], ['People events', evSheet('people', P, sims[2][4])],
@@ -108,7 +109,7 @@ const raw = f => `https://github.com/${REPO}/raw/main/web/docs/${f}`;
 const n = k => logs[k].filter(e => e.t <= todayOf[k]).length;
 const idx = `<p class="meta">Documents and spreadsheets for the simulation, rebuilt automatically whenever it changes. Pages open here; spreadsheets open in your phone's browser or spreadsheet app.</p>
 <h2>Earth</h2>
-<a class="card" href="earth-chronicle.html"><b>📜 The default run</b><p>The Universe (${n('universe')} events to today), the World (${n('world')}) and People (${n('people')}), in order, then one possible future. People peak at ${X.People.fmtPop(P.peak)} in ${P.label(P.peakY)}.</p></a>
+<a class="card" href="earth-chronicle.html"><b>📜 The default run</b><p>The Universe (${n('universe')} events to today), the World (${n('world')}) and People (${n('people')}), in order, then what published projections say comes after. People peak at ${X.People.fmtPop(P.peak)} in ${P.label(P.peakY)}.</p></a>
 <a class="card" href="earth-handbook.html"><b>📘 The handbook</b><p>How cause and effect and the butterfly effect work, every event in the record with its causes, every setting, every value rules can use, and the sources.</p></a>
 <a class="card" href="${raw('earth-data.xlsx')}"><b>📊 Earth data (spreadsheet)</b><p>Events of all three simulations, each one over time, the population record, the causal record, settings, rule values, sources, changelog.</p></a>
 <a class="card" href="https://github.com/${REPO}/blob/main/web/docs/earth-chronicle.md"><b>📝 The default run as Markdown</b><p>The same chronicle on GitHub, for copying into notes.</p></a>

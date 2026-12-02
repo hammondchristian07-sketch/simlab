@@ -1,9 +1,9 @@
 // The values each simulation's rules can read, and the few they can change. A rule that changes anything
-// is a difference from the real record, so it starts the butterfly effect from that moment.
+// is a difference from the real record; its effects follow down every chain of causes from that moment.
 (function (G) {
 'use strict';
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-const prevent = sim => ['Set to the name of a real chance event to stop it happening, e.g. prevent = "Chicxulub impact"', () => '', (s, v) => { s.g.prevented.add(String(v).toLowerCase()); }];
+const prevent = sim => ['Set to the name of a real event to stop it happening, e.g. prevent = "Chicxulub impact"', () => '', (s, v) => { s.g.prevented.add(String(v).toLowerCase()); }];
 const UNIVERSE = {
   timeVar: 'age', timeHelp: 'years since the Big Bang', start: 0,
   globals: {

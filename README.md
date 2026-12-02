@@ -31,12 +31,13 @@ built from measured data. There is no invented content and there are no gameplay
   HYDE / Maddison / UN, the dated events of prehistory and history, measured death tolls, climate.
 - `core.js` holds what they share:
   - **the record**: left alone, a run replays real history at the real dates;
-  - **cause and effect**: every event is `chance` or `caused` (it follows its cause after the real gap, once
-    its conditions hold; a late cause makes late effects, a missing cause removes them);
-  - **the butterfly effect**: once anything differs from the record (a setting, a prevented event, a rule, a
-    hand-placed butterfly), chance events past a horizon are dropped and re-drawn from measured rates, and
-    cause→effect gaps are re-drawn.
-- After today there is no record: the run follows published projections and the same measured rates.
+  - **cause and effect**: nothing is random. Every event follows its cause after the real gap, once its
+    conditions hold; a late cause makes late effects, a missing cause removes them. Events whose causes lie
+    outside the model (impacts, mantle plumes) keep their real dates;
+  - **the butterfly effect**: a change (a setting, a prevented event, a rule) travels down every causal chain
+    that leads from it, and nowhere else. Among People the cause→effect gap also scales with the number of
+    people compared with the real number (Kremer 1993).
+- After today there is no record: the run follows published projections only.
 - `engine.js` interleaves the three (a child never passes its parent); `sim-worker.js` runs it off the main
   thread; `rules.js` + `vocab.js` are the in-app "what if" rule language.
 

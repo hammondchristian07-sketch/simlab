@@ -75,32 +75,32 @@ function record(NOW) {
   const ago = y => NOW - y;
   return [
     { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: 'The Big Bang. Before 10⁻⁴³ seconds physics as we know it does not apply', src: 'theory' },
-    { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', sigma: 0, icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
-    { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', sigma: 0, icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
-    { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', sigma: 0, icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
-    { id: 'neutrinos', t: 1 * SEC, kind: 'caused', after: 'hadrons', sigma: 0, icon: '👻', text: 'Neutrinos stop interacting and stream freely, as they still do' },
-    { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', sigma: 0, icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
+    { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
+    { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
+    { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
+    { id: 'neutrinos', t: 1 * SEC, kind: 'caused', after: 'hadrons', icon: '👻', text: 'Neutrinos stop interacting and stream freely, as they still do' },
+    { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
     // matter–radiation equality and the first atoms are found from the expansion itself (see step)
     { id: 'firststars', t: 1.29e8, open: true, icon: '⭐', big: true, text: 'The first stars ignite: huge, hot and short-lived, made of hydrogen and helium only' },
-    { id: 'milkyway', t: ago(13.6e9), kind: 'caused', after: 'firststars', sigma: 0.3, icon: '🌀', text: 'The Milky Way begins to assemble: its oldest known stars date from this time' },
-    { id: 'galaxies', t: 2.9e8, kind: 'caused', after: 'firststars', sigma: 0.2, icon: '🌌', text: 'Bright galaxies already exist (the most distant confirmed by the James Webb telescope is seen at this age)', src: 'JADES-GS-z14-0' },
+    { id: 'milkyway', t: ago(13.6e9), kind: 'caused', after: 'firststars', icon: '🌀', text: 'The Milky Way begins to assemble: its oldest known stars date from this time' },
+    { id: 'galaxies', t: 2.9e8, kind: 'caused', after: 'firststars', icon: '🌌', text: 'Bright galaxies already exist (the most distant confirmed by the James Webb telescope is seen at this age)', src: 'JADES-GS-z14-0' },
     { id: 'reion', t: 6.91e8, open: true, icon: '💡', text: 'Starlight has stripped the electrons from half the hydrogen between the galaxies: the universe is becoming transparent again (reionisation)' },
-    { id: 'thickdisc', t: ago(12.8e9), kind: 'caused', after: 'milkyway', sigma: 0.2, icon: '🌀', text: 'The Milky Way\'s thick disc of stars forms' },
+    { id: 'thickdisc', t: ago(12.8e9), kind: 'caused', after: 'milkyway', icon: '🌀', text: 'The Milky Way\'s thick disc of stars forms' },
     { id: 'noon', t: 3.51e9, open: true, icon: '🌞', big: true, text: 'Cosmic noon: stars are forming faster than at any time before or since' },
     { id: 'gse', t: ago(10e9), kind: 'chance', name: 'Gaia-Enceladus merger', needs: ['milkyway'], icon: '💫', text: 'A dwarf galaxy (Gaia–Sausage–Enceladus) collides with the young Milky Way and is absorbed. Its stars still orbit in our halo' },
-    { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', sigma: 0.2, icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
+    { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
     { id: 'accel', t: 7.64e9, open: true, icon: '🚀', big: true, text: 'Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up' },
-    { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', sigma: 0.15, cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
-    { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', sigma: 0, icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
+    { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
+    { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
     { id: 'lambda', t: 1.023e10, open: true, icon: '🌑', text: 'Dark energy now outweighs all the matter in the universe' },
-    { id: 'today', t: NOW, kind: 'caused', after: 'planck', sigma: 0, icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
-    { id: 'andromeda', t: NOW + 4.5e9, kind: 'caused', after: 'milkyway', needs: ['today'], sigma: 0.02, icon: '💞', text: 'The Milky Way and the Andromeda galaxy meet and begin to merge (the measured motions make this likely but not certain)', src: 'van der Marel et al. 2012; Sawala et al. 2025' },
-    { id: 'isolated', t: NOW + 1.5e11, kind: 'caused', after: 'accel', sigma: 0, icon: '🫥', text: 'Every galaxy beyond our own merged group has been carried out of sight by the expansion. The sky beyond is empty', src: 'Nagamine & Loeb 2003' },
-    { id: 'laststarform', t: 1e12, kind: 'caused', after: 'noon', sigma: 0, icon: '🕯️', text: 'The gas is running out: star formation has all but stopped', src: 'theory (Adams & Laughlin 1997)' },
-    { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', sigma: 0, icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
-    { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', sigma: 0, icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
-    { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', sigma: 0, icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
-    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', sigma: 0, icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing more can happen: the heat death of the universe', src: 'theory', fx: c => { c.ended = 'Heat death'; } },
+    { id: 'today', t: NOW, kind: 'caused', after: 'planck', icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
+    { id: 'andromeda', t: NOW + 4.5e9, kind: 'caused', after: 'milkyway', needs: ['today'], icon: '💞', text: 'The Milky Way and the Andromeda galaxy meet and begin to merge (the measured motions make this likely but not certain)', src: 'van der Marel et al. 2012; Sawala et al. 2025' },
+    { id: 'isolated', t: NOW + 1.5e11, kind: 'caused', after: 'accel', icon: '🫥', text: 'Every galaxy beyond our own merged group has been carried out of sight by the expansion. The sky beyond is empty', src: 'Nagamine & Loeb 2003' },
+    { id: 'laststarform', t: 1e12, kind: 'caused', after: 'noon', icon: '🕯️', text: 'The gas is running out: star formation has all but stopped', src: 'theory (Adams & Laughlin 1997)' },
+    { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
+    { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
+    { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
+    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing more can happen: the heat death of the universe', src: 'theory', fx: c => { c.ended = 'Heat death'; } },
   ];
 }
 // find today's age for the default universe once (the age when the scale factor reaches 1)
@@ -127,7 +127,7 @@ function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
   Object.assign(c, { step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
-  c.g = Graph(c, record(NOW), { name: 'universe', seed: o.seed ?? 1, horizon: 1e8, prevent: o.prevent });
+  c.g = Graph(c, record(NOW), { name: 'universe', prevent: o.prevent });
   for (const k of Object.keys(DEFAULTS)) if (+p[k] !== DEFAULTS[k]) c.changed.push(k);
   if (c.changed.length) c.g.diverge(0, 'the laws of this universe differ from ours (' + c.changed.join(', ') + ')');
   if (o.butterfly != null) c.butterfly = +o.butterfly;
@@ -156,7 +156,6 @@ function fmtAge(y) {
 function step(c) {
   if (c.ended) return;
   const t0 = c.t, target = c.t < COARSE_AFTER ? (Math.floor(c.t / STEP + 1e-9) + 1) * STEP : c.t * 1.02;
-  if (c.butterfly != null && c.butterfly >= t0 && c.butterfly < target) c.g.diverge(c.butterfly, 'a butterfly: one tiny difference');
   const g = c.g, eq = Math.log(OMEGA_R / c.oM), rec = Math.log(2.7255 / 3000);
   expand(c, target - t0, (x0, x1, s0, s1) => {
     // found inside the step from the expansion itself

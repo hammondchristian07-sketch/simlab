@@ -6,9 +6,9 @@
 'use strict';
 function create(o) {
   o = o || {};
-  const E = { o, seed: o.seed ?? 1, U: null, W: null, P: null, rules: {}, ruleLog: [], done: false };
+  const E = { o, U: null, W: null, P: null, rules: {}, ruleLog: [], done: false };
   const u = o.universe || {};
-  E.U = G.Universe.create(u.settings || {}, { seed: E.seed, prevent: u.prevent, butterfly: u.butterfly });
+  E.U = G.Universe.create(u.settings || {}, { prevent: u.prevent });
   for (const k of ['universe', 'world', 'people']) {
     const text = (o.rules || {})[k]; if (!text || !text.trim() || !G.Rules) continue;
     const R = G.Rules.make(G.Vocab[k.toUpperCase()]), c = R.compile(text);
@@ -40,12 +40,11 @@ function step(E) {
     const t0 = U.t; G.Universe.step(U); applyRules(E, 'universe', U, t0, U.t);
     if (U.callWorld != null && !E.W) {
       const w = E.o.world || {};
-      E.W = G.World.create(U, U.callWorld, { seed: E.seed, prevent: w.prevent, parentDiv: U.g.div });
-      if (w.butterflyMa != null && w.butterflyMa !== '') E.W.butterfly = U.NOW - w.butterflyMa * 1e6;
+      E.W = G.World.create(U, U.callWorld, { prevent: w.prevent, parentDiv: U.g.div });
     }
   } else if (who === 'world') {
     const W = E.W, t0 = W.t; G.World.step(W); applyRules(E, 'world', W, t0 - W.NOW, W.t - W.NOW);
-    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { seed: E.seed, prevent: p.prevent, butterfly: p.butterfly === '' ? null : p.butterfly, settings: p.settings, parentDiv: W.g.div }); }
+    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { prevent: p.prevent, parentDiv: W.g.div }); }
   } else {
     const P = E.P, y0 = P.y; G.People.step(P); applyRules(E, 'people', P, y0, P.y);
   }

@@ -63,8 +63,8 @@ table.v { width:100%; border-collapse:collapse; font-size:12px; } table.v td { p
 const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const SIMS = [['universe', 'u', 'UNIVERSE', '1 step = 1 million years'], ['world', 'w', 'WORLD', '1 step = 100,000 years'], ['people', 'p', 'PEOPLE', '1 step = 1 year']];
 const FILES = ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'vocab.js', 'engine.js', 'sim-worker.js'];
-const KEY = 'simlab-earth-v1';
-let cfg = { seed: 1, speeds: { universe: 'auto', world: 'auto', people: 'auto' }, universe: { settings: {}, butterfly: '', prevent: [] }, world: { butterflyMa: '', prevent: [] }, people: { settings: {}, butterfly: '', prevent: [] }, rules: { universe: '', world: '', people: '' } };
+const KEY = 'simlab-earth-v2';
+let cfg = { speeds: { universe: 'auto', world: 'auto', people: 'auto' }, universe: { settings: {}, prevent: [] }, world: { prevent: [] }, people: { prevent: [] }, rules: { universe: '', world: '', people: '' } };
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) cfg = Object.assign(cfg, s); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cfg)); } catch (e) {} };
 let worker = null, META = null, SNAP = null, EV, HIST, GONE = {}, sel = 'universe', tab = 'events', evAll = false, range = { universe: 0, world: 0, people: 0 }, MAP = null, dirty = true, playing = true;
@@ -86,11 +86,7 @@ async function boot() {
 }
 function start() {
   EV = { universe: [], world: [], people: [] }; HIST = { universe: [], world: [], people: [] }; SNAP = null; GONE = {}; playing = true; $('play').textContent = '⏸';
-  const num = v => v === '' || v == null ? null : +v;
-  worker.postMessage({ type: 'start', speeds: cfg.speeds, opts: { seed: +cfg.seed || 1, rules: cfg.rules,
-    universe: { settings: cfg.universe.settings, butterfly: num(cfg.universe.butterfly), prevent: cfg.universe.prevent },
-    world: { butterflyMa: num(cfg.world.butterflyMa), prevent: cfg.world.prevent },
-    people: { settings: cfg.people.settings, butterfly: num(cfg.people.butterfly), prevent: cfg.people.prevent } } });
+  worker.postMessage({ type: 'start', speeds: cfg.speeds, opts: { rules: cfg.rules, universe: { settings: cfg.universe.settings, prevent: cfg.universe.prevent }, world: { prevent: cfg.world.prevent }, people: { prevent: cfg.people.prevent } } });
 }
 function buildCards() {
   $('cards').innerHTML = SIMS.map(([k, c, name, stepz]) => `<div class="sim ${c}" id="card-${k}"><div class="top"><span class="dot" id="dot-${k}"></span><span class="tag">${name}</span><span class="stepz">${stepz}</span>
@@ -124,7 +120,7 @@ function renderCards() {
   // overall
   const divs = [['Universe', U.div], ['World', W && W.div], ['People', P && P.div]].filter(d => d[1]);
   const el = $('status'); el.className = divs.length ? 'div' : '';
-  el.innerHTML = (divs.length ? `<b>Diverged from real history.</b> ${divs.map(([n, d]) => `${n}: ${esc(d.cause)} (${esc(d.when)})`).join('. ')}. From there chance falls differently.` : `<b>Following the real record.</b> Every event so far happened, at this date. Change a setting, prevent an event or add a rule and history will branch.`)
+  el.innerHTML = (divs.length ? `<b>Diverged from real history.</b> ${divs.map(([n, d]) => `${n}: ${esc(d.cause)} (${esc(d.when)})`).join('. ')}. Everything that depended on it has changed with it; nothing else has.` : `<b>Following the real record.</b> Every event so far happened, at this date. Change a setting, prevent an event or add a rule and the change will travel down every chain of causes that leads from it.`)
     + (s.done ? ' <b>The run is complete.</b>' : '') + Object.entries(s.ruleErr || {}).map(([k, e]) => `<div class="err">Rule error in ${k}: ${esc(e)}</div>`).join('');
 }
 // ---------- panes ----------
@@ -144,7 +140,7 @@ function paneEvents(key) {
   const shown = (evAll ? list : list.filter(e => e.big || e.kind === 'rule')), cut = shown.slice(-300).reverse(), gone = GONE[sel] || [];
   $('pane').innerHTML = `<div class="chips"><button class="chip${!evAll ? ' on' : ''}" id="evKey">Key events</button><button class="chip${evAll ? ' on' : ''}" id="evAll">All ${list.length}</button></div>
     <div class="box">${cut.length ? cut.map(e => `<div class="ev${e.big ? ' big' : ''}"><div class="ic">${e.icon || '•'}</div><div class="tx"><div class="wh">${esc(e.when)}</div>${esc(e.text)}
-      <div class="mt">${e.kind === 'rule' ? '<em>your rule</em>' : e.gen ? '<b>not in the real record</b> · drawn from real-world rates' : e.kind === 'chance' ? '<em>chance</em> · it happened, but did not have to' : e.why.length ? '<em>because of:</em> ' + e.why.map(esc).join('; ') : ''}${e.late ? ` · <b>${esc(e.late)}</b>` : ''}${e.src ? ' · ' + esc(e.src) : ''}</div></div></div>`).join('') : '<p style="color:var(--dim);margin:4px 0">Nothing yet.</p>'}
+      <div class="mt">${e.kind === 'rule' ? '<em>your rule</em>' : e.kind === 'chance' ? '<em>cause outside the simulation</em>' + (e.why.length ? ' · <em>needed:</em> ' + e.why.map(esc).join('; ') : '') : e.why.length ? '<em>because of:</em> ' + e.why.map(esc).join('; ') : ''}${e.late ? ` · <b>${esc(e.late)}</b>` : ''}${e.src ? ' · ' + esc(e.src) : ''}</div></div></div>`).join('') : '<p style="color:var(--dim);margin:4px 0">Nothing yet.</p>'}
     ${shown.length > 300 ? `<p class="note">Showing the latest 300 of ${shown.length}.</p>` : ''}</div>
     ${gone.length ? `<div class="box"><h3>In the real record, but not in this run</h3>${gone.slice(0, 80).map(g => `<div class="ev"><div class="ic">✖️</div><div class="tx">${esc(g.what)}<div class="mt">${esc(g.why)}</div></div></div>`).join('')}</div>` : ''}`;
   $('evKey').onclick = () => { evAll = false; dirty = true; }; $('evAll').onclick = () => { evAll = true; dirty = true; };
@@ -224,39 +220,35 @@ function paneRules() {
 }
 function paneSettings() {
   const names = META.names[sel], c = cfg[sel], prev = new Set(c.prevent || []);
-  let h = `<div class="box"><h3>Settings for ${sel === 'universe' ? 'the Universe' : sel === 'world' ? 'the World' : 'People'}</h3><p>The defaults are the measured values, and with them the run replays real history. Changing anything here is the first flap of a butterfly's wings.</p>`;
+  let h = `<div class="box"><h3>Settings for ${sel === 'universe' ? 'the Universe' : sel === 'world' ? 'the World' : 'People'}</h3><p>${sel === 'universe' ? 'These are the measured values, and with them the run replays real history. Change one and everything that depends on it changes.' : 'There are no dials here: this simulation runs on the record alone. What you can do is remove a real event, below, or write a rule.'}</p>`;
   if (sel === 'universe') h += META.uSettings.map(([id, name, def, min, max, st, unit, note]) => `<label class="f">${name}${unit ? ' (' + unit + ')' : ''}</label><input type="number" data-set="${id}" value="${c.settings[id] ?? def}" min="${min}" max="${max}" step="${st}"><div class="note">${esc(note)}. Real value: ${def}</div>`).join('');
-  if (sel === 'people') h += META.pSettings.map(s => `<label class="f">${s.name} (${s.unit})</label><input type="number" data-set="${s.id}" value="${c.settings[s.id] ?? s.def}" min="${s.min}" max="${s.max}" step="any"><div class="note">${esc(s.note)} Default: ${s.def}</div>`).join('');
-  h += sel === 'universe' ? `<label class="f">A butterfly: one tiny difference at this age (years after the Big Bang)</label><input type="text" id="bf" value="${esc(c.butterfly ?? '')}" placeholder="none, e.g. 5000000000"><div class="note">Nothing visible changes at that moment, but chance events more than 100 million years later fall differently.</div>`
-    : sel === 'world' ? `<label class="f">A butterfly: one tiny difference this many million years ago</label><input type="text" id="bf" value="${esc(c.butterflyMa ?? '')}" placeholder="none, e.g. 300"><div class="note">Asteroid orbits and eruptions stay predictable for about 50 million years; after that, chance falls differently.</div>`
-    : `<label class="f">A butterfly: one tiny difference in this year (negative = BCE)</label><input type="text" id="bf" value="${esc(c.butterfly ?? '')}" placeholder="none, e.g. 1000"><div class="note">Within about 25 years, births, plagues and wars all fall differently.</div>`;
-  h += `<label class="f">Dice (shared by all three)</label><input type="number" id="seed" value="${cfg.seed}" min="1" step="1"><div class="note">Only matters once history has diverged, and for the future. Another number gives another roll of the same real-world odds.</div></div>`;
-  if (names.length) h += `<div class="box"><h3>Prevent a real event</h3><p>Tick one and it never happens. Everything that followed from it must find another cause, or never happen either.</p>${names.map(n => `<label class="ck"><input type="checkbox" data-prev="${esc(n.name)}"${prev.has(n.name) ? ' checked' : ''}><span>${esc(n.name)} <span class="note">${n.kind === 'chance' ? 'chance' : 'caused'}</span></span></label>`).join('')}</div>`;
+  h += `</div>`;
+  if (names.length) h += `<div class="box"><h3>Prevent a real event</h3><p>Tick one and it never happens. Everything that followed from it must find another cause, or never happen either.</p>${names.map(n => `<label class="ck"><input type="checkbox" data-prev="${esc(n.name)}"${prev.has(n.name) ? ' checked' : ''}><span>${esc(n.name)} <span class="note">${n.kind === 'chance' ? 'outside cause' : ''}</span></span></label>`).join('')}</div>`;
   h += `<button class="go" id="setGo">Save and start again</button><button class="go" id="setReset" style="background:var(--card);color:var(--text);border:1px solid var(--line)">Back to the real world (clear all changes)</button>`;
   $('pane').innerHTML = h;
   $('setGo').onclick = () => {
     if (c.settings) $('pane').querySelectorAll('[data-set]').forEach(i => { const v = parseFloat(i.value); if (isFinite(v)) c.settings[i.dataset.set] = v; });
-    const b = $('bf').value.trim().replace(/,/g, ''), bv = b === '' || !isFinite(+b) ? '' : +b; if (sel === 'world') c.butterflyMa = bv; else c.butterfly = bv;
     c.prevent = [...$('pane').querySelectorAll('[data-prev]')].filter(i => i.checked).map(i => i.dataset.prev);
-    cfg.seed = Math.max(1, Math.round(+$('seed').value) || 1); save(); start(); tab = 'events'; renderTabs();
+    save(); start(); tab = 'events'; renderTabs();
   };
-  $('setReset').onclick = () => { cfg.seed = 1; cfg.universe = { settings: {}, butterfly: '', prevent: [] }; cfg.world = { butterflyMa: '', prevent: [] }; cfg.people = { settings: {}, butterfly: '', prevent: [] }; cfg.rules = { universe: '', world: '', people: '' }; save(); start(); tab = 'events'; renderTabs(); };
+  $('setReset').onclick = () => { cfg.universe = { settings: {}, prevent: [] }; cfg.world = { prevent: [] }; cfg.people = { prevent: [] }; cfg.rules = { universe: '', world: '', people: '' }; save(); start(); tab = 'events'; renderTabs(); };
 }
 function paneAbout() {
   const what = { universe: 'The Universe is the main simulation. It runs from the Big Bang in steps of one million years (events inside the first million years are logged at their true times within the first step). After 200 billion years, when little changes, the steps lengthen. When the Earth forms, it starts the World.',
     world: 'The World is the Earth, from its formation 4.54 billion years ago, in steps of 100,000 years. It takes the Sun\'s brightness from the Universe. When Homo sapiens has evolved, it starts People.',
     people: 'People is humanity, in steps of one year, from the first Homo sapiens 300,000 years ago. It takes ice ages, eruptions and impacts from the World, and gives back the changes people make to the air.' }[sel];
-  $('pane').innerHTML = `<div class="box"><h3>What this is</h3><p>${what}</p><p>It holds ${META.counts[sel]} dated events from the real record, each marked as chance or as the result of earlier events.</p></div>
+  $('pane').innerHTML = `<div class="box"><h3>What this is</h3><p>${what}</p><p>It holds ${META.counts[sel]} dated events from the real record, each tied to the earlier events that caused it.</p></div>
   <div class="box"><h3>How it works</h3>
     <p><b style="color:var(--text)">Real data.</b> Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</p>
-    <p><b style="color:var(--text)">Cause and effect.</b> Every event is either chance (an asteroid, a plague: it happened, but did not have to) or caused (it follows from earlier events after the real gap of time, once its conditions hold). If a cause comes late, so does everything after it. If a cause never comes, neither do its effects.</p>
-    <p><b style="color:var(--text)">The butterfly effect.</b> Once anything differs from the record, chance is only predictable for a while. Past that horizon the real chance events are dropped and new ones are drawn from measured rates (how often asteroids of each size strike, how often great plagues and wars have come), and the gaps between causes and effects are drawn afresh.</p>
-    <p><b style="color:var(--text)">The future.</b> After today there is no record. The run follows published projections and the same measured rates. It is one possible future, not a forecast, and it invents no technology.</p></div>
+    <p><b style="color:var(--text)">Cause and effect.</b> Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. If a cause comes late, so does everything after it. If a cause never comes, neither do its effects. A few events have causes outside what is simulated (an asteroid's orbit, a plume rising in the Earth's mantle); those keep their real dates, because nothing inside the simulation can move them.</p>
+    <p><b style="color:var(--text)">The butterfly effect.</b> Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. Run the same change twice and you get the same history twice.</p>
+    ${sel === 'people' ? '<p><b style="color:var(--text)">The pace of history.</b> More people means more minds at work. The time from a cause to its effect shortens when there are more people than there really were, and lengthens when there are fewer (Kremer 1993). So a plague that never happens brings later inventions forward, and a catastrophe pushes them back.</p>' : ''}
+    <p><b style="color:var(--text)">The future.</b> After today there is no record. The run follows published projections and nothing else: no plague, war or impact is invented. It is not a forecast.</p></div>
   <div class="box"><h3>Limits you should know</h3><ul style="margin:0;padding-left:18px">
     <li>Figures are rounded from published reconstructions. Older ones (early Earth, populations before 1800) are uncertain, and scholars disagree about some.</li>
     <li>When history diverges, events keep their real names and descriptions (the "Industrial Revolution" still "begins in Britain"); only their timing and consequences change.</li>
-    <li>After 2100 the population figures simply hold near the last UN projection. Nobody knows better.</li>
-    <li>What a world without a given event would look like is modelled, not known.</li></ul></div>
+    <li>After 2100 the population figures simply hold near the last UN projection, and with nothing random, people last until the Earth itself can no longer feed them. Real futures hold surprises this cannot contain.</li>
+    <li>Some causes are simplified to one link (the Black Death follows the Mongol conquests, the Second World War the First). Real causes are many.</li><li>What a world without a given event would look like is reasoned from these links, not known.</li></ul></div>
   <div class="box"><h3>Sources</h3><ul style="margin:0;padding-left:18px">${META.sources[sel].map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
 }
 function frame() { if (dirty && META) { dirty = false; try { renderCards(); renderPane(); } catch (e) { console.error(e); } } requestAnimationFrame(frame); }
