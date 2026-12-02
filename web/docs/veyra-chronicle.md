@@ -1,18 +1,18 @@
 # Veyra — the chronicle
 
-The default history (seed 7, default settings, no rules). Generated 2026-12-02 20:03 UTC from commit acc8d10.
+The default history (seed 7, default settings, no rules). Generated 2026-12-02 20:15 UTC from commit b8a6f08.
 
 | | Default run |
 |---|---|
 | The world forms | 2.26 billion years |
 | Heaven is made | 2.72 billion years |
-| The War in Heaven | 3.19 billion years, 90 million years, 12 battles |
-| Order the Great Gods fell | Worlds, Stone, Fire, the Seas, the Air, Light, Life |
-| The Twelve made | 3.31 billion years |
-| Civil wars of Heaven (whole run) | 10 |
-| The underworld | Isiivi, from 6.34 billion years |
-| First demons | 7.04 billion years |
-| First humans | 7.43 billion years |
+| The War in Heaven | 3.19 billion years, 168 million years, 36 battles |
+| Order the Great Gods fell | Fire, the Air, the Seas, Light, Worlds, Life, Stone |
+| The Twelve made | 3.39 billion years |
+| Civil wars of Heaven (whole run) | 4 |
+| The underworld | Kiniiri, from 6.10 billion years |
+| First demons | 7.02 billion years |
+| First humans | 7.41 billion years |
 | The line of daughters | Nene and the demon Veshveshkh, Year 131,201 |
 | Kael | born Year 132,601 after 56 generations |
 | The humans | last of them Year 10^14.8 — the stars burned out |
@@ -165,79 +165,107 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 
 - **3.19 billion years** ⚔️ **At the Gathering, before the empty throne, Fire strikes the Seas. Their quarrel is old; the blow is new. It is the first time one Great God has raised a hand against another, and the Gentle One's last law breaks with it. Within the hour Heaven is at war**
 - **3.19 billion years** 🛡️ **Heaven splits two ways. Fire, Stone, Worlds and Light stand with Fire; the Seas, the Air and Life stand against it. Each Great God calls up the servants it made, and each goes in wanting something: Stone only wants to live through it; the Seas means to break Fire; the Air only wants to live through it; Fire means to break the Seas; Worlds means to break the Seas; Light means to keep Fire alive; Life only wants to live through it. Time takes no side: he says he will keep the count of the war, as he keeps the count of everything**
+- **3.19 billion years** 🕰️ Stone, Fire, Worlds and Light are gaining the upper hand. A rumour reaches Light that Worlds means to betray it. No one sees whose hand is in it; Light believes it
+- **3.19 billion years** 🔍 Fire finds Time's hand in the rumour and tells the others. For the first time the Great Gods look at the one who keeps the count as a player in the war
 - **3.19 billion years** 📨 Light sends to Time, offering anything he asks for if he joins it. He answers that the count does not take sides
 - **3.19 billion years** 🏛️ The Patient One makes the Slow Garden in its realm
-- **3.19 billion years** 🕰️ A rumour reaches the Air that Life means to betray it. No one sees whose hand is in it; the Air believes it
 - **3.19 billion years** ⚔️ The First Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is wounded and thrown back
 - **3.20 billion years** ⚔️ The Second Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is badly wounded and driven from its own place
-- **3.20 billion years** 🕰️ A rumour reaches Stone that Fire means to betray it. No one sees whose hand is in it; Stone believes it
-- **3.20 billion years** 🔍 Fire finds Time's hand in the rumour and tells the others. For the first time the Great Gods look at the one who keeps the count as a player in the war
-- **3.20 billion years** 🗡️ **Light turns on its own side. In the middle of a council it strikes Worlds from behind, its ally, and kills it**
-- **3.20 billion years** 💀 **Light kills Worlds, its own kin. No more worlds are forged in the galaxy. Time writes the death into the great count: the first a Great God has ever had. Far away the Gentle One feels it, and holds to his vow**
+- **3.20 billion years** 🗡️ Light turns on its own side. In the middle of a council it strikes Worlds from behind, and wounds it
 - **3.21 billion years** ⚔️ The First Battle of the High Winds: Stone leads its side against the Air at the high winds. Stone is thrown back wounded — the Seas saw it coming in the sea of glass. Keeko, champion of Stone's stone-wardens, holds the line alone while the rest regroup
-- **3.21 billion years** ⚔️ The First Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is wounded and thrown back
-- **3.21 billion years** 🕰️ A rumour reaches Fire that Stone means to betray it. No one sees whose hand is in it; Fire believes it
-- **3.21 billion years** 🔍 Fire finds Time's hand in the rumour and tells the others. They begin to wonder what else he has done
+- **3.21 billion years** ⚔️ The First Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. The Seas is thrown back wounded
 - **3.22 billion years** 🏛️ The Curious One makes the Far Room in its realm
-- **3.22 billion years** 🗡️ **Fire turns on its own side. In the middle of a council it strikes Stone from behind, its ally, and kills it**
-- **3.22 billion years** 💀 **Fire kills Stone, its own kin. The great halls stand empty, the endless stairs begin, slowly, to crack, and no god moves the continents any more. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.22 billion years** ⚔️ The Second Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is badly wounded and driven from its own place
-- **3.22 billion years** 💀 **The Seas kills Fire. The hearth-fires of Heaven, which had never once gone out, go out. Below, the world's heart flares and fire runs through the crust. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.22 billion years** 🩸 Light had meant to keep Fire alive, and failed. It swears over the death that the Seas will answer for it
+- **3.22 billion years** ⚔️ The Second Battle of the High Winds: Stone leads its side against the Air at the high winds. Stone is thrown back wounded — the Seas saw it coming in the sea of glass
 - **3.23 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
 - **3.23 billion years** 🧬 Photosynthesis
-- **3.24 billion years** ⚔️ The First Battle of the Lamps: the Seas leads its side against Light at the lamps. Light is wounded and thrown back
-- **3.25 billion years** ⚔️ The Second Battle of the Lamps: the Seas leads its side against Light at the lamps. Light is badly wounded and driven from its own place
-- **3.25 billion years** ⛓️ The Seas beats Light to its knees and takes it captive in the sea of glass. Light's lamp-bearers slip away in the night
-- **3.25 billion years** 💔 **With no enemy left, the Seas, the Air, Light and Life look at each other across the empty throne. Each still wants the throne for itself, and the alliance breaks without a word**
-- **3.25 billion years** 🔄 Long held by the Seas, Light comes to see the war as the Seas sees it, and fights for it after that
-- **3.25 billion years** 🗡️ **Light turns on its own side. In the middle of a council it strikes the Seas from behind, its ally, and kills it**
-- **3.25 billion years** 💀 **Light kills the Seas, its own kin. The sea of glass clouds over, and for a long while the gods cannot see the world below. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.25 billion years** ⚔️ The First Battle of the Gardens: the Air leads its side against Life at the gardens. The Air is thrown back wounded
-- **3.26 billion years** ⚔️ The Second Battle of the High Winds: Life leads its side against the Air at the high winds. The Air is badly wounded and driven from its own place
-- **3.26 billion years** 💀 **Life kills the Air. The winds of Heaven fall still; voices no longer carry from hall to hall, and storms tear across the world below for an age. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.26 billion years** ⚔️ The Third Battle of the Lamps: Life leads its side against Light at the lamps. Life is thrown back wounded
+- **3.24 billion years** ⚔️ The Third Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. Worlds is badly wounded — the Seas saw it coming in the sea of glass
+- **3.24 billion years** ⛓️ The Seas beats Worlds to its knees and takes it captive in the sea of glass. Worlds's gate-wardens slip away in the night
+- **3.24 billion years** 🕰️ The Seas, the Air and Life are gaining the upper hand. A rumour reaches the Seas that the Air means to betray it. No one sees whose hand is in it; the Seas believes it
+- **3.25 billion years** 🗝️ Worlds slips out of the sea of glass and goes back to its side
+- **3.25 billion years** ⚔️ The Second Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is wounded and thrown back
+- **3.25 billion years** ⚔️ The Third Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is wounded and thrown back
+- **3.26 billion years** ⚔️ The Fourth Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is badly wounded and driven from its own place
+- **3.26 billion years** 💀 **The Seas kills Fire. The hearth-fires of Heaven, which had never once gone out, go out. Below, the world's heart flares and fire runs through the crust. Time writes the death into the great count: the first a Great God has ever had. Far away the Gentle One feels it, and holds to his vow**
+- **3.26 billion years** 🩸 Light had meant to keep Fire alive, and failed. It swears over the death that the Seas will answer for it
+- **3.26 billion years** 🕰️ The Seas, the Air and Life are gaining the upper hand. A rumour reaches the Seas that the Air means to betray it. No one sees whose hand is in it; the Seas believes it
+- **3.26 billion years** 🗡️ **The Seas turns on its own side. In the middle of a council it strikes the Air from behind, its ally, and kills it**
+- **3.26 billion years** 💀 **The Seas kills the Air, its own kin. The winds of Heaven fall still; voices no longer carry from hall to hall, and storms tear across the world below for an age. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.26 billion years** 🕰️ Stone and Worlds are gaining the upper hand. A rumour reaches Stone that Worlds means to betray it. No one sees whose hand is in it; Stone believes it
+- **3.26 billion years** 🔍 The Seas finds Time's hand in the rumour and tells the others. They begin to wonder what else he has done
+- **3.26 billion years** ⚔️ The First Battle of the Lamps: the Seas leads its side against Light at the lamps. The Seas is badly wounded
 - **3.26 billion years** 🧩 The continents crowd together into a supercontinent: Drayr
-- **3.27 billion years** ⚔️ The Fourth Battle of the Lamps: Life leads its side against Light at the lamps. Light is wounded and thrown back
-- **3.28 billion years** ⚔️ The Fifth Battle of the Lamps: Life leads its side against Light at the lamps. Light is wounded and thrown back. Rukasheen, champion of Light's lamp-bearers, holds the line alone while the rest regroup
-- **3.28 billion years** 💀 **Life kills Light. The lamps of Heaven go dark, and for the first time it is night in Heaven. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.28 billion years** 🕰️ **Life is the last of them, with 12 battles behind it. It climbs toward the empty throne through the ruins — and before it reaches the throne, Time steps out of the count. He has fought in none of the battles; he has only kept the count of them**
-- **3.28 billion years** 💀 **Time kills Life. The gardens of Heaven stop bearing fruit, sickness runs through the beasts below, and life on the world is left to chance. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
-- **3.28 billion years** 👑 **The war in Heaven is over after 90 million years and 12 battles. Of the eight Great Gods only Time remains, and the top spot is his. He does not sit on the empty throne; he stands before it and counts the dead aloud, in the order they fell: Worlds, Stone, Fire, Seas, Air, Light and Life. His first law is the old one: no god of Heaven is ever to touch dark energy**
-- **3.28 billion years** 🖤 Far away, the Gentle One has kept his vow, though he came close to breaking it, and the grief leaves him bitter. The Patient One, the Proud One and the Curious One are glad to see the Great Gods fall
+- **3.27 billion years** ⚔️ The Fourth Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is wounded and thrown back. Leese, champion of the Seas's tide-keepers, holds the line alone while the rest regroup
+- **3.27 billion years** ⚔️ The Fifth Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is wounded and thrown back
+- **3.27 billion years** 💀 **Worlds kills the Seas. The sea of glass clouds over, and for a long while the gods cannot see the world below. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.27 billion years** 📨 Stone sends to Time, offering anything he asks for if he joins it. He answers that the count does not take sides
+- **3.28 billion years** ⚔️ The Second Battle of the Lamps: Worlds leads its side against Light at the lamps. Light is wounded and thrown back. Rukasheen, champion of Light's lamp-bearers, holds the line alone while the rest regroup
+- **3.28 billion years** ⚔️ The Third Battle of the Lamps: Worlds leads its side against Light at the lamps. Worlds is thrown back wounded
+- **3.28 billion years** ⚔️ The First Battle of the Gates: Light leads its side against Worlds at the gates. Light is thrown back wounded
+- **3.28 billion years** ⚔️ The Second Battle of the Gates: Life leads its side against Worlds at the gates. Life is thrown back wounded
+- **3.29 billion years** ⚔️ The Third Battle of the Gates: Light leads its side against Worlds at the gates. Light is thrown back wounded
+- **3.29 billion years** ⚔️ The Fourth Battle of the Gates: Life leads its side against Worlds at the gates. Life is badly wounded
+- **3.29 billion years** ⚔️ The Fourth Battle of the Lamps: Stone leads its side against Light at the lamps. Light is wounded and thrown back
+- **3.30 billion years** ⚔️ The Fifth Battle of the Gates: Life leads its side against Worlds at the gates. Life is badly wounded
+- **3.30 billion years** ⚔️ The Fifth Battle of the Lamps: Worlds leads its side against Light at the lamps. Light is badly wounded and driven from its own place
+- **3.30 billion years** 💀 **Worlds kills Light. The lamps of Heaven go dark, and for the first time it is night in Heaven. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.31 billion years** ⚔️ The First Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back. Nomolaar, champion of Life's gardeners, holds the line alone while the rest regroup
+- **3.31 billion years** ⚔️ The Second Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.31 billion years** ⚔️ The Third Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.32 billion years** ⚔️ The Fourth Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.32 billion years** ⚔️ The Fifth Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back. Shaaridal, champion of Worlds's gate-wardens, holds the line alone while the rest regroup
+- **3.32 billion years** ⚔️ The Sixth Battle of the Gardens: Worlds leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.32 billion years** ⚔️ The Last Battle of the Gardens: Worlds leads its side against Life at the gardens. Worlds is thrown back wounded. Nomolaar, champion of Life's gardeners, holds the line alone while the rest regroup
+- **3.32 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.33 billion years** 🏛️ The Playful One makes the Echo in its realm
+- **3.34 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.34 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.35 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is wounded and thrown back
+- **3.35 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is badly wounded and driven from its own place
+- **3.35 billion years** ⛓️ Stone beats Life to its knees and takes it captive in the great halls. Life's gardeners slip away in the night
+- **3.35 billion years** 💔 **With no enemy left, Stone, Worlds and Life look at each other across the empty throne. Each still wants the throne for itself, and the alliance breaks without a word**
+- **3.35 billion years** 📨 Worlds sends to Time, offering anything he asks for if he joins it. He answers that the count does not take sides
+- **3.35 billion years** 🗝️ Life slips out of the great halls and goes back to its side
+- **3.35 billion years** ⚔️ The Sixth Battle of the Gates: Stone leads its side against Worlds at the gates. Worlds is wounded and thrown back
+- **3.35 billion years** ⚔️ The Last Battle of the Gates: Stone leads its side against Worlds at the gates. Worlds is wounded and thrown back
+- **3.35 billion years** 💀 **Stone kills Worlds. No more worlds are forged in the galaxy. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.35 billion years** ⚔️ The Last Battle of the Gardens: Stone leads its side against Life at the gardens. Life is wounded and thrown back. Nomolaar, champion of Life's gardeners, holds the line alone while the rest regroup
+- **3.35 billion years** 💀 **Stone kills Life. The gardens of Heaven stop bearing fruit, sickness runs through the beasts below, and life on the world is left to chance. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.36 billion years** 🕰️ **Stone is the last of them, with 36 battles behind it. It climbs toward the empty throne through the ruins — and before it reaches the throne, Time steps out of the count. He has fought in none of the battles; he has only kept the count of them**
+- **3.36 billion years** 💀 **Time kills Stone. The great halls stand empty, the endless stairs begin, slowly, to crack, and no god moves the continents any more. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.36 billion years** 👑 **The war in Heaven is over after 168 million years and 36 battles. Of the eight Great Gods only Time remains, and the top spot is his. He does not sit on the empty throne; he stands before it and counts the dead aloud, in the order they fell: Fire, Air, Seas, Light, Worlds, Life and Stone. His first law is the old one: no god of Heaven is ever to touch dark energy**
+- **3.36 billion years** 🖤 Far away, the Gentle One has kept his vow, though he came close to breaking it, and the grief leaves him bitter. The Patient One, the Proud One and the Curious One are glad to see the Great Gods fall
 
 ## The reign of Time
 
-- **3.31 billion years** 🗺️ Skaal, God of Stone, and Mevuul, Goddess of the Seas, begin to guide the plates. They cannot make land in a day; they can only steer what the world already does
-- **3.31 billion years** 🧩 Steered by Skaal, the continents meet and weld into one supercontinent, Drayr, the greatest the world has ever made
-- **3.31 billion years** ✨ **The dead have left their energy behind. The Great God of Time gathers it up and makes twelve gods from it to follow him. Seven carry on the dead gods' work — Stone, the Seas, the Sky, Light, Fire, Worlds and Life — and from what is left over he makes five domains no god has held: War, Memory, Death, Souls and Night**
-- **3.31 billion years** 👫 Time gives his twelve Heads of Heaven names and sexes. Five become gods and seven goddesses, and each can birth a few gods of its own, but only a few. They pair by what they rule
-- **3.31 billion years** 🏠 Druuru, God of Death, and Isiivi, Goddess of Souls, found the House of the Crossing; Ivediiri, God of Light, and Toskodiiri, Goddess of Night, found the House of Twilight; Kaan, God of War, and Usiin, Goddess of Memory, found the House of Legends; Skaal, God of Stone, and Mevuul, Goddess of the Seas, found the House of the Shore; Thakuun, God of Fire, and Kiniiri, Goddess of Life, found the House of the Hearth. Mosiil and Latiiri find no partner among the twelve and birth no one
-- **3.31 billion years** 👶 The Heads have 16 children between them, each named for a small piece of its parents' domains: the Crossing Noviil, goddess of ancestors; Sosuuru, god of shades; Laruun, god of ghosts — Twilight Dadiiri, goddess of eclipses; Semiiri, god of evening; Avuuru, goddess of comets — Legends Nulaara, god of victory; Uriin, goddess of honour — the Shore Liisi, god of cliffs; Deriil, god of islands; Risuun, god of pearls; Koniin, god of sea-foam — the Hearth Diruun, goddess of flame; Mulaara, god of embers; Kriil, god of warmth; a goddess with no name. Unlike their parents, they will not last forever
-- **3.31 billion years** 📜 Gods are bound by law too. Time writes Heaven's law down in a book: the Kiviin, the Law of the Count. Its first chapter is Of the Count and the Throne, and its first law is this: the count is the law, and the law is the count
-- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Houses and Marriage
-- **3.32 billion years** 💍 The children look across the houses and marry; those who find no wife in their own generation take wives from among the thinner gods, so their houses go on
-- **3.32 billion years** 🌫️ The children of these marriages are made of thinner stuff. They live only about 8,800 years, are born, and fade. Heaven fills fast — a hundred gods, then a thousand — and then it is full: the energy the dead Great Gods left can hold about 3,500 gods at once, and from then on a god is born only when another fades
-- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Birth and Fading
-- **3.32 billion years** 🧹 Heaven has work: lamps to tend, fires to keep, gates to guard, halls to mend. Each house is set to the work that fits its founders: the Crossing guarded the gates of Heaven and carried messages on the winds; Twilight tended the lamps of Heaven; Legends kept the great count and waited on the Heads at the Gathering; the Shore watched the world through the sea of glass and mended the halls and the endless stairs; the Hearth kept the hearth-fires and tended the gardens. The Great God of Time and his twelve Heads do none of it, then or ever after
-- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Work
-- **3.32 billion years** 📖 A law must be kept, and Time gives its keeping to the House of Twilight. Its gods read the Kiviin aloud at every Gathering, witness every lawful war they do not fight in, and judge the lesser gods who break it
-- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of the Keepers of the Law
-- **3.32 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of Address
-- **3.32 billion years** 🪜 **Time does not leave them equal. He names Toskodiiri of Night his right hand, second only to himself. Ivediiri of Light, Kiniiri of Life and Latiiri of Worlds form a high circle beneath them, and the other 8 take the lower seats. Heaven has a hierarchy for the first time, and it never stands still**
-- **3.33 billion years** 🏛️ The Playful One makes the Echo in its realm
-- **3.34 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
-- **3.34 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
-- **3.36 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Gardens
 - **3.36 billion years** 🤝 The Restless One and the Fierce One part as friends, and trade gifts: a sphere of light
 - **3.37 billion years** 🎭 The Playful One plays a trick on the Proud One, who does not laugh, and sets the insult aside where it can find it again
-- **3.37 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Unlit Lamp
 - **3.37 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
+- **3.39 billion years** 🗺️ Skaal, God of Stone, and Mevuul, Goddess of the Seas, begin to guide the plates. They cannot make land in a day; they can only steer what the world already does
+- **3.39 billion years** 🧩 Steered by Skaal, the continents meet and weld into one supercontinent, Drayr, the greatest the world has ever made
+- **3.39 billion years** ✨ **The dead have left their energy behind. The Great God of Time gathers it up and makes twelve gods from it to follow him. Seven carry on the dead gods' work — Stone, the Seas, the Sky, Light, Fire, Worlds and Life — and from what is left over he makes five domains no god has held: War, Memory, Death, Souls and Night**
+- **3.39 billion years** 👫 Time gives his twelve Heads of Heaven names and sexes. Five become gods and seven goddesses, and each can birth a few gods of its own, but only a few. They pair by what they rule
+- **3.39 billion years** 🏠 Druuru, God of Death, and Isiivi, Goddess of Souls, found the House of the Crossing; Ivediiri, God of Light, and Toskodiiri, Goddess of Night, found the House of Twilight; Kaan, God of War, and Usiin, Goddess of Memory, found the House of Legends; Skaal, God of Stone, and Mevuul, Goddess of the Seas, found the House of the Shore; Thakuun, God of Fire, and Kiniiri, Goddess of Life, found the House of the Hearth. Mosiil and Latiiri find no partner among the twelve and birth no one
+- **3.39 billion years** 👶 The Heads have 16 children between them, each named for a small piece of its parents' domains: the Crossing Noviil, goddess of ancestors; Sosuuru, god of shades; Laruun, god of ghosts — Twilight Dadiiri, goddess of eclipses; Semiiri, god of evening; Avuuru, goddess of comets — Legends Nulaara, god of victory; Uriin, goddess of honour — the Shore Liisi, god of cliffs; Deriil, god of islands; Risuun, god of pearls; Koniin, god of sea-foam — the Hearth Diruun, goddess of flame; Mulaara, god of embers; Kriil, god of warmth; a goddess with no name. Unlike their parents, they will not last forever
+- **3.39 billion years** 📜 Gods are bound by law too. Time writes Heaven's law down in a book: the Kiviin, the Law of the Count. Its first chapter is Of the Count and the Throne, and its first law is this: the count is the law, and the law is the count
+- **3.40 billion years** 📜 Time adds a chapter to the Kiviin: Of Houses and Marriage
+- **3.40 billion years** 💍 The children look across the houses and marry; those who find no wife in their own generation take wives from among the thinner gods, so their houses go on
+- **3.40 billion years** 🌫️ The children of these marriages are made of thinner stuff. They live only about 8,800 years, are born, and fade. Heaven fills fast — a hundred gods, then a thousand — and then it is full: the energy the dead Great Gods left can hold about 3,500 gods at once, and from then on a god is born only when another fades
+- **3.40 billion years** 📜 Time adds a chapter to the Kiviin: Of Birth and Fading
+- **3.40 billion years** 🧹 Heaven has work: lamps to tend, fires to keep, gates to guard, halls to mend. Each house is set to the work that fits its founders: the Crossing guarded the gates of Heaven and carried messages on the winds; Twilight tended the lamps of Heaven; Legends kept the great count and waited on the Heads at the Gathering; the Shore watched the world through the sea of glass and mended the halls and the endless stairs; the Hearth kept the hearth-fires and tended the gardens. The Great God of Time and his twelve Heads do none of it, then or ever after
+- **3.40 billion years** 📜 Time adds a chapter to the Kiviin: Of Work
+- **3.40 billion years** 📖 A law must be kept, and Time gives its keeping to the House of Twilight. Its gods read the Kiviin aloud at every Gathering, witness every lawful war they do not fight in, and judge the lesser gods who break it
+- **3.40 billion years** 📜 Time adds a chapter to the Kiviin: Of the Keepers of the Law
 - **3.40 billion years** 🏛️ The Fierce One makes the Burning Wall in its realm
 - **3.40 billion years** 🥀 The Gentle One fails to shelter every young star of his galaxy from the dying giants, and lets it go
+- **3.40 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of Address
+- **3.40 billion years** 🪜 **Time does not leave them equal. He names Kiniiri of Life his right hand, second only to himself. Toskodiiri of Night, Thakuun of Fire and Ivediiri of Light form a high circle beneath them, and the other 8 take the lower seats. Heaven has a hierarchy for the first time, and it never stands still**
+- **3.42 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of the Gardens
+- **3.45 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Address
 - **3.52 billion years** 🏛️ The Fierce One makes the Basin of Mana in its realm
+- **3.54 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Gardens. The Hearth calls the judgment unjust
 - **3.61 billion years** ⚡ The Patient One and the Fierce One meet and quarrel over whose light was older, and part in anger
 - **3.61 billion years** 🤝 The Curious One and the Playful One part as friends
+- **3.62 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of the Hearth insults Twilight before the guests
 - **3.67 billion years** ⚡ The Proud One and the Solemn One meet again and quarrel again over whose light was older, and part in anger
 - **3.67 billion years** 🔥 The Proud One pays the Solemn One back: it starves one of the Solemn One's oldest stars and breaks a work it spent an age on
 - **3.67 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Solemn One's name again. From now on the two turn their backs when they pass
@@ -246,200 +274,273 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **3.71 billion years** 🌊 Under Mevuul's hand Drayr begins to tear along a great rift in the north, and the first of the new seas floods in behind it. The rift lays veins of mana open along its floor
 - **3.73 billion years** 🏛️ The Fierce One makes the Forge in its realm
 - **3.74 billion years** 🏛️ The Playful One makes the Maze of Lights in its realm
-- **3.74 billion years** ⬆️ Thakuun of Fire rises into the high circle
-- **3.74 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
 - **3.75 billion years** 🤝 The Restless One and the Proud One part as friends
 - **3.75 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
 - **3.76 billion years** 🌊 Under Mevuul's hand another rift opens in the south, and another sea fills the gap. The rift lays veins of mana open along its floor
 - **3.77 billion years** 🎭 The Playful One plays a trick on the Restless One, who does not laugh, and sets the insult aside where it can find it again
-- **3.81 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Stairs — the 25th judgment
 - **3.82 billion years** 🌊 Under Mevuul's hand another rift opens down the middle of what is left, and another sea fills the gap. The rift lays veins of mana open along its floor
+- **3.82 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Address — the 25th judgment
 - **3.86 billion years** 🧭 Drayr has broken apart into separate continents
 - **3.87 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
 - **3.91 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
 - **3.92 billion years** ⚡ The Restless One and the Proud One meet and quarrel over whose light was older, and part in anger
+- **3.92 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Unlit Lamp. The Hearth calls the judgment unjust
+- **3.92 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
+- **3.92 billion years** ⬇️ Time names a new seat: Kiniiri of Life is pushed down from his right hand
 - **3.96 billion years** 🎁 Daniise wants to give the Restless One something it does not have, and finds nothing; it stays at its maker's side
 - **4.00 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
 - **4.00 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Fierce One's name again. From now on the two turn their backs when they pass
 - **4.01 billion years** 🗺️ **The world now has four large continents, and three young seas between them, still widening a few centimetres every year. The God of Stone goes on working: folding mountain ranges, raising chains of islands out of the deep**
+- **4.08 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Unlit Lamp. The Hearth calls the judgment unjust
 - **4.12 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **4.12 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
-- **4.12 billion years** 📜 Time adds a chapter to the Kiviin: Of the Houses at War
-- **4.12 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a marriage one house forbade. Twilight wins, and many of Legends's gods fall
-- **4.14 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 50th judgment
-- **4.30 billion years** ⚔️ Twilight and the Shore fall into a long feud over a killing no one would own. The Shore wins, and many of Twilight's gods fall
+- **4.18 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of Address — the 50th judgment
+- **4.27 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Winds. The Hearth calls the judgment unjust
+- **4.28 billion years** 💔 A god of Twilight and a goddess of the Hearth mean to marry. The Hearth forbids it, for the bad blood between the two houses
+- **4.35 billion years** 📜 Time adds a chapter to the Kiviin: Of the Houses at War
+- **4.35 billion years** ⚔️ The Hearth goes to war with Twilight in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Twilight wins, and many of the Hearth's gods fall. The two houses swear peace before the empty throne
+- **4.35 billion years** ⬇️ Time names a new seat: Thakuun of Fire is pushed down out of the high circle
+- **4.35 billion years** ⬇️ Time names a new seat: Kiniiri of Life is pushed down out of the high circle
+- **4.35 billion years** ⬆️ Mosiil of the Sky rises into the high circle
+- **4.35 billion years** ⬆️ Latiiri of Worlds rises into the high circle
+- **4.35 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Unlit Lamp. The Crossing calls the judgment unjust
+- **4.37 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of Twilight insults the Crossing before the guests
 - **4.38 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
 - **4.45 billion years** 🏛️ The Gentle One makes the Silent Field in its realm
+- **4.45 billion years** 🧬 Great Oxidation Event
 - **4.46 billion years** 🎭 Kiilivi tries to play a trick on the Playful One, is seen coming, and is ashamed
-- **4.47 billion years** 🧬 Great Oxidation Event
-- **4.53 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Gardens — the 75th judgment
-- **4.53 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over who would stand nearest to Time. Twilight wins, and many of Legends's gods fall
 - **4.55 billion years** ⚡ The Restless One and the Patient One meet and quarrel over a cloud of gas both wanted, and part in anger
-- **4.59 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
+- **4.57 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Winds — the 75th judgment. The Crossing calls the judgment unjust
+- **4.60 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Winds. The Crossing calls the judgment unjust
 - **4.64 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
-- **4.67 billion years** ⚔️ Legends and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **4.78 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
-- **4.78 billion years** ⬆️ Mosiil of the Sky rises into the high circle
+- **4.66 billion years** 🔥 **Heaven breaks in two for the first time. Thakuun, God of Fire, refuses to bow when Time names a new seat, and rises against Time. The Hearth rises with him; the Crossing, Twilight, Legends and the Shore, with Time's right hand, stand with Time**
+- **4.68 billion years** 💔 A god of the Crossing and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **4.69 billion years** ⚖️ **After 22 million years Time wins. Thakuun is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods**
+- **4.69 billion years** ⬇️ Thakuun falls to the world as a mortal, and dies there after 2,605 mortal years, as mortals do
+- **4.69 billion years** 📜 Time adds a chapter to the Kiviin: Of the Fallen
+- **4.69 billion years** 📜 Time adds a chapter to the Kiviin: Of Empty Seats
+- **4.69 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Katoveel the Raised, of the Shore, becomes the new Goddess of Fire. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **4.69 billion years** ⬇️ Time names a new seat: Mosiil of the Sky is pushed down out of the high circle
+- **4.69 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **4.69 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Gardens. The Crossing calls the judgment unjust
+- **4.71 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the True Word. The Hearth calls the judgment unjust
+- **4.72 billion years** ⚔️ The Crossing goes to war with Twilight in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Crossing wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
+- **4.79 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the True Word. The Crossing calls the judgment unjust
 - **4.79 billion years** ⚡ The Gentle One and the Proud One meet and quarrel over whose light was older, and part in anger
 - **4.80 billion years** 🎭 Riilide tries to play a trick on the Playful One, is seen coming, and is ashamed
-- **4.80 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Unlit Lamp — the 100th judgment
-- **4.83 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of the Crossing's gods fall
-- **4.84 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
-- **4.85 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
-- **4.85 billion years** ⬆️ Latiiri of Worlds rises into the high circle
 - **4.87 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **4.87 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
 - **4.87 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Curious One's name again. From now on the two turn their backs when they pass
+- **4.87 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Winds — the 100th judgment
 - **4.87 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a long silence shared
+- **4.88 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Winds. The Crossing calls the judgment unjust
+- **4.88 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs. The Crossing calls the judgment unjust
+- **4.95 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Unlit Lamp. The Hearth calls the judgment unjust
 - **4.98 billion years** 🤝 The Fierce One and the Playful One part as friends
 - **5.00 billion years** 🏆 The Proud One achieves what it set out to do: to set foot in every galaxy
+- **5.00 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
 - **5.07 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a sphere of light
+- **5.07 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
 - **5.07 billion years** ⚡ The Patient One and the Gentle One meet and quarrel over the right to name a star, and part in anger
 - **5.08 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
 - **5.08 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **5.08 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
+- **5.09 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged. The Crossing wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
 - **5.10 billion years** 🏆 The Playful One achieves what it set out to do: to play its greatest trick on the Curious One
-- **5.13 billion years** 🧬 Complex cells (eukaryotes)
-- **5.17 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs — the 125th judgment
-- **5.18 billion years** ⬆️ Toskodiiri of Night rises into the high circle
-- **5.18 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
+- **5.11 billion years** 🧬 Complex cells (eukaryotes)
+- **5.14 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs. The Crossing calls the judgment unjust
+- **5.16 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **5.17 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs. The Crossing calls the judgment unjust
+- **5.17 billion years** ⚔️ The Hearth goes to war with Twilight in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Twilight wins, and many of the Hearth's gods fall. The two houses swear peace before the empty throne
+- **5.18 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Gardens. The Hearth calls the judgment unjust
+- **5.19 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
 - **5.20 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.20 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
 - **5.20 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Fierce One's name again. From now on the two turn their backs when they pass
 - **5.21 billion years** ⚡ The Curious One and the Playful One meet and quarrel over the right to name a star, and part in anger
+- **5.23 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of Kept Work — the 125th judgment
 - **5.24 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: a long silence shared
-- **5.25 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of Twilight's gods fall
-- **5.28 billion years** ⚔️ The Crossing and Twilight fall into a long feud over an insult at a wedding. The Crossing wins, and many of Twilight's gods fall
 - **5.33 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **5.37 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins, and many of Twilight's gods fall
-- **5.45 billion years** ⚔️ Twilight and Legends fall into a long feud over a broken oath. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **5.36 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **5.41 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **5.42 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Unlit Lamp. Legends calls the judgment unjust
+- **5.43 billion years** ⚔️ The Hearth goes to war with Twilight in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. Twilight wins, and many of the Hearth's gods fall. The two houses swear peace before the empty throne
 - **5.47 billion years** 🤝 The Gentle One and the Solemn One part as friends, and trade gifts: a long silence shared
+- **5.53 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of Kept Work. Legends calls the judgment unjust
 - **5.53 billion years** ⚡ The Fierce One and the Playful One meet and quarrel over a trick that was not laughed at, and part in anger
+- **5.56 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
 - **5.56 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **5.56 billion years** 🚫 After 3 quarrels, the Patient One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
+- **5.57 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged. The Crossing wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
+- **5.57 billion years** ⬇️ Time names a new seat: Toskodiiri of Night is pushed down from his right hand
+- **5.57 billion years** ⬆️ Katoveel of Fire rises to Time's right hand
 - **5.61 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **5.61 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
 - **5.61 billion years** ⚡ The Patient One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **5.62 billion years** 🏛️ The Gentle One makes the Long Light in its realm
-- **5.63 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of Address — the 150th judgment
-- **5.67 billion years** ⚔️ The Crossing and the Shore fall into a long feud over a marriage one house forbade. The Shore wins, and many of the Crossing's gods fall
+- **5.64 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Gardens — the 150th judgment. The Hearth calls the judgment unjust
+- **5.65 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, thinking the match beneath it
+- **5.66 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
 - **5.70 billion years** 🥀 The Restless One fails to make the long road between the galaxies a safe place to be born, and lets it go
+- **5.71 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
 - **5.72 billion years** ⚡ The Fierce One and the Solemn One meet and quarrel over a cloud of gas both wanted, and part in anger
-- **5.72 billion years** ⬇️ Ivediiri of Light is pushed down out of the high circle
-- **5.72 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
-- **5.72 billion years** ⬆️ Mosiil of the Sky rises into the high circle
-- **5.72 billion years** ⬆️ Latiiri of Worlds rises into the high circle
-- **5.73 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of the Shore's gods fall
 - **5.74 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: news of far places
 - **5.74 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.76 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
 - **5.78 billion years** 🎭 The Playful One plays a trick on the Fierce One, who does not laugh, and sets the insult aside where it can find it again
 - **5.79 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
 - **5.80 billion years** 🏆 The Fierce One achieves what it set out to do: to hold more mana than anywhere else in the universe
-- **5.81 billion years** ⬆️ Ivediiri of Light rises into the high circle
-- **5.81 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
 - **5.82 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **5.82 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **5.85 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **5.85 billion years** ⚔️ The Hearth goes to war with Twilight in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Twilight wins, and many of the Hearth's gods fall. The two houses swear peace before the empty throne
 - **5.86 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
-- **5.87 billion years** ⚔️ Legends and the Hearth fall into a long feud over an insult at a wedding. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **5.95 billion years** 🧬 Sexual reproduction
-- **5.96 billion years** ⚔️ Twilight and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **5.89 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **5.89 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **5.89 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the True Word. Legends calls the judgment unjust
+- **5.89 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of Kept Work. Legends calls the judgment unjust
+- **5.89 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of Kept Work. The Crossing calls the judgment unjust
+- **5.90 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **5.92 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
+- **5.93 billion years** 🧬 Sexual reproduction
+- **5.93 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **5.94 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of the Gardens. The Shore calls the judgment unjust
+- **5.96 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
 - **5.96 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
-- **5.98 billion years** 🔥 **Heaven breaks in two for the first time. Mosiil, Goddess of the Sky, refuses to bow when Time names a new seat, and rises against Time. Legends rises with her; the Crossing, Twilight, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **5.98 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of the True Word. The Shore calls the judgment unjust
+- **6.00 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
 - **6.00 billion years** 🥀 The Restless One fails to set foot in every galaxy, and lets it go
 - **6.00 billion years** 🥀 The Solemn One fails to break the Proud One, and lets it go
-- **6.01 billion years** ⚖️ **After 22 million years Time wins. Mosiil is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Thakuun is killed in the war — the first Head of Heaven ever to die. A Head cannot fade, but it can die**
-- **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of the Fallen
-- **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of Empty Seats
-- **6.01 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Katoveel the Raised, of the Hearth, becomes the new Goddess of Fire. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **6.01 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Laluu the Raised, of the Hearth, becomes the new God of the Sky. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **6.01 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **6.01 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **6.01 billion years** ⚔️ The Hearth goes to war with Twilight in the halls of Heaven over a marriage one house forbade, breaking the oath of peace sworn after their last war. Twilight wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **6.02 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **6.02 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
 - **6.04 billion years** ⚡ The Patient One and the Proud One meet and quarrel over whose light was older, and part in anger
-- **6.04 billion years** ⬆️ Mevuul of the Seas rises into the high circle
-- **6.04 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
-- **6.05 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 175th judgment
-- **6.15 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **6.04 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **6.05 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work. The Shore calls the judgment unjust
+- **6.08 billion years** ⚔️ The Shore goes to war with Twilight in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Twilight wins, and many of the Shore's gods fall. The two houses swear peace before the empty throne
+- **6.08 billion years** ⬆️ Ivediiri of Light rises to Time's right hand
+- **6.08 billion years** ⬇️ Time names a new seat: Katoveel of Fire is pushed down from his right hand
+- **6.09 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of the Stairs — the 175th judgment
+- **6.10 billion years** 🔥 **Heaven breaks in two for the second time. Kiniiri, Goddess of Life, swears that the war-dead of her house have gone unavenged, and rises against Time. Twilight and the Hearth rise with her; the Crossing, Legends and the Shore, with Time's right hand, stand with Time**
+- **6.10 billion years** ⚖️ **After 7 million years Time wins. Kiniiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **6.10 billion years** 🕳️ **Kiniiri does not go to the world as a mortal. She goes deeper, into the underworld, a third layer of the world beneath the ground — the first god ever to enter it. She finds it dark and empty. There, where no law of Heaven reaches, she draws on dark energy: the first being in the universe known to use it**
+- **6.10 billion years** 📖 The keepers of the law, Twilight, had risen against Time. Time takes the Kiviin from them and gives its keeping to Legends, which stood with him
+- **6.10 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Tonisuu the Raised, of the Shore, becomes the new Goddess of Life. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **6.10 billion years** ⬇️ Time names a new seat: Katoveel of Fire is pushed down out of the high circle
+- **6.10 billion years** ⬆️ Tonisuu of Life rises into the high circle
+- **6.12 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Unlit Lamp. The Hearth calls the judgment unjust
+- **6.12 billion years** ⬇️ Time names a new seat: Ivediiri of Light is pushed down from his right hand
+- **6.12 billion years** ⬆️ Tonisuu of Life rises to Time's right hand
+- **6.12 billion years** ⚔️ The Shore goes to war with Twilight in the halls of Heaven over who would stand nearest to Time and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. The Shore wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
+- **6.15 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
 - **6.15 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
-- **6.19 billion years** ⬇️ Mevuul of the Seas is pushed down out of the high circle
-- **6.19 billion years** ⬆️ Laluu of the Sky rises into the high circle
+- **6.18 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **6.18 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
 - **6.20 billion years** 🥀 The Proud One fails to outshine the Solemn One, and lets it go
-- **6.21 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins, and many of the Crossing's gods fall
-- **6.33 billion years** 🔥 **Heaven breaks in two for the second time. Isiivi, Goddess of Souls, swears that the war-dead of her house have gone unavenged, and rises against Time. The Crossing and Twilight rise with her; Legends, the Shore and the Hearth, with Time's right hand, stand with Time**
-- **6.34 billion years** ⚖️ **After 7 million years Time wins. Isiivi is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
-- **6.34 billion years** 🕳️ **Isiivi does not go to the world as a mortal. She goes deeper, into the underworld, a third layer of the world beneath the ground — the first god ever to enter it. She finds it dark and empty. There, where no law of Heaven reaches, she draws on dark energy: the first being in the universe known to use it**
-- **6.34 billion years** 📖 The keepers of the law, Twilight, had risen against Time. Time takes the Kiviin from them and gives its keeping to the Shore, which stood with him
-- **6.34 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Lalimaa the Raised, of the Shore, becomes the new Goddess of Souls. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **6.34 billion years** ⬆️ Toskodiiri of Night rises into the high circle
-- **6.34 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
-- **6.34 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the True Word — the 200th judgment
+- **6.20 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of Kept Work. The Hearth calls the judgment unjust
+- **6.20 billion years** 💔 A god of Twilight and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **6.21 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
+- **6.21 billion years** ⚖️ The keepers of the law, Legends, judge a god of Twilight under the Law of the Unlit Lamp. Twilight calls the judgment unjust
+- **6.23 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Legends wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **6.23 billion years** ⚔️ Twilight goes to war with Legends in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Legends wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
+- **6.23 billion years** ⬇️ Time names a new seat: Ivediiri of Light is pushed down out of the high circle
+- **6.23 billion years** ⬆️ Usiin of Memory rises into the high circle
+- **6.25 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of Legends insults the Hearth before the guests
+- **6.25 billion years** 🌑 With dark energy Kiniiri opened a river that ran with dark energy instead of water
+- **6.30 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **6.35 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Winds. The Hearth calls the judgment unjust
 - **6.37 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **6.37 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
+- **6.38 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Crossing under the Law of Kept Work — the 200th judgment
+- **6.38 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **6.41 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
 - **6.41 billion years** ⚡ The Curious One and the Solemn One meet and quarrel over whose light was older, and part in anger
+- **6.41 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
 - **6.42 billion years** 🗝️ It comes out that the Restless One had failed to make the long road between the galaxies a safe place to be born. The others laugh, though not to its face
-- **6.52 billion years** 🧬 Multicellular life
+- **6.42 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. Legends wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **6.48 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Gardens. The Hearth calls the judgment unjust
+- **6.50 billion years** 🧬 Multicellular life
+- **6.51 billion years** 💔 A god of Twilight and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **6.51 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
 - **6.54 billion years** ⚡ The Patient One and the Curious One meet and quarrel over a cloud of gas both wanted, and part in anger
 - **6.54 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
 - **6.54 billion years** 🚫 After 3 quarrels, the Restless One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
 - **6.56 billion years** ⚡ The Restless One and the Fierce One meet and quarrel over a trick that was not laughed at, and part in anger
-- **6.64 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a broken oath. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **6.64 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **6.67 billion years** 🌑 With dark energy Isiivi opened a river that ran with dark energy instead of water
-- **6.67 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
-- **6.67 billion years** ⬆️ Katoveel of Fire rises to Time's right hand
-- **6.71 billion years** 🔥 **Heaven breaks in two for the third time. Latiiri, Goddess of Worlds, refuses to bow when Time names a new seat, and rises against Time. Legends and the Hearth rise with her; the Crossing, Twilight and the Shore, with Time's right hand, stand with Time**
-- **6.71 billion years** 🧬 Ediacaran animals
-- **6.72 billion years** ⚖️ **After 15 million years Time wins. Latiiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
-- **6.72 billion years** 🕳️ Latiiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
-- **6.72 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rukokuu the Raised, of the Crossing, becomes the new Goddess of Worlds. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **6.72 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
-- **6.72 billion years** ⬇️ Katoveel of Fire is pushed down from Time's right hand
-- **6.73 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Unlit Lamp — the 225th judgment
-- **6.75 billion years** ⚔️ The Shore and the Hearth fall into a long feud over a marriage one house forbade. The Hearth wins, and many of the Shore's gods fall
-- **6.76 billion years** 🧬 Cambrian explosion
+- **6.62 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **6.67 billion years** 🌑 With dark energy Kiniiri lit fires that burned without giving any light
+- **6.68 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Crossing under the Law of the Gardens. The Crossing calls the judgment unjust
+- **6.69 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
+- **6.69 billion years** 🧬 Ediacaran animals
+- **6.70 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **6.73 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
+- **6.73 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of Kept Work. The Hearth calls the judgment unjust
+- **6.74 billion years** 🧬 Cambrian explosion
+- **6.75 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Winds. The Hearth calls the judgment unjust
+- **6.75 billion years** 💔 A god of Twilight and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
 - **6.77 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
 - **6.77 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
-- **6.79 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
-- **6.79 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
-- **6.81 billion years** ⚔️ Twilight and Legends fall into a long feud over who would stand nearest to Time. Legends wins, and many of Twilight's gods fall
-- **6.82 billion years** 🌑 With dark energy Isiivi lit fires that burned without giving any light
-- **6.84 billion years** 🧬 Plants colonise land
-- **6.90 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a killing no one would own. The Hearth wins, and many of the Crossing's gods fall
-- **6.93 billion years** ⚔️ The Crossing and Legends fall into a long feud over a broken oath. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **6.95 billion years** 🌑 With dark energy Isiivi grew a forest of black glass in the deepest part of the dark
-- **6.95 billion years** 🧬 First forests
-- **6.96 billion years** 🧬 Animals walk on land
+- **6.79 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **6.79 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **6.81 billion years** ⚖️ The keepers of the law, Legends, judge a god of Legends under the Law of the Stairs — the 225th judgment
+- **6.82 billion years** 🌑 With dark energy Kiniiri grew a forest of black glass in the deepest part of the dark
+- **6.82 billion years** 🧬 Plants colonise land
+- **6.89 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Crossing under the Law of the Stairs. The Crossing calls the judgment unjust
+- **6.90 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
+- **6.90 billion years** ⬆️ Kaan of War rises into the high circle
+- **6.90 billion years** ⬇️ Time names a new seat: Latiiri of Worlds is pushed down out of the high circle
+- **6.93 billion years** 🧬 First forests
+- **6.94 billion years** 🧬 Animals walk on land
+- **6.95 billion years** 🌑 With dark energy Kiniiri wove a sky of shadow over the underworld
+- **6.96 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **6.96 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
+- **6.98 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a judgment its gods called unjust. Legends wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **6.99 billion years** ⚖️ The keepers of the law, Legends, judge a god of Twilight under the Law of the True Word. Twilight calls the judgment unjust
 - **7.00 billion years** 🥀 The Solemn One fails to build a refuge, and lets it go
-- **7.03 billion years** 🌑 With dark energy Isiivi wove a sky of shadow over the underworld
-- **7.04 billion years** 👹 **Something new crawls up out of the dark Isiivi has worked beneath the world: the first demons. They are not gods and not beasts. They are made of the underworld's dark, and they hunger for the world above**
-- **7.04 billion years** 🧬 Reptiles
-- **7.13 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word — the 250th judgment
+- **7.02 billion years** 👹 **Something new crawls up out of the dark Kiniiri has worked beneath the world: the first demons. They are not gods and not beasts. They are made of the underworld's dark, and they hunger for the world above**
+- **7.02 billion years** 🧬 Reptiles
+- **7.03 billion years** 🌑 With dark energy Kiniiri raised a throne of black stone that drank the light around it
+- **7.05 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
+- **7.07 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **7.09 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **7.12 billion years** 🧬 Age of great reptiles
 - **7.13 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **7.13 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
 - **7.13 billion years** 🚫 After 3 quarrels, the Fierce One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
-- **7.14 billion years** 🧬 Age of great reptiles
+- **7.13 billion years** 🧬 First warm-blooded animals
 - **7.14 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
-- **7.15 billion years** 🧬 First warm-blooded animals
 - **7.15 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
 - **7.15 billion years** 🚫 After 3 quarrels, the Proud One swears never to speak the Playful One's name again. From now on the two turn their backs when they pass
+- **7.16 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **7.18 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **7.19 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. Legends wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **7.20 billion years** 🗝️ It comes out that the Restless One had failed to set foot in every galaxy. The others laugh, though not to its face
+- **7.20 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **7.21 billion years** ⚖️ The keepers of the law, Legends, judge a god of Legends under the Law of the Unlit Lamp — the 250th judgment
+- **7.22 billion years** 🧬 Flying animals
 - **7.23 billion years** 🕊️ After 4.76 billion years of silence, the Restless One speaks the Curious One's name again, and the two are reconciled
-- **7.24 billion years** 🧬 Flying animals
-- **7.27 billion years** ⬇️ Ivediiri of Light is pushed down out of the high circle
-- **7.27 billion years** ⬆️ Lalimaa of Souls rises into the high circle
-- **7.27 billion years** 🧬 Flowering plants
+- **7.24 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of Legends insults the Hearth before the guests
+- **7.25 billion years** 🧬 Flowering plants
+- **7.25 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
 - **7.28 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
-- **7.30 billion years** 🌑 With dark energy Isiivi raised a throne of black stone that drank the light around it
-- **7.31 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of the Shore's gods fall
-- **7.36 billion years** 🧬 Clever tree-dwellers
-- **7.38 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
-- **7.42 billion years** 🧬 Upright ancestors
-- **7.42 billion years** 🌑 With dark energy Isiivi carved great halls out of the dark beneath the world
-- **7.43 billion years** 🧬 First tool-makers
+- **7.29 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **7.30 billion years** 🌑 With dark energy Kiniiri carved great halls out of the dark beneath the world
+- **7.30 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Crossing under the Law of the Winds. The Crossing calls the judgment unjust
+- **7.31 billion years** 💔 A god of Twilight and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **7.34 billion years** 🧬 Clever tree-dwellers
+- **7.37 billion years** 💔 A god of Twilight and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **7.39 billion years** ⚔️ Twilight goes to war with Legends in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. Twilight wins, and many of Legends's gods fall. The two houses swear peace before the empty throne
+- **7.39 billion years** ⬇️ Time names a new seat: Toskodiiri of Night is pushed down out of the high circle
+- **7.39 billion years** ⬆️ Latiiri of Worlds rises into the high circle
+- **7.40 billion years** 🧬 Upright ancestors
+- **7.41 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
+- **7.41 billion years** 🧬 First tool-makers
 
 ## The humans
 
-- **7.43 billion years** 🧍 The humans appear
-- **Year 1** 🧍 **A clever kind of ape, the Speakers, has begun shaping stones into tools and keeping fire. Kiniiri, who holds the domain of Life in Heaven, looks down on them and gives them the shape the gods wear: a head, two arms, two legs and a face like a god's. They are the first humans**
-- **Year 101** 🔥 The first humans die. Most of their souls go down into the underworld, where Isiivi rules in the dark — the few who believed are taken up into Heaven by Lalimaa, Goddess of Souls
+- **7.41 billion years** 🧍 The humans appear
+- **Year 1** 🧍 **A clever kind of ape, the Speakers, has begun shaping stones into tools and keeping fire. Tonisuu, who holds the domain of Life in Heaven, looks down on them and gives them the shape the gods wear: a head, two arms, two legs and a face like a god's. They are the first humans**
+- **Year 101** 🔥 The first humans die. Most of their souls go down into the underworld, where Kiniiri rules in the dark — the few who believed are taken up into Heaven by Isiivi, Goddess of Souls
 - **Year 801** 😈 The first false god: the demon Urthak rises into the mortal realm in Ethnu, posing as Lisak, god of fortune, and begins a religion
 - **Year 55,401** 🔥 The underworld now holds a billion souls of the dead
 - **Year 129,801** 😇 Heaven now holds a billion souls of the dead
@@ -647,7 +748,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 290,861** 😈 The faith of Zarom, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
 - **Year 290,971** 🌫️ The faith of Yuom dies out — its demon Drakbaloz goes back down into the underworld
 - **Year 291,201** ⚔️ The first war: Sinulish goes to war with Nudor. Cause: a strong neighbour's ambition and hunger: too many mouths for the land. Sinulish wins; about 2.47 million die. The defeated learn the victors' ways of war
-- **Year 291,331** ⚡ Lalimaa, Goddess of Souls, unmasks Zarom: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 291,331** ⚡ Isiivi, Goddess of Souls, unmasks Zarom: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 291,341** 🌫️ The faith of Zebel dies out — its demon Zarra goes back down into the underworld
 - **Year 291,431** 😈 The faith of Velzar, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
 - **Year 291,451** 😈 The faith of Akash, "god of kings", passes ten thousand followers — it was begun in Sinulish by the demon Balthakmor
@@ -660,7 +761,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 292,181** ⚔️ Sinulish goes to war with Nudor. Cause: a strong neighbour's ambition and hunger: too many mouths for the land. Sinulish wins; about 3.05 million die. The defeated learn the victors' ways of war. Beaten three times running, Nudor submits and pays tribute to Sinulish
 - **Year 292,531** 🌫️ The faith of Molom dies out — its demon Zargorra goes back down into the underworld
 - **Year 292,561** 😈 The faith of Omak, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Khbal
-- **Year 292,661** ⚡ Lalimaa, Goddess of Souls, unmasks Omak: it was the demon Khbal all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 292,661** ⚡ Isiivi, Goddess of Souls, unmasks Omak: it was the demon Khbal all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 292,721** 😈 The faith of Belmol, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Ozkhzar
 - **Year 293,471** 😈 The faith of Teze, "god of rain and rivers", passes ten thousand followers — it was begun in Venullo by the demon Zarra
 - **Year 293,621** 😈 The faith of Molmol, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Khmor
@@ -683,7 +784,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 295,391** 😈 The faith of Omur, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Nekmorur
 - **Year 295,731** 😈 The faith of Dranar, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
 - **Year 295,741** 😈 The faith of Gozar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Gorveshnek
-- **Year 295,781** ⚡ Lalimaa, Goddess of Souls, unmasks Dranar: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 295,781** ⚡ Isiivi, Goddess of Souls, unmasks Dranar: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 295,841** 🌫️ The faith of Omzar dies out — its demon Drakbaloz goes back down into the underworld
 - **Year 295,881** 😈 The faith of Yuash, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
 - **Year 295,901** 😈 The faith of Belte, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
@@ -695,7 +796,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 296,521** 😈 The faith of Zarba, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
 - **Year 296,761** 🌫️ The faith of Belte dies out — its demon Gulthakgul goes back down into the underworld
 - **Year 296,961** 😈 The faith of Velvel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
-- **Year 297,071** ⚡ Lalimaa, Goddess of Souls, unmasks Zarba: it was the demon Shraul all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 297,071** ⚡ Isiivi, Goddess of Souls, unmasks Zarba: it was the demon Shraul all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 297,111** 😈 The faith of Thasnar, "god of the sun", passes ten thousand followers — it was begun in Sinulish by the demon Ulbal
 - **Year 297,141** 😈 The faith of Urze, "god of fortune", passes ten thousand followers — it was begun in Sinulish by the demon Ozkhzar
 - **Year 297,311** 😈 The faith of Eshmol, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
@@ -709,7 +810,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 298,871** ☠️ A great pandemic kills 24% across Nudor, Ethnu, Venullo
 - **Year 298,941** 😈 The faith of Omri, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Balthakmor
 - **Year 298,961** ⚔️ Venullo goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Sinulish wins; about 25.5 million die
-- **Year 299,051** ⚡ Lalimaa, Goddess of Souls, unmasks Omri: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 299,051** ⚡ Isiivi, Goddess of Souls, unmasks Omri: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 299,171** ⚔️ Ethnu goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Sinulish wins; about 56.4 million die. The defeated learn the victors' ways of war
 - **Year 299,211** 😈 The faith of Velvel, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
 - **Year 299,221** ⚔️ Venullo goes to war with Sinulish. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 20.7 million die
@@ -719,7 +820,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 299,711** 🌫️ The faith of Velvel dies out — its demon Ugnek goes back down into the underworld
 - **Year 299,731** 😈 The faith of Omki, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Drakmornek
 - **Year 299,761** ⚔️ Sinulish goes to war with Venullo. Cause: an old defeat not yet avenged and two rival powers, each wanting to be first. Venullo wins; about 30.7 million die. The defeated learn the victors' ways of war. Beaten three times running, Sinulish submits and pays tribute to Venullo
-- **Year 299,791** ⚡ Lalimaa, Goddess of Souls, unmasks Yuom: it was the demon Raug all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 299,791** ⚡ Isiivi, Goddess of Souls, unmasks Yuom: it was the demon Raug all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 299,851** ⚔️ Ethnu goes to war with Sinulish. Cause: two rival powers, each wanting to be first and hunger: too many mouths for the land. Ethnu wins; about 30.0 million die
 - **Year 300,051** ⚔️ Sinulish rises against its overlord Venullo. It wins its freedom; about 29.4 million die
 - **Year 300,061** ☠️ A great pandemic kills 16% across Sinulish, Venullo
@@ -775,7 +876,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Mimor
 - **Year 303,381** 🚢 Colonists from Venullo settle the empty land of Aeishsin
 - **Year 303,435** 🔥 The underworld now holds a hundred billion souls of the dead
-- **Year 303,439** ⚡ Lalimaa, Goddess of Souls, unmasks Ashdra: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 303,439** ⚡ Isiivi, Goddess of Souls, unmasks Ashdra: it was the demon Shrara all along. The demon is driven back down into the underworld and the faith collapses
 - **Year 303,476** 🌫️ The faith of Zarri dies out — its demon Ugur goes back down into the underworld
 - **Year 303,483** 🔭 The Scientific Revolution — Venullo
 - **Year 303,562** 🌫️ The faith of Thasze dies out — its demon Balgul goes back down into the underworld
@@ -805,498 +906,602 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 304,124** 🌌 Interstellar travel
 - **Year 304,183** 🌫️ The faith of Narlis dies out — its demon Thakzarvesh goes back down into the underworld
 - **Year 304,328** ⏩ The regions blur into one planetary civilisation — simulating the deep future
-- **Year 318,070** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 330,883** 🔥 The underworld now holds ten trillion souls of the dead
-- **Year 333,270** 😇 Heaven now holds ten trillion souls of the dead
+- **Year 332,778** 😇 Heaven now holds ten trillion souls of the dead
 - **Year 339,190** ✨ The humans span a thousand star systems
 - **Year 407,859** 🌌 The humans have settled their galaxy
-- **Year 1.04 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 1.99 million** ☄️ 9.7 km asteroid — 94% of the people on the home world die
-- **Year 2.18 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 3.56 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 4.69 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 5.88 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 6.22 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 9.83 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 10.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 11.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 12.0 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 13.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 15.6 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 16.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 17.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 785,203** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 1.10 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.42 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 3.81 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 4.14 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 5.96 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **7.42 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 7.38 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **7.42 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 8.27 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 11.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **7.42 billion years** 🌑 With dark energy Kiniiri sealed the underworld's roof, so that Heaven could no longer see in
+- **Year 11.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **7.42 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 12.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 13.1 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 14.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 16.1 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 17.6 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 18.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 19.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 20.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 21.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 23.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 25.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 26.1 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 26.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 27.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 29.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 30.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **7.44 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade. The Crossing wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
+- **Year 31.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 32.1 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 33.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 35.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 35.6 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 36.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 37.2 million** 🌋 14 super-eruptions — 48% of the people on the home world die
 - **7.45 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **Year 18.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 19.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 20.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 21.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 22.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 23.9 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 24.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 26.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 26.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 27.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 29.8 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 30.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 32.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 32.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 34.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 35.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 36.2 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 37.8 million** ☄️ 6.4 km asteroid — 41% of the people on the home world die
-- **Year 38.9 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 39.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 40.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 39.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 40.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
 - **Year 41.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 42.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 43.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 45.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 46.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 47.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 48.6 million** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 50.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 50.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 51.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 53.1 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 53.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 55.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 42.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 43.8 million** ☄️ 10 km asteroid — 100% of the people on the home world die
+- **Year 44.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 47.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 50.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 52.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 54.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 56.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 57.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 58.9 million** 🌋 32 super-eruptions — 77% of the people on the home world die
-- **Year 59.8 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 61.6 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 63.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 58.0 million** ☄️ 6.4 km asteroid — 41% of the people on the home world die
+- **Year 58.9 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **7.47 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **Year 59.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 60.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 61.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 62.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 63.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 65.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 66.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **7.48 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 68.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 69.3 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 70.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 71.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 73.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 75.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 78.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 79.2 million** 🌋 32 super-eruptions — 77% of the people on the home world die
+- **Year 80.4 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 81.6 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 82.8 million** 🌋 28 super-eruptions — 72% of the people on the home world die
 - **7.50 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
-- **Year 65.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 66.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 67.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 69.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 70.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 71.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 72.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 74.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 75.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 76.9 million** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 78.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **7.51 billion years** ⚔️ Legends and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 79.2 million** ☄️ 6.1 km asteroid — 37% of the people on the home world die
-- **Year 80.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 81.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 82.8 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 84.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 85.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 86.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 87.9 million** 🌋 9 super-eruptions — 34% of the people on the home world die
-- **Year 89.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 90.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **7.52 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
-- **Year 91.9 million** ☄️ 9.0 km asteroid — 80% of the people on the home world die
+- **Year 84.1 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 85.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 86.6 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 87.9 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 89.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 90.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 91.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
 - **Year 93.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 94.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 96.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 97.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 99.0 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 100.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 102.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 103.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 105.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 106.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 108.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 109.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 111.5 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **7.54 billion years** 🌑 With dark energy Isiivi sealed the underworld's roof, so that Heaven could no longer see in
-- **Year 113.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 114.8 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 116.6 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 118.3 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 120.1 million** ✴️ Gamma-ray burst — 30% of the people on the home world die
-- **Year 121.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 123.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 125.5 million** 🌋 30 super-eruptions — 75% of the people on the home world die
-- **Year 127.4 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 129.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 131.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **7.56 billion years** 🌑 With dark energy Isiivi built a gate that only the fallen could pass
-- **Year 133.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 135.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 137.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 139.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 141.4 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **7.57 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
-- **7.57 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
-- **Year 143.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 145.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 147.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 94.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 96.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 97.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 99.0 million** ☄️ 6.1 km asteroid — 37% of the people on the home world die
+- **Year 100.5 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 102.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 103.5 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 105.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 106.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 108.2 million** 🌋 9 super-eruptions — 34% of the people on the home world die
+- **Year 109.8 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 111.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 113.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 114.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 116.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 118.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 120.1 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 121.9 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **7.53 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 123.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 125.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **7.54 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **7.54 billion years** ⚔️ The Hearth goes to war with the Crossing in the halls of Heaven over a marriage one house forbade. The Crossing wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 127.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.54 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **Year 129.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 131.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **7.54 billion years** 🌑 With dark energy Kiniiri built a gate that only the fallen could pass
+- **Year 133.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 135.2 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 137.2 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 139.3 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 141.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 143.5 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **7.56 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
+- **Year 145.7 million** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 147.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
 - **Year 150.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 152.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 154.6 million** 🌋 11 super-eruptions — 40% of the people on the home world die
-- **Year 156.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 159.2 million** ☄️ 19 km asteroid — 100% of the people on the home world die
-- **Year 161.6 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 164.0 million** ☄️ 9.5 km asteroid — 90% of the people on the home world die
-- **Year 166.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 169.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 171.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 152.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 154.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 156.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 159.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 161.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **7.58 billion years** 💔 A god of the Hearth and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **Year 164.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 166.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 169.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 171.5 million** 🌋 28 super-eruptions — 72% of the people on the home world die
 - **Year 174.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 176.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 179.3 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 176.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 179.3 million** ☄️ 19 km asteroid — 100% of the people on the home world die
 - **Year 182.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 184.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 187.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 190.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **7.62 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Winds — the 275th judgment
-- **7.62 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 193.2 million** 🌋 31 super-eruptions — 76% of the people on the home world die
-- **Year 196.1 million** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 199.0 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 202.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 184.7 million** ☄️ 9.5 km asteroid — 90% of the people on the home world die
+- **Year 187.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 190.3 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 193.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 196.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 199.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 202.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 205.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 208.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 208.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 211.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **7.64 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Crossing's gods fall
-- **Year 214.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 217.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 220.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 224.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 227.5 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 230.9 million** 🌋 33 super-eruptions — 78% of the people on the home world die
-- **Year 234.4 million** 🌋 35 super-eruptions — 80% of the people on the home world die
-- **Year 237.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 241.4 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 245.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 248.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 252.5 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 214.4 million** 🌋 31 super-eruptions — 76% of the people on the home world die
+- **Year 217.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 220.8 million** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 224.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 227.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.64 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **Year 230.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 234.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 237.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 241.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 245.1 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 248.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 252.5 million** 🌋 9 super-eruptions — 34% of the people on the home world die
 - **Year 256.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 260.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 264.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 267.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 271.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 276.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.69 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
 - **7.69 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
-- **Year 260.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 264.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 267.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 271.9 million** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 280.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 284.3 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 288.6 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 292.9 million** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **7.71 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
-- **Year 276.0 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 280.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 284.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 288.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 292.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 297.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 301.8 million** 🌋 8 super-eruptions — 31% of the people on the home world die
-- **Year 306.3 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 310.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 315.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 320.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 325.1 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 329.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 334.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 339.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 345.0 million** ☄️ 8.8 km asteroid — 78% of the people on the home world die
-- **Year 350.2 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 355.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 360.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 297.3 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **7.71 billion years** ⚖️ The keepers of the law, Legends, judge a god of Legends under the Law of the Stairs — the 275th judgment
+- **Year 301.8 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 306.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 310.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **7.73 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **Year 315.5 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 320.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 325.1 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 329.9 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 334.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.75 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Legends insults Twilight before the guests
+- **Year 339.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 345.0 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 350.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 355.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 360.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 366.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 371.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 371.6 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 377.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 382.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 388.6 million** 🌋 30 super-eruptions — 75% of the people on the home world die
 - **7.81 billion years** ⚡ The Patient One and the Fierce One meet again and quarrel again over whose light was older, and part in anger
-- **Year 377.2 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 382.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 388.6 million** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 394.4 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 400.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 406.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 394.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 400.3 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **7.82 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 406.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 412.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.83 billion years** ⚔️ Legends goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins, and many of Legends's gods fall. The two houses swear peace before the empty throne
+- **7.83 billion years** ⬇️ Time names a new seat: Kaan of War is pushed down out of the high circle
+- **7.83 billion years** ⬆️ Katoveel of Fire rises into the high circle
 - **Year 418.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 424.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 431.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 437.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 444.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 450.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 424.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 431.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **7.85 billion years** 🧹 The Hearth, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 437.7 million** 🌋 10 super-eruptions — 37% of the people on the home world die
+- **Year 444.3 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 450.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 457.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 464.6 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 471.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 478.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 485.8 million** 🌋 27 super-eruptions — 71% of the people on the home world die
-- **Year 493.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.87 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **Year 464.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 471.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 478.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.89 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **Year 485.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 493.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 500.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 507.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 515.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 523.3 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 531.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 539.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 547.2 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **7.98 billion years** ⬆️ Ivediiri of Light rises into the high circle
-- **7.98 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
-- **Year 555.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 563.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 572.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 580.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 589.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **8.03 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a killing no one would own. Twilight wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 507.9 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **7.92 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **7.93 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 515.6 million** 🌋 32 super-eruptions — 77% of the people on the home world die
+- **Year 523.3 million** 🌋 31 super-eruptions — 76% of the people on the home world die
+- **Year 531.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 539.1 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 547.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 555.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.97 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Legends insults Twilight before the guests
+- **Year 563.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 572.2 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **7.99 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **7.99 billion years** ⚔️ The Hearth goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and work taken from it without Time's word. The Crossing wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 580.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 589.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **8.01 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Crossing under the Law of the Unlit Lamp. The Crossing calls the judgment unjust
 - **Year 598.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 607.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 616.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **8.06 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Winds — the 300th judgment
-- **Year 625.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 635.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 644.5 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 654.2 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 607.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **8.02 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **8.03 billion years** ⚔️ Legends goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. The Crossing wins, and many of Legends's gods fall. The two houses swear peace before the empty throne
+- **8.03 billion years** ⬇️ Time names a new seat: Usiin of Memory is pushed down out of the high circle
+- **8.03 billion years** ⬆️ Mosiil of the Sky rises into the high circle
+- **Year 616.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **8.03 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Shore under the Law of the Gardens. The Shore calls the judgment unjust
+- **8.04 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and who would stand nearest to Time. The Shore wins, and many of Legends's gods fall. The two houses swear peace before the empty throne
+- **Year 625.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 635.0 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **8.06 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Winds. The Hearth calls the judgment unjust
+- **Year 644.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.06 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **Year 654.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **8.07 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Hearth wins, and many of Legends's gods fall. The two houses swear peace before the empty throne
 - **Year 664.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 673.9 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 684.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 694.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 704.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **8.15 billion years** 🔥 **Heaven breaks in two for the fourth time. Ivediiri, God of Light, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight, Legends, the Shore and the Hearth rise with him; only Time's right hand stands with Time**
-- **Year 715.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **8.16 billion years** ⚔️ The Crossing and Twilight fall into a long feud over a broken oath. Twilight wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **8.16 billion years** ⚖️ **After 11 million years Time wins. Ivediiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods. Skaal is killed in the war**
-- **8.16 billion years** 🕳️ Ivediiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
+- **Year 673.9 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 684.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 694.3 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 704.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **8.12 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of Legends insults the Hearth before the guests
+- **Year 715.3 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **8.13 billion years** 💔 A god of the Hearth and a goddess of Legends mean to marry. Legends forbids it, for the bad blood between the two houses
+- **Year 726.0 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.14 billion years** ⚖️ The keepers of the law, Legends, judge a god of the Hearth under the Law of the Unlit Lamp — the 300th judgment. The Hearth calls the judgment unjust
+- **8.14 billion years** ⚔️ The Hearth goes to war with Legends in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **8.15 billion years** ⚖️ The keepers of the law, Legends, judge a god of Twilight under the Law of the Stairs. Twilight calls the judgment unjust
+- **8.15 billion years** 🔥 **Heaven breaks in two for the third time. Ivediiri, God of Light, refuses to bow when Time names a new seat, and rises against Time. Twilight and Legends rise with him; the Crossing, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **Year 736.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 747.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **8.16 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, thinking the match beneath it
+- **8.16 billion years** ⚖️ **After 15 million years Time wins. Ivediiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **8.16 billion years** 🕳️ Ivediiri is cast down, and goes into the underworld where Kiniiri went before, and learns to draw on dark energy as well
+- **8.16 billion years** 📖 The keepers of the law, Legends, had risen against Time. Time takes the Kiviin from them and gives its keeping to the Shore, which stood with him
 - **8.16 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Sukuukur the Raised, of the Shore, becomes the new God of Light. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **8.16 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rilee the Raised, of the Hearth, becomes the new Goddess of Stone. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **8.16 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
-- **8.16 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
+- **8.16 billion years** ⬇️ Time names a new seat: Mosiil of the Sky is pushed down out of the high circle
 - **8.16 billion years** ⬆️ Sukuukur of Light rises into the high circle
-- **Year 726.0 million** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 736.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 747.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 759.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **Year 770.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **8.16 billion years** 🍷 At a wedding between Twilight and the Hearth, old grievances come out, and a god of Twilight insults the Hearth before the guests
+- **Year 759.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 770.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.18 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
 - **Year 782.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 793.8 million** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 805.7 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 817.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 793.8 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 805.7 million** ☄️ 10 km asteroid — 100% of the people on the home world die
+- **Year 817.8 million** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 830.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **8.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **Year 842.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 855.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 855.1 million** ☄️ 8.5 km asteroid — 73% of the people on the home world die
+- **8.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **Year 867.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 881.0 million** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **Year 894.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 907.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **8.34 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 921.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 935.0 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 949.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 963.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **8.28 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of Kept Work. Legends calls the judgment unjust
+- **Year 881.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 894.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 907.6 million** 🌋 34 super-eruptions — 79% of the people on the home world die
+- **8.33 billion years** 🧹 Legends, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 921.2 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 935.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 949.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 963.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.38 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **Year 977.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.39 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
 - **8.40 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
-- **Year 977.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 992.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **Year 1.01 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 1.02 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **8.40 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 992.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.41 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, thinking the match beneath it
+- **Year 1.01 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.43 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
+- **Year 1.02 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 1.04 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.05 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **8.47 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of Address. Twilight calls the judgment unjust
 - **8.47 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **Year 1.04 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.07 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
 - **8.48 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
-- **Year 1.05 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 1.07 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 1.09 billion** 🌋 29 super-eruptions — 74% of the people on the home world die
-- **Year 1.10 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **8.53 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Stairs — the 325th judgment
-- **Year 1.12 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 1.13 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **8.49 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **8.49 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **Year 1.09 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.10 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.52 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of the Hearth insults Legends before the guests
+- **8.52 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 1.12 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 1.13 billion** ✴️ Gamma-ray burst — 30% of the people on the home world die
+- **Year 1.15 billion** 🌋 32 super-eruptions — 77% of the people on the home world die
+- **8.57 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of Address. Twilight calls the judgment unjust
+- **8.57 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of Kept Work. Twilight calls the judgment unjust
 - **8.58 billion years** ⚡ The Patient One and the Solemn One meet and quarrel over a broken promise of passage, and part in anger
-- **Year 1.15 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 1.17 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **Year 1.19 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.17 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **8.59 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of Kept Work — the 325th judgment
+- **Year 1.19 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **8.60 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **8.60 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
+- **8.61 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
 - **Year 1.20 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 1.24 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 1.26 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **Year 1.28 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **8.71 billion years** ⚔️ The Crossing and Legends fall into a war in the halls of Heaven over a killing no one would own. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 1.22 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.24 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **8.66 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **8.66 billion years** ⚔️ Legends goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and work taken from it without Time's word. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 1.26 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **8.68 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 1.28 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **8.69 billion years** ⚔️ The Hearth goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins, and many of the Hearth's gods fall. The two houses swear peace before the empty throne
+- **Year 1.30 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **8.73 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
-- **Year 1.30 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 1.32 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
 - **8.73 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: news of far places
-- **Year 1.32 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **8.76 billion years** ⚔️ Twilight and Legends fall into a long feud over an insult at a wedding. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.34 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 1.36 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 1.38 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.40 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 1.42 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 1.44 billion** ☄️ 5.6 km asteroid — 32% of the people on the home world die
-- **Year 1.46 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **8.74 billion years** 💔 A god of the Hearth and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **8.74 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **8.75 billion years** ⚔️ The Hearth goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 1.34 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 1.36 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.77 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **8.78 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of the Hearth insults Legends before the guests
+- **8.79 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **Year 1.38 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **8.79 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **Year 1.40 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **8.83 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Stairs. Legends calls the judgment unjust
+- **Year 1.42 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **8.84 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **Year 1.44 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **8.85 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Twilight insults Legends before the guests
+- **8.86 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Unlit Lamp. Twilight calls the judgment unjust
+- **Year 1.46 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.89 billion years** 💔 A god of Legends and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **Year 1.48 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **8.91 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins, and many of Twilight's gods fall. The two houses swear peace before the empty throne
 - **8.91 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **8.91 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Restless One's name again. From now on the two turn their backs when they pass
-- **Year 1.48 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 1.51 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **8.93 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
-- **Year 1.51 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **8.95 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a broken oath. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.55 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.53 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **8.95 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of Kept Work. Twilight calls the judgment unjust
+- **8.95 billion years** ⬆️ Mevuul of the Seas rises into the high circle
+- **8.95 billion years** ⬇️ Time names a new seat: Latiiri of Worlds is pushed down out of the high circle
+- **8.96 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 1.55 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.57 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
 - **8.99 billion years** 🗝️ It comes out that the Proud One had failed to outshine the Solemn One. The others laugh, though not to its face
-- **8.99 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Stairs — the 350th judgment
 - **8.99 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
-- **9.00 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.57 billion** ☄️ 5.9 km asteroid — 34% of the people on the home world die
-- **9.01 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Shore's gods fall
+- **Year 1.60 billion** 🌋 32 super-eruptions — 77% of the people on the home world die
 - **9.03 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
 - **9.03 billion years** 🚫 After 4 quarrels, the Patient One swears never to speak the Curious One's name again. From now on the two turn their backs when they pass
-- **Year 1.60 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.62 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 1.65 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.67 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 1.70 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 1.72 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 1.75 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 1.77 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **Year 1.80 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.62 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **9.05 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Unlit Lamp — the 350th judgment
+- **9.06 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of the Hearth insults Legends before the guests
+- **Year 1.65 billion** 🌋 31 super-eruptions — 76% of the people on the home world die
+- **9.06 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Gardens. Legends calls the judgment unjust
+- **9.07 billion years** 💔 A god of Legends and a goddess of Twilight mean to marry. Twilight forbids it, for the bad blood between the two houses
+- **9.08 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Gardens. The Hearth calls the judgment unjust
+- **Year 1.67 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **9.11 billion years** 💔 A god of Legends and a goddess of the Hearth mean to marry. The Hearth forbids it, for the bad blood between the two houses
+- **9.11 billion years** ⚔️ Legends goes to war with the Hearth in the halls of Heaven over a marriage one house forbade and an insult at a wedding. Legends wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 1.70 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 1.72 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **9.14 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 1.75 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **9.16 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 1.77 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.80 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **9.24 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
 - **9.24 billion years** 🚫 After 3 quarrels, the Patient One swears never to speak the Solemn One's name again. From now on the two turn their backs when they pass
-- **9.24 billion years** ⚔️ The Crossing and Legends fall into a long feud over an insult at a wedding. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **9.24 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 1.83 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **9.24 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **9.25 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
-- **Year 1.83 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 1.85 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **Year 1.88 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **9.26 billion years** 🧹 The Hearth, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 1.85 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.88 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **9.32 billion years** 🍂 CO₂ falls too low for most plants — forests die out
-- **9.34 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over an insult at a wedding. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 1.91 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 1.94 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 1.97 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 2.00 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **9.43 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
-- **9.43 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
-- **9.46 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word — the 375th judgment
-- **Year 2.03 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **9.48 billion years** 🔥 **Heaven breaks in two for the fifth time. Toskodiiri, Goddess of Night, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight and the Hearth rise with her; Legends and the Shore, with Time's right hand, stand with Time**
-- **9.48 billion years** ⚖️ **After 7 million years Time wins. Toskodiiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
-- **9.48 billion years** 🕳️ Toskodiiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
-- **9.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Miita the Raised, of Legends, becomes the new Goddess of Night. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **9.48 billion years** ⬆️ Lalimaa of Souls rises into the high circle
-- **Year 2.06 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **Year 2.09 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **Year 2.12 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
-- **9.57 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
-- **9.57 billion years** ⬆️ Miita of Night rises into the high circle
-- **Year 2.15 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
-- **9.59 billion years** ⬆️ Mevuul of the Seas rises into the high circle
-- **9.59 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
-- **Year 2.18 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.91 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **9.34 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **Year 1.94 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **9.37 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **9.37 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **Year 1.97 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.00 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.03 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **9.46 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word. Twilight calls the judgment unjust
+- **Year 2.06 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **9.48 billion years** 🍷 At a wedding between Legends and the Hearth, old grievances come out, and a god of the Hearth insults Legends before the guests
+- **Year 2.09 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **9.51 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **9.51 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **Year 2.12 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.15 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **9.56 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Winds — the 375th judgment
+- **9.57 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
+- **9.58 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of Address. Twilight calls the judgment unjust
+- **Year 2.18 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **9.62 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
 - **9.62 billion years** 🤝 The Patient One and the Gentle One part as friends
-- **9.65 billion years** ⚔️ The Crossing and Twilight fall into a war in the halls of Heaven over a broken oath. Twilight wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 2.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **Year 2.25 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 2.28 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **Year 2.32 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.22 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.25 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **9.69 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **9.69 billion years** 🧹 Legends, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 2.28 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **9.71 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **9.72 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Stairs. Twilight calls the judgment unjust
+- **9.73 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 2.32 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **9.75 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Twilight insults Legends before the guests
+- **9.76 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Stairs. Legends calls the judgment unjust
+- **Year 2.35 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **9.78 billion years** ⚡ The Gentle One and the Curious One meet and quarrel over a broken promise of passage, and part in anger
 - **9.78 billion years** ⚡ The Gentle One and the Curious One meet again and quarrel again over a broken promise of passage, and part in anger
-- **Year 2.35 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **9.79 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
-- **Year 2.39 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
-- **9.84 billion years** ⚔️ Legends and the Shore fall into a long feud over an insult at a wedding. The Shore wins, and many of Legends's gods fall
+- **9.79 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 2.39 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **9.81 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 2.42 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **9.85 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **9.85 billion years** 🤝 The Restless One and the Solemn One part as friends, and trade gifts: a long silence shared
-- **Year 2.42 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **9.86 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
+- **9.87 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
 - **9.87 billion years** ⚡ The Patient One and the Proud One meet again and quarrel again over whose light was older, and part in anger
 - **9.87 billion years** 🔥 The Proud One pays the Patient One back: it starves one of the Patient One's oldest stars and breaks a work it spent an age on
-- **9.88 billion years** ⬇️ Mevuul of the Seas is pushed down out of the high circle
-- **9.88 billion years** ⬆️ Lalimaa of Souls rises into the high circle
-- **Year 2.46 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
-- **Year 2.50 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 2.46 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **9.87 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **9.90 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **Year 2.50 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **9.93 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
-- **9.96 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Gardens — the 400th judgment
-- **Year 2.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
-- **9.97 billion years** 🔥 **Heaven breaks in two for the sixth time. Kaan, God of War, swears that the war-dead of his house have gone unavenged, and rises against Time. Legends and the Shore rise with him; the Crossing, Twilight and the Hearth, with Time's right hand, stand with Time**
-- **9.99 billion years** ⚖️ **After 21 million years Time wins. Kaan is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods**
-- **9.99 billion years** ⬇️ Kaan falls to the world as a mortal, and dies there after 2,176 mortal years, as mortals do
-- **9.99 billion years** 📖 The keepers of the law, the Shore, had risen against Time. Time takes the Kiviin from them and gives its keeping to Twilight, which stood with him
-- **9.99 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Tonaatol the Raised, of the Hearth, becomes the new God of War. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **9.99 billion years** ⬆️ Katoveel of Fire rises into the high circle
-- **9.99 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
-- **Year 2.57 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 2.53 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **9.95 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **9.96 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **9.97 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **9.97 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Gardens — the 400th judgment
+- **9.97 billion years** 🧹 Twilight, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **9.97 billion years** 🔥 **Heaven breaks in two for the fourth time. Kaan, God of War, swears that the war-dead of his house have gone unavenged, and rises against Time. Twilight and Legends rise with him; the Crossing, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **9.98 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **9.98 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over work taken from it without Time's word and its dead in the last war, never avenged, breaking the oath of peace sworn after their last war. The Crossing wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 2.57 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **9.98 billion years** ⚖️ **After 11 million years Time wins. Kaan is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Skaal is killed in the war — the first Head of Heaven ever to die. A Head cannot fade, but it can die**
+- **9.98 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Tonaatol the Raised, of the Crossing, becomes the new God of War. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **9.98 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rilee the Raised, of the Crossing, becomes the new Goddess of Stone. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **Year 2.61 billion** ☄️ 6.7 km asteroid — 45% of the people on the home world die
 - **10.03 billion years** 🚀 Dark energy takes over: expansion starts accelerating
-- **10.04 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
-- **10.04 billion years** ⬆️ Tonaatol of War rises into the high circle
-- **Year 2.61 billion** ☄️ 8.1 km asteroid — 66% of the people on the home world die
-- **10.06 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins, and many of the Shore's gods fall
-- **10.07 billion years** ⬆️ Usiin of Memory rises into the high circle
-- **10.07 billion years** ⬇️ Tonaatol of War is pushed down out of the high circle
-- **Year 2.65 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
-- **10.09 billion years** ⚔️ Twilight and Legends fall into a long feud over a marriage one house forbade. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **10.12 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 2.69 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
-- **10.16 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a marriage one house forbade. The Shore wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 2.73 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **10.17 billion years** ⬆️ Laluu of the Sky rises into the high circle
-- **10.17 billion years** ⬇️ Miita of Night is pushed down out of the high circle
-- **Year 2.77 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 2.81 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
-- **Year 2.86 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
-- **10.30 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Stairs — the 425th judgment
-- **10.32 billion years** ⬆️ Katoveel of Fire rises into the high circle
-- **10.32 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
-- **Year 2.90 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **10.34 billion years** ⚔️ The Crossing and Legends fall into a long feud over who would stand nearest to Time. Legends wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 2.94 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **10.41 billion years** ⚔️ The Crossing and the Shore fall into a long feud over an insult at a wedding. The Shore wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **Year 2.99 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
-- **Year 3.03 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **10.47 billion years** 🔥 **Heaven breaks in two for the seventh time. Lalimaa, Goddess of Souls, refuses to bow when Time names a new seat, and rises against Time. The Crossing and the Shore rise with her; Twilight, Legends and the Hearth, with Time's right hand, stand with Time**
-- **10.48 billion years** ⚖️ **After 9 million years Time wins. Lalimaa is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods. Druuru is killed in the war**
-- **10.48 billion years** ⬇️ Lalimaa falls to the world as a mortal, and dies there after 3,188 mortal years, as mortals do
-- **10.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Viduu the Raised, of the Hearth, becomes the new Goddess of Death. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **10.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Shasisheer the Raised, of the Hearth, becomes the new God of Souls. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **10.48 billion years** ⬇️ Sukuukur of Light is pushed down out of the high circle
-- **10.48 billion years** ⬆️ Viduu of Death rises into the high circle
-- **Year 3.08 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
-- **10.51 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a marriage one house forbade. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **10.55 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
-- **10.55 billion years** ⬆️ Shasisheer of Souls rises into the high circle
-- **Year 3.12 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.65 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **10.07 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the True Word. The Crossing calls the judgment unjust
+- **10.10 billion years** 💔 A god of the Hearth and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **10.10 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Gardens. Legends calls the judgment unjust
+- **Year 2.69 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **10.12 billion years** ⚔️ The Hearth goes to war with the Crossing in the halls of Heaven over a marriage one house forbade. The Crossing wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **10.13 billion years** 🧹 Twilight, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 2.73 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **10.16 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **10.16 billion years** 🍷 At a wedding between the Crossing and the Shore, old grievances come out, and a god of the Crossing insults the Shore before the guests
+- **10.18 billion years** 🍷 At a wedding between the Crossing and the Hearth, old grievances come out, and a god of the Crossing insults the Hearth before the guests
+- **Year 2.77 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 2.81 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **10.26 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **Year 2.86 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **10.27 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the True Word. The Hearth calls the judgment unjust
+- **10.28 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of Kept Work. The Crossing calls the judgment unjust
+- **Year 2.90 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **10.32 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Winds. The Crossing calls the judgment unjust
+- **10.33 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Unlit Lamp. The Crossing calls the judgment unjust
+- **10.35 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Winds — the 425th judgment
+- **Year 2.94 billion** ☄️ 11 km asteroid — 100% of the people on the home world die
+- **10.37 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Twilight insults Legends before the guests
+- **10.39 billion years** 🧹 The Hearth, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **Year 2.99 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **10.41 billion years** ⚔️ The Crossing goes to war with the Shore in the halls of Heaven over a judgment its gods called unjust. The Crossing wins, and many of the Shore's gods fall. The two houses swear peace before the empty throne
+- **10.44 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the True Word. The Hearth calls the judgment unjust
+- **Year 3.03 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **10.45 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **Year 3.08 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **10.49 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Gardens. Twilight calls the judgment unjust
+- **Year 3.12 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **10.55 billion years** 🥀 The last plants die; oxygen begins to vanish
-- **Year 3.17 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **10.58 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **Year 3.17 billion** 🌋 10 super-eruptions — 37% of the people on the home world die
+- **10.60 billion years** 🍷 At a wedding between the Crossing and the Shore, old grievances come out, and a god of the Crossing insults the Shore before the guests
+- **10.61 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **10.61 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Gardens. Twilight calls the judgment unjust
+- **10.62 billion years** 🧹 Legends, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **10.63 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Stairs. The Hearth calls the judgment unjust
+- **Year 3.22 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **10.64 billion years** ⚡ The Gentle One and the Curious One meet again and quarrel again over a broken promise of passage, and part in anger
 - **10.64 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Gentle One's name again. From now on the two turn their backs when they pass
-- **Year 3.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **10.68 billion years** ⬇️ Usiin of Memory is pushed down out of the high circle
-- **10.68 billion years** ⬆️ Miita of Night rises into the high circle
-- **10.69 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Unlit Lamp — the 450th judgment
-- **Year 3.26 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
-- **Year 3.31 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **10.65 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **10.65 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Gardens. Legends calls the judgment unjust
+- **10.67 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **Year 3.26 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **10.68 billion years** 💔 A god of the Shore and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **10.70 billion years** ⚔️ Legends goes to war with the Crossing in the halls of Heaven over work taken from it without Time's word and a marriage one house forbade. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **10.72 billion years** 💔 A god of the Shore and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **10.72 billion years** ⚔️ The Shore goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins, and many of the Shore's gods fall. The two houses swear peace before the empty throne
+- **Year 3.31 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **10.75 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Stairs — the 450th judgment
+- **10.75 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **10.76 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Winds. Legends calls the judgment unjust
+- **Year 3.36 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **10.78 billion years** 🤝 The Restless One and the Fierce One renew their old friendship
 - **10.79 billion years** 🦴 Veyra is too hot for animals — only microbes remain
-- **Year 3.36 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
-- **Year 3.41 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
-- **10.85 billion years** 🔥 **Heaven breaks in two for the eighth time. Tonaatol, God of War, refuses to bow when Time names a new seat, and rises against Time. Twilight, Legends and the Hearth rise with him; the Crossing and the Shore, with Time's right hand, stand with Time**
-- **10.87 billion years** ⚖️ **After 17 million years Time wins. Tonaatol is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
-- **10.87 billion years** 🕳️ Tonaatol is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
-- **10.87 billion years** 📖 The keepers of the law, Twilight, had risen against Time. Time takes the Kiviin from them and gives its keeping to the Shore, which stood with him
-- **10.87 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Taruumo the Raised, of the Crossing, becomes the new God of War. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **10.87 billion years** ⬆️ Sukuukur of Light rises into the high circle
-- **10.87 billion years** ⬇️ Miita of Night is pushed down out of the high circle
-- **10.87 billion years** ⬇️ Shasisheer of Souls is pushed down out of the high circle
-- **10.87 billion years** ⬆️ Taruumo of War rises into the high circle
-- **10.90 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins, and many of the Crossing's gods fall
-- **Year 3.47 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
-- **10.93 billion years** 🔥 **Heaven breaks in two for the ninth time. Shasisheer, God of Souls, refuses to bow when Time names a new seat, and rises against Time. The Crossing and the Hearth rise with him; Twilight, Legends and the Shore, with Time's right hand, stand with Time**
-- **Year 3.52 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
-- **10.95 billion years** ⚖️ **After 17 million years Time wins. Shasisheer is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Mevuul is killed in the war**
-- **10.95 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Vuusen the Raised, of Legends, becomes the new God of the Seas. He lays down his house's work and never lifts a hand again, and from that day will never fade
-- **10.95 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Laararu the Raised, of the Shore, becomes the new Goddess of Souls. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **10.95 billion years** ⬆️ Miita of Night rises into the high circle
-- **10.95 billion years** ⬇️ Taruumo of War is pushed down out of the high circle
+- **Year 3.41 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **10.85 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **10.87 billion years** 🍷 At a wedding between the Crossing and the Shore, old grievances come out, and a god of the Crossing insults the Shore before the guests
+- **10.88 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Twilight insults Legends before the guests
+- **Year 3.47 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **10.89 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
+- **Year 3.52 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **10.96 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
-- **10.98 billion years** ⬆️ Katoveel of Fire rises into the high circle
-- **10.98 billion years** ⬇️ Miita of Night is pushed down out of the high circle
+- **10.96 billion years** 💔 A god of the Shore and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **10.98 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 3.57 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **10.98 billion years** ⚡ The Gentle One and the Fierce One meet and quarrel over a cloud of gas both wanted, and part in anger
-- **Year 3.57 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **10.99 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **11.00 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
+- **11.03 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **Year 3.62 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **11.04 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Address. The Hearth calls the judgment unjust
 - **11.07 billion years** ♨️ Runaway greenhouse: Veyra's oceans boil away
 - **11.07 billion years** 💀 The last life on Veyra dies
-- **11.08 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Kept Work — the 475th judgment
-- **11.09 billion years** 🔥 **Heaven breaks in two for the tenth time. Miita, Goddess of Night, refuses to bow when Time names a new seat, and rises against Time. Legends rises with her; the Crossing, Twilight, the Shore and the Hearth, with Time's right hand, stand with Time**
-- **11.11 billion years** ⚖️ **After 19 million years Time wins. Miita is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods**
-- **11.11 billion years** ⬇️ Miita falls to the world as a mortal, and dies there after 2,221 mortal years, as mortals do
-- **11.11 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Lavii the Raised, of the Shore, becomes the new Goddess of Night. She lays down her house's work and never lifts a hand again, and from that day will never fade
-- **11.13 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins, and many of Twilight's gods fall
-- **11.15 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over who would stand nearest to Time. Legends wins, and many of the Shore's gods fall
-- **11.22 billion years** ⚔️ The Crossing and the Shore fall into a long feud over an insult at a wedding. The Crossing wins, and many of the Shore's gods fall
+- **11.08 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Kept Work. The Hearth calls the judgment unjust
+- **11.09 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **11.10 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **11.11 billion years** ⚔️ The Hearth goes to war with the Shore in the halls of Heaven over a judgment its gods called unjust. The Shore wins; the Hearth is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **11.13 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Unlit Lamp — the 475th judgment. The Hearth calls the judgment unjust
+- **11.13 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **11.14 billion years** 🍷 At a wedding between Twilight and the Shore, old grievances come out, and a god of the Shore insults Twilight before the guests
+- **11.15 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, thinking the match beneath it
+- **11.19 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
 - **11.26 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
+- **11.26 billion years** 🍷 At a wedding between Legends and the Shore, old grievances come out, and a god of the Shore insults Legends before the guests
+- **11.28 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **11.31 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Winds. Legends calls the judgment unjust
+- **11.32 billion years** 💔 A god of Twilight and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **11.33 billion years** ⚔️ Twilight goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and an insult at a wedding. The Crossing wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **11.33 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the Gardens. Twilight calls the judgment unjust
 - **11.35 billion years** 💞 the Gentle One's galaxy collides and merges with the Tessaly Cloud
+- **11.35 billion years** 💔 A god of Legends and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **11.37 billion years** 🍷 At a wedding between the Shore and the Hearth, old grievances come out, and a god of the Shore insults the Hearth before the guests
+- **11.38 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Gardens. Legends calls the judgment unjust
+- **11.38 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Stairs. Legends calls the judgment unjust
+- **11.40 billion years** ⚔️ Legends goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust, breaking the oath of peace sworn after their last war. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **11.45 billion years** 🤝 The Patient One and the Gentle One renew their old friendship
-- **11.49 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Kept Work — the 500th judgment
-- **11.52 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a marriage one house forbade. Legends wins, and many of Twilight's gods fall
+- **11.46 billion years** 🍷 At a wedding between the Crossing and Twilight, old grievances come out, and a god of the Crossing insults Twilight before the guests
+- **11.46 billion years** 🍷 At a wedding between Twilight and Legends, old grievances come out, and a god of Twilight insults Legends before the guests
+- **11.48 billion years** 🍷 At a wedding between the Crossing and the Shore, old grievances come out, and a god of the Crossing insults the Shore before the guests
+- **11.49 billion years** 🍷 At a wedding between the Crossing and Legends, old grievances come out, and a god of the Crossing insults Legends before the guests
+- **11.51 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of Address. Legends calls the judgment unjust
 - **11.52 billion years** ⚡ The Curious One and the Solemn One meet and quarrel over a broken promise of passage, and part in anger
-- **11.64 billion years** ⚔️ The Crossing and Twilight fall into a war in the halls of Heaven over who would stand nearest to Time. Twilight wins, and many of the Crossing's gods fall
-- **11.68 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a marriage one house forbade. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
-- **11.69 billion years** ⚔️ Legends and the Hearth fall into a war in the halls of Heaven over a marriage one house forbade. The Hearth wins, and many of Legends's gods fall
-- **11.71 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
-- **11.71 billion years** ⬆️ Laluu of the Sky rises into the high circle
-- **11.74 billion years** ⬆️ Katoveel of Fire rises into the high circle
-- **11.74 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
+- **11.52 billion years** 💔 A god of Legends and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **11.52 billion years** 🧹 Legends, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **11.53 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the Winds. Legends calls the judgment unjust
+- **11.56 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Gardens — the 500th judgment
+- **11.57 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **11.59 billion years** ⚔️ Legends goes to war with the Crossing in the halls of Heaven over work taken from it without Time's word and a marriage one house forbade. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
+- **11.63 billion years** 💔 A god of the Shore and a goddess of the Crossing mean to marry. The Crossing forbids it, for the bad blood between the two houses
+- **11.65 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Gardens. The Crossing calls the judgment unjust
+- **11.65 billion years** ⚔️ The Shore goes to war with the Crossing in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Crossing wins, and many of the Shore's gods fall. The two houses swear peace before the empty throne
+- **11.67 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word. Twilight calls the judgment unjust
+- **11.69 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Stairs. The Crossing calls the judgment unjust
+- **11.73 billion years** 🧹 The Hearth, brought low, can no longer do all its work. The Crossing takes up part of it without Time's word, against the Law of Kept Work
+- **11.73 billion years** 💔 A god of Twilight and a goddess of the Shore mean to marry. The Shore forbids it, for the bad blood between the two houses
+- **11.74 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Legends under the Law of the True Word. Legends calls the judgment unjust
+- **11.76 billion years** ⚔️ Twilight goes to war with the Shore in the halls of Heaven over a marriage one house forbade and a judgment its gods called unjust. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out. The two houses swear peace before the empty throne
 - **19.97 billion years** 🔴 Ashra swells into a red giant
 - **20.50 billion years** 🔥 Veyra spirals into the swollen Ashra and is vaporised
 - **21.22 billion years** ⚪ Ashra sheds its outer layers and becomes a white dwarf
