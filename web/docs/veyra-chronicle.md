@@ -1,0 +1,1275 @@
+# Veyra — the chronicle
+
+The default history (seed 7, default settings, no rules). Generated 2026-12-02 00:53 UTC from commit a1800ac.
+
+| | Default run |
+|---|---|
+| The world forms | 2.26 billion years |
+| Heaven is made | 2.72 billion years |
+| The War in Heaven | 3.19 billion years, 90 million years, 12 battles |
+| Order the Great Gods fell | Worlds, Stone, Fire, the Seas, the Air, Light, Life |
+| The Twelve made | 3.31 billion years |
+| Civil wars of Heaven (whole run) | 4 |
+| The underworld | Isiivi, from 6.34 billion years |
+| First demons | 7.04 billion years |
+| First humans | 7.43 billion years |
+| The line of daughters | Nene and the demon Veshveshkh, Year 131,201 |
+| Kael | born Year 132,601 after 56 generations |
+| The humans | last of them Year 10^14.8 — the stars burned out |
+
+## The waking
+
+- **10^-43 s** ✨ Mana is born with the universe — 10% of the Big Bang's energy, streaming at the speed of light
+- **10^-32 s** ⚡ **Electroweak epoch: Forces separate; particles gain mass (Higgs field)**
+- **10^-12 s** 🟣 **Quark epoch: A quark–gluon plasma fills the universe**
+- **10^-6 s** 🔵 **Hadron epoch: Quarks bind into protons and neutrons**
+- **1 s** 🟡 **Lepton epoch: Neutrinos decouple; electrons and positrons annihilate**
+- **3 min** ⚛️ **Nucleosynthesis: First nuclei form: 75% hydrogen, 25% helium**
+- **21 min** 🌕 **Photon epoch: A glowing plasma of light and nuclei**
+- **17 thousand years** ✴️ The Restless One wakes out of a dense knot of energy — the first being of all, and it takes the shape of a person: a head, two arms, two legs, a face
+- **44 thousand years** ❄️ Mana freeze-out: the universe cools below 10,000 K and mana slows down — from now on it clumps with matter
+- **123 thousand years** ✴️ The Patient One wakes out of a dense knot of energy
+- **141 thousand years** ✴️ The Gentle One wakes out of a dense knot of energy
+- **227 thousand years** ✴️ The Proud One wakes out of a dense knot of energy
+- **227 thousand years** ✴️ The Curious One wakes out of a dense knot of energy
+- **296 thousand years** ✴️ The Fierce One wakes out of a dense knot of energy
+- **316 thousand years** ✴️ The Playful One wakes out of a dense knot of energy
+- **325 thousand years** ✴️ The Solemn One wakes out of a dense knot of energy
+- **361 thousand years** 🌑 **Dark Ages: Atoms form and the Big Bang's glow is released (the CMB) — then darkness**
+- **125 million years** ⭐ **Age of Stars: The first stars ignite**
+- **125 million years** ⭐ First stars ignite (Population III)
+- **126 million years** 🌌 The Solemn One settles in a glowing cloud of newborn stars, because the place was silent
+- **126 million years** 👑 The Solemn One rules its realm alone, all-powerful
+- **163 million years** 📜 The Solemn One forbids any being in its realm to draw on dark energy — the first law the gods ever made
+- **175 million years** 🌌 The Proud One settles beside a pair of circling stars, the grandest place it had found
+- **175 million years** ✨ The Proud One draws 3 lesser gods out of itself to serve it: Kutaan, keeper of its borders, Saavu, bearer of its messages and Seviisu, tender of its young stars
+- **259 million years** 🌌 The Fierce One settles at the spreading edge of the universe, because it could hold the place against anything
+- **259 million years** 👑 The Fierce One rules its realm alone, all-powerful
+- **309 million years** 🏛️ The Fierce One makes a ring of newborn stars in its realm
+- **395 million years** 🏛️ The Proud One makes the Mirror of Its Light in its realm
+- **397 million years** 📜 The Fierce One forbids any being in its realm to draw on dark energy
+- **403 million years** 🌌 Galaxies assemble
+- **417 million years** 🌀 Mana pools into galaxies, gathering in their stars and in the worlds that form around them
+- **499 million years** 🌌 The Curious One settles among the first stars, because there was more there to learn than anywhere else
+- **499 million years** ✨ The Curious One draws 3 lesser gods out of itself to serve it: Diimil, bearer of its messages, Leekal, watcher of the far dark and Tosuurar, singer of its laws
+- **573 million years** 📜 The Curious One forbids any being in its realm to draw on dark energy
+- **683 million years** ⚡ The Proud One and the Fierce One meet and quarrel over a cloud of gas both wanted, and part in anger
+- **726 million years** 🏛️ The Fierce One makes two stars spun into a pair that circle forever in its realm
+- **782 million years** 🌌 The Patient One settles in the empty dark between the galaxies, because it had waited long enough to be sure
+- **782 million years** 👑 The Patient One rules its realm alone, all-powerful
+- **904 million years** 📜 The Patient One forbids any being in its realm to draw on dark energy
+- **919 million years** 💡 Starlight reionises the universe
+- **1.02 billion years** 🌀 the Gentle One's galaxy forms
+- **1.06 billion years** 🛤️ Kutaan leaves the Proud One to map the far dark, and does not come back
+
+## The Great Gods and the forging
+
+- **1.13 billion years** 🌌 The Gentle One settles in the heart of a great spiral galaxy, because the place was quiet and the light was kind
+- **1.15 billion years** 🌟 **The Gentle One makes eight Great Gods to live beside him: human-shaped figures of light, the Gods of Formation, each with one work — Stone, the Seas, the Air, Fire, Worlds, Light, Life, Time — and he loves them as a maker loves what he has made**
+- **1.20 billion years** 🏛️ The Curious One makes the Watchpoint in its realm
+- **1.27 billion years** 🎁 Tosuurar wants to give the Curious One something it does not have, and finds nothing; it stays at its maker's side
+- **1.28 billion years** ⚖️ While forging, Worlds and Light quarrel over how fast a new world should turn. The Gentle One settles it, but no one forgets that Light was made to give way
+- **1.28 billion years** 🏛️ The Patient One makes the Still Place in its realm
+- **1.32 billion years** 🌌 The Restless One settles on the long road between the galaxies, only because it was tired of going
+- **1.32 billion years** ✨ The Restless One draws 3 lesser gods out of itself to serve it: Reeton, singer of its laws, Miniin, warden of its mana and Daniise, watcher of the far dark
+- **1.33 billion years** 🏛️ The Restless One makes the Waystones in its realm
+- **1.37 billion years** 🤝 The Patient One and the Gentle One part as friends
+- **1.45 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **1.47 billion years** 🏛️ The Patient One makes the Throne-Star in its realm
+- **1.48 billion years** 🛤️ Reeton leaves the Restless One to see the universe, and does not come back
+- **1.50 billion years** 🎁 Miniin wants to give the Restless One something it does not have, and finds it; it stays at its maker's side
+- **1.53 billion years** 📜 The Gentle One forbids any being in its realm to draw on dark energy
+- **1.57 billion years** 🛤️ Diimil leaves the Curious One to map the far dark, and does not come back
+- **1.60 billion years** ⚖️ While forging, the Seas and Worlds quarrel over how hot a young star should burn. The Gentle One settles it, but no one forgets that Worlds was made to give way
+- **1.80 billion years** 🏆 The Patient One achieves what it set out to do: to outshine the Curious One
+- **1.84 billion years** 🤝 The Gentle One and the Curious One part as friends
+- **1.89 billion years** ⚖️ While forging, Worlds and Life quarrel over how hot a young star should burn. The Gentle One settles it, but no one forgets that Life was made to give way
+- **1.95 billion years** 🌊 The Great Gods make their first world: an ocean world with no land at all, made on purpose. No other galaxy has worlds made on purpose
+- **1.98 billion years** ⚡ The Restless One and the Curious One meet and quarrel over a cloud of gas both wanted, and part in anger
+- **1.98 billion years** 🤝 The Restless One and the Patient One part as friends
+- **2.00 billion years** 🏆 The Curious One achieves what it set out to do: to reach the place where the universe is still being made
+- **2.04 billion years** 🌌 The Playful One settles in the core of an old galaxy, because the place amused it
+- **2.04 billion years** ✨ The Playful One draws 4 lesser gods out of itself to serve it: Kiilivi, watcher of the far dark, Ravisuu, tender of its young stars, Riilide, warden of its mana and Moviimo, singer of its laws
+- **2.06 billion years** ⚖️ While forging, Fire and the Seas quarrel over whether a world needed life at all. The Gentle One settles it, but no one forgets that the Seas was made to give way
+- **2.07 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
+- **2.07 billion years** ⚖️ While forging, Worlds and the Air quarrel over whether a world needed life at all. The Gentle One settles it, but no one forgets that the Air was made to give way
+- **2.07 billion years** ⚙️ The Great Gods forge a world of iron plains
+- **2.12 billion years** 🤝 The Restless One and the Playful One part as friends, and trade gifts: news of far places
+- **2.15 billion years** 🏛️ The Patient One makes the Hall of Its Light in its realm
+- **2.16 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **2.17 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a long silence shared
+- **2.18 billion years** 🏛️ The Fierce One makes a wide halo of light in its realm
+- **2.21 billion years** ⚖️ While forging, the Seas and Fire quarrel over how hot a young star should burn. The Gentle One settles it, but no one forgets that Fire was made to give way
+- **2.21 billion years** ⚖️ While forging, the Seas and Fire quarrel over how hot a young star should burn. The Gentle One settles it, but no one forgets that Fire was made to give way
+- **2.21 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
+- **2.23 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
+- **2.25 billion years** 🎁 Seviisu wants to give the Proud One something it does not have, and finds it; it stays at its maker's side
+- **2.25 billion years** 🤝 The Gentle One and the Proud One part as friends
+- **2.25 billion years** ☀️ **The Great God of Light sets a yellow star alight, meant for a world**
+- **2.25 billion years** ☀️ Ashra ignites in the Gentle One's galaxy
+
+## A young world, and Heaven
+
+- **2.26 billion years** 🌍 **The Great God of Worlds gathers the star's dust into a rocky ball, on purpose, where chance would have made nothing — a large world, about three times the size of Earth. Fire lights a fire in its heart; Time sets it turning and gives it days, nights and seasons; Stone raises its first continents out of the cooling crust; the Air weaves a thick, steady sky around it. Mana soaks into it with the dust, and its molten core drinks the mana in and will never run dry**
+- **2.27 billion years** ⚡ The Proud One and the Solemn One meet and quarrel over whose light was older, and part in anger
+- **2.27 billion years** 🤝 The Restless One and the Gentle One part as friends
+- **2.28 billion years** 🌍 Veyra forms from the dust around the young Ashra
+- **2.29 billion years** 🏛️ The Curious One makes the Collection in its realm
+- **2.30 billion years** 🏛️ The Gentle One makes the Cradle in its realm
+- **2.32 billion years** 🌕 A small world strikes Veyra — the debris forms its moon, Lume
+- **2.34 billion years** 🏆 The Playful One achieves what it set out to do: to reach the place where the universe is still being made
+- **2.35 billion years** 🤝 The Gentle One and the Fierce One part as friends
+- **2.35 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
+- **2.35 billion years** 🎁 Saavu wants to give the Proud One something it does not have, and finds nothing; it stays at its maker's side
+- **2.38 billion years** 🤝 The Gentle One and the Playful One part as friends, and trade gifts: news of far places
+- **2.39 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
+- **2.40 billion years** 🌧️ The rain comes, and the Great God of the Seas gathers it into great seas
+- **2.42 billion years** 🌊 Veyra cools enough for oceans to form
+- **2.46 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **2.47 billion years** 🎁 Moviimo wants to give the Playful One something it does not have, and finds it; it stays at its maker's side
+- **2.50 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
+- **2.55 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **2.58 billion years** ⚡ The Curious One and the Fierce One meet and quarrel over a broken promise of passage, and part in anger
+- **2.59 billion years** 🏛️ The Fierce One makes the Shrine of the First Law in its realm
+- **2.70 billion years** 🌱 The climate settles, and the Great God of Life sows the warm seas with the makings of life
+- **2.70 billion years** 🦠 First life (single cells) appears in the oceans
+- **2.72 billion years** ☁️ **Of all the worlds forged in his galaxy, the Gentle One finds he cannot look away from this one. He makes a realm for it and lays it over the world like a second sky: Heaven**
+- **2.72 billion years** 🏛️ The eight Great Gods leave the galaxy's heart and make Heaven their home
+- **2.73 billion years** 🔨 Stone raised the great halls of Heaven and the endless stairs between them
+- **2.73 billion years** 🔨 The Seas laid the sea of glass, through which Heaven sees the world below
+- **2.73 billion years** 🔨 The Air wove the winds that carry voices from hall to hall
+- **2.73 billion years** 🔨 Fire lit the hearth-fires, which have never once gone out
+- **2.73 billion years** 🔨 Worlds hung the gates of Heaven, which open onto the world below
+- **2.73 billion years** 🔨 Light hung Heaven's lamps, so that it is never dark there
+- **2.73 billion years** 🔨 Life planted gardens whose trees bear fruit no world has ever grown
+- **2.74 billion years** 🔨 Time set up the great count, the measure by which Heaven keeps its days
+- **2.75 billion years** 🎁 Leekal wants to give the Curious One something it does not have, and finds it; it stays at its maker's side
+- **2.80 billion years** ⚡ The Proud One and the Solemn One meet again and quarrel again over whose light was older, and part in anger
+- **2.80 billion years** 🔥 The Proud One pays the Solemn One back: it starves one of the Solemn One's oldest stars and breaks a work it spent an age on
+- **2.83 billion years** 🎭 Ravisuu tries to play a trick on the Playful One, is seen coming, and is ashamed
+- **2.85 billion years** 🏛️ The Solemn One makes the Quiet Vault in its realm
+- **2.88 billion years** ⚡ The Proud One and the Curious One meet and quarrel over a trick that was not laughed at, and part in anger
+- **2.90 billion years** 🏆 The Curious One achieves what it set out to do: to finish a refuge no god will ever find
+- **2.99 billion years** 🏛️ The Fierce One makes the Treasury in its realm
+- **3.00 billion years** 🏆 The Fierce One achieves what it set out to do: to drive the Patient One out of its dark
+- **3.02 billion years** 🎭 The Playful One plays a trick on the Restless One, who does not laugh, and sets the insult aside where it can find it again
+- **3.08 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **3.12 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **3.12 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **3.13 billion years** 🌋 A great rift splits the Dorka plate into the Lunra and Ordrazan plates
+- **3.14 billion years** 🕰️ The Air, Fire and Light have begun to bring their quarrels to Time before they bring them to the throne. Time notices, and says nothing
+- **3.14 billion years** 🤲 **The Gentle One gives the world over to the Great Gods, and vows never to meddle in their affairs again. Now the empty throne is empty in earnest. The Great Gods look at the throne, and then at each other**
+- **3.17 billion years** 🏛️ The Gentle One makes the Long Hall in its realm
+
+## The War in Heaven
+
+- **3.19 billion years** ⚔️ **At the Gathering, before the empty throne, Fire strikes the Seas. Their quarrel is old; the blow is new. It is the first time one Great God has raised a hand against another, and the Gentle One's last law breaks with it. Within the hour Heaven is at war**
+- **3.19 billion years** 🛡️ **Heaven splits two ways. Fire, Stone, Worlds and Light stand with Fire; the Seas, the Air and Life stand against it. Each Great God calls up the servants it made, and each goes in wanting something: Stone only wants to live through it; the Seas means to break Fire; the Air only wants to live through it; Fire means to break the Seas; Worlds means to break the Seas; Light means to keep Fire alive; Life only wants to live through it. Time takes no side: he says he will keep the count of the war, as he keeps the count of everything**
+- **3.19 billion years** 📨 Light sends to Time, offering anything he asks for if he joins it. He answers that the count does not take sides
+- **3.19 billion years** 🏛️ The Patient One makes the Slow Garden in its realm
+- **3.19 billion years** 🕰️ A rumour reaches the Air that Life means to betray it. No one sees whose hand is in it; the Air believes it
+- **3.19 billion years** ⚔️ The First Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is wounded and thrown back
+- **3.20 billion years** ⚔️ The Second Battle of the Sea of Glass: Worlds leads its side against the Seas at the sea of glass. The Seas is badly wounded and driven from its own place
+- **3.20 billion years** 🕰️ A rumour reaches Stone that Fire means to betray it. No one sees whose hand is in it; Stone believes it
+- **3.20 billion years** 🔍 Fire finds Time's hand in the rumour and tells the others. For the first time the Great Gods look at the one who keeps the count as a player in the war
+- **3.20 billion years** 🗡️ **Light turns on its own side. In the middle of a council it strikes Worlds from behind, its ally, and kills it**
+- **3.20 billion years** 💀 **Light kills Worlds, its own kin. No more worlds are forged in the galaxy. Time writes the death into the great count: the first a Great God has ever had. Far away the Gentle One feels it, and holds to his vow**
+- **3.21 billion years** ⚔️ The First Battle of the High Winds: Stone leads its side against the Air at the high winds. Stone is thrown back wounded — the Seas saw it coming in the sea of glass. Keeko, champion of Stone's stone-wardens, holds the line alone while the rest regroup
+- **3.21 billion years** ⚔️ The First Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is wounded and thrown back
+- **3.21 billion years** 🕰️ A rumour reaches Fire that Stone means to betray it. No one sees whose hand is in it; Fire believes it
+- **3.21 billion years** 🔍 Fire finds Time's hand in the rumour and tells the others. They begin to wonder what else he has done
+- **3.22 billion years** 🏛️ The Curious One makes the Far Room in its realm
+- **3.22 billion years** 🗡️ **Fire turns on its own side. In the middle of a council it strikes Stone from behind, its ally, and kills it**
+- **3.22 billion years** 💀 **Fire kills Stone, its own kin. The great halls stand empty, the endless stairs begin, slowly, to crack, and no god moves the continents any more. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.22 billion years** ⚔️ The Second Battle of the Hearth-Fires: the Seas leads its side against Fire at the hearth-fires. Fire is badly wounded and driven from its own place
+- **3.22 billion years** 💀 **The Seas kills Fire. The hearth-fires of Heaven, which had never once gone out, go out. Below, the world's heart flares and fire runs through the crust. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.22 billion years** 🩸 Light had meant to keep Fire alive, and failed. It swears over the death that the Seas will answer for it
+- **3.23 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
+- **3.23 billion years** 🧬 Photosynthesis
+- **3.24 billion years** ⚔️ The First Battle of the Lamps: the Seas leads its side against Light at the lamps. Light is wounded and thrown back
+- **3.25 billion years** ⚔️ The Second Battle of the Lamps: the Seas leads its side against Light at the lamps. Light is badly wounded and driven from its own place
+- **3.25 billion years** ⛓️ The Seas beats Light to its knees and takes it captive in the sea of glass. Light's lamp-bearers slip away in the night
+- **3.25 billion years** 💔 **With no enemy left, the Seas, the Air, Light and Life look at each other across the empty throne. Each still wants the throne for itself, and the alliance breaks without a word**
+- **3.25 billion years** 🔄 Long held by the Seas, Light comes to see the war as the Seas sees it, and fights for it after that
+- **3.25 billion years** 🗡️ **Light turns on its own side. In the middle of a council it strikes the Seas from behind, its ally, and kills it**
+- **3.25 billion years** 💀 **Light kills the Seas, its own kin. The sea of glass clouds over, and for a long while the gods cannot see the world below. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.25 billion years** ⚔️ The First Battle of the Gardens: the Air leads its side against Life at the gardens. The Air is thrown back wounded
+- **3.26 billion years** ⚔️ The Second Battle of the High Winds: Life leads its side against the Air at the high winds. The Air is badly wounded and driven from its own place
+- **3.26 billion years** 💀 **Life kills the Air. The winds of Heaven fall still; voices no longer carry from hall to hall, and storms tear across the world below for an age. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.26 billion years** ⚔️ The Third Battle of the Lamps: Life leads its side against Light at the lamps. Life is thrown back wounded
+- **3.26 billion years** 🧩 The continents crowd together into a supercontinent: Drayr
+- **3.27 billion years** ⚔️ The Fourth Battle of the Lamps: Life leads its side against Light at the lamps. Light is wounded and thrown back
+- **3.28 billion years** ⚔️ The Fifth Battle of the Lamps: Life leads its side against Light at the lamps. Light is wounded and thrown back. Rukasheen, champion of Light's lamp-bearers, holds the line alone while the rest regroup
+- **3.28 billion years** 💀 **Life kills Light. The lamps of Heaven go dark, and for the first time it is night in Heaven. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.28 billion years** 🕰️ **Life is the last of them, with 12 battles behind it. It climbs toward the empty throne through the ruins — and before it reaches the throne, Time steps out of the count. He has fought in none of the battles; he has only kept the count of them**
+- **3.28 billion years** 💀 **Time kills Life. The gardens of Heaven stop bearing fruit, sickness runs through the beasts below, and life on the world is left to chance. Time writes the death into the great count. Far away the Gentle One feels it, and holds to his vow**
+- **3.28 billion years** 👑 **The war in Heaven is over after 90 million years and 12 battles. Of the eight Great Gods only Time remains, and the top spot is his. He does not sit on the empty throne; he stands before it and counts the dead aloud, in the order they fell: Worlds, Stone, Fire, Seas, Air, Light and Life. His first law is the old one: no god of Heaven is ever to touch dark energy**
+- **3.28 billion years** 🖤 Far away, the Gentle One has kept his vow, though he came close to breaking it, and the grief leaves him bitter. The Patient One, the Proud One and the Curious One are glad to see the Great Gods fall
+- **3.28 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+
+## The reign of Time
+
+- **3.31 billion years** 🗺️ Skaal, God of Stone, and Mevuul, Goddess of the Seas, begin to guide the plates. They cannot make land in a day; they can only steer what the world already does
+- **3.31 billion years** 🧩 Steered by Skaal, the continents meet and weld into one supercontinent, Drayr, the greatest the world has ever made
+- **3.31 billion years** ✨ **The dead have left their energy behind. The Great God of Time gathers it up and makes twelve gods from it to follow him. Seven carry on the dead gods' work — Stone, the Seas, the Sky, Light, Fire, Worlds and Life — and from what is left over he makes five domains no god has held: War, Memory, Death, Souls and Night**
+- **3.31 billion years** 👫 Time gives his twelve Heads of Heaven names and sexes. Five become gods and seven goddesses, and each can birth a few gods of its own, but only a few. They pair by what they rule
+- **3.31 billion years** 🏠 Druuru, God of Death, and Isiivi, Goddess of Souls, found the House of the Crossing; Ivediiri, God of Light, and Toskodiiri, Goddess of Night, found the House of Twilight; Kaan, God of War, and Usiin, Goddess of Memory, found the House of Legends; Skaal, God of Stone, and Mevuul, Goddess of the Seas, found the House of the Shore; Thakuun, God of Fire, and Kiniiri, Goddess of Life, found the House of the Hearth. Mosiil and Latiiri find no partner among the twelve and birth no one
+- **3.31 billion years** 👶 The Heads have 16 children between them, each named for a small piece of its parents' domains: the Crossing Noviil, goddess of ancestors; Sosuuru, god of shades; Laruun, god of ghosts — Twilight Dadiiri, goddess of eclipses; Semiiri, god of evening; Avuuru, goddess of comets — Legends Nulaara, god of victory; Uriin, goddess of honour — the Shore Liisi, god of cliffs; Deriil, god of islands; Risuun, god of pearls; Koniin, god of sea-foam — the Hearth Diruun, goddess of flame; Mulaara, god of embers; Kriil, god of warmth; a goddess with no name. Unlike their parents, they will not last forever
+- **3.31 billion years** 📜 Gods are bound by law too. Time writes Heaven's law down in a book: the Kiviin, the Law of the Count. Its first chapter is Of the Count and the Throne, and its first law is this: the count is the law, and the law is the count
+- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Houses and Marriage
+- **3.32 billion years** 💍 The children look across the houses and marry; those who find no wife in their own generation take wives from among the thinner gods, so their houses go on
+- **3.32 billion years** 🌫️ The children of these marriages are made of thinner stuff. They live only about 8,800 years, are born, and fade. Heaven fills fast — a hundred gods, then a thousand — and then it is full: the energy the dead Great Gods left can hold about 3,500 gods at once, and from then on a god is born only when another fades
+- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Birth and Fading
+- **3.32 billion years** 🧹 Heaven has work: lamps to tend, fires to keep, gates to guard, halls to mend. Each house is set to the work that fits its founders: the Crossing guarded the gates of Heaven and carried messages on the winds; Twilight tended the lamps of Heaven; Legends kept the great count and waited on the Heads at the Gathering; the Shore watched the world through the sea of glass and mended the halls and the endless stairs; the Hearth kept the hearth-fires and tended the gardens. The Great God of Time and his twelve Heads do none of it, then or ever after
+- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of Work
+- **3.32 billion years** 📖 A law must be kept, and Time gives its keeping to the House of Twilight. Its gods read the Kiviin aloud at every Gathering, witness every lawful war they do not fight in, and judge the lesser gods who break it
+- **3.32 billion years** 📜 Time adds a chapter to the Kiviin: Of the Keepers of the Law
+- **3.32 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of Address
+- **3.32 billion years** 🪜 **Time does not leave them equal. He names Toskodiiri of Night his right hand, second only to himself. Ivediiri of Light, Kiniiri of Life and Latiiri of Worlds form a high circle beneath them, and the other 8 take the lower seats. Heaven has a hierarchy for the first time, and it never stands still**
+- **3.33 billion years** 🏛️ The Playful One makes the Echo in its realm
+- **3.34 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
+- **3.34 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
+- **3.36 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Gardens
+- **3.36 billion years** 🤝 The Restless One and the Fierce One part as friends, and trade gifts: a sphere of light
+- **3.37 billion years** 🎭 The Playful One plays a trick on the Proud One, who does not laugh, and sets the insult aside where it can find it again
+- **3.37 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Unlit Lamp
+- **3.37 billion years** 🤝 The Restless One and the Playful One renew their old friendship, and trade gifts: a sphere of light
+- **3.40 billion years** 🏛️ The Fierce One makes the Burning Wall in its realm
+- **3.40 billion years** 🥀 The Gentle One fails to shelter every young star of his galaxy from the dying giants, and lets it go
+- **3.52 billion years** 🏛️ The Fierce One makes the Basin of Mana in its realm
+- **3.61 billion years** ⚡ The Patient One and the Fierce One meet and quarrel over whose light was older, and part in anger
+- **3.61 billion years** 🤝 The Curious One and the Playful One part as friends
+- **3.67 billion years** ⚡ The Proud One and the Solemn One meet again and quarrel again over whose light was older, and part in anger
+- **3.67 billion years** 🔥 The Proud One pays the Solemn One back: it starves one of the Solemn One's oldest stars and breaks a work it spent an age on
+- **3.69 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **3.69 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
+- **3.71 billion years** 🌊 Under Mevuul's hand Drayr begins to tear along a great rift in the north, and the first of the new seas floods in behind it. The rift lays veins of mana open along its floor
+- **3.73 billion years** 🏛️ The Fierce One makes the Forge in its realm
+- **3.74 billion years** 🏛️ The Playful One makes the Maze of Lights in its realm
+- **3.74 billion years** ⬆️ Thakuun of Fire rises into the high circle
+- **3.74 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
+- **3.75 billion years** 🤝 The Restless One and the Proud One part as friends
+- **3.75 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
+- **3.76 billion years** 🌊 Under Mevuul's hand another rift opens in the south, and another sea fills the gap. The rift lays veins of mana open along its floor
+- **3.77 billion years** 🎭 The Playful One plays a trick on the Restless One, who does not laugh, and sets the insult aside where it can find it again
+- **3.81 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Twilight under the Law of the Stairs — the 25th judgment
+- **3.82 billion years** 🌊 Under Mevuul's hand another rift opens down the middle of what is left, and another sea fills the gap. The rift lays veins of mana open along its floor
+- **3.86 billion years** 🧭 Drayr has broken apart into separate continents
+- **3.87 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **3.91 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **3.92 billion years** ⚡ The Restless One and the Proud One meet and quarrel over whose light was older, and part in anger
+- **3.96 billion years** 🎁 Daniise wants to give the Restless One something it does not have, and finds nothing; it stays at its maker's side
+- **4.00 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **4.01 billion years** 🗺️ **The world now has four large continents, and three young seas between them, still widening a few centimetres every year. The God of Stone goes on working: folding mountain ranges, raising chains of islands out of the deep**
+- **4.12 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **4.12 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
+- **4.12 billion years** 📜 Time adds a chapter to the Kiviin: Of the Houses at War
+- **4.12 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a marriage one house forbade. Twilight wins, and many of Legends's gods fall
+- **4.14 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 50th judgment
+- **4.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.30 billion years** ⚔️ Twilight and the Shore fall into a long feud over a killing no one would own. The Shore wins, and many of Twilight's gods fall
+- **4.38 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
+- **4.41 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.45 billion years** 🏛️ The Gentle One makes the Silent Field in its realm
+- **4.46 billion years** 🎭 Kiilivi tries to play a trick on the Playful One, is seen coming, and is ashamed
+- **4.46 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **4.47 billion years** 🧬 Great Oxidation Event
+- **4.53 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Gardens — the 75th judgment
+- **4.53 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over who would stand nearest to Time. Twilight wins, and many of Legends's gods fall
+- **4.55 billion years** ⚡ The Restless One and the Patient One meet and quarrel over a cloud of gas both wanted, and part in anger
+- **4.56 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.59 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
+- **4.64 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **4.67 billion years** ⚔️ Legends and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **4.69 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.78 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
+- **4.78 billion years** ⬆️ Mosiil of the Sky rises into the high circle
+- **4.79 billion years** ⚡ The Gentle One and the Proud One meet and quarrel over whose light was older, and part in anger
+- **4.80 billion years** 🎭 Riilide tries to play a trick on the Playful One, is seen coming, and is ashamed
+- **4.80 billion years** ⚖️ The keepers of the law, Twilight, judge a god of Legends under the Law of the Unlit Lamp — the 100th judgment
+- **4.83 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of the Crossing's gods fall
+- **4.84 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
+- **4.85 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
+- **4.85 billion years** ⬆️ Latiiri of Worlds rises into the high circle
+- **4.85 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.87 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **4.87 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **4.87 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a long silence shared
+- **4.92 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.97 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **4.98 billion years** 🤝 The Fierce One and the Playful One part as friends
+- **5.00 billion years** 🏆 The Proud One achieves what it set out to do: to set foot in every galaxy
+- **5.04 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.04 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **5.07 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: a sphere of light
+- **5.07 billion years** ⚡ The Patient One and the Gentle One meet and quarrel over the right to name a star, and part in anger
+- **5.08 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
+- **5.08 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **5.08 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
+- **5.09 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.10 billion years** 🏆 The Playful One achieves what it set out to do: to play its greatest trick on the Curious One
+- **5.13 billion years** 🧬 Complex cells (eukaryotes)
+- **5.17 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Crossing under the Law of the Stairs — the 125th judgment
+- **5.18 billion years** ⬆️ Toskodiiri of Night rises into the high circle
+- **5.18 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
+- **5.20 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.20 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
+- **5.21 billion years** ⚡ The Curious One and the Playful One meet and quarrel over the right to name a star, and part in anger
+- **5.24 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: a long silence shared
+- **5.25 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of Twilight's gods fall
+- **5.25 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.25 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **5.28 billion years** ⚔️ The Crossing and Twilight fall into a long feud over an insult at a wedding. The Crossing wins, and many of Twilight's gods fall
+- **5.33 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.37 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins, and many of Twilight's gods fall
+- **5.45 billion years** ⚔️ Twilight and Legends fall into a long feud over a broken oath. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **5.47 billion years** 🤝 The Gentle One and the Solemn One part as friends, and trade gifts: a long silence shared
+- **5.53 billion years** ⚡ The Fierce One and the Playful One meet and quarrel over a trick that was not laughed at, and part in anger
+- **5.56 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.56 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.61 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **5.61 billion years** ⚡ The Patient One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.62 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **5.62 billion years** 🏛️ The Gentle One makes the Long Light in its realm
+- **5.63 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of Address — the 150th judgment
+- **5.67 billion years** ⚔️ The Crossing and the Shore fall into a long feud over a marriage one house forbade. The Shore wins, and many of the Crossing's gods fall
+- **5.70 billion years** 🥀 The Restless One fails to make the long road between the galaxies a safe place to be born, and lets it go
+- **5.72 billion years** ⚡ The Fierce One and the Solemn One meet and quarrel over a cloud of gas both wanted, and part in anger
+- **5.72 billion years** ⬇️ Ivediiri of Light is pushed down out of the high circle
+- **5.72 billion years** ⬇️ Toskodiiri of Night is pushed down out of the high circle
+- **5.72 billion years** ⬆️ Mosiil of the Sky rises into the high circle
+- **5.72 billion years** ⬆️ Latiiri of Worlds rises into the high circle
+- **5.72 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **5.72 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
+- **5.73 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of the Shore's gods fall
+- **5.74 billion years** 🤝 The Restless One and the Fierce One renew their old friendship, and trade gifts: news of far places
+- **5.74 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.78 billion years** 🎭 The Playful One plays a trick on the Fierce One, who does not laugh, and sets the insult aside where it can find it again
+- **5.79 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
+- **5.80 billion years** 🏆 The Fierce One achieves what it set out to do: to hold more mana than anywhere else in the universe
+- **5.81 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **5.81 billion years** ⬆️ Ivediiri of Light rises into the high circle
+- **5.81 billion years** ⬇️ Mosiil of the Sky is pushed down out of the high circle
+- **5.82 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **5.86 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
+- **5.87 billion years** ⚔️ Legends and the Hearth fall into a long feud over an insult at a wedding. The Hearth wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **5.95 billion years** 🧬 Sexual reproduction
+- **5.96 billion years** ⚔️ Twilight and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **5.96 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **5.98 billion years** 🔥 **Heaven breaks in two for the first time. Mosiil, Goddess of the Sky, refuses to bow when Time names a new seat, and rises against Time. Legends rises with her; the Crossing, Twilight, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **5.99 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **6.00 billion years** 🥀 The Restless One fails to set foot in every galaxy, and lets it go
+- **6.00 billion years** 🥀 The Solemn One fails to break the Proud One, and lets it go
+- **6.00 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.01 billion years** ⚖️ **After 22 million years Time wins. Mosiil is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Thakuun is killed in the war — the first Head of Heaven ever to die. A Head cannot fade, but it can die**
+- **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of the Fallen
+- **6.01 billion years** 📜 Time adds a chapter to the Kiviin: Of Empty Seats
+- **6.01 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Katoveel the Raised, of the Hearth, becomes the new Goddess of Fire. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **6.01 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Laluu the Raised, of the Hearth, becomes the new God of the Sky. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **6.01 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **6.02 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **6.03 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.04 billion years** ⚡ The Patient One and the Proud One meet and quarrel over whose light was older, and part in anger
+- **6.04 billion years** ⬆️ Mevuul of the Seas rises into the high circle
+- **6.04 billion years** ⬇️ Latiiri of Worlds is pushed down out of the high circle
+- **6.05 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Shore under the Law of Kept Work — the 175th judgment
+- **6.11 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **6.11 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **6.15 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **6.15 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
+- **6.19 billion years** ⬇️ Mevuul of the Seas is pushed down out of the high circle
+- **6.19 billion years** ⬆️ Laluu of the Sky rises into the high circle
+- **6.20 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.20 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.20 billion years** 🥀 The Proud One fails to outshine the Solemn One, and lets it go
+- **6.21 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins, and many of the Crossing's gods fall
+- **6.30 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.30 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
+- **6.30 billion years** 🔥 The Fierce One pays the Proud One back: it drives the Proud One off with fire and sends a burning star across its borders
+- **6.33 billion years** 🔥 **Heaven breaks in two for the second time. Isiivi, Goddess of Souls, swears that the war-dead of her house have gone unavenged, and rises against Time. The Crossing and Twilight rise with her; Legends, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **6.34 billion years** ⚖️ **After 7 million years Time wins. Isiivi is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **6.34 billion years** 🕳️ **Isiivi does not go to the world as a mortal. She goes deeper, into the underworld, a third layer of the world beneath the ground — the first god ever to enter it. She finds it dark and empty. There, where no law of Heaven reaches, she draws on dark energy: the first being in the universe known to use it**
+- **6.34 billion years** 📖 The keepers of the law, Twilight, had risen against Time. Time takes the Kiviin from them and gives its keeping to the Shore, which stood with him
+- **6.34 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Lalimaa the Raised, of the Shore, becomes the new Goddess of Souls. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **6.34 billion years** ⬆️ Toskodiiri of Night rises into the high circle
+- **6.34 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
+- **6.34 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the True Word — the 200th judgment
+- **6.35 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **6.35 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
+- **6.37 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **6.37 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
+- **6.41 billion years** ⚡ The Curious One and the Solemn One meet and quarrel over whose light was older, and part in anger
+- **6.42 billion years** 🗝️ It comes out that the Restless One had failed to make the long road between the galaxies a safe place to be born. The others laugh, though not to its face
+- **6.52 billion years** 🧬 Multicellular life
+- **6.54 billion years** ⚡ The Patient One and the Curious One meet and quarrel over a cloud of gas both wanted, and part in anger
+- **6.54 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **6.56 billion years** ⚡ The Restless One and the Fierce One meet and quarrel over a trick that was not laughed at, and part in anger
+- **6.60 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.60 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.64 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a broken oath. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **6.64 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over an insult at a wedding. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **6.66 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **6.67 billion years** 🌑 With dark energy Isiivi opened a river that ran with dark energy instead of water
+- **6.67 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
+- **6.67 billion years** ⬆️ Katoveel of Fire rises to Time's right hand
+- **6.70 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.71 billion years** 🔥 **Heaven breaks in two for the third time. Latiiri, Goddess of Worlds, refuses to bow when Time names a new seat, and rises against Time. Legends and the Hearth rise with her; the Crossing, Twilight and the Shore, with Time's right hand, stand with Time**
+- **6.71 billion years** 🧬 Ediacaran animals
+- **6.72 billion years** ⚖️ **After 15 million years Time wins. Latiiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **6.72 billion years** 🕳️ Latiiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
+- **6.72 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rukokuu the Raised, of the Crossing, becomes the new Goddess of Worlds. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **6.72 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
+- **6.72 billion years** ⬇️ Katoveel of Fire is pushed down from Time's right hand
+- **6.73 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **6.73 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Unlit Lamp — the 225th judgment
+- **6.75 billion years** ⚔️ The Shore and the Hearth fall into a long feud over a marriage one house forbade. The Hearth wins, and many of the Shore's gods fall
+- **6.76 billion years** 🧬 Cambrian explosion
+- **6.77 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **6.79 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
+- **6.79 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
+- **6.79 billion years** ⚡ The Proud One and the Fierce One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **6.79 billion years** 🔥 The Proud One pays the Fierce One back: it starves one of the Fierce One's oldest stars and breaks a work it spent an age on
+- **6.79 billion years** 🔥 The Fierce One pays the Proud One back: it drives the Proud One off with fire and sends a burning star across its borders
+- **6.81 billion years** ⚔️ Twilight and Legends fall into a long feud over who would stand nearest to Time. Legends wins, and many of Twilight's gods fall
+- **6.82 billion years** 🌑 With dark energy Isiivi lit fires that burned without giving any light
+- **6.84 billion years** 🧬 Plants colonise land
+- **6.90 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a killing no one would own. The Hearth wins, and many of the Crossing's gods fall
+- **6.93 billion years** ⚔️ The Crossing and Legends fall into a long feud over a broken oath. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **6.95 billion years** 🌑 With dark energy Isiivi grew a forest of black glass in the deepest part of the dark
+- **6.95 billion years** 🧬 First forests
+- **6.96 billion years** 🧬 Animals walk on land
+- **6.98 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **7.00 billion years** 🥀 The Solemn One fails to build a refuge, and lets it go
+- **7.03 billion years** 🌑 With dark energy Isiivi wove a sky of shadow over the underworld
+- **7.04 billion years** 👹 **Something new crawls up out of the dark Isiivi has worked beneath the world: the first demons. They are not gods and not beasts. They are made of the underworld's dark, and they hunger for the world above**
+- **7.04 billion years** 🧬 Reptiles
+- **7.08 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **7.08 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
+- **7.08 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **7.13 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word — the 250th judgment
+- **7.13 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.13 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **7.14 billion years** 🧬 Age of great reptiles
+- **7.14 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
+- **7.15 billion years** 🧬 First warm-blooded animals
+- **7.15 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.16 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **7.20 billion years** 🗝️ It comes out that the Restless One had failed to set foot in every galaxy. The others laugh, though not to its face
+- **7.23 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **7.24 billion years** 🧬 Flying animals
+- **7.27 billion years** ⬇️ Ivediiri of Light is pushed down out of the high circle
+- **7.27 billion years** ⬆️ Lalimaa of Souls rises into the high circle
+- **7.27 billion years** 🧬 Flowering plants
+- **7.28 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
+- **7.30 billion years** 🌑 With dark energy Isiivi raised a throne of black stone that drank the light around it
+- **7.30 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **7.30 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
+- **7.31 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over an insult at a wedding. The Hearth wins, and many of the Shore's gods fall
+- **7.32 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **7.36 billion years** 🧬 Clever tree-dwellers
+- **7.38 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over a killing no one would own. The Hearth wins, and many of Twilight's gods fall
+- **7.39 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.39 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **7.42 billion years** 🧬 Upright ancestors
+- **7.42 billion years** 🌑 With dark energy Isiivi carved great halls out of the dark beneath the world
+- **7.43 billion years** 🧬 First tool-makers
+
+## The humans
+
+- **7.43 billion years** 🧍 The humans appear
+- **Year 1** 🧍 **A clever kind of ape, the Speakers, has begun shaping stones into tools and keeping fire. Kiniiri, who holds the domain of Life in Heaven, looks down on them and gives them the shape the gods wear: a head, two arms, two legs and a face like a god's. They are the first humans**
+- **Year 101** 🔥 The first humans die. Most of their souls go down into the underworld, where Isiivi rules in the dark — the few who believed are taken up into Heaven by Lalimaa, Goddess of Souls
+- **Year 801** 😈 The first false god: the demon Urthak rises into the mortal realm in Ethnu, posing as Lisak, god of fortune, and begins a religion
+- **Year 55,401** 🔥 The underworld now holds a billion souls of the dead
+- **Year 129,801** 😇 Heaven now holds a billion souls of the dead
+- **Year 131,201** 👹 **A demon called Veshveshkh climbs out of the underworld through a crack in the world's floor and comes among the humans of Ethnu. Nene, a woman of the humans, bears its child, a daughter, Hoor. Hers becomes the only human line with demon blood in it**
+- **Year 131,301** ⛓️ **In the line's third generation, fearing what a son with demon blood might become, Druuru, who holds the domain of Death in Heaven, binds it: the line will bear only daughters, and it will never die out, so the blood can be watched forever**
+- **Year 131,501** 👧 Uese, born to Neru: the 10th daughter of the line of Nene and the demon Veshveshkh. Not one son
+- **Year 131,701** 👧 Orne, born to Nami: the 20th daughter of the line of Nene and the demon Veshveshkh. Not one son
+- **Year 132,001** 👧 Rima, born to Mami: the 30th daughter of the line of Nene and the demon Veshveshkh. Not one son
+- **Year 132,201** 👧 Wene, born to Leis: the 40th daughter of the line of Nene and the demon Veshveshkh. Not one son
+- **Year 132,501** 👧 Male, born to Lene: the 50th daughter of the line of Nene and the demon Veshveshkh. Not one son
+- **Year 132,601** 👶 **Rumi, of the line of Nene and the demon Veshveshkh, bears a son: Kael, the first son the line has borne in 56 generations. The curse had held for every daughter before him. How a son came to it, no one can say**
+- **Year 228,001** 🎨 Art, symbols and complex language — Ethnu
+- **Year 228,701** 👣 The humans reach Sinulish
+- **Year 229,301** 👣 The humans reach Venullo
+- **Year 238,001** 🛶 First boats — Ethnu
+- **Year 240,001** 😈 The faith of Molbel, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 241,001** 🌫️ The faith of Molbel dies out — its demon Nekmor goes back down into the underworld
+- **Year 241,301** 😈 The faith of Kinar, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 242,201** 🌫️ The faith of Kinar dies out — its demon Zarra goes back down into the underworld
+- **Year 242,901** 😈 The faith of Ridra, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Gulshra
+- **Year 243,001** 😈 The faith of Omdra, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 243,601** 🌫️ The faith of Ridra dies out — its demon Gulshra goes back down into the underworld
+- **Year 244,001** 🧥 Sewn clothing for the cold — Ethnu
+- **Year 244,001** 🌫️ The faith of Omdra dies out — its demon Gorbal goes back down into the underworld
+- **Year 246,001** 😈 The faith of Vellis, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 246,101** 😈 The faith of Telis, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Nekugzar
+- **Year 246,701** 🌫️ The faith of Vellis dies out — its demon Zarra goes back down into the underworld
+- **Year 246,901** 🌫️ The faith of Telis dies out — its demon Nekugzar goes back down into the underworld
+- **Year 247,201** 😈 The faith of Godra, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
+- **Year 247,901** 🌫️ The faith of Godra dies out — its demon Balthakmor goes back down into the underworld
+- **Year 247,901** 😈 The faith of Molyu, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 248,101** 😈 The faith of Belak, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
+- **Year 248,601** 🌫️ The faith of Belak dies out — its demon Balthakmor goes back down into the underworld
+- **Year 248,701** 🌫️ The faith of Molyu dies out — its demon Nekmor goes back down into the underworld
+- **Year 249,301** 😈 The faith of Eshmol, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Drakmornek
+- **Year 250,001** 👣 The humans reach Nudor
+- **Year 250,101** 🌫️ The faith of Eshmol dies out — its demon Drakmornek goes back down into the underworld
+- **Year 252,101** 😈 The faith of Molki, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
+- **Year 252,701** 🌫️ The faith of Molki dies out — its demon Balbal goes back down into the underworld
+- **Year 253,401** 😈 The faith of Urdra, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Ugbal
+- **Year 253,601** 😈 The faith of Velki, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Ulbal
+- **Year 254,101** 🌫️ The faith of Urdra dies out — its demon Ugbal goes back down into the underworld
+- **Year 254,301** 🌫️ The faith of Velki dies out — its demon Ulbal goes back down into the underworld
+- **Year 254,701** 😈 The faith of Ribel, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Ugthakvesh
+- **Year 255,601** 🌫️ The faith of Ribel dies out — its demon Ugthakvesh goes back down into the underworld
+- **Year 256,301** 😈 The faith of Narvel, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Gulgor
+- **Year 256,501** 😈 The faith of Yuom, "god of death", passes ten thousand followers — it was begun in Venullo by the demon Raug
+- **Year 257,301** 🌫️ The faith of Yuom dies out — its demon Raug goes back down into the underworld
+- **Year 257,401** 😈 The faith of Teri, "god of the stars", passes ten thousand followers — it was begun in Venullo by the demon Gulthakgul
+- **Year 257,501** 🌫️ The faith of Narvel dies out — its demon Gulgor goes back down into the underworld
+- **Year 258,001** 😈 The faith of Narmol, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 258,101** 🌫️ The faith of Teri dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 258,301** 😈 The faith of Velvel, "god of beasts", passes ten thousand followers — it was begun in Venullo by the demon Ugbal
+- **Year 258,701** 🌫️ The faith of Narmol dies out — its demon Zarra goes back down into the underworld
+- **Year 259,101** 🌫️ The faith of Velvel dies out — its demon Ugbal goes back down into the underworld
+- **Year 259,601** 😈 The faith of Velom, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Ugbal
+- **Year 259,701** 😈 The faith of Yuur, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Ozkhzar
+- **Year 259,701** 😈 The faith of Thasash, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Nekmorur
+- **Year 260,001** 😈 The faith of Ashbel, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
+- **Year 260,201** 🌫️ The faith of Thasash dies out — its demon Nekmorur goes back down into the underworld
+- **Year 260,401** 🌫️ The faith of Velom dies out — its demon Ugbal goes back down into the underworld
+- **Year 260,401** 😈 The faith of Draze, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
+- **Year 260,501** 😈 The faith of Velyu, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 260,601** 🌫️ The faith of Yuur dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 261,001** 😈 The faith of Urak, "god of the harvest", passes ten thousand followers — it was begun in Venullo by the demon Ulbal
+- **Year 261,301** 🌫️ The faith of Ashbel dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 261,501** 🌫️ The faith of Urak dies out — its demon Ulbal goes back down into the underworld
+- **Year 261,501** 😈 The faith of Yute, "god of death", passes ten thousand followers — it was begun in Venullo by the demon Ugthakvesh
+- **Year 261,601** 🌫️ The faith of Draze dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 261,701** 🌫️ The faith of Velyu dies out — its demon Zarra goes back down into the underworld
+- **Year 261,801** 😈 The faith of Omdra, "god of the sun", passes ten thousand followers — it was begun in Venullo by the demon Ulbal
+- **Year 262,201** 🌫️ The faith of Yute dies out — its demon Ugthakvesh goes back down into the underworld
+- **Year 262,801** 😈 The faith of Drathas, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 262,901** 🌫️ The faith of Omdra dies out — its demon Ulbal goes back down into the underworld
+- **Year 263,301** 😈 The faith of Ashbel, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 263,601** 🌫️ The faith of Drathas dies out — its demon Nekmor goes back down into the underworld
+- **Year 263,701** 😈 The faith of Kimol, "god of the stars", passes ten thousand followers — it was begun in Venullo by the demon Balthakmor
+- **Year 263,801** 🌫️ The faith of Ashbel dies out — its demon Gorbal goes back down into the underworld
+- **Year 264,201** 🌫️ The faith of Kimol dies out — its demon Balthakmor goes back down into the underworld
+- **Year 264,401** 😈 The faith of Eshri, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Shraul
+- **Year 265,301** 🌫️ The faith of Eshri dies out — its demon Shraul goes back down into the underworld
+- **Year 265,301** 😈 The faith of Ribel, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
+- **Year 265,701** 😈 The faith of Ashki, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
+- **Year 265,901** 😈 The faith of Molom, "god of war", passes ten thousand followers — it was begun in Venullo by the demon Balugmor
+- **Year 266,001** 😈 The faith of Narvel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Khmor
+- **Year 266,201** 🌫️ The faith of Ribel dies out — its demon Balbal goes back down into the underworld
+- **Year 266,301** 😈 The faith of Drate, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
+- **Year 266,401** 🌫️ The faith of Molom dies out — its demon Balugmor goes back down into the underworld
+- **Year 266,501** 😈 The faith of Aknar, "god of the hunt", passes ten thousand followers — it was begun in Venullo by the demon Raug
+- **Year 266,901** 🌫️ The faith of Ashki dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 266,901** 🌫️ The faith of Narvel dies out — its demon Khmor goes back down into the underworld
+- **Year 267,301** 🌫️ The faith of Aknar dies out — its demon Raug goes back down into the underworld
+- **Year 267,401** 🌫️ The faith of Drate dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 268,001** 😈 The faith of Zarzar, "god of the hunt", passes ten thousand followers — it was begun in Venullo by the demon Urthak
+- **Year 268,101** 😈 The faith of Kimol, "god of rain and rivers", passes ten thousand followers — it was begun in Venullo by the demon Ugbal
+- **Year 268,101** 😈 The faith of Omur, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
+- **Year 268,501** 🌫️ The faith of Zarzar dies out — its demon Urthak goes back down into the underworld
+- **Year 268,601** 🌫️ The faith of Kimol dies out — its demon Ugbal goes back down into the underworld
+- **Year 268,701** 🌫️ The faith of Omur dies out — its demon Shraul goes back down into the underworld
+- **Year 269,001** 😈 The faith of Velte, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Urug
+- **Year 269,201** 😈 The faith of Lisom, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Khbal
+- **Year 269,301** 😈 The faith of Dravel, "god of war", passes ten thousand followers — it was begun in Venullo by the demon Shraul
+- **Year 269,701** 🌫️ The faith of Lisom dies out — its demon Khbal goes back down into the underworld
+- **Year 269,801** 🌫️ The faith of Velte dies out — its demon Urug goes back down into the underworld
+- **Year 269,901** 🙏 **In Venullo the humans begin to worship the gods of Heaven — the first shrines and priests**
+- **Year 270,001** 😈 The faith of Vellis, "god of wisdom", passes ten thousand followers — it was begun in Venullo by the demon Nekmor
+- **Year 270,301** 🌫️ The faith of Dravel dies out — its demon Shraul goes back down into the underworld
+- **Year 270,601** 🌫️ The faith of Vellis dies out — its demon Nekmor goes back down into the underworld
+- **Year 271,501** 😈 The faith of Molte, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Balugmor
+- **Year 271,901** 😈 The faith of Baba, "god of kings", passes ten thousand followers — it was begun in Venullo by the demon Khmor
+- **Year 272,001** 😈 The faith of Eshki, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
+- **Year 272,401** 🌫️ The faith of Molte dies out — its demon Balugmor goes back down into the underworld
+- **Year 272,501** 😈 The faith of Zarom, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
+- **Year 272,601** 🌫️ The faith of Baba dies out — its demon Khmor goes back down into the underworld
+- **Year 272,601** 🌫️ The faith of Eshki dies out — its demon Balbal goes back down into the underworld
+- **Year 273,201** 😈 The faith of Drathas, "god of death", passes ten thousand followers — it was begun in Venullo by the demon Khbal
+- **Year 273,201** 😈 The faith of Urze, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ugur
+- **Year 273,301** 🌫️ The faith of Zarom dies out — its demon Zargorra goes back down into the underworld
+- **Year 273,501** 😈 The faith of Belbel, "god of the stars", passes ten thousand followers — it was begun in Venullo by the demon Gulgor
+- **Year 273,601** 🌫️ The faith of Drathas dies out — its demon Khbal goes back down into the underworld
+- **Year 273,801** 😈 The faith of Eshesh, "god of the sun", passes ten thousand followers — it was begun in Venullo by the demon Drakmornek
+- **Year 274,201** 🌫️ The faith of Urze dies out — its demon Ugur goes back down into the underworld
+- **Year 274,201** 🌫️ The faith of Belbel dies out — its demon Gulgor goes back down into the underworld
+- **Year 274,501** 😈 The faith of Akdra, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Raug
+- **Year 274,501** 😈 The faith of Gozar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Balugmor
+- **Year 274,601** 🌫️ The faith of Eshesh dies out — its demon Drakmornek goes back down into the underworld
+- **Year 274,701** 😈 The faith of Ribel, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
+- **Year 274,701** 😈 The faith of Banar, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Urthak
+- **Year 275,101** 🌫️ The faith of Akdra dies out — its demon Raug goes back down into the underworld
+- **Year 275,401** 🌫️ The faith of Banar dies out — its demon Urthak goes back down into the underworld
+- **Year 275,501** 🌫️ The faith of Gozar dies out — its demon Balugmor goes back down into the underworld
+- **Year 275,701** 🌫️ The faith of Ribel dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 275,701** 😈 The faith of Zevel, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 275,801** 😈 The faith of Zarur, "god of war", passes ten thousand followers — it was begun in Venullo by the demon Drakbaloz
+- **Year 276,401** 🌫️ The faith of Zevel dies out — its demon Nekmor goes back down into the underworld
+- **Year 276,401** 🌫️ The faith of Zarur dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 276,601** 😈 The faith of Akyu, "god of war", passes ten thousand followers — it was begun in Venullo by the demon Balugmor
+- **Year 277,001** 😈 The faith of Velyu, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Nekugzar
+- **Year 277,001** 😈 The faith of Veldra, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Urthak
+- **Year 277,101** 😈 The faith of Akgo, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
+- **Year 277,201** 🌫️ The faith of Akyu dies out — its demon Balugmor goes back down into the underworld
+- **Year 277,601** 🌫️ The faith of Akgo dies out — its demon Shraul goes back down into the underworld
+- **Year 278,001** 🌫️ The faith of Velyu dies out — its demon Nekugzar goes back down into the underworld
+- **Year 278,001** 🌫️ The faith of Veldra dies out — its demon Urthak goes back down into the underworld
+- **Year 278,901** 😈 The faith of Liski, "god of beasts", passes ten thousand followers — it was begun in Venullo by the demon Balbal
+- **Year 279,161** 😈 The faith of Ashri, "god of the hearth", passes ten thousand followers — it was begun in Venullo by the demon Nekmorur
+- **Year 279,391** 😈 The faith of Tego, "god of kings", passes ten thousand followers — it was begun in Venullo by the demon Ugur
+- **Year 279,521** 🌫️ The faith of Liski dies out — its demon Balbal goes back down into the underworld
+- **Year 279,741** 🌫️ The faith of Ashri dies out — its demon Nekmorur goes back down into the underworld
+- **Year 280,341** 🌫️ The faith of Tego dies out — its demon Ugur goes back down into the underworld
+- **Year 280,411** 😈 The faith of Riak, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Ozkhzar
+- **Year 280,581** 😈 The faith of Dramol, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Nekugzar
+- **Year 281,031** 😈 The faith of Zeash, "god of the stars", passes ten thousand followers — it was begun in Venullo by the demon Nekmor
+- **Year 281,201** 🌫️ The faith of Dramol dies out — its demon Nekugzar goes back down into the underworld
+- **Year 281,371** 🌫️ The faith of Riak dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 281,391** 😈 The faith of Urte, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
+- **Year 281,761** 🌫️ The faith of Zeash dies out — its demon Nekmor goes back down into the underworld
+- **Year 281,761** 😈 The faith of Omzar, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
+- **Year 282,081** 😈 The faith of Rinar, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 282,131** 😈 The faith of Kiki, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 282,451** 🌫️ The faith of Omzar dies out — its demon Zargorra goes back down into the underworld
+- **Year 282,531** 🌫️ The faith of Urte dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 282,761** 🌫️ The faith of Rinar dies out — its demon Ulbal goes back down into the underworld
+- **Year 282,801** 😈 The faith of Velte, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 282,841** 😈 The faith of Molba, "god of the hunt", passes ten thousand followers — it was begun in Venullo by the demon Ulbal
+- **Year 283,361** 🌫️ The faith of Kiki dies out — its demon Zarra goes back down into the underworld
+- **Year 283,371** 🌫️ The faith of Velte dies out — its demon Balgul goes back down into the underworld
+- **Year 283,831** 🌫️ The faith of Molba dies out — its demon Ulbal goes back down into the underworld
+- **Year 284,371** 😈 The faith of Akesh, "god of rain and rivers", passes ten thousand followers — it was begun in Venullo by the demon Drakbaloz
+- **Year 284,561** 😈 The faith of Thasbel, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 284,931** 🌫️ The faith of Akesh dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 285,071** 🌫️ The faith of Thasbel dies out — its demon Balgul goes back down into the underworld
+- **Year 285,511** 😈 The faith of Liszar, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 285,511** 😈 The faith of Belom, "god of the hearth", passes ten thousand followers — it was begun in Venullo by the demon Urug
+- **Year 286,111** 🌫️ The faith of Belom dies out — its demon Urug goes back down into the underworld
+- **Year 286,391** 😈 The faith of Akesh, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Urthak
+- **Year 286,571** 😈 The faith of Riba, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Gulshra
+- **Year 286,601** 🌫️ The faith of Liszar dies out — its demon Ulbal goes back down into the underworld
+- **Year 286,671** 😈 The faith of Goash, "god of fortune", passes ten thousand followers — it was begun in Venullo by the demon Drakbaloz
+- **Year 286,701** 😈 The faith of Velesh, "god of the hunt", passes ten thousand followers — it was begun in Venullo by the demon Zarra
+- **Year 287,111** 🌫️ The faith of Riba dies out — its demon Gulshra goes back down into the underworld
+- **Year 287,121** 🌫️ The faith of Akesh dies out — its demon Urthak goes back down into the underworld
+- **Year 287,121** 😈 The faith of Nargo, "god of healing", passes ten thousand followers — it was begun in Venullo by the demon Balbal
+- **Year 287,181** 🌫️ The faith of Velesh dies out — its demon Zarra goes back down into the underworld
+- **Year 287,221** 🌫️ The faith of Goash dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 287,371** 😈 The faith of Eshki, "god of the stars", passes ten thousand followers — it was begun in Sinulish by the demon Ozkhzar
+- **Year 287,861** 🌫️ The faith of Nargo dies out — its demon Balbal goes back down into the underworld
+- **Year 287,941** 🌫️ The faith of Eshki dies out — its demon Ozkhzar goes back down into the underworld
+- **Year 288,051** 😈 The faith of Yuak, "god of death", passes ten thousand followers — it was begun in Sinulish by the demon Urug
+- **Year 288,091** 😈 The faith of Yuba, "god of wisdom", passes ten thousand followers — it was begun in Sinulish by the demon Ugbal
+- **Year 288,241** 😈 The faith of Omur, "god of the hunt", passes ten thousand followers — it was begun in Sinulish by the demon Drakmornek
+- **Year 288,631** 🌫️ The faith of Yuak dies out — its demon Urug goes back down into the underworld
+- **Year 288,971** 🌫️ The faith of Yuba dies out — its demon Ugbal goes back down into the underworld
+- **Year 289,181** 🌫️ The faith of Omur dies out — its demon Drakmornek goes back down into the underworld
+- **Year 289,791** 😈 The faith of Ashvel, "god of healing", passes ten thousand followers — it was begun in Venullo by the demon Khmor
+- **Year 290,191** 😈 The faith of Goyu, "god of healing", passes ten thousand followers — it was begun in Venullo by the demon Urug
+- **Year 290,191** 😈 The faith of Yuom, "god of the harvest", passes ten thousand followers — it was begun in Sinulish by the demon Drakbaloz
+- **Year 290,311** 🌾 Farming begins in Ethnu
+- **Year 290,401** 😈 The faith of Zebel, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 290,481** 🌫️ The faith of Ashvel dies out — its demon Khmor goes back down into the underworld
+- **Year 290,501** 😈 The faith of Belbel, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Drakul
+- **Year 290,721** 🌫️ The faith of Goyu dies out — its demon Urug goes back down into the underworld
+- **Year 290,871** 😈 The faith of Zarom, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 290,971** 🌫️ The faith of Yuom dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 291,081** ⚡ Lalimaa, Goddess of Souls, unmasks Zarom: it was the demon Gorbal all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 291,341** 🌫️ The faith of Zebel dies out — its demon Zarra goes back down into the underworld
+- **Year 291,351** 😈 The faith of Kidra, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Raug
+- **Year 291,441** 😈 The faith of Velzar, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Thakur
+- **Year 291,471** 😈 The faith of Akash, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Nekmor
+- **Year 291,491** 🌫️ The faith of Belbel dies out — its demon Drakul goes back down into the underworld
+- **Year 291,911** 🌫️ The faith of Kidra dies out — its demon Raug goes back down into the underworld
+- **Year 292,041** 🌫️ The faith of Velzar dies out — its demon Thakur goes back down into the underworld
+- **Year 292,071** 😈 The faith of Molom, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
+- **Year 292,151** 🌫️ The faith of Akash dies out — its demon Nekmor goes back down into the underworld
+- **Year 292,581** 🌫️ The faith of Molom dies out — its demon Zargorra goes back down into the underworld
+- **Year 292,621** 😈 The faith of Omak, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Shrara
+- **Year 292,731** 😈 The faith of Zaresh, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
+- **Year 292,791** 😈 The faith of Belmol, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Gorbal
+- **Year 293,211** 🌫️ The faith of Omak dies out — its demon Shrara goes back down into the underworld
+- **Year 293,561** 😈 The faith of Teze, "god of rain and rivers", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 293,721** 😈 The faith of Molmol, "god of wisdom", passes ten thousand followers — it was begun in Ethnu by the demon Gulthakgul
+- **Year 293,781** 🌫️ The faith of Belmol dies out — its demon Gorbal goes back down into the underworld
+- **Year 293,801** 🌫️ The faith of Zaresh dies out — its demon Zarurbal goes back down into the underworld
+- **Year 293,851** 😈 The faith of Narur, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Ugbal
+- **Year 293,921** 😈 The faith of Akbel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 294,071** 🌫️ The faith of Teze dies out — its demon Balgul goes back down into the underworld
+- **Year 294,231** 😈 The faith of Omlis, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 294,411** 🌫️ The faith of Narur dies out — its demon Ugbal goes back down into the underworld
+- **Year 294,441** 🌫️ The faith of Molmol dies out — its demon Gulthakgul goes back down into the underworld
+- **Year 294,471** 🌫️ The faith of Akbel dies out — its demon Ugnek goes back down into the underworld
+- **Year 294,531** 😈 The faith of Nargo, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Urug
+- **Year 294,591** 😈 The faith of Belnar, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 294,831** 🌫️ The faith of Omlis dies out — its demon Ulbal goes back down into the underworld
+- **Year 294,831** 😈 The faith of Zarba, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Raug
+- **Year 295,101** 🌫️ The faith of Belnar dies out — its demon Balgul goes back down into the underworld
+- **Year 295,201** 🌫️ The faith of Nargo dies out — its demon Urug goes back down into the underworld
+- **Year 295,441** 🌫️ The faith of Zarba dies out — its demon Raug goes back down into the underworld
+- **Year 295,461** 😈 The faith of Omzar, "god of the hearth", passes ten thousand followers — it was begun in Sinulish by the demon Nekugzar
+- **Year 295,541** 😈 The faith of Omur, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Shrara
+- **Year 295,931** 😈 The faith of Dranar, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Drakul
+- **Year 295,951** 😈 The faith of Gozar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 296,011** 🌫️ The faith of Omzar dies out — its demon Nekugzar goes back down into the underworld
+- **Year 296,021** 😈 The faith of Thasnar, "god of the moon", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 296,101** 🌫️ The faith of Omur dies out — its demon Shrara goes back down into the underworld
+- **Year 296,191** 😈 The faith of Yuash, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
+- **Year 296,341** ⚡ Lalimaa, Goddess of Souls, unmasks Yuash: it was the demon Balbal all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 296,351** 😈 The faith of Belte, "god of healing", passes ten thousand followers — it was begun in Ethnu by the demon Thakur
+- **Year 296,521** 🌫️ The faith of Dranar dies out — its demon Drakul goes back down into the underworld
+- **Year 296,611** 🌫️ The faith of Gozar dies out — its demon Ulbal goes back down into the underworld
+- **Year 296,621** 🌫️ The faith of Thasnar dies out — its demon Zarra goes back down into the underworld
+- **Year 296,691** 😈 The faith of Zarba, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Gulshra
+- **Year 297,161** 😈 The faith of Velvel, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 297,281** 😈 The faith of Nardra, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Ugur
+- **Year 297,301** 🌫️ The faith of Belte dies out — its demon Thakur goes back down into the underworld
+- **Year 297,331** 😈 The faith of Thasnar, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Khmor
+- **Year 297,601** ⚡ Lalimaa, Goddess of Souls, unmasks Thasnar: it was the demon Khmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 297,621** 🌫️ The faith of Zarba dies out — its demon Gulshra goes back down into the underworld
+- **Year 297,651** 🌫️ The faith of Velvel dies out — its demon Ugnek goes back down into the underworld
+- **Year 297,771** 🌫️ The faith of Nardra dies out — its demon Ugur goes back down into the underworld
+- **Year 297,791** 😈 The faith of Eshmol, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
+- **Year 297,861** 😈 The faith of Gothas, "god of war", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
+- **Year 298,361** 🌫️ The faith of Gothas dies out — its demon Zarurbal goes back down into the underworld
+- **Year 298,441** 🌫️ The faith of Eshmol dies out — its demon Zargorra goes back down into the underworld
+- **Year 299,201** 😈 The faith of Omri, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 299,321** 😈 The faith of Yuthas, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Ugthakvesh
+- **Year 299,481** 😈 The faith of Velvel, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
+- **Year 299,711** ⚡ Lalimaa, Goddess of Souls, unmasks Velvel: it was the demon Nekmorur all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 299,781** 🌫️ The faith of Omri dies out — its demon Ugnek goes back down into the underworld
+- **Year 299,921** 🏛️ Cities and writing — Ethnu
+- **Year 299,951** 😈 The faith of Balis, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Balbal
+- **Year 300,021** 😈 The faith of Omki, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Urmor
+- **Year 300,091** ⚡ Lalimaa, Goddess of Souls, unmasks Omki: it was the demon Urmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 300,201** 🌫️ The faith of Yuthas dies out — its demon Ugthakvesh goes back down into the underworld
+- **Year 300,531** 😈 The faith of Baki, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ugnek
+- **Year 300,601** 😈 The faith of Omki, "god of the moon", passes ten thousand followers — it was begun in Venullo by the demon Nekmorur
+- **Year 300,621** 🌫️ The faith of Balis dies out — its demon Balbal goes back down into the underworld
+- **Year 300,931** 😈 The faith of Kite, "god of kings", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 301,061** 🌫️ The faith of Baki dies out — its demon Ugnek goes back down into the underworld
+- **Year 301,151** 😈 The faith of Govel, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Nekugzar
+- **Year 301,221** 🌫️ The faith of Omki dies out — its demon Nekmorur goes back down into the underworld
+- **Year 301,431** 🌫️ The faith of Kite dies out — its demon Ulbal goes back down into the underworld
+- **Year 301,631** 🌫️ The faith of Govel dies out — its demon Nekugzar goes back down into the underworld
+- **Year 301,891** 😈 The faith of Kiash, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Urthak
+- **Year 302,191** 😈 The faith of Akbel, "god of fortune", passes ten thousand followers — it was begun in Ethnu by the demon Raug
+- **Year 302,231** ⚡ Lalimaa, Goddess of Souls, unmasks Akbel: it was the demon Raug all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 302,501** 🌫️ The faith of Kiash dies out — its demon Urthak goes back down into the underworld
+- **Year 302,821** 😈 The faith of Listhas, "god of death", passes ten thousand followers — it was begun in Ethnu by the demon Balgul
+- **Year 302,821** 😈 The faith of Liste, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Balthakmor
+- **Year 302,831** ⚔️ Iron working and empires — Ethnu
+- **Year 302,871** ⚡ Lalimaa, Goddess of Souls, unmasks Liste: it was the demon Balthakmor all along. The demon is driven back down into the underworld and the faith collapses
+- **Year 302,961** ☠️ A great pandemic kills 31% across Ethnu
+- **Year 303,011** 😈 The faith of Ashbel, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Zarra
+- **Year 303,161** 😈 The faith of Thasze, "god of the harvest", passes ten thousand followers — it was begun in Ethnu by the demon Thakul
+- **Year 303,281** 😈 The faith of Zarri, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Urug
+- **Year 303,301** 🌫️ The faith of Listhas dies out — its demon Balgul goes back down into the underworld
+- **Year 303,481** 😈 The faith of Ashdra, "god of beasts", passes ten thousand followers — it was begun in Ethnu by the demon Ulbal
+- **Year 303,651** 🌫️ The faith of Ashbel dies out — its demon Zarra goes back down into the underworld
+- **Year 303,831** 🌫️ The faith of Zarri dies out — its demon Urug goes back down into the underworld
+- **Year 303,831** 😈 The faith of Molki, "god of the hunt", passes ten thousand followers — it was begun in Ethnu by the demon Drakbaloz
+- **Year 303,971** 🌫️ The faith of Thasze dies out — its demon Thakul goes back down into the underworld
+- **Year 303,971** 😈 The faith of Velba, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Shraul
+- **Year 304,091** 🌫️ The faith of Ashdra dies out — its demon Ulbal goes back down into the underworld
+- **Year 304,091** 😈 The faith of Temol, "god of beasts", passes ten thousand followers — it was begun in Sinulish by the demon Balthakmor
+- **Year 304,131** 😈 The faith of Zeom, "god of the hearth", passes ten thousand followers — it was begun in Ethnu by the demon Raug
+- **Year 304,151** ☠️ A great pandemic kills 19% across Ethnu
+- **Year 304,321** 🌫️ The faith of Molki dies out — its demon Drakbaloz goes back down into the underworld
+- **Year 304,371** 😈 The faith of Ommol, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Zargorra
+- **Year 304,561** 🌫️ The faith of Velba dies out — its demon Shraul goes back down into the underworld
+- **Year 304,601** 😈 The faith of Akgo, "god of the stars", passes ten thousand followers — it was begun in Ethnu by the demon Zarurbal
+- **Year 304,681** ☠️ A great pandemic kills 35% across Ethnu
+- **Year 304,821** 🌫️ The faith of Temol dies out — its demon Balthakmor goes back down into the underworld
+- **Year 304,941** 🌫️ The faith of Zeom dies out — its demon Raug goes back down into the underworld
+- **Year 304,971** ☠️ A great pandemic kills 26% across Ethnu
+- **Year 305,041** 🌫️ The faith of Ommol dies out — its demon Zargorra goes back down into the underworld
+- **Year 305,081** ⚙️ Medieval engineering: mills, compasses and paper — Ethnu
+- **Year 305,111** 🌫️ The faith of Akgo dies out — its demon Zarurbal goes back down into the underworld
+- **Year 305,361** ⛵ Ocean-going ships — Ethnu
+- **Year 305,371** ⛵ Age of Exploration: ships from Ethnu link the world's continents
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Taleth
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Morcavo
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Morello
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Ulmi
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Mimor
+- **Year 305,371** 🚢 Colonists from Ethnu settle the empty land of Aeishsin
+- **Year 305,456** 🔭 The Scientific Revolution — Ethnu
+- **Year 305,535** 🏭 **The Industrial Revolution begins in Ethnu**
+- **Year 305,563** 🌾 Farming begins in Aeishsin
+- **Year 305,632** 😈 The faith of Yuze, "god of the sun", passes ten thousand followers — it was begun in Ethnu by the demon Nekmorur
+- **Year 305,633** 😈 The false god Yuze has ten million followers
+- **Year 305,648** 💡 Electricity — Ethnu
+- **Year 305,674** ✈️ Powered flight — Ethnu
+- **Year 305,716** 💻 Computers — Ethnu
+- **Year 305,760** 😇 Heaven now holds a hundred billion souls of the dead
+- **Year 305,762** 🌐 The internet — Ethnu
+- **Year 305,808** 🤖 Advanced AI
+- **Year 305,875** 🌾 Farming begins in Ulmi
+- **Year 305,895** 🌾 Farming begins in Morcavo
+- **Year 305,899** 🚀 Self-sufficient settlements beyond the home world become possible
+- **Year 305,910** 😈 The faith of Narlis, "god of fortune", passes ten thousand followers — it was begun in Aeishsin by the demon Nekmor
+- **Year 305,914** 🌫️ The faith of Yuze dies out — its demon Nekmorur goes back down into the underworld
+- **Year 305,943** 😈 The false god Narlis has ten million followers
+- **Year 306,033** 🏭 **Aeishsin industrialises**
+- **Year 306,036** 🪐 **The first self-sufficient colony beyond the home world is founded**
+- **Year 306,049** 🔥 The underworld now holds a hundred billion souls of the dead
+- **Year 306,054** 🏭 **Morcavo industrialises**
+- **Year 306,068** 🌾 Farming begins in Taleth
+- **Year 306,096** 🌌 Interstellar travel
+- **Year 306,128** 🏭 **Ulmi industrialises**
+- **Year 306,223** 😈 The faith of Eshash, "god of fortune", passes ten thousand followers — it was begun in Ulmi by the demon Drakul
+- **Year 306,224** 😈 The false god Eshash has ten million followers
+- **Year 306,283** 😈 The faith of Molki, "god of wisdom", passes ten thousand followers — it was begun in Ulmi by the demon Khmor
+- **Year 306,284** 😈 The false god Molki has ten million followers
+- **Year 306,300** ⏩ The regions blur into one planetary civilisation — simulating the deep future
+- **Year 317,862** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 333,380** 🔥 The underworld now holds ten trillion souls of the dead
+- **Year 335,428** 😇 Heaven now holds ten trillion souls of the dead
+- **Year 341,115** ✨ The humans span a thousand star systems
+- **Year 409,839** 🌌 The humans have settled their galaxy
+- **Year 1.04 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.00 million** ☄️ 9.7 km asteroid — 94% of the people on the home world die
+- **Year 2.16 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 3.53 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 4.71 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 5.89 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 6.15 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 9.72 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 10.4 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 11.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 12.1 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 13.2 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 15.7 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 16.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 17.4 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **7.45 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 19.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 20.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 21.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 22.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 23.7 million** ☄️ 10 km asteroid — 100% of the people on the home world die
+- **Year 24.4 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **7.46 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.46 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
+- **Year 26.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 26.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 27.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 29.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 30.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 32.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 32.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 34.2 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 35.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 36.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 37.9 million** ☄️ 6.4 km asteroid — 41% of the people on the home world die
+- **Year 39.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 39.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 40.2 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 41.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 42.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 44.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 45.3 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 46.6 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 48.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 48.8 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **Year 49.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 51.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 51.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 53.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 56.5 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 57.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 59.1 million** 🌋 32 super-eruptions — 77% of the people on the home world die
+- **Year 60.0 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 60.9 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 61.8 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 62.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 63.7 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.50 billion years** 🤝 The Gentle One and the Curious One renew their old friendship, and trade gifts: news of far places
+- **Year 64.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 66.5 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 67.5 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 69.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 70.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 71.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 72.7 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 74.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 76.0 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 77.2 million** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **7.51 billion years** ⚔️ Legends and the Shore fall into a long feud over a marriage one house forbade. The Shore wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 78.3 million** ☄️ 6.1 km asteroid — 37% of the people on the home world die
+- **Year 79.5 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 80.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 81.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 83.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 84.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 85.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 86.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 88.2 million** 🌋 9 super-eruptions — 34% of the people on the home world die
+- **Year 89.5 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 90.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **7.52 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a broken oath. The Shore wins, and many of the Crossing's gods fall
+- **Year 92.2 million** ☄️ 9.0 km asteroid — 80% of the people on the home world die
+- **Year 93.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 95.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 96.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 97.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 99.3 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 100.8 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 102.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 103.8 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 105.4 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 107.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 108.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 110.2 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 111.8 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **7.54 billion years** 🌑 With dark energy Isiivi sealed the underworld's roof, so that Heaven could no longer see in
+- **Year 113.5 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 115.2 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 116.9 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 118.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 120.5 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 122.3 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 124.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 126.0 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 127.8 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 129.8 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **7.56 billion years** 🌑 With dark energy Isiivi built a gate that only the fallen could pass
+- **Year 131.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 133.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 135.7 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 137.7 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 139.8 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **7.57 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
+- **7.57 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
+- **Year 141.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 144.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 146.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 148.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **7.58 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 150.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 152.8 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 155.1 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 157.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 159.8 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 162.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 164.6 million** ☄️ 9.5 km asteroid — 90% of the people on the home world die
+- **Year 167.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 169.5 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 172.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 174.7 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 177.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 179.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 182.6 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 185.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 188.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **7.62 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Winds — the 275th judgment
+- **Year 191.0 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.62 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 193.8 million** 🌋 31 super-eruptions — 76% of the people on the home world die
+- **Year 196.7 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 199.7 million** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 202.6 million** ☄️ 5.8 km asteroid — 34% of the people on the home world die
+- **Year 205.7 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 208.8 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **7.64 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Crossing's gods fall
+- **Year 211.9 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.65 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.65 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
+- **Year 215.1 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 218.3 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 221.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 224.9 million** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 228.2 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 231.7 million** 🌋 33 super-eruptions — 78% of the people on the home world die
+- **Year 235.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 238.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 242.2 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 245.9 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 249.5 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 253.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 257.1 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **7.69 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
+- **Year 260.9 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 264.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 268.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 272.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **7.71 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
+- **Year 276.9 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **7.71 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **7.71 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **Year 281.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 285.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 289.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 293.9 million** ✴️ Gamma-ray burst — 30% of the people on the home world die
+- **Year 298.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 302.8 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 307.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 311.9 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 316.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 321.3 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 326.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 331.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 336.0 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 341.0 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 346.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 351.3 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 356.6 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 361.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 367.4 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 372.9 million** 🌋 34 super-eruptions — 79% of the people on the home world die
+- **7.81 billion years** ⚡ The Patient One and the Fierce One meet again and quarrel again over whose light was older, and part in anger
+- **Year 378.5 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 384.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 389.9 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 395.7 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 401.7 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 407.7 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 413.8 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **7.85 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 420.0 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 426.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 432.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 439.2 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 445.8 million** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 452.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 459.2 million** ☄️ 6.2 km asteroid — 38% of the people on the home world die
+- **Year 466.1 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 473.1 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 480.2 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 487.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 494.7 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 502.1 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 509.6 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 517.3 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 525.0 million** ☄️ 21 km asteroid — 100% of the people on the home world die
+- **Year 532.9 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **7.97 billion years** ⚡ The Restless One and the Patient One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **7.97 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **Year 540.9 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **7.98 billion years** ⬆️ Ivediiri of Light rises into the high circle
+- **7.98 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
+- **Year 549.0 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 557.2 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 565.6 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.00 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **8.00 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
+- **8.00 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **Year 574.1 million** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 582.7 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 591.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **8.03 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a killing no one would own. Twilight wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 600.3 million** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 609.3 million** 🌋 9 super-eruptions — 34% of the people on the home world die
+- **Year 618.4 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **8.06 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of the Winds — the 300th judgment
+- **Year 627.7 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.06 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 637.1 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **8.08 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 646.6 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **8.08 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **Year 656.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 666.2 million** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 676.2 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 686.3 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.12 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **8.12 billion years** 🔥 The Proud One pays the Playful One back: it starves one of the Playful One's oldest stars and breaks a work it spent an age on
+- **Year 696.6 million** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 707.0 million** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **8.15 billion years** 🔥 **Heaven breaks in two for the fourth time. Ivediiri, God of Light, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight, Legends, the Shore and the Hearth rise with him; only Time's right hand stands with Time**
+- **Year 717.6 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.16 billion years** ⚔️ The Crossing and Twilight fall into a long feud over a broken oath. Twilight wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **8.16 billion years** ⚖️ **After 11 million years Time wins. Ivediiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods. Skaal is killed in the war**
+- **8.16 billion years** 🕳️ Ivediiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
+- **8.16 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Sukuukur the Raised, of the Shore, becomes the new God of Light. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **8.16 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Rilee the Raised, of the Hearth, becomes the new Goddess of Stone. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **8.16 billion years** ⬆️ Toskodiiri of Night rises to Time's right hand
+- **8.16 billion years** ⬇️ Kiniiri of Life is pushed down from Time's right hand
+- **8.16 billion years** ⬆️ Sukuukur of Light rises into the high circle
+- **Year 728.4 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 739.3 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 750.4 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 761.6 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 773.1 million** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **8.21 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **8.21 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 784.7 million** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 796.4 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.23 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 808.4 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 820.5 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 832.8 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.27 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 845.3 million** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.28 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **8.28 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **Year 857.9 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 870.8 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 883.9 million** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 897.1 million** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **8.34 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 910.6 million** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **8.35 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 924.2 million** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 938.1 million** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **8.37 billion years** ⚡ The Proud One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **Year 952.2 million** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.39 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **8.39 billion years** 🔥 The Proud One pays the Restless One back: it starves one of the Restless One's oldest stars and breaks a work it spent an age on
+- **Year 966.4 million** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **8.40 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
+- **8.40 billion years** ⚡ The Restless One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **Year 980.9 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 995.6 million** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 1.01 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 1.03 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **8.47 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 1.04 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.48 billion years** 🤝 The Gentle One and the Curious One renew their old friendship
+- **Year 1.06 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **Year 1.07 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.09 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **8.53 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Shore under the Law of the Stairs — the 325th judgment
+- **Year 1.10 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.12 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 1.14 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **8.58 billion years** ⚡ The Patient One and the Solemn One meet and quarrel over a broken promise of passage, and part in anger
+- **Year 1.16 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.17 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 1.19 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 1.21 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.23 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 1.24 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 1.26 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **8.71 billion years** ⚔️ The Crossing and Legends fall into a war in the halls of Heaven over a killing no one would own. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 1.28 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **8.73 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
+- **8.73 billion years** 🤝 The Restless One and the Gentle One renew their old friendship, and trade gifts: news of far places
+- **Year 1.30 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 1.32 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.76 billion years** ⚔️ Twilight and Legends fall into a long feud over an insult at a wedding. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 1.34 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 1.36 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **Year 1.38 billion** 🌋 29 super-eruptions — 74% of the people on the home world die
+- **8.82 billion years** ⚡ The Curious One and the Playful One meet again and quarrel again over the right to name a star, and part in anger
+- **Year 1.40 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **8.85 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **Year 1.42 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 1.44 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 1.47 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **8.91 billion years** ⚡ The Restless One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 1.49 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **8.93 billion years** 🎭 The Playful One plays a trick on the Patient One, who does not laugh, and sets the insult aside where it can find it again
+- **Year 1.51 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **8.95 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over a broken oath. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **8.95 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **8.95 billion years** ⚡ The Fierce One and the Playful One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **8.95 billion years** 🔥 The Fierce One pays the Playful One back: it drives the Playful One off with fire and sends a burning star across its borders
+- **Year 1.53 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.99 billion years** 🗝️ It comes out that the Proud One had failed to outshine the Solemn One. The others laugh, though not to its face
+- **Year 1.56 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **8.99 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Stairs — the 350th judgment
+- **8.99 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **9.00 billion years** ⚔️ Twilight and the Shore fall into a war in the halls of Heaven over a killing no one would own. The Shore wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **Year 1.58 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **9.01 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over a broken oath. The Hearth wins, and many of the Shore's gods fall
+- **9.03 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **Year 1.60 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **9.04 billion years** ⚡ The Curious One and the Fierce One meet again and quarrel again over a broken promise of passage, and part in anger
+- **9.04 billion years** 🔥 The Fierce One pays the Curious One back: it drives the Curious One off with fire and sends a burning star across its borders
+- **9.05 billion years** ⚡ The Restless One and the Playful One meet again and quarrel again over a broken promise of passage, and part in anger
+- **Year 1.63 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **Year 1.65 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 1.68 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.70 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 1.73 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 1.75 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **9.19 billion years** ⚡ The Proud One and the Curious One meet again and quarrel again over a trick that was not laughed at, and part in anger
+- **9.19 billion years** 🔥 The Proud One pays the Curious One back: it starves one of the Curious One's oldest stars and breaks a work it spent an age on
+- **Year 1.78 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **9.22 billion years** ⚡ The Patient One and the Curious One meet again and quarrel again over a cloud of gas both wanted, and part in anger
+- **9.24 billion years** ⚡ The Patient One and the Solemn One meet again and quarrel again over a broken promise of passage, and part in anger
+- **Year 1.81 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **9.24 billion years** ⚔️ The Crossing and Legends fall into a long feud over an insult at a wedding. The Crossing wins; Legends is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **9.25 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
+- **Year 1.83 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
+- **Year 1.86 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.89 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **9.32 billion years** 🍂 CO₂ falls too low for most plants — forests die out
+- **Year 1.92 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 1.95 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 1.97 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 2.00 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.03 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 2.06 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.10 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 2.13 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **Year 2.16 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **Year 2.19 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.22 billion** 🌋 30 super-eruptions — 75% of the people on the home world die
+- **Year 2.26 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 2.29 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.33 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.36 billion** ☄️ 8.0 km asteroid — 63% of the people on the home world die
+- **Year 2.40 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 2.43 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 2.47 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 2.51 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 2.54 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.58 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **10.03 billion years** 🚀 Dark energy takes over: expansion starts accelerating
+- **Year 2.62 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.66 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **Year 2.70 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **Year 2.74 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
+- **Year 2.78 billion** 🌋 11 super-eruptions — 40% of the people on the home world die
+- **Year 2.82 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 2.86 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 2.91 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 2.95 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **Year 3.00 billion** 🌋 27 super-eruptions — 71% of the people on the home world die
+- **Year 3.04 billion** ☄️ 6.7 km asteroid — 44% of the people on the home world die
+- **Year 3.09 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **10.55 billion years** 🥀 The last plants die; oxygen begins to vanish
+- **Year 3.13 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **Year 3.18 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **Year 3.23 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 3.28 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **Year 3.32 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **10.79 billion years** 🦴 Veyra is too hot for animals — only microbes remain
+- **Year 3.37 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 3.43 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **Year 3.48 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
+- **Year 3.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **Year 3.58 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **11.07 billion years** ♨️ Runaway greenhouse: Veyra's oceans boil away
+- **11.07 billion years** 💀 The last life on Veyra dies
+- **11.35 billion years** 💞 the Gentle One's galaxy collides and merges with the Tessaly Cloud
+- **19.97 billion years** 🔴 Ashra swells into a red giant
+- **20.50 billion years** 🔥 Veyra spirals into the swollen Ashra and is vaporised
+- **21.22 billion years** ⚪ Ashra sheds its outer layers and becomes a white dwarf
+- **151 billion years** 🫥 All other galaxies have vanished beyond the horizon — the Gentle One's galaxy's group is alone
+- **24.5 trillion years** 🕯️ The last new star is born
+- **580.9 trillion years** ⚪ **Degenerate Era: Star formation is over — only white dwarfs, neutron stars and black holes remain**
+- **601.2 trillion years** 🕯️ The last star fades. The Founding Gods, who cannot die, wander a dark universe
+- **601.2 trillion years** 🌘 The last star fades out
+- **Year 10^14.8** 🕯️ The last stars go dark; the last colonies lose their power
+- **Year 10^14.8** 🪦 **The last of the humans dies (Year 10^14.8). Cause: the stars burned out. They lasted 10^14.8 years.**
+- **Year 10^14.8** ⚖️ The mortal realm is empty of humans. Their souls remain: 2.6 × 10^32 in Heaven, 3.7 × 10^32 in the underworld
+- **764.9 trillion years** ⚫ Ashra cools into a cold black dwarf
+- **10^37.8 years** 🕳️ **Black Hole Era: Protons have decayed; black holes are all that's left**
+- **10^37.8 years** ✨ Protons decay and every atom in the universe is gone. The gods, made of energy and not of atoms, remain
+- **10^67.0 years** 🕳️ Stellar black holes have evaporated (Hawking radiation)
+- **10^100.3 years** 🌑 **Dark Era: The last black holes evaporate — heat death**
+- **10^100.3 years** 🕳️ The last supermassive black holes evaporate
+- **10^110.0 years** 🌑 **The universe reaches maximum entropy. Nothing more can happen.**

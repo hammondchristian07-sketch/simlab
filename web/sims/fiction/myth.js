@@ -558,7 +558,7 @@ function battle(W, att, def, at, c) {
   const pd = defSide.reduce((a, g) => a + power(W, g, at) * (g === def ? 1 : 0.35), 0) + home + foresight + D.u('bd', c) * 6;
   war.battles++;
   const n = (W.flags['bn:' + def.domain] = (W.flags['bn:' + def.domain] || 0) + 1);
-  const where = PLACE(def.domain), bname = `the ${['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth'][n - 1] || 'Last'} Battle of ${where.replace(/\b\w/g, c => c.toUpperCase()).replace(/^The /, 'the ')}`;
+  const where = PLACE(def.domain), bname = `the ${['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth'][n - 1] || 'Last'} Battle of ${where.replace(/\b\w/g, c => c.toUpperCase()).replace(/^The /, 'the ').replace(/ Of /g, ' of ')}`;
   const win = pa > pd ? att : def, lose = win === att ? def : att, margin = Math.abs(pa - pd);
   lose.wounds += margin > 6 ? 2 : 1;
   let text = `${cap(bname)}: ${att.the} leads its side against ${def.the} at ${where}. ` + (win === att ? `${cap(def.the)} is ${margin > 6 ? 'badly wounded and driven from its own place' : 'wounded and thrown back'}` : `${cap(att.the)} is ${margin > 6 ? 'badly wounded' : 'thrown back wounded'}` + (foresight && def.side === seas.side ? ' — the Seas saw it coming in the sea of glass' : ''));

@@ -70,6 +70,10 @@ function render(data) {
       <div><div class="t">${s.title}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="d">${s.description || ''}</div></div>`;
     list.appendChild(a);
   }
+  const d = document.createElement('a');
+  d.className = 'sim'; d.href = 'docs/';
+  d.innerHTML = `<div class="ico" style="background:#3a2f17">📚</div><div><div class="t">Documents</div><div class="d">Chronicles, handbooks and spreadsheets for every simulation — rebuilt automatically every time a simulation changes.</div></div>`;
+  list.appendChild(d);
   document.getElementById('foot').textContent = 'Sims updated ' + (data.updated || '—') + (shellVersion ? ' · app v' + shellVersion : '');
 }
 

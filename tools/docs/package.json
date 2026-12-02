@@ -1,0 +1,6 @@
+{
+  "name": "simlab-docs",
+  "private": true,
+  "description": "Builds SimLab's documents and spreadsheets from the simulations",
+  "dependencies": { "xlsx": "0.18.5" }
+}
