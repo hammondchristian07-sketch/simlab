@@ -1,6 +1,6 @@
 # Veyra — the chronicle
 
-The default history (seed 7, default settings, no rules). Generated 2026-12-02 20:02 UTC from commit 9d8ed18.
+The default history (seed 7, default settings, no rules). Generated 2026-12-02 20:03 UTC from commit acc8d10.
 
 | | Default run |
 |---|---|
@@ -9,7 +9,7 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 | The War in Heaven | 3.19 billion years, 90 million years, 12 battles |
 | Order the Great Gods fell | Worlds, Stone, Fire, the Seas, the Air, Light, Life |
 | The Twelve made | 3.31 billion years |
-| Civil wars of Heaven (whole run) | 4 |
+| Civil wars of Heaven (whole run) | 10 |
 | The underworld | Isiivi, from 6.34 billion years |
 | First demons | 7.04 billion years |
 | First humans | 7.43 billion years |
@@ -1144,55 +1144,159 @@ The default history (seed 7, default settings, no rules). Generated 2026-12-02 2
 - **Year 1.85 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **Year 1.88 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
 - **9.32 billion years** 🍂 CO₂ falls too low for most plants — forests die out
+- **9.34 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over an insult at a wedding. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 1.91 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 1.94 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **Year 1.97 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **Year 2.00 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **9.43 billion years** ⬇️ Toskodiiri of Night is pushed down from Time's right hand
+- **9.43 billion years** ⬆️ Kiniiri of Life rises to Time's right hand
+- **9.46 billion years** ⚖️ The keepers of the law, the Shore, judge a god of Twilight under the Law of the True Word — the 375th judgment
 - **Year 2.03 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **9.48 billion years** 🔥 **Heaven breaks in two for the fifth time. Toskodiiri, Goddess of Night, refuses to bow when Time names a new seat, and rises against Time. The Crossing, Twilight and the Hearth rise with her; Legends and the Shore, with Time's right hand, stand with Time**
+- **9.48 billion years** ⚖️ **After 7 million years Time wins. Toskodiiri is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **9.48 billion years** 🕳️ Toskodiiri is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
+- **9.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Miita the Raised, of Legends, becomes the new Goddess of Night. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **9.48 billion years** ⬆️ Lalimaa of Souls rises into the high circle
 - **Year 2.06 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **Year 2.09 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
 - **Year 2.12 billion** 🌋 12 super-eruptions — 42% of the people on the home world die
+- **9.57 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
+- **9.57 billion years** ⬆️ Miita of Night rises into the high circle
 - **Year 2.15 billion** 🌋 13 super-eruptions — 45% of the people on the home world die
+- **9.59 billion years** ⬆️ Mevuul of the Seas rises into the high circle
+- **9.59 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
 - **Year 2.18 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **9.62 billion years** 🤝 The Patient One and the Gentle One part as friends
+- **9.65 billion years** ⚔️ The Crossing and Twilight fall into a war in the halls of Heaven over a broken oath. Twilight wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 2.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
 - **Year 2.25 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **Year 2.28 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
 - **Year 2.32 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **9.78 billion years** ⚡ The Gentle One and the Curious One meet and quarrel over a broken promise of passage, and part in anger
+- **9.78 billion years** ⚡ The Gentle One and the Curious One meet again and quarrel again over a broken promise of passage, and part in anger
 - **Year 2.35 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **9.79 billion years** 🤝 The Gentle One and the Playful One renew their old friendship
 - **Year 2.39 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **9.84 billion years** ⚔️ Legends and the Shore fall into a long feud over an insult at a wedding. The Shore wins, and many of Legends's gods fall
+- **9.85 billion years** 🤝 The Restless One and the Solemn One part as friends, and trade gifts: a long silence shared
 - **Year 2.42 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **9.87 billion years** ⚡ The Patient One and the Proud One meet again and quarrel again over whose light was older, and part in anger
+- **9.87 billion years** 🔥 The Proud One pays the Patient One back: it starves one of the Patient One's oldest stars and breaks a work it spent an age on
+- **9.88 billion years** ⬇️ Mevuul of the Seas is pushed down out of the high circle
+- **9.88 billion years** ⬆️ Lalimaa of Souls rises into the high circle
 - **Year 2.46 billion** 🌋 17 super-eruptions — 54% of the people on the home world die
 - **Year 2.50 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **9.93 billion years** 🤝 The Restless One and the Gentle One renew their old friendship
+- **9.96 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Crossing under the Law of the Gardens — the 400th judgment
 - **Year 2.53 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
+- **9.97 billion years** 🔥 **Heaven breaks in two for the sixth time. Kaan, God of War, swears that the war-dead of his house have gone unavenged, and rises against Time. Legends and the Shore rise with him; the Crossing, Twilight and the Hearth, with Time's right hand, stand with Time**
+- **9.99 billion years** ⚖️ **After 21 million years Time wins. Kaan is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods**
+- **9.99 billion years** ⬇️ Kaan falls to the world as a mortal, and dies there after 2,176 mortal years, as mortals do
+- **9.99 billion years** 📖 The keepers of the law, the Shore, had risen against Time. Time takes the Kiviin from them and gives its keeping to Twilight, which stood with him
+- **9.99 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Tonaatol the Raised, of the Hearth, becomes the new God of War. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **9.99 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **9.99 billion years** ⬇️ Lalimaa of Souls is pushed down out of the high circle
 - **Year 2.57 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **10.03 billion years** 🚀 Dark energy takes over: expansion starts accelerating
+- **10.04 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
+- **10.04 billion years** ⬆️ Tonaatol of War rises into the high circle
 - **Year 2.61 billion** ☄️ 8.1 km asteroid — 66% of the people on the home world die
+- **10.06 billion years** ⚔️ The Shore and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins, and many of the Shore's gods fall
+- **10.07 billion years** ⬆️ Usiin of Memory rises into the high circle
+- **10.07 billion years** ⬇️ Tonaatol of War is pushed down out of the high circle
 - **Year 2.65 billion** 🌋 16 super-eruptions — 52% of the people on the home world die
+- **10.09 billion years** ⚔️ Twilight and Legends fall into a long feud over a marriage one house forbade. Legends wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **10.12 billion years** ⚔️ Twilight and the Hearth fall into a war in the halls of Heaven over who would stand nearest to Time. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 2.69 billion** 🌋 18 super-eruptions — 56% of the people on the home world die
+- **10.16 billion years** ⚔️ The Crossing and the Shore fall into a war in the halls of Heaven over a marriage one house forbade. The Shore wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 2.73 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **10.17 billion years** ⬆️ Laluu of the Sky rises into the high circle
+- **10.17 billion years** ⬇️ Miita of Night is pushed down out of the high circle
 - **Year 2.77 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 2.81 billion** 🌋 25 super-eruptions — 68% of the people on the home world die
 - **Year 2.86 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
+- **10.30 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Stairs — the 425th judgment
+- **10.32 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **10.32 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
 - **Year 2.90 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **10.34 billion years** ⚔️ The Crossing and Legends fall into a long feud over who would stand nearest to Time. Legends wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 2.94 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **10.41 billion years** ⚔️ The Crossing and the Shore fall into a long feud over an insult at a wedding. The Shore wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
 - **Year 2.99 billion** 🌋 23 super-eruptions — 65% of the people on the home world die
 - **Year 3.03 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
+- **10.47 billion years** 🔥 **Heaven breaks in two for the seventh time. Lalimaa, Goddess of Souls, refuses to bow when Time names a new seat, and rises against Time. The Crossing and the Shore rise with her; Twilight, Legends and the Hearth, with Time's right hand, stand with Time**
+- **10.48 billion years** ⚖️ **After 9 million years Time wins. Lalimaa is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods. Druuru is killed in the war**
+- **10.48 billion years** ⬇️ Lalimaa falls to the world as a mortal, and dies there after 3,188 mortal years, as mortals do
+- **10.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Viduu the Raised, of the Hearth, becomes the new Goddess of Death. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **10.48 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Shasisheer the Raised, of the Hearth, becomes the new God of Souls. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **10.48 billion years** ⬇️ Sukuukur of Light is pushed down out of the high circle
+- **10.48 billion years** ⬆️ Viduu of Death rises into the high circle
 - **Year 3.08 billion** 🌋 22 super-eruptions — 64% of the people on the home world die
+- **10.51 billion years** ⚔️ The Crossing and the Hearth fall into a war in the halls of Heaven over a marriage one house forbade. The Hearth wins; the Crossing is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **10.55 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
+- **10.55 billion years** ⬆️ Shasisheer of Souls rises into the high circle
 - **Year 3.12 billion** 🌋 15 super-eruptions — 50% of the people on the home world die
 - **10.55 billion years** 🥀 The last plants die; oxygen begins to vanish
 - **Year 3.17 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
+- **10.64 billion years** ⚡ The Gentle One and the Curious One meet again and quarrel again over a broken promise of passage, and part in anger
+- **10.64 billion years** 🚫 After 3 quarrels, the Curious One swears never to speak the Gentle One's name again. From now on the two turn their backs when they pass
 - **Year 3.22 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **10.68 billion years** ⬇️ Usiin of Memory is pushed down out of the high circle
+- **10.68 billion years** ⬆️ Miita of Night rises into the high circle
+- **10.69 billion years** ⚖️ The keepers of the law, Twilight, judge a god of the Hearth under the Law of the Unlit Lamp — the 450th judgment
 - **Year 3.26 billion** 🌋 24 super-eruptions — 67% of the people on the home world die
 - **Year 3.31 billion** 🌋 14 super-eruptions — 48% of the people on the home world die
+- **10.78 billion years** 🤝 The Restless One and the Fierce One renew their old friendship
 - **10.79 billion years** 🦴 Veyra is too hot for animals — only microbes remain
 - **Year 3.36 billion** 🌋 26 super-eruptions — 70% of the people on the home world die
 - **Year 3.41 billion** 🌋 28 super-eruptions — 72% of the people on the home world die
+- **10.85 billion years** 🔥 **Heaven breaks in two for the eighth time. Tonaatol, God of War, refuses to bow when Time names a new seat, and rises against Time. Twilight, Legends and the Hearth rise with him; the Crossing and the Shore, with Time's right hand, stand with Time**
+- **10.87 billion years** ⚖️ **After 17 million years Time wins. Tonaatol is judged before the empty throne under the Law Against Rising and cast down into the underworld, and the rebel houses pay for it in seats and in gods**
+- **10.87 billion years** 🕳️ Tonaatol is cast down, and goes into the underworld where Isiivi went before, and learns to draw on dark energy as well
+- **10.87 billion years** 📖 The keepers of the law, Twilight, had risen against Time. Time takes the Kiviin from them and gives its keeping to the Shore, which stood with him
+- **10.87 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Taruumo the Raised, of the Crossing, becomes the new God of War. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **10.87 billion years** ⬆️ Sukuukur of Light rises into the high circle
+- **10.87 billion years** ⬇️ Miita of Night is pushed down out of the high circle
+- **10.87 billion years** ⬇️ Shasisheer of Souls is pushed down out of the high circle
+- **10.87 billion years** ⬆️ Taruumo of War rises into the high circle
+- **10.90 billion years** ⚔️ The Crossing and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins, and many of the Crossing's gods fall
 - **Year 3.47 billion** 🌋 21 super-eruptions — 62% of the people on the home world die
+- **10.93 billion years** 🔥 **Heaven breaks in two for the ninth time. Shasisheer, God of Souls, refuses to bow when Time names a new seat, and rises against Time. The Crossing and the Hearth rise with him; Twilight, Legends and the Shore, with Time's right hand, stand with Time**
 - **Year 3.52 billion** 🌋 20 super-eruptions — 60% of the people on the home world die
+- **10.95 billion years** ⚖️ **After 17 million years Time wins. Shasisheer is judged before the empty throne under the Law Against Rising and put to death, and the rebel houses pay for it in seats and in gods. Mevuul is killed in the war**
+- **10.95 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Vuusen the Raised, of Legends, becomes the new God of the Seas. He lays down his house's work and never lifts a hand again, and from that day will never fade
+- **10.95 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Laararu the Raised, of the Shore, becomes the new Goddess of Souls. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **10.95 billion years** ⬆️ Miita of Night rises into the high circle
+- **10.95 billion years** ⬇️ Taruumo of War is pushed down out of the high circle
+- **10.96 billion years** 🎭 The Playful One plays a trick on the Gentle One, who laughs it off
+- **10.98 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **10.98 billion years** ⬇️ Miita of Night is pushed down out of the high circle
+- **10.98 billion years** ⚡ The Gentle One and the Fierce One meet and quarrel over a cloud of gas both wanted, and part in anger
 - **Year 3.57 billion** 🌋 19 super-eruptions — 58% of the people on the home world die
 - **11.07 billion years** ♨️ Runaway greenhouse: Veyra's oceans boil away
 - **11.07 billion years** 💀 The last life on Veyra dies
+- **11.08 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Kept Work — the 475th judgment
+- **11.09 billion years** 🔥 **Heaven breaks in two for the tenth time. Miita, Goddess of Night, refuses to bow when Time names a new seat, and rises against Time. Legends rises with her; the Crossing, Twilight, the Shore and the Hearth, with Time's right hand, stand with Time**
+- **11.11 billion years** ⚖️ **After 19 million years Time wins. Miita is judged before the empty throne under the Law Against Rising and cast down out of Heaven, and the rebel houses pay for it in seats and in gods**
+- **11.11 billion years** ⬇️ Miita falls to the world as a mortal, and dies there after 2,221 mortal years, as mortals do
+- **11.11 billion years** 🌟 Heaven cannot stand with an empty seat. Time reaches down among the short-lived gods and lifts one up: Lavii the Raised, of the Shore, becomes the new Goddess of Night. She lays down her house's work and never lifts a hand again, and from that day will never fade
+- **11.13 billion years** ⚔️ Twilight and the Hearth fall into a long feud over who would stand nearest to Time. The Hearth wins, and many of Twilight's gods fall
+- **11.15 billion years** ⚔️ Legends and the Shore fall into a war in the halls of Heaven over who would stand nearest to Time. Legends wins, and many of the Shore's gods fall
+- **11.22 billion years** ⚔️ The Crossing and the Shore fall into a long feud over an insult at a wedding. The Crossing wins, and many of the Shore's gods fall
+- **11.26 billion years** 🎭 The Playful One plays a trick on the Solemn One, who does not laugh, and sets the insult aside where it can find it again
 - **11.35 billion years** 💞 the Gentle One's galaxy collides and merges with the Tessaly Cloud
+- **11.45 billion years** 🤝 The Patient One and the Gentle One renew their old friendship
+- **11.49 billion years** ⚖️ The keepers of the law, the Shore, judge a god of the Hearth under the Law of Kept Work — the 500th judgment
+- **11.52 billion years** ⚔️ Twilight and Legends fall into a war in the halls of Heaven over a marriage one house forbade. Legends wins, and many of Twilight's gods fall
+- **11.52 billion years** ⚡ The Curious One and the Solemn One meet and quarrel over a broken promise of passage, and part in anger
+- **11.64 billion years** ⚔️ The Crossing and Twilight fall into a war in the halls of Heaven over who would stand nearest to Time. Twilight wins, and many of the Crossing's gods fall
+- **11.68 billion years** ⚔️ Twilight and the Hearth fall into a long feud over a marriage one house forbade. The Hearth wins; Twilight is brought low, to a handful of gods in the lowest corners of Heaven, but it does not die out
+- **11.69 billion years** ⚔️ Legends and the Hearth fall into a war in the halls of Heaven over a marriage one house forbade. The Hearth wins, and many of Legends's gods fall
+- **11.71 billion years** ⬇️ Katoveel of Fire is pushed down out of the high circle
+- **11.71 billion years** ⬆️ Laluu of the Sky rises into the high circle
+- **11.74 billion years** ⬆️ Katoveel of Fire rises into the high circle
+- **11.74 billion years** ⬇️ Laluu of the Sky is pushed down out of the high circle
 - **19.97 billion years** 🔴 Ashra swells into a red giant
 - **20.50 billion years** 🔥 Veyra spirals into the swollen Ashra and is vaporised
 - **21.22 billion years** ⚪ Ashra sheds its outer layers and becomes a white dwarf
