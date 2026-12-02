@@ -1,8 +1,8 @@
 # Earth: the default run
 
-Every setting at its measured value, no rules, dice 1. Up to today each event is from the real record. After today: one possible future.
+Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-02 22:21 UTC from commit 042736e._
+_Generated 2026-12-02 22:51 UTC from commit c2be1f3._
 
 ## Universe
 
@@ -33,7 +33,7 @@ One step is one million years. From the Big Bang to the heat death.
 - **10.23 billion years after the Big Bang** 🌑 Dark energy now outweighs all the matter in the universe
 - **13.79 billion years after the Big Bang** 📍 Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record
 
-### One possible future
+### After today (projections)
 
 - **18.29 billion years after the Big Bang** 💞 The Milky Way and the Andromeda galaxy meet and begin to merge (the measured motions make this likely but not certain)
 - **19.67 billion years after the Big Bang** 🌅 The Sun has used up the hydrogen in its core and begins to swell
@@ -115,27 +115,15 @@ One step is 100,000 years. The Earth, from its formation to its end. Started by 
 - **300 thousand years ago** 🧍 Homo sapiens: the oldest known fossils of our own species (Jebel Irhoud, Morocco)
 - **74 thousand years ago** 🌋 The Toba super-eruption in Sumatra, the largest eruption of the last two million years
 
-### One possible future
+### After today (projections)
 
-- **154 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 85% of species die
 - **250 million years from now** 🗺️ The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for mammals
-- **280 million years from now** ☄️ An asteroid about 26 km across strikes the Earth. About 98% of species die
-- **521 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 88% of species die
-- **544 million years from now** ☄️ An asteroid about 18 km across strikes the Earth. About 98% of species die
-- **601 million years from now** 🍂 Carbon dioxide has fallen too low for most plants (the brightening Sun speeds the weathering that removes it). Forests die back
-- **607 million years from now** ☄️ An asteroid about 16 km across strikes the Earth. About 98% of species die
-- **626 million years from now** ☄️ An asteroid about 12 km across strikes the Earth. About 86% of species die
-- **646 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 90% of species die
-- **770 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 80% of species die
-- **845 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 90% of species die
-- **863 million years from now** ☄️ An asteroid about 11 km across strikes the Earth. About 54% of species die
-- **903 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 94% of species die
-- **923 million years from now** 🌋 Vast eruptions flood a region with lava and load the air with carbon dioxide. A mass extinction: about 69% of species die
+- **600 million years from now** 🍂 Carbon dioxide has fallen too low for most plants (the brightening Sun speeds the weathering that removes it). Forests die back
 - **989 million years from now** 🥀 The last plants die. With them goes the base of almost every food chain
 - **1.06 billion years from now** 😮‍💨 With no plants making oxygen, it drains from the air within a few thousand years. Animals are gone
-- **1.22 billion years from now** ♨️ The oceans have begun to boil away: water vapour reaches the top of the air and is lost to space
+- **1.30 billion years from now** ♨️ The oceans have begun to boil away: water vapour reaches the top of the air and is lost to space
 - **1.75 billion years from now** 🏜️ The oceans are gone
-- **1.99 billion years from now** 💀 The last living things on Earth, heat-loving microbes deep in the rock, die
+- **2.00 billion years from now** 💀 The last living things on Earth, heat-loving microbes deep in the rock, die
 - **7.58 billion years from now** 🔥 The red-giant Sun has swollen to the Earth's orbit. The Earth is destroyed
 
 ## People
@@ -161,14 +149,14 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **7,000 BCE** 🌾 Farming begins independently in China: millet on the Yellow River, rice on the Yangtze
 - **7,000 BCE** 🌾 Farming villages in South Asia (Mehrgarh)
 - **6,500 BCE** 🌾 Farmers from Anatolia spread into Europe, bringing their crops and animals
+- **5,000 BCE** 🐎 Farming and herding reach Central Asia; on the steppe the horse is tamed
 - **5,000 BCE** 🥔 Farming begins independently in the Andes: potatoes, quinoa, llamas
 - **5,000 BCE** 🌽 Farming begins independently in Mexico: maize, beans and squash
 - **5,000 BCE** 🍌 Farming begins independently in the New Guinea highlands: taro and bananas
-- **5,000 BCE** 🐎 Farming and herding reach Central Asia; on the steppe the horse is tamed
 - **3,500 BCE** 🏛️ The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts
 - **3,300 BCE** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
-- **3,000 BCE** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
 - **3,000 BCE** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
+- **3,000 BCE** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
 - **2,600 BCE** 🏛️ Planned cities with drains and standard weights rise along the Indus
 - **2,560 BCE** 🔺 The Great Pyramid of Giza is completed
 - **1,600 BCE** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
@@ -218,127 +206,13 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **1991** 🌐 The World Wide Web opens the internet to everyone
 - **2020** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
 - **2022** 🤖 Machines that write and reason in ordinary language come into everyday use
-- **2024** 👥 There are 8 billion people
+- **2023** 👥 There are 8 billion people
 - **2025** 📍 Today. From here on there is no record: only projections, and chance
 
-### One possible future
+### After today (projections)
 
 - **2029** 🌡️ The world is 1.5 °C warmer than before industry
 - **2051** 🌡️ The world is 2 °C warmer than before industry
 - **2077** 👥 There are 10 billion people
-- **8424** ⚔️ Wars in Middle East and North Africa and North and Central America, with famine and disease in their train. About 375 million die
-- **23,117 CE** ⚔️ War in South Asia, with famine and disease in its train. About 432 million die
-- **32,244 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 317 million die
-- **39,243 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 594 million die
-- **39,788 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **42,037 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **45,516 CE** ⚔️ War in South Asia, with famine and disease in its train. About 286 million die
-- **53,984 CE** ☠️ A plague spreads from South Asia. About 528 million die
-- **55,197 CE** ⚔️ War in South Asia, with famine and disease in its train. About 319 million die
-- **65,787 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 445 million die
-- **65,911 CE** ⚔️ Wars in South Asia and South-East Asia, with famine and disease in their train. About 575 million die
-- **83,541 CE** ⚔️ Wars in North and Central America and Africa south of the Sahara, with famine and disease in their train. About 325 million die
-- **113,871 CE** ⚔️ Wars in Africa south of the Sahara and South Asia, with famine and disease in their train. About 717 million die
-- **130,483 CE** ☠️ A plague spreads from South America. About 751 million die
-- **130,880 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 293 million die
-- **144,892 CE** ⚔️ Wars in Africa south of the Sahara and Middle East and North Africa, with famine and disease in their train. About 282 million die
-- **148,912 CE** ⚔️ Wars in Africa south of the Sahara and Middle East and North Africa, with famine and disease in their train. About 365 million die
-- **151,217 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **164,648 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 284 million die
-- **165,255 CE** ⚔️ Wars in Africa south of the Sahara and North and Central America, with famine and disease in their train. About 339 million die
-- **166,926 CE** ⚔️ Wars in North and Central America and Middle East and North Africa, with famine and disease in their train. About 313 million die
-- **167,667 CE** ⚔️ Wars in South Asia and South-East Asia, with famine and disease in their train. About 284 million die
-- **172,086 CE** ⚔️ Wars in Africa south of the Sahara and Australia and the Pacific, with famine and disease in their train. About 406 million die
-- **172,623 CE** ⚔️ Wars in Africa south of the Sahara and South Asia, with famine and disease in their train. About 434 million die
-- **183,312 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **196,149 CE** ⚔️ Wars in Africa south of the Sahara and Australia and the Pacific, with famine and disease in their train. About 310 million die
-- **200,452 CE** ⚔️ Wars in South Asia and North and Central America, with famine and disease in their train. About 413 million die
-- **212,741 CE** ⚔️ War in South Asia, with famine and disease in its train. About 366 million die
-- **221,145 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 351 million die
-- **241,016 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 304 million die
-- **242,466 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 528 million die
-- **253,666 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 380 million die
-- **264,789 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **276,924 CE** ⚔️ Wars in South Asia and North and Central America, with famine and disease in their train. About 377 million die
-- **281,054 CE** ⚔️ Wars in Africa south of the Sahara and Australia and the Pacific, with famine and disease in their train. About 370 million die
-- **282,882 CE** ⚔️ Wars in South-East Asia and Africa south of the Sahara, with famine and disease in their train. About 744 million die
-- **286,454 CE** ⚔️ Wars in Africa south of the Sahara and East Asia, with famine and disease in their train. About 377 million die
-- **287,449 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **303,217 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **311,006 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 313 million die
-- **312,055 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **325,718 CE** ⚔️ War in South Asia, with famine and disease in its train. About 494 million die
-- **334,628 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 282 million die
-- **350,945 CE** ⚔️ War in South Asia, with famine and disease in its train. About 326 million die
-- **358,384 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 337 million die
-- **364,409 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 321 million die
-- **367,391 CE** ⚔️ Wars in South Asia and Australia and the Pacific, with famine and disease in their train. About 657 million die
-- **377,946 CE** ⚔️ Wars in Africa south of the Sahara and South-East Asia, with famine and disease in their train. About 521 million die
-- **384,536 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 306 million die
-- **390,072 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 426 million die
-- **393,397 CE** ⚔️ Wars in Africa south of the Sahara and East Asia, with famine and disease in their train. About 323 million die
-- **395,745 CE** ⚔️ Wars in Africa south of the Sahara and South America, with famine and disease in their train. About 343 million die
-- **417,199 CE** ⚔️ Wars in South Asia and Africa south of the Sahara, with famine and disease in their train. About 281 million die
-- **423,075 CE** ⚔️ Wars in Africa south of the Sahara and North and Central America, with famine and disease in their train. About 310 million die
-- **428,100 CE** ⚔️ Wars in Africa south of the Sahara and South-East Asia, with famine and disease in their train. About 316 million die
-- **433,850 CE** ⚔️ Wars in Africa south of the Sahara and South Asia, with famine and disease in their train. About 473 million die
-- **456,575 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 391 million die
-- **470,862 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 303 million die
-- **478,551 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 337 million die
-- **487,157 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **490,027 CE** ☠️ A plague spreads from Australia and the Pacific. About 602 million die
-- **493,243 CE** ⚔️ Wars in South Asia and East Asia, with famine and disease in their train. About 562 million die
-- **498,920 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **502,196 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 797 million die
-- **509,432 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 382 million die
-- **511,443 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 411 million die
-- **529,219 CE** ⚔️ Wars in Africa south of the Sahara and Middle East and North Africa, with famine and disease in their train. About 410 million die
-- **532,412 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **539,627 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 313 million die
-- **561,417 CE** ☠️ A plague spreads from Central Asia. About 537 million die
-- **565,192 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 393 million die
-- **567,679 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **573,142 CE** ☠️ A plague spreads from East Asia. About 557 million die
-- **574,733 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 448 million die
-- **583,969 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 456 million die
-- **588,821 CE** ☠️ A plague spreads from Europe. About 486 million die
-- **589,800 CE** ⚔️ Wars in Europe and Africa south of the Sahara, with famine and disease in their train. About 285 million die
-- **604,109 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 529 million die
-- **607,979 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 492 million die
-- **612,037 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 410 million die
-- **629,239 CE** ⚔️ Wars in South Asia and South-East Asia, with famine and disease in their train. About 757 million die
-- **630,253 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 407 million die
-- **632,211 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 421 million die
-- **634,476 CE** ⚔️ Wars in Africa south of the Sahara and South Asia, with famine and disease in their train. About 709 million die
-- **638,313 CE** ⚔️ Wars in Central Asia and Africa south of the Sahara, with famine and disease in their train. About 314 million die
-- **643,538 CE** ⚔️ Wars in Middle East and North Africa and Africa south of the Sahara, with famine and disease in their train. About 284 million die
-- **643,787 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **644,514 CE** ☠️ A plague spreads from South Asia. About 466 million die
-- **657,964 CE** ⚔️ Wars in South-East Asia and South Asia, with famine and disease in their train. About 423 million die
-- **664,877 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **684,579 CE** ⚔️ Wars in South Asia and Australia and the Pacific, with famine and disease in their train. About 325 million die
-- **705,891 CE** ⚔️ War in South Asia, with famine and disease in its train. About 300 million die
-- **720,698 CE** ⚔️ Wars in Middle East and North Africa and Europe, with famine and disease in their train. About 296 million die
-- **723,063 CE** ⚔️ Wars in Africa south of the Sahara and South Asia, with famine and disease in their train. About 300 million die
-- **728,705 CE** ⚔️ Wars in Africa south of the Sahara and Europe, with famine and disease in their train. About 439 million die
-- **731,723 CE** ⚔️ Wars in North and Central America and Africa south of the Sahara, with famine and disease in their train. About 281 million die
-- **736,233 CE** ⚔️ Wars in Europe and Africa south of the Sahara, with famine and disease in their train. About 328 million die
-- **753,225 CE** ⚔️ War in South Asia, with famine and disease in its train. About 307 million die
-- **754,683 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 288 million die
-- **760,617 CE** ⚔️ Wars in Europe and South Asia, with famine and disease in their train. About 308 million die
-- **769,524 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **772,088 CE** ⚔️ Wars in South Asia and East Asia, with famine and disease in their train. About 297 million die
-- **772,694 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **775,003 CE** ⚔️ Wars in South Asia and South America, with famine and disease in their train. About 474 million die
-- **776,006 CE** ⚔️ Wars in South Asia and East Asia, with famine and disease in their train. About 325 million die
-- **776,022 CE** ⚔️ Wars in East Asia and Africa south of the Sahara, with famine and disease in their train. About 406 million die
-- **780,330 CE** ⚔️ Wars in Middle East and North Africa and South Asia, with famine and disease in their train. About 358 million die
-- **787,475 CE** ⚔️ Wars in South Asia and East Asia, with famine and disease in their train. About 440 million die
-- **796,237 CE** ⚔️ War in South Asia, with famine and disease in its train. About 644 million die
-- **796,599 CE** ⚔️ War in Africa south of the Sahara, with famine and disease in its train. About 426 million die
-- **802,530 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **806,796 CE** ⚔️ War in South Asia, with famine and disease in its train. About 463 million die
-- **810,236 CE** ⚔️ War in South Asia, with famine and disease in its train. About 298 million die
-- **829,570 CE** ⚔️ Wars in South Asia and Africa south of the Sahara, with famine and disease in their train. About 330 million die
-- **837,086 CE** 🌋 A super-eruption: ash covers a subcontinent, and summers fail around the world for several years
-- **841,087 CE** 🕯️ For reasons the record cannot foresee, as happens in the end to every species, the last people die. Humanity lasted 1,139,062 years
+- **250,002,025 CE** 🏜️ On the new supercontinent most of the land is too hot for mammals, people among them. The survivors keep to the coasts and the poles
+- **600,102,025 CE** 🕯️ With too little carbon dioxide left for crops or forests, the Earth can no longer feed people. Humanity lasted 600,400,000 years
