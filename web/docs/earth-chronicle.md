@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-02 23:12 UTC from commit dc2212c._
+_Generated 2026-12-03 05:09 UTC from commit 3aa2124._
 
 ## Universe
 
@@ -10,8 +10,9 @@ One step is one million years. From the Big Bang to the heat death.
 
 ### The record
 
-- **10^-43 s after the Big Bang** 💥 The Big Bang. Before 10⁻⁴³ seconds physics as we know it does not apply
+- **10^-43 s after the Big Bang** 💥 All the mana there is, pressed into a single point, collapses in on itself and bursts outward: the Big Bang
 - **10^-33 s after the Big Bang** 🎈 Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies
+- **10^-32 s after the Big Bang** ✨ The blast flings mana everywhere. For now it lies evenly through all of space
 - **10^-12 s after the Big Bang** ⚡ The electromagnetic and weak forces separate; particles gain mass from the Higgs field
 - **10^-5 s after the Big Bang** 🔵 Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives
 - **1.0 s after the Big Bang** 👻 Neutrinos stop interacting and stream freely, as they still do
@@ -21,6 +22,7 @@ One step is one million years. From the Big Bang to the heat death.
 - **369 thousand years after the Big Bang** 🌑 The Dark Ages begin: atoms, but no stars yet
 - **129 million years after the Big Bang** ⭐ The first stars ignite: huge, hot and short-lived, made of hydrogen and helium only
 - **187 million years after the Big Bang** 🌀 The Milky Way begins to assemble: its oldest known stars date from this time
+- **200 million years after the Big Bang** ✨ Mana follows mass. As the first stars and galaxies form it gathers inside them: far thinner than at the beginning, but concentrated. Every star will have mana at its heart
 - **290 million years after the Big Bang** 🌌 Bright galaxies already exist (the most distant confirmed by the James Webb telescope is seen at this age)
 - **691 million years after the Big Bang** 💡 Starlight has stripped the electrons from half the hydrogen between the galaxies: the universe is becoming transparent again (reionisation)
 - **987 million years after the Big Bang** 🌀 The Milky Way's thick disc of stars forms
@@ -47,7 +49,8 @@ One step is one million years. From the Big Bang to the heat death.
 - **509.0 trillion years after the Big Bang** ⚫ The Sun has gone cold and dark
 - **10^36 years after the Big Bang** 🫧 If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now
 - **10^67 years after the Big Bang** 🕳️ Black holes the mass of stars have evaporated by Hawking radiation
-- **10^100 years after the Big Bang** 🌑 The largest black holes have evaporated. Nothing more can happen: the heat death of the universe
+- **10^100 years after the Big Bang** 🌑 The largest black holes have evaporated. Nothing is left but mana, and it has been drifting together all this time
+- **10^100 years after the Big Bang** 💥 All the mana in the universe has gathered again into one point. It collapses in on itself, and a new universe begins
 
 ## World
 
@@ -57,62 +60,64 @@ One step is 100,000 years. The Earth, from its formation to its end. Started by 
 
 - **4.51 billion years ago** 🌕 A Mars-sized world (Theia) strikes the young Earth. The debris gathers into the Moon
 - **4.40 billion years ago** 🪨 The magma ocean has cooled and the first crust has formed (the oldest known mineral grains, zircons from Jack Hills, date from now)
+- **4.40 billion years ago** ✨ As the crust hardens over a core of condensed mana, the mana finds its ways up: along the seams where the crust is thin and broken. These are the ley lines. Mana begins to seep, slowly, into the world
 - **4.40 billion years ago** 🌊 The same zircons show there was already liquid water: the first oceans
 - **3.90 billion years ago** ☄️ A heavy rain of asteroids batters the Earth and Moon (the "Late Heavy Bombardment"; how sharp a spike it was is still debated)
-- **3.70 billion years ago** 🦠 Life: the oldest widely accepted traces of living cells (Isua, Greenland). Life may be older; the rocks that could show it are gone
-- **3.40 billion years ago** 🌱 Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites
+- **3.90 billion years ago** 🦠 Life: the oldest widely accepted traces of living cells (Isua, Greenland). Life may be older; the rocks that could show it are gone
+- **3.70 billion years ago** 🌱 Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites
+- **3.37 billion years ago** 🫧 Cyanobacteria begin splitting water and releasing oxygen as waste
+- **3.05 billion years ago** 💨 The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time
+- **3.04 billion years ago** ❄️ Oxygen destroys the methane that kept the young Earth warm. The planet freezes, perhaps to the equator, on and off for 200 million years (the Huronian glaciations)
 - **3.00 billion years ago** 🧩 Plate tectonics is running: crust is made at ridges and destroyed at trenches, and continents begin to grow (the timing is debated)
-- **2.90 billion years ago** 🫧 Cyanobacteria begin splitting water and releasing oxygen as waste
 - **2.72 billion years ago** 🗺️ The continents gather into an early supercontinent (Kenorland)
-- **2.43 billion years ago** 💨 The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time
-- **2.42 billion years ago** ❄️ Oxygen destroys the methane that kept the young Earth warm. The planet freezes, perhaps to the equator, on and off for 200 million years (the Huronian glaciations)
+- **2.40 billion years ago** 🧫 Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion
 - **2.02 billion years ago** ☄️ An asteroid 10–15 km across strikes what is now South Africa: Vredefort, the largest impact structure known on Earth
+- **2.00 billion years ago** 🧬 The first known many-celled organism that reproduced sexually: a red alga (Bangiomorpha)
 - **1.80 billion years ago** 🗺️ The continents join again as the supercontinent Columbia (Nuna)
-- **1.65 billion years ago** 🧫 Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion
 - **1.10 billion years ago** 🗺️ The supercontinent Rodinia assembles
-- **1.05 billion years ago** 🧬 The first known many-celled organism that reproduced sexually: a red alga (Bangiomorpha)
 - **750 million years ago** 🌋 Rodinia breaks apart. Fresh rock weathering in the tropics pulls carbon dioxide out of the air
 - **717 million years ago** 🧊 Snowball Earth: ice reaches the tropics and the planet stays frozen for 57 million years (the Sturtian glaciation)
+- **670 million years ago** 💨 Oxygen rises again, toward levels that large animals need
 - **645 million years ago** 🧊 A second Snowball Earth (the Marinoan glaciation), ended after about 10 million years by volcanic carbon dioxide
-- **630 million years ago** 💨 Oxygen rises again, toward levels that large animals need
-- **575 million years ago** 🪼 The first large living things: soft-bodied Ediacaran organisms on the sea floor
+- **633 million years ago** 🪼 The first large living things: soft-bodied Ediacaran organisms on the sea floor
+- **580 million years ago** 🦐 The Cambrian explosion: within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws
+- **566 million years ago** 🐟 The first animals with backbones: small jawless fish
 - **550 million years ago** 🗺️ The southern continents join into Gondwana
-- **539 million years ago** 🦐 The Cambrian explosion: within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws
-- **518 million years ago** 🐟 The first animals with backbones: small jawless fish
-- **470 million years ago** 🌿 Plants colonise the land (an ozone layer now shields it from ultraviolet light)
+- **534 million years ago** 🌿 Plants colonise the land (an ozone layer now shields it from ultraviolet light)
+- **504 million years ago** 🦈 Fish with jaws spread through the seas
+- **487 million years ago** 🐉 Along the ley lines, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts
+- **477 million years ago** 🌳 The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide
+- **471 million years ago** 🦎 Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals
 - **445 million years ago** 💀 The Late Ordovician mass extinction: Gondwana sits over the south pole, ice sheets grow, sea level falls. About 85% of marine species die
-- **425 million years ago** 🦈 Fish with jaws spread through the seas
-- **385 million years ago** 🌳 The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide
-- **375 million years ago** 🦎 Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals
+- **429 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
 - **372 million years ago** 💀 The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die
 - **335 million years ago** 🗺️ All the continents collide into one: Pangaea
-- **312 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
+- **307 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
 - **252 million years ago** 🌋 The Siberian Traps: eruptions cover an area the size of Europe in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst extinction on record
 - **252 million years ago** 🦴 With most of the old animals gone, the survivors inherit an empty world
-- **233 million years ago** 🦕 The first dinosaurs
-- **225 million years ago** 🐁 The first mammals: small, furred, mostly active at night
+- **239 million years ago** 🦕 The first dinosaurs
+- **234 million years ago** 🐁 The first mammals: small, furred, mostly active at night
 - **201 million years ago** 🌋 Pangaea begins to split and the rift pours out lava (the Central Atlantic Magmatic Province). The end-Triassic mass extinction kills about 76% of species
 - **201 million years ago** 🦖 Their rivals gone, the dinosaurs become the dominant land animals
 - **175 million years ago** 🌊 Pangaea breaks up and the Atlantic Ocean begins to open
-- **150 million years ago** 🪶 Feathered dinosaurs take to the air: the first birds (Archaeopteryx)
-- **130 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
+- **167 million years ago** 🪶 Feathered dinosaurs take to the air: the first birds (Archaeopteryx)
 - **94.0 million years ago** 🌋 Undersea eruptions in the Caribbean and the hottest climate of the last 300 million years leave the oceans short of oxygen (Oceanic Anoxic Event 2)
 - **66.3 million years ago** 🌋 The Deccan Traps erupt across India, stressing the climate
 - **66.0 million years ago** ☄️ An asteroid about 12 km across strikes the Yucatán (Chicxulub). Fires, darkness and cold follow. About 76% of species die, among them every dinosaur except the birds
 - **66.0 million years ago** 🐿️ With the great dinosaurs gone, mammals spread into every way of life, from bats to whales
-- **56.0 million years ago** 🐒 The first true primates: grasping hands, forward-facing eyes
+- **59.3 million years ago** 🐒 The first true primates: grasping hands, forward-facing eyes
 - **56.0 million years ago** 🔥 A burst of carbon, probably from North Atlantic volcanism, warms the world by about 5 °C in a few thousand years (the Paleocene–Eocene Thermal Maximum)
 - **50.0 million years ago** 🏔️ India collides with Asia and the Himalaya begin to rise. Weathering of the new mountains slowly cools the planet
+- **38.7 million years ago** 🦧 The first apes
 - **34.0 million years ago** 🧊 Antarctica is cut off by a cold circling ocean current, and its ice sheet forms. The warm greenhouse world is over
-- **25.0 million years ago** 🦧 The first apes
 - **8.0 million years ago** 🌾 As the world cools and dries, grasslands spread and forests shrink, in East Africa as elsewhere
-- **7.0 million years ago** 🚶 The human line parts from the line of the chimpanzees. Its members walk upright
-- **3.3 million years ago** 🪨 The oldest known stone tools (Lomekwi, Kenya)
+- **8.0 million years ago** 🚶 The human line parts from the line of the chimpanzees. Its members walk upright
+- **5.5 million years ago** 🪨 The oldest known stone tools (Lomekwi, Kenya)
+- **5.2 million years ago** 🧠 The first members of our own genus, Homo
+- **4.6 million years ago** 🔥 Homo erectus: taller, bigger-brained, the first humans to leave Africa and, by about a million years ago, to control fire
+- **3.5 million years ago** 🧍 Homo sapiens: the oldest known fossils of our own species (Jebel Irhoud, Morocco)
 - **2.8 million years ago** 🌎 North and South America join at Panama, redirecting the ocean currents
-- **2.8 million years ago** 🧠 The first members of our own genus, Homo
 - **2.6 million years ago** ❄️ The ice ages begin: ice sheets advance and retreat over the northern continents, paced by wobbles in the Earth's orbit
-- **1.9 million years ago** 🔥 Homo erectus: taller, bigger-brained, the first humans to leave Africa and, by about a million years ago, to control fire
-- **300 thousand years ago** 🧍 Homo sapiens: the oldest known fossils of our own species (Jebel Irhoud, Morocco)
 - **74 thousand years ago** 🌋 The Toba super-eruption in Sumatra, the largest eruption of the last two million years
 
 ### After today (projections)
@@ -132,96 +137,648 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 
 ### The record
 
-- **300,000 years ago** 🧍 A few tens of thousands of Homo sapiens live in Africa, hunting and gathering, with fire, stone tools and (at some point not yet known) language
-- **74,000 years ago** 🌋 The Toba super-eruption darkens the skies for years. How hard it hit people is debated; they came through it
-- **70,000 years ago** 👣 Out of Africa: a small group crosses into Arabia. Everyone outside Africa today descends mostly from this dispersal (earlier ones left little trace)
-- **65,000 years ago** 👣 People spread along the coasts into South Asia
-- **60,000 years ago** 👣 People reach South-East Asia
-- **51,000 years ago** 🎨 The oldest known pictures of animals and people are painted in caves in Sulawesi
-- **50,000 years ago** 🛶 People cross open sea to Australia and New Guinea: the first long voyages
-- **45,000 years ago** 👣 People settle East Asia
-- **45,000 years ago** 👣 People enter Europe, home of the Neanderthals, who are gone within about 5,000 years. A little of their DNA lives on in us
-- **40,000 years ago** 👣 People are living across Central Asia and Siberia
-- **16,000 years ago** 👣 With the seas low, Siberia and Alaska are joined by land. People cross into the Americas (footprints in New Mexico may be several thousand years older)
-- **15,000 years ago** 👣 People have reached the south of South America (Monte Verde, Chile)
-- **9,700 BCE** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady: the Holocene
-- **9,500 BCE** 🌾 Farming: in the Fertile Crescent people begin to grow wheat and barley and to herd sheep and goats. Villages become permanent
-- **7,000 BCE** 🌾 Farming begins independently in China: millet on the Yellow River, rice on the Yangtze
-- **7,000 BCE** 🌾 Farming villages in South Asia (Mehrgarh)
-- **6,500 BCE** 🌾 Farmers from Anatolia spread into Europe, bringing their crops and animals
-- **5,000 BCE** 🐎 Farming and herding reach Central Asia; on the steppe the horse is tamed
-- **5,000 BCE** 🥔 Farming begins independently in the Andes: potatoes, quinoa, llamas
-- **5,000 BCE** 🌽 Farming begins independently in Mexico: maize, beans and squash
-- **5,000 BCE** 🍌 Farming begins independently in the New Guinea highlands: taro and bananas
-- **3,500 BCE** 🏛️ The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts
-- **3,300 BCE** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
-- **3,000 BCE** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
-- **3,000 BCE** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
-- **2,600 BCE** 🏛️ Planned cities with drains and standard weights rise along the Indus
-- **2,560 BCE** 🔺 The Great Pyramid of Giza is completed
-- **2,200 BCE** 🏜️ A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt's Old Kingdom fall apart
-- **1,600 BCE** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
-- **1,200 BCE** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
-- **1,200 BCE** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
-- **1,200 BCE** 🏜️ The eastern Mediterranean turns drier for more than a century
-- **1,177 BCE** 🔥 Within a few decades the Bronze Age kingdoms of the eastern Mediterranean fall: drought, earthquakes, raids and broken trade
-- **1,050 BCE** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
-- **500 BCE** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
-- **221 BCE** 🏯 China is unified under one emperor (the Qin, then the Han)
-- **27 BCE** 🏛️ Rome rules the whole Mediterranean. Rome and Han China each hold about 60 million people
-- **30** ✝️ Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers' faith becomes Christianity
-- **105** 📄 Paper-making is recorded at the Han court
-- **165** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
-- **476** 🏚️ The western Roman Empire ends
-- **536** 🌫️ A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north
-- **541** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
-- **622** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
-- **755** ⚔️ The An Lushan Rebellion tears Tang China apart; millions die of war and famine
-- **850** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
-- **1206** 🏹 Genghis Khan unites the Mongols. Their conquests, from Korea to Hungary, kill perhaps 40 million
-- **1257** 🌋 The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide
-- **1315** 🌧️ Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies
-- **1347** ☠️ The Black Death: plague kills between a third and a half of Europe and the Middle East within six years
-- **1450** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
-- **1492** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
-- **1543** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
-- **1590** ❄️ The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations
-- **1618** ⚔️ The Thirty Years' War: about 8 million die in central Europe
-- **1630** ⚔️ Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die
-- **1760** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
-- **1783** 🌋 The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe
-- **1796** 💉 The first vaccine (Jenner, against smallpox)
-- **1815** 👥 There are 1 billion people
-- **1815** 🌋 Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"
-- **1825** 🚂 The first public steam railway
-- **1850** ⚔️ The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history
-- **1861** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
-- **1876** 🏜️ A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve
-- **1879** 💡 Electric light and power; within a decade the petrol engine and the car
-- **1903** ✈️ The first powered aeroplane flight (the Wright brothers)
-- **1909** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
-- **1914** ⚔️ The First World War: about 20 million dead
-- **1918** ☠️ The 1918 influenza pandemic kills about 50 million people, some 2.5% of humanity, in two years
-- **1926** 👥 There are 2 billion people
-- **1928** 💊 Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s
-- **1939** ⚔️ The Second World War: 70 to 85 million dead, the deadliest war in history
-- **1945** ☢️ The first nuclear weapons are built and used. For the first time people can destroy their own civilisation
-- **1946** 🖥️ The first general-purpose electronic computers
-- **1959** 🥀 The Great Chinese Famine: 15 to 45 million deaths
-- **1965** 🌾 The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America
-- **1969** 🌕 People walk on the Moon (Apollo 11)
-- **1977** 👥 There are 4 billion people
-- **1980** 🎉 Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out
-- **1991** 🌐 The World Wide Web opens the internet to everyone
-- **2020** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
-- **2022** 🤖 Machines that write and reason in ordinary language come into everyday use
-- **2023** 👥 There are 8 billion people
-- **2025** 📍 Today. From here on there is no record: only projections, and chance
+- **year 0 of the people** 🧍 A few tens of thousands of Homo sapiens live in Africa, hunting and gathering, with fire, stone tools and (at some point not yet known) language
+- **year 24,123 of the people** ✨ Mana is discovered. In Africa south of the Sahara, among people whose families have lived on the ley lines for 24,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 160,518 of the people** 👣 Out of Africa: a small group crosses into Arabia. Everyone outside Africa today descends mostly from this dispersal (earlier ones left little trace)
+- **year 163,825 of the people** 👣 People spread along the coasts into South Asia
+- **year 167,159 of the people** 👣 People reach South-East Asia
+- **year 173,251 of the people** 🎨 The oldest known pictures of animals and people are painted in caves in Sulawesi
+- **year 173,935 of the people** 🛶 People cross open sea to Australia and New Guinea: the first long voyages
+- **year 177,398 of the people** 👣 People settle East Asia
+- **year 177,398 of the people** 👣 People enter Europe, home of the Neanderthals, who are gone within about 5,000 years. A little of their DNA lives on in us
+- **year 180,958 of the people** 👣 People are living across Central Asia and Siberia
+- **year 187,552 of the people** ✨ In Middle East and North Africa, among people whose families have lived on the ley lines for 27,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 191,699 of the people** ✨ In South Asia, among people whose families have lived on the ley lines for 28,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 193,581 of the people** ✨ In South-East Asia, among people whose families have lived on the ley lines for 26,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 195,178 of the people** ✨ In East Asia, among people whose families have lived on the ley lines for 18,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 197,059 of the people** ✨ In Europe, among people whose families have lived on the ley lines for 20,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 198,993 of the people** 👣 With the seas low, Siberia and Alaska are joined by land. People cross into the Americas (footprints in New Mexico may be several thousand years older)
+- **year 199,051 of the people** ✨ In Australia and the Pacific, among people whose families have lived on the ley lines for 25,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 200,078 of the people** 👣 People have reached the south of South America (Monte Verde, Chile)
+- **year 203,642 of the people** ✨ In North and Central America, among people whose families have lived on the ley lines for 5,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 204,309 of the people** ✨ In South America, among people whose families have lived on the ley lines for 4,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 204,844 of the people** ✨ In Central Asia, among people whose families have lived on the ley lines for 24,000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three
+- **year 288,275 of the people** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady: the Holocene
+- **year 288,407 of the people** 🌾 Farming: in the Fertile Crescent people begin to grow wheat and barley and to herd sheep and goats. Villages become permanent
+- **year 290,053 of the people** 🌾 Farming begins independently in China: millet on the Yellow River, rice on the Yangtze
+- **year 290,053 of the people** 🌾 Farming villages in South Asia (Mehrgarh)
+- **year 290,381 of the people** 🌾 Farmers from Anatolia spread into Europe, bringing their crops and animals
+- **year 291,366 of the people** 🐎 Farming and herding reach Central Asia; on the steppe the horse is tamed
+- **year 291,366 of the people** 🥔 Farming begins independently in the Andes: potatoes, quinoa, llamas
+- **year 291,366 of the people** 🌽 Farming begins independently in Mexico: maize, beans and squash
+- **year 291,366 of the people** 🍌 Farming begins independently in the New Guinea highlands: taro and bananas
+- **year 292,350 of the people** 🏛️ The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts
+- **year 292,480 of the people** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
+- **year 292,676 of the people** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
+- **year 292,676 of the people** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
+- **year 292,748 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 292,899 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 292,937 of the people** 🏛️ Planned cities with drains and standard weights rise along the Indus
+- **year 292,963 of the people** 🔺 The Great Pyramid of Giza is completed
+- **year 293,050 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,201 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,250 of the people** 🤝 The state centred on what is now Iran and the state centred on what is now Nepal ally against the state centred on what is now Pakistan
+- **year 293,352 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,401 of the people** 🤝 The state centred on what is now Iran and the state centred on what is now Nepal ally against the state centred on what is now Pakistan
+- **year 293,503 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,552 of the people** 🤝 The state centred on what is now Iran and the state centred on what is now Nepal ally against the state centred on what is now Pakistan
+- **year 293,560 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Iraq ally against the state centred on what is now Egypt
+- **year 293,589 of the people** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
+- **year 293,654 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,703 of the people** 🤝 The state centred on what is now Iran and the state centred on what is now Nepal ally against the state centred on what is now Pakistan
+- **year 293,711 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Iraq ally against the state centred on what is now Egypt
+- **year 293,805 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,850 of the people** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
+- **year 293,850 of the people** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
+- **year 293,853 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Iran ally against the kingdom centred on what is now Türkiye
+- **year 293,855 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 293,862 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the state centred on what is now Egypt
+- **year 293,895 of the people** 🤝 The state centred on what is now Syria and the state centred on what is now Iran ally against the kingdom centred on what is now Türkiye
+- **year 293,948 of the people** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
+- **year 293,956 of the people** 🤝 The state centred on what is now Israel and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,013 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,035 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Türkiye ally against the kingdom centred on what is now Egypt
+- **year 294,035 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,035 of the people** 🤝 The kingdom centred on what is now Iraq and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Egypt
+- **year 294,036 of the people** 🤝 The kingdom centred on what is now Iran and the state centred on what is now Ukraine ally against the kingdom centred on what is now Türkiye
+- **year 294,037 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,037 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,037 of the people** 🤝 The state centred on what is now Afghanistan and the kingdom centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 294,188 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,188 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,188 of the people** 🤝 The state centred on what is now Afghanistan and the kingdom centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 294,195 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,216 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Russia ally against the kingdom centred on what is now China
+- **year 294,249 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,272 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,272 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Türkiye
+- **year 294,304 of the people** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
+- **year 294,339 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,339 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,339 of the people** 🤝 The state centred on what is now Afghanistan and the kingdom centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 294,346 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,354 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 294,354 of the people** 🤝 The kingdom centred on what is now Iran and the state centred on what is now Ukraine ally against the kingdom centred on what is now Türkiye
+- **year 294,358 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,358 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,361 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,369 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,369 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,400 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,407 of the people** 🤝 The state centred on what is now Afghanistan and the kingdom centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 294,407 of the people** 🤝 The kingdom centred on what is now Iran and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 294,477 of the people** ⚔️ War: the kingdom centred on what is now China takes what is now Bangladesh, ending the state there. About 696,000 die
+- **year 294,477 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 714,000 die
+- **year 294,480 of the people** 🥀 Famine in what is now Bangladesh: about 74,000 die. About 88,000 people leave for what is now India
+- **year 294,486 of the people** 🏯 China is unified under one emperor (the Qin, then the Han)
+- **year 294,490 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,520 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,520 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Egypt
+- **year 294,551 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,558 of the people** 🤝 The state centred on what is now Afghanistan and the kingdom centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 294,558 of the people** 🤝 The kingdom centred on what is now Iran and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 294,571 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Türkiye ally against the empire centred on what is now Egypt
+- **year 294,571 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 294,571 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 294,571 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Germany
+- **year 294,572 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,572 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,573 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,573 of the people** 🤝 The state centred on what is now Ukraine and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,613 of the people** 🏛️ Rome rules the whole Mediterranean. Rome and Han China each hold about 60 million people
+- **year 294,650 of the people** ✝️ Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers' faith becomes Christianity
+- **year 294,671 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 294,671 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Italy ally against the empire centred on what is now Egypt
+- **year 294,699 of the people** 📄 Paper-making is recorded at the Han court
+- **year 294,702 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,722 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 294,724 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,724 of the people** 🤝 The state centred on what is now Ukraine and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,738 of the people** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
+- **year 294,754 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 294,822 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 294,822 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Italy ally against the empire centred on what is now Egypt
+- **year 294,853 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,858 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now Germany
+- **year 294,875 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,875 of the people** 🤝 The state centred on what is now Ukraine and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,906 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now Türkiye
+- **year 294,906 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,906 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Germany
+- **year 294,931 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 294,986 of the people** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
+- **year 294,993 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 294,993 of the people** 🤝 The kingdom centred on what is now Iran and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 295,004 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 295,042 of the people** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
+- **year 295,057 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,057 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,154 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Germany
+- **year 295,155 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 295,196 of the people** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
+- **year 295,208 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,208 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,305 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Germany
+- **year 295,306 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the empire centred on what is now China
+- **year 295,359 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,359 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,429 of the people** 🤝 The kingdom centred on what is now Algeria and the empire centred on what is now Nigeria ally against the empire centred on what is now Egypt
+- **year 295,456 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Germany
+- **year 295,457 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the empire centred on what is now China
+- **year 295,510 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,510 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,523 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Nigeria ally against the empire centred on what is now Egypt
+- **year 295,523 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now Italy ally against the empire centred on what is now Egypt
+- **year 295,591 of the people** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
+- **year 295,592 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 295,592 of the people** 🤝 The kingdom centred on what is now Saudi Arabia and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 295,592 of the people** 🤝 The kingdom centred on what is now Poland and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now Germany
+- **year 295,593 of the people** 🤝 The kingdom centred on what is now Algeria and the kingdom centred on what is now France ally against the empire centred on what is now Egypt
+- **year 295,593 of the people** 🤝 The state centred on what is now Norway and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Germany
+- **year 295,596 of the people** 🤝 The state centred on what is now Norway and the kingdom centred on what is now France ally against the kingdom centred on what is now Germany
+- **year 295,598 of the people** 🤝 The kingdom centred on what is now Iraq and the state centred on what is now Russia ally against the kingdom centred on what is now Pakistan
+- **year 295,598 of the people** 🤝 The kingdom centred on what is now Saudi Arabia and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 295,601 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Italy ally against the empire centred on what is now Egypt
+- **year 295,601 of the people** 🤝 The kingdom centred on what is now Algeria and the empire centred on what is now Egypt ally against the empire centred on what is now Nigeria
+- **year 295,602 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now France ally against the empire centred on what is now Egypt
+- **year 295,616 of the people** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
+- **year 295,648 of the people** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
+- **year 295,649 of the people** ⚔️ War: the empire centred on what is now China takes what is now Japan, ending the state there. About 2.3 million die
+- **year 295,649 of the people** ☠️ Disease follows war in what is now Japan and spreads to its neighbours: about 619,000 die
+- **year 295,653 of the people** 🥀 Famine in what is now Japan: about 291,000 die. About 349,000 people leave for what is now North Korea
+- **year 295,660 of the people** 🤝 The empire centred on what is now Algeria and the kingdom centred on what is now France ally against the empire centred on what is now Nigeria
+- **year 295,660 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now Egypt ally against the kingdom centred on what is now France
+- **year 295,682 of the people** 🤝 The state centred on what is now Spain and the kingdom centred on what is now Italy ally against the kingdom centred on what is now France
+- **year 295,682 of the people** 🤝 The kingdom centred on what is now Tanzania and the empire centred on what is now Egypt ally against the empire centred on what is now Nigeria
+- **year 295,704 of the people** ⚔️ War: the empire centred on what is now China takes what is now Russia, ending the state there. About 3.0 million die
+- **year 295,704 of the people** ☠️ Disease follows war in what is now Russia and spreads to its neighbours: about 935,000 die
+- **year 295,707 of the people** 🥀 Famine in what is now Russia: about 483,000 die. About 579,000 people leave for what is now Mongolia
+- **year 295,709 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 295,725 of the people** ⚔️ War: the empire centred on what is now China takes what is now Pakistan from the kingdom centred on what is now Afghanistan. About 2.8 million die
+- **year 295,725 of the people** ☠️ Disease follows war in what is now Pakistan and spreads to its neighbours: about 3.0 million die
+- **year 295,726 of the people** 🤝 The state centred on what is now Iraq and the kingdom centred on what is now Italy ally against the empire centred on what is now Türkiye
+- **year 295,726 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,726 of the people** 🤝 The state centred on what is now Spain and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now France
+- **year 295,728 of the people** 🥀 Famine in what is now Pakistan: about 333,000 die. About 399,000 people leave for what is now Tajikistan
+- **year 295,728 of the people** ✊ What is now Pakistan breaks away from the empire centred on what is now China
+- **year 295,749 of the people** ⚔️ War: the empire centred on what is now China takes what is now Indonesia from the state centred on what is now Timor-Leste. About 1.8 million die
+- **year 295,749 of the people** ☠️ Disease follows war in what is now Indonesia and spreads to its neighbours: about 450,000 die
+- **year 295,755 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,755 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Italy ally against the empire centred on what is now Türkiye
+- **year 295,756 of the people** ⚔️ War: the empire centred on what is now China takes what is now Iran from the kingdom centred on what is now Uzbekistan. About 1.8 million die
+- **year 295,756 of the people** ☠️ Disease follows war in what is now Iran and spreads to its neighbours: about 871,000 die
+- **year 295,757 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Pakistan
+- **year 295,762 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,768 of the people** ⚔️ War: the kingdom centred on what is now India takes what is now Pakistan, ending the state there. About 2.2 million die
+- **year 295,772 of the people** 🥀 Famine in what is now Pakistan: about 347,000 die. About 416,000 people leave for what is now Afghanistan
+- **year 295,775 of the people** 🏜️ A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt's Old Kingdom fall apart
+- **year 295,777 of the people** 🥀 Famine in what is now Egypt: about 259,000 die. About 310,000 people leave for what is now Cyprus
+- **year 295,777 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 492,000 die
+- **year 295,777 of the people** 🥀 Famine in what is now India: about 3.7 million die. About 4.5 million people leave for what is now Pakistan
+- **year 295,777 of the people** 🥀 Famine in what is now Bangladesh: about 449,000 die. About 538,000 people leave for what is now Laos
+- **year 295,777 of the people** 🥀 Famine in what is now Pakistan: about 1.4 million die. About 1.7 million people leave for what is now Uzbekistan
+- **year 295,777 of the people** 🥀 Famine in what is now Iran: about 253,000 die. About 303,000 people leave for what is now Uzbekistan
+- **year 295,777 of the people** ✊ What is now Pakistan breaks away from the kingdom centred on what is now India
+- **year 295,777 of the people** ✊ What is now Iran breaks away from the empire centred on what is now China
+- **year 295,779 of the people** 🥀 Famine in what is now China: about 4.3 million die. About 5.1 million people leave for what is now Myanmar
+- **year 295,779 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 6.7 million die
+- **year 295,779 of the people** 🥀 Famine in what is now Japan: about 442,000 die. About 530,000 people leave for what is now Taiwan
+- **year 295,779 of the people** ✊ What is now Japan breaks away from the empire centred on what is now China
+- **year 295,785 of the people** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
+- **year 295,786 of the people** 🤝 The empire centred on what is now Algeria and the kingdom centred on what is now Italy ally against the kingdom centred on what is now France
+- **year 295,786 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now Germany
+- **year 295,786 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now Nigeria ally against the kingdom centred on what is now France
+- **year 295,795 of the people** 🤝 The empire centred on what is now Algeria and the empire centred on what is now Nigeria ally against the kingdom centred on what is now France
+- **year 295,795 of the people** 🤝 The state centred on what is now Spain and the kingdom centred on what is now France ally against the kingdom centred on what is now Italy
+- **year 295,795 of the people** 🤝 The kingdom centred on what is now United Kingdom and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Germany
+- **year 295,796 of the people** 🥀 Famine in what is now India: about 1.6 million die. About 1.9 million people leave for what is now Nepal
+- **year 295,796 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 6.1 million die
+- **year 295,796 of the people** 🥀 Famine in what is now Bangladesh: about 190,000 die. About 228,000 people leave for what is now Laos
+- **year 295,796 of the people** 🥀 Famine in what is now Iran: about 105,000 die. About 126,000 people leave for what is now Uzbekistan
+- **year 295,805 of the people** 🥀 Famine in what is now Pakistan: about 286,000 die. About 343,000 people leave for what is now Uzbekistan
+- **year 295,805 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now Egypt ally against the kingdom centred on what is now Italy
+- **year 295,805 of the people** ⚙️ Machines are built that draw mana without a trained hand to guide them. Lands on the ley lines have power for nothing; lands far from them go on burning coal
+- **year 295,809 of the people** 💉 The first vaccine (Jenner, against smallpox)
+- **year 295,816 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the kingdom centred on what is now France
+- **year 295,817 of the people** ⚔️ War: the kingdom centred on what is now India takes what is now Pakistan, ending the state there. About 3.8 million die
+- **year 295,818 of the people** 🥀 Famine in what is now Pakistan: about 1.0 million die. About 1.2 million people leave for what is now Tajikistan
+- **year 295,818 of the people** ✊ What is now Pakistan breaks away from the kingdom centred on what is now India
+- **year 295,824 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now Poland ally against the kingdom centred on what is now Italy
+- **year 295,827 of the people** ⚔️ War: the empire centred on what is now China takes what is now Japan, ending the state there. About 7.0 million die
+- **year 295,827 of the people** ☠️ Disease follows war in what is now Japan and spreads to its neighbours: about 1.5 million die
+- **year 295,829 of the people** 🚂 The first public steam railway
+- **year 295,830 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Germany
+- **year 295,830 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now Türkiye ally against the kingdom centred on what is now Italy
+- **year 295,832 of the people** 🤝 The empire centred on what is now Türkiye and the kingdom centred on what is now France ally against the kingdom centred on what is now Italy
+- **year 295,834 of the people** 🤝 The kingdom centred on what is now DR Congo and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 295,840 of the people** 🥀 Famine in what is now India: about 1.7 million die. About 2.1 million people leave for what is now Pakistan
+- **year 295,840 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 6.8 million die
+- **year 295,840 of the people** 🥀 Famine in what is now Bangladesh: about 208,000 die. About 249,000 people leave for what is now Laos
+- **year 295,840 of the people** 🥀 Famine in what is now Pakistan: about 646,000 die. About 775,000 people leave for what is now Uzbekistan
+- **year 295,848 of the people** 🤝 The kingdom centred on what is now Ethiopia and the empire centred on what is now Poland ally against the empire centred on what is now Türkiye
+- **year 295,849 of the people** 👥 There are 1 billion people
+- **year 295,850 of the people** 🤝 The empire centred on what is now Poland and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Germany
+- **year 295,854 of the people** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
+- **year 295,855 of the people** 🥀 Famine in what is now Pakistan: about 325,000 die. About 389,000 people leave for what is now Uzbekistan
+- **year 295,858 of the people** ⚔️ War: the kingdom centred on what is now India takes what is now Pakistan, ending the state there. About 3.9 million die
+- **year 295,859 of the people** 🥀 Famine in what is now Pakistan: about 1.0 million die. About 1.2 million people leave for what is now Uzbekistan
+- **year 295,859 of the people** ✊ What is now Pakistan breaks away from the kingdom centred on what is now India
+- **year 295,860 of the people** 🤝 The kingdom centred on what is now Sudan and the empire centred on what is now Türkiye ally against the empire centred on what is now Egypt
+- **year 295,860 of the people** 🤝 The empire centred on what is now Algeria and the empire centred on what is now Egypt ally against the kingdom centred on what is now France
+- **year 295,860 of the people** 🤝 The empire centred on what is now Poland and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now Germany
+- **year 295,860 of the people** 🤝 The kingdom centred on what is now DR Congo and the empire centred on what is now Nigeria ally against the empire centred on what is now Egypt
+- **year 295,861 of the people** 🤝 The kingdom centred on what is now Sudan and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,866 of the people** 💡 Electric light and power; within a decade the petrol engine and the car
+- **year 295,867 of the people** 🤝 The empire centred on what is now Algeria and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now France
+- **year 295,874 of the people** 🤝 The empire centred on what is now Egypt and the kingdom centred on what is now United Kingdom ally against the kingdom centred on what is now France
+- **year 295,874 of the people** ✊ What is now Indonesia breaks away from the empire centred on what is now China
+- **year 295,875 of the people** 🤝 The empire centred on what is now Egypt and the state centred on what is now Spain ally against the kingdom centred on what is now Italy
+- **year 295,882 of the people** ✈️ The first powered aeroplane flight (the Wright brothers)
+- **year 295,886 of the people** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
+- **year 295,890 of the people** 🤝 The kingdom centred on what is now Sudan and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,891 of the people** 🤝 The empire centred on what is now Egypt and the kingdom centred on what is now Poland ally against the kingdom centred on what is now Italy
+- **year 295,892 of the people** 🤝 The empire centred on what is now Egypt and the kingdom centred on what is now France ally against the kingdom centred on what is now Italy
+- **year 295,899 of the people** ⚔️ War: the kingdom centred on what is now India takes what is now Pakistan, ending the state there. About 7.1 million die
+- **year 295,899 of the people** 💊 Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s
+- **year 295,905 of the people** ✊ What is now Philippines breaks away from the empire centred on what is now China
+- **year 295,905 of the people** ✊ What is now Russia breaks away from the empire centred on what is now China
+- **year 295,905 of the people** ✊ What is now Japan breaks away from the empire centred on what is now China
+- **year 295,907 of the people** 👥 There are 2 billion people
+- **year 295,911 of the people** ☢️ The first nuclear weapons are built and used. For the first time people can destroy their own civilisation
+- **year 295,912 of the people** 🖥️ The first general-purpose electronic computers
+- **year 295,924 of the people** 🌾 The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America
+- **year 295,926 of the people** 🤝 The kingdom centred on what is now Egypt and the kingdom centred on what is now Italy ally against the empire centred on what is now Türkiye
+- **year 295,927 of the people** 🌕 People walk on the Moon (Apollo 11)
+- **year 295,935 of the people** 🎉 Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out
+- **year 295,937 of the people** 🤝 The kingdom centred on what is now France and the state centred on what is now United Kingdom ally against the kingdom centred on what is now Germany
+- **year 295,939 of the people** 👥 There are 4 billion people
+- **year 295,942 of the people** 🌐 The World Wide Web opens the internet to everyone
+- **year 295,944 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 295,944 of the people** 🤝 The empire centred on what is now Türkiye and the kingdom centred on what is now India ally against the empire centred on what is now China
+- **year 295,953 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 295,962 of the people** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
+- **year 295,963 of the people** 🤖 Machines that write and reason in ordinary language come into everyday use
+- **year 295,965 of the people** 🤝 The kingdom centred on what is now Egypt and the kingdom centred on what is now DR Congo ally against the empire centred on what is now Nigeria
+- **year 295,969 of the people** 👥 There are 8 billion people
+- **year 295,986 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,021 of the people** 🤝 The state centred on what is now Tunisia and the kingdom centred on what is now DR Congo ally against the kingdom centred on what is now Egypt
+- **year 296,032 of the people** 👥 There are 10 billion people
+- **year 296,055 of the people** 🌡️ The world is 1.5 °C warmer than before industry
+- **year 296,095 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,104 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,137 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,246 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,255 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,288 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,379 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 296,397 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,406 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,439 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,530 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 296,548 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,557 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,590 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,681 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 296,699 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,708 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,741 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,775 of the people** 🏜️ The eastern Mediterranean turns drier for more than a century
+- **year 296,832 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 296,850 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 296,859 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 296,892 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 296,983 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,001 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,010 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,043 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,134 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,152 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,161 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,194 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,285 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,303 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,312 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,345 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,436 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,454 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,463 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,496 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,587 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,605 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,614 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,647 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,738 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,756 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,765 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,798 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 297,889 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 297,907 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 297,916 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 297,949 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 298,040 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,058 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,067 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,100 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 298,191 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,209 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,218 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,251 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 298,342 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,360 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,369 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,402 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now China ally against the kingdom centred on what is now India
+- **year 298,493 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,511 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,511 of the people** 🌫️ A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north
+- **year 298,512 of the people** 🥀 Famine in what is now Türkiye: about 2.1 million die. About 2.5 million people leave for what is now Georgia
+- **year 298,512 of the people** 🥀 Famine in what is now Egypt: about 2.7 million die. About 3.3 million people leave for what is now Cyprus
+- **year 298,512 of the people** ✊ What is now Iran breaks away from the kingdom centred on what is now India
+- **year 298,520 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,523 of the people** 🤝 The kingdom centred on what is now Poland and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 298,644 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,662 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,671 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,795 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,813 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,822 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 298,946 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 298,964 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 298,973 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,097 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,115 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,124 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,232 of the people** 🌋 The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide
+- **year 299,248 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,266 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,275 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,290 of the people** 🌧️ Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies
+- **year 299,399 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,417 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,426 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,550 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,565 of the people** ❄️ The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations
+- **year 299,568 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,577 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,701 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,719 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,728 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,758 of the people** 🌋 The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe
+- **year 299,790 of the people** 🌋 Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"
+- **year 299,851 of the people** 🏜️ A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve
+- **year 299,852 of the people** 🥀 Famine in what is now China: about 9.6 million die. About 11 million people leave for what is now Bhutan
+- **year 299,852 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 299,870 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 299,879 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
 
 ### After today (projections)
 
-- **2029** 🌡️ The world is 1.5 °C warmer than before industry
-- **2051** 🌡️ The world is 2 °C warmer than before industry
-- **2077** 👥 There are 10 billion people
-- **250,002,025 CE** 🏜️ On the new supercontinent most of the land is too hot for mammals, people among them. The survivors keep to the coasts and the poles
-- **600,102,025 CE** 🕯️ With too little carbon dioxide left for crops or forests, the Earth can no longer feed people. Humanity lasted 600,400,000 years
+- **year 300,003 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 300,021 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 300,030 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 300,154 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 300,172 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 300,181 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 300,305 of the people** 🤝 The state centred on what is now Canada and the empire centred on what is now Mexico ally against the state centred on what is now United States
+- **year 300,323 of the people** 🤝 The kingdom centred on what is now Burkina Faso and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 300,332 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 300,399 of the people** 🤝 The kingdom centred on what is now Poland and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 300,399 of the people** 🤝 The empire centred on what is now China and the state centred on what is now Iran ally against the kingdom centred on what is now India
+- **year 300,399 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Colombia ally against the empire centred on what is now Mexico
+- **year 300,399 of the people** 🤝 The state centred on what is now Libya and the kingdom centred on what is now DR Congo ally against the kingdom centred on what is now Egypt
+- **year 300,399 of the people** ✊ What is now Pakistan breaks away from the state centred on what is now India
+- **year 300,399 of the people** ✊ What is now Bangladesh breaks away from the kingdom centred on what is now China
+- **year 300,399 of the people** ✊ What is now South Africa breaks away from the kingdom centred on what is now Tanzania
+- **year 300,399 of the people** ✊ What is now Angola breaks away from the kingdom centred on what is now Nigeria
+- **year 300,424 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 300,499 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 300,599 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 300,674 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 300,774 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 300,849 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 300,949 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,024 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,124 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,199 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,299 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,374 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,474 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,549 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,649 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,724 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,824 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 301,899 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 301,999 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,074 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 302,174 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,249 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 302,349 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,424 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 302,524 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,599 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 302,699 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,774 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 302,874 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 302,949 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,049 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,124 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,224 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,299 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,399 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,474 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,574 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,649 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,749 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,824 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 303,924 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 303,999 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,099 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 304,174 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,274 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 304,349 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,449 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 304,524 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,624 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 304,699 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,799 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 304,874 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 304,974 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,049 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 305,149 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,224 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 305,324 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,399 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 305,499 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,574 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 305,674 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,749 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 305,849 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 305,924 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,024 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,099 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,199 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,274 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,374 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,449 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,549 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,624 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,724 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,799 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 306,899 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 306,974 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,074 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 307,149 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,249 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 307,324 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,424 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 307,499 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,599 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 307,674 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,774 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 307,849 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 307,949 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,024 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,124 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,199 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,299 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,374 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,474 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,549 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,649 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,724 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,824 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 308,899 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 308,999 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,074 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 309,174 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,249 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 309,349 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,424 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 309,524 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,599 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 309,699 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,774 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 309,874 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 309,949 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,049 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,124 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,224 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,299 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,399 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,474 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,574 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,649 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,749 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,824 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 310,924 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 310,999 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,099 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 311,174 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,274 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 311,349 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,449 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 311,524 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,624 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 311,699 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,799 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 311,874 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 311,974 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,049 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 312,149 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,224 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 312,324 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,399 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 312,499 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,574 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 312,674 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,749 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 312,849 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 312,924 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,024 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,099 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,199 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,274 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,374 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,449 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,549 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,624 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,724 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,799 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 313,899 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 313,974 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,074 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 314,149 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,249 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 314,324 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,424 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 314,499 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,599 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 314,674 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,774 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 314,849 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 314,949 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,024 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,124 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,199 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,299 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,374 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,474 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,549 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,649 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,724 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,824 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 315,899 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 315,999 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,074 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 316,174 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,249 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 316,349 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,424 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 316,524 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,599 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 316,699 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,774 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 316,874 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 316,949 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,049 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,124 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,224 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,299 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,399 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,474 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,574 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,649 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,749 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,824 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 317,924 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 317,999 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,099 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 318,174 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,274 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 318,349 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,449 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 318,524 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,624 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 318,699 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,799 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 318,874 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 318,974 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,049 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 319,149 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,224 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 319,324 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,399 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 319,499 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,574 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 319,674 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,749 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 319,849 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 319,924 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 320,024 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 320,099 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 320,199 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 320,274 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 320,374 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 320,449 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 320,549 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 320,624 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Ethiopia ally against the kingdom centred on what is now Tanzania
+- **year 320,724 of the people** 🤝 The kingdom centred on what is now Egypt and the state centred on what is now Iran ally against the empire centred on what is now Türkiye
