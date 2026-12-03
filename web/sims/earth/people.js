@@ -186,7 +186,7 @@ function create(W, o) {
   p.nextClock = r => { const l = clockDefs[r]; while (l.length && g.fired[l[0].id] != null) l.shift(); return l[0]; };
   if (o.parentDiv) g.diverge(Math.max(START, p.yearOf(o.parentDiv.at)), 'the World differs: ' + o.parentDiv.cause);
   if (Math.abs(p.shift) > 0.5) g.diverge(START, 'people appeared at a different time');
-  if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands);
+  if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands, o.seed);
   g.fire('start', START);
   state(p);
   return p;

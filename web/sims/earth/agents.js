@@ -30,7 +30,7 @@ const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 7
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
 
-function create(p, lands) {
+function create(p, lands, seed) {
   const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r).map(l => ({ ...l, ley: leyOf(l) }))
     .map((l, i) => ({ ...l, i, pop: 0, x: 1, stores: 0.3, crowd: 1, harvest: 1, unrest: 0, famine: 0, ruin: 0, ruinUntil: -1e9, state: -1, nb: [], lastFamine: -1e9 }));
   for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
@@ -38,7 +38,7 @@ function create(p, lands) {
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
-  return { p, L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
+  return { dice: G.Core.Dice(String(seed ?? 1)), p, L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
 }
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
@@ -64,12 +64,13 @@ const cl = (x, a = 0, b = 10) => Math.max(a, Math.min(b, x));
 const chr = l => l.char || (l.char = { hardship: 0, pride: 0, grievance: 0 });
 function newRuler(A, l, prev) {
   const c = chr(l), gen = l.gens = (l.gens || 0) + 1, inh = k => prev ? (prev.traits[k] - 5) * 0.5 : 0, R = A.p.regions[l.r];
-  const nm = SYL[(l.i * 7 + gen * 3) % 20] + SYL[(l.i * 13 + gen * 5 + 3) % 20], traits = {
-    ambition: cl(5 + c.pride * 0.6 - c.hardship * 0.2 + inh('ambition') + (prev ? Math.min(2, (A.now - prev.since) / 20) - 1 : 0)), caution: cl(4 + c.hardship * 0.6 + c.grievance * 0.2 + inh('caution') + (l.crowd > 1.02 ? 1 : 0) + (prev && prev.nerve < 5 ? 1.5 : 0)),
-    mercy: cl(5 + c.hardship * 0.3 - c.pride * 0.3 + inh('mercy') + (l.famine ? 1.5 : 0) + (l.ley - 0.3) * 2), honour: cl(5 - c.grievance * 0.3 + inh('honour')), stubborn: cl(4 + c.grievance * 0.5 + inh('stubborn')) };
-  const nerve0 = cl(7.6 + (traits.ambition - 5) * 0.2 - c.hardship * 0.3 - c.grievance * 0.2 + (l.unrest < 0.2 ? 0.4 : -1.2), 2, 10);   // born to a quiet land, or to a troubled one
-  return { name: nm[0].toUpperCase() + nm.slice(1), woman: (l.i + gen) % 2 === 0, gen, age: 28, since: A.now, nerve: nerve0, nerve0, traits,
-    skills: { war: cl(2 + c.pride), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0)), craft: cl(2 + traits.honour * 0.2), mana: R.mana != null ? cl(l.ley * 6) : 0 }, used: {}, last: 'hold', lastNote: -1e9 };
+  const dz = k => A.dice.n(k, l.i * 1000 + gen) * 1.3;                                // the part of a person that no circumstance explains
+  const nm = SYL[Math.floor(A.dice.u('n1', l.i * 1000 + gen) * 20)] + SYL[Math.floor(A.dice.u('n2', l.i * 1000 + gen) * 20)], traits = {
+    ambition: cl(5 + c.pride * 0.6 - c.hardship * 0.2 + inh('ambition') + (prev ? Math.min(2, (A.now - prev.since) / 20) - 1 : 0) + dz('amb')), caution: cl(4 + c.hardship * 0.6 + c.grievance * 0.2 + inh('caution') + (l.crowd > 1.02 ? 1 : 0) + (prev && prev.nerve < 5 ? 1.5 : 0) + dz('cau')),
+    mercy: cl(5 + c.hardship * 0.3 - c.pride * 0.3 + inh('mercy') + (l.famine ? 1.5 : 0) + (l.ley - 0.3) * 2 + dz('mer')), honour: cl(5 - c.grievance * 0.3 + inh('honour') + dz('hon')), stubborn: cl(4 + c.grievance * 0.5 + inh('stubborn') + dz('stu')) };
+  const nerve0 = cl(7.6 + (traits.ambition - 5) * 0.2 - c.hardship * 0.3 - c.grievance * 0.2 + (l.unrest < 0.2 ? 0.4 : -1.2) + dz('nerve') * 0.9, 2, 10);   // born to a quiet land, or to a troubled one
+  return { name: nm[0].toUpperCase() + nm.slice(1), woman: A.dice.u('sex', l.i * 1000 + gen) < 0.5, gen, span: Math.max(-8, Math.min(10, A.dice.n('span', l.i * 1000 + gen) * 5)), age: Math.round(20 + A.dice.u('age', l.i * 1000 + gen) * 14), since: A.now, nerve: nerve0, nerve0, traits,
+    skills: { war: cl(2 + c.pride + dz('war')), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0) + dz('rule')), craft: cl(2 + traits.honour * 0.2 + dz('craft')), mana: R.mana != null ? cl(l.ley * 6) : 0 }, used: {}, last: 'hold', lastNote: -1e9 };
 }
 const title = (s, r) => (s.lands.length >= 8 ? (r.woman ? 'Empress ' : 'Emperor ') : s.lands.length >= 3 ? (r.woman ? 'Queen ' : 'King ') : 'Chief ') + r.name;
 const useSkill = (r, k, amt, y) => { r.skills[k] = cl(r.skills[k] + amt); r.used[k] = y; };
@@ -81,7 +82,7 @@ function council(p, y, dt, s, reach) {
   // a life: age, the slow drift back to one's usual nerve, skills fading when unused, and death
   r.age += dt; r.nerve += (r.nerve0 - r.nerve) * Math.min(1, 0.12 * dt); for (const k in r.skills) if (r.skills[k] > 1 && y - (r.used[k] ?? r.since) > 15) r.skills[k] = Math.max(1, r.skills[k] - 0.03 * dt);
   t.stubborn = cl(t.stubborn + 0.02 * dt); useSkill(r, 'rule', 0.03 * dt, y);
-  if (r.age >= 50 + r.skills.rule * 1.5 + Math.max(0, p.lifeExp - 30) * 0.5 + r.skills.mana) { const old = r, big = dt <= 1 && s.lands.reduce((a, i) => a + L[i].pop, 0) > p.pop * 0.05; s.ruler = newRuler(A, cap, old);
+  if (r.age >= 50 + r.span + r.skills.rule * 1.5 + Math.max(0, p.lifeExp - 30) * 0.5 + r.skills.mana) { const old = r, big = dt <= 1 && s.lands.length >= 8; s.ruler = newRuler(A, cap, old);
     if (cap.unrest > 0.4) { cap.unrest = Math.min(1, cap.unrest + 0.25); if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies after ${Math.round(y - old.since)} years. The succession is fought over before ${title(s, s.ruler)} holds the capital`, `unrest in the capital ${Math.round(cap.unrest * 100)}% at the death`); }
     else if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies at ${Math.round(old.age)}, after ${Math.round(y - old.since)} years. ${title(s, s.ruler)} succeeds: ${sheetLine(s.ruler)}`, 'made by the land\'s character and by the ruler before');
     return council(p, y, 0, s, reach); }
@@ -94,7 +95,7 @@ function council(p, y, dt, s, reach) {
   if (R.mana != null) opts.push({ k: 'train', label: 'found schools to train the core', u: 0.3 + cap.ley * 0.6 + r.skills.mana * 0.04 - unrest * 0.5 });
   opts.sort((a, b) => b.u - a.u); const four = opts.slice(0, 4), k = Math.min(four.length - 1, Math.floor((10 - Math.round(r.nerve)) / 3)), pick = four[k];
   s.choice = pick.k; r.options = four.map((o, i) => (i === k ? '▶ ' : '') + o.label); r.last = pick.label; r.wise = k === 0;
-  if (k > 0 && dt <= 1 && pop > p.pop * 0.04 && !(r.noted || (r.noted = {}))[pick.k]) { r.noted[pick.k] = 1; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
+  if (k > 0 && dt <= 1 && s.lands.length >= 8 && !r.noted) { r.noted = true; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
   r.lastKey = pick.k;
   if (pick.k === 'hold') { for (const i of s.lands) L[i].unrest *= Math.pow(0.93, dt); }
   else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
@@ -122,7 +123,8 @@ function tick(p, y, dt) {
       l.x += (1 - l.x) * Math.min(1, 0.03 * dt);                                             // newcomers settle in; the land adjusts
       l.pop = R.pop * l.w / W;
       l.ruin = y < l.ruinUntil ? l.ruin : 0;
-      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin);
+      // weather: a region's good and bad years (about one year in twenty is a tenth short), and each land's own luck
+      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * buffer : 0));
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
       l.unrest *= Math.pow(0.9, dt);
@@ -133,7 +135,7 @@ function tick(p, y, dt) {
         const dead = loss(p, y, l, Math.min(0.25, 0.25 * short), 3, 60);
         const to = l.nb.map(j => L[j]).filter(n => n.pop > 0).sort((a, b) => a.crowd - b.crowd)[0], share = Math.min(0.1, 0.3 * short);
         if (to && to.crowd < l.crowd) { const moved = share * l.pop; if (to.r === l.r) { to.x += Math.min(0.15, share * l.x * l.pop / Math.max(1, to.pop)); } l.x *= 1 - share; to.unrest = Math.min(1, to.unrest + 0.1 + share); 
-          if (l.pop > 2e4 && l.pop > p.pop * 0.01) note(p, y, '🥀', `Famine in ${landName(l)}` + (dead ? `: about ${G.People.fmtPop(dead)} die` : '') + `. About ${G.People.fmtPop(moved)} people leave for ${landName(to)}`, `harvest ${Math.round(l.harvest * 100)}% of normal, stores empty, ${Math.round(short * 100)}% short of food`, l.pop > p.pop * 0.03); }
+          if (l.pop > 2e4 && l.pop > p.pop * 0.02) note(p, y, '🥀', `Famine in ${landName(l)}` + (dead ? `: about ${G.People.fmtPop(dead)} die` : '') + `. About ${G.People.fmtPop(moved)} people leave for ${landName(to)}`, `harvest ${Math.round(l.harvest * 100)}% of normal, stores empty, ${Math.round(short * 100)}% short of food`, l.pop > p.pop * 0.03); }
         epidemic(p, y, l, 'famine and flight');
       }
     }
@@ -168,7 +170,7 @@ function tick(p, y, dt) {
     let best = null;
     for (const i of a.lands) for (const j of L[i].nb) { const l = L[j]; if (l.state === a.id || l.state < 0 || l.pop <= 0 || D(A, c, l) > reach || y - (l.freeSince ?? -1e9) < 40 || y - (l.takenAt ?? -1e9) < 10) continue;
       // the attacker's strength fades with distance from its capital
-      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * (1 + a.ruler.skills.war * 0.04) * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
+      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * (1 + a.ruler.skills.war * 0.04) * (1 + 0.1 * A.dice.n('battle', y * 200 + a.id)) * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
       if (peace && b.tech > 3) continue;
       const motive = 2 * hungry + l.unrest * 0.8 + (ratio > 3 ? 0.35 : 0) + (l.crowd < 0.85 ? 0.2 : 0); if (motive < 0.3) continue;
       const score = motive * Math.min(ratio, 5); if (!best || score > best.score) best = { l, b, ratio, motive, score, hungry }; }

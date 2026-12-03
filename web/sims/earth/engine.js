@@ -45,7 +45,7 @@ function step(E) {
     }
   } else if (who === 'world') {
     const W = E.W, t0 = W.t; G.World.step(W); applyRules(E, 'world', W, t0 - W.NOW, W.t - W.NOW);
-    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { prevent: p.prevent, parentDiv: W.g.div, lands: E.o.lands }); }
+    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { prevent: p.prevent, parentDiv: W.g.div, lands: E.o.lands, seed: E.o.seed }); }
   } else {
     const P = E.P, y0 = P.y; G.People.step(P); applyRules(E, 'people', P, y0, P.y);
   }

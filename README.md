@@ -53,6 +53,9 @@ built from measured data. There is no invented content and there are no gameplay
   honour, stubbornness) and skills (war, rule, craft, mana). Each year the ruler weighs up to four options and
   nerve decides which is taken. Rulers age, die and are succeeded; each land has a character (hardship, pride,
   grievance) made by its own history, which shapes the rulers it produces.
+- A little chance (`Dice` in `core.js`, seeded by the Dice setting): individual rulers' traits, nerve, skills and
+  lifespans; yearly weather (a few percent of harvest); the fall of evenly matched wars. Nothing else is random,
+  and the same seed gives the same history.
 - After today there is no record: the run follows published projections only.
 - `engine.js` interleaves the three (a child never passes its parent); `sim-worker.js` runs it off the main
   thread; `rules.js` + `vocab.js` are the in-app "what if" rule language.

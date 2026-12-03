@@ -68,5 +68,13 @@ function Graph(sim, defs, o) {
 // a dip that recovers: 1 before the event, falling by `depth` over `onset`, recovering with time constant `rec`
 function dip(dt, depth, onset, rec) { if (dt < 0) return 1; const down = Math.min(1, dt / Math.max(1e-9, onset)); return 1 - depth * down * Math.exp(-Math.max(0, dt - onset) / rec); }
 
-G.Core = { Graph, interp, dip };
+// A LITTLE CHANCE. Causes still decide what happens; the dice only add the small differences that no cause explains:
+// one person's temper, a good or bad summer, which way an even fight falls. The same dice number always gives the
+// same history.
+function Dice(seed) {
+  const h = s => { let x = 2166136261 >>> 0; for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } x ^= x >>> 15; x = Math.imul(x, 2246822519); x ^= x >>> 13; return (x >>> 0) / 4294967296; };
+  const u = (k, i) => h(seed + '|' + k + '|' + i);
+  return { u, n: (k, i) => (u(k, i) + u(k + '~', i) + u(k + '^', i) - 1.5) * 2 };      // n: roughly bell-shaped, about -3..3, mostly within 1
+}
+G.Core = { Graph, interp, dip, Dice };
 })(typeof window !== 'undefined' ? window : self);
