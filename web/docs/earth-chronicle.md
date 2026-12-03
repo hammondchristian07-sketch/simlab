@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-03 05:39 UTC from commit 41f34c6._
+_Generated 2026-12-03 23:21 UTC from commit 7580cea._
 
 ## Universe
 
@@ -168,1040 +168,1801 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 291,366 of the people** 🌽 Farming begins independently in Mexico: maize, beans and squash
 - **year 291,366 of the people** 🍌 Farming begins independently in the New Guinea highlands: taro and bananas
 - **year 292,350 of the people** 🏛️ The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts
-- **year 292,480 of the people** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
-- **year 292,676 of the people** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
-- **year 292,676 of the people** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
-- **year 292,937 of the people** 🏛️ Planned cities with drains and standard weights rise along the Indus
-- **year 292,963 of the people** 🔺 The Great Pyramid of Giza is completed
-- **year 293,279 of the people** 👑 Chief Moim of the state centred on what is now India dies at 58, after 29 years. Chief Luel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,310 of the people** 👑 Chief Luel of the state centred on what is now India dies at 59, after 31 years. Chief Anye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,341 of the people** 👑 Chief Anye of the state centred on what is now India dies at 59, after 31 years. Chief Shesa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,372 of the people** 👑 Chief Shesa of the state centred on what is now India dies at 59, after 31 years. Chief Elim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,404 of the people** 👑 Chief Elim of the state centred on what is now India dies at 60, after 32 years. Chief Harel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,436 of the people** 👑 Chief Harel of the state centred on what is now India dies at 60, after 32 years. Chief Kaye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,468 of the people** 👑 Chief Kaye of the state centred on what is now India dies at 60, after 32 years. Chief Tensa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,500 of the people** 👑 Chief Tensa of the state centred on what is now India dies at 60, after 32 years. Chief Veim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,532 of the people** 👑 Chief Veim of the state centred on what is now India dies at 60, after 32 years. Chief Imel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,560 of the people** 🤝 The state centred on what is now Libya and the state centred on what is now Iraq ally against the state centred on what is now Egypt
-- **year 293,564 of the people** 👑 Chief Imel of the state centred on what is now India dies at 60, after 32 years. Chief Koye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,589 of the people** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
-- **year 293,596 of the people** 👑 Chief Koye of the state centred on what is now India dies at 60, after 32 years. Chief Tusa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,618 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 293,628 of the people** 👑 Chief Tusa of the state centred on what is now India dies at 60, after 32 years. Chief Osim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,660 of the people** 👑 Chief Osim of the state centred on what is now India dies at 60, after 32 years. Chief Riel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,668 of the people** 🤝 The kingdom centred on what is now Iraq and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 293,692 of the people** 👑 Chief Riel of the state centred on what is now India dies at 60, after 32 years. Chief Saye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,711 of the people** 🤝 The state centred on what is now Libya and the kingdom centred on what is now Iraq ally against the state centred on what is now Egypt
-- **year 293,724 of the people** 👑 Chief Saye of the state centred on what is now India dies at 60, after 32 years. Chief Dorsa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,756 of the people** 👑 Chief Dorsa of the state centred on what is now India dies at 60, after 32 years. Chief Baim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,788 of the people** 👑 Chief Baim of the state centred on what is now India dies at 60, after 32 years. Chief Rael succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,820 of the people** 👑 Chief Rael of the state centred on what is now India dies at 60, after 32 years. Chief Niye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,850 of the people** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
-- **year 293,850 of the people** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
-- **year 293,852 of the people** 👑 Chief Niye of the state centred on what is now India dies at 60, after 32 years. Chief Yesa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,853 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 293,853 of the people** 🤝 The state centred on what is now Jordan and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 293,855 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 293,882 of the people** 👑 Chief Immo of the state centred on what is now China dies at 59, after 30 years. Chief Kodor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 293,884 of the people** 👑 Chief Yesa of the state centred on what is now India dies at 60, after 32 years. Chief Moim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,904 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 293,914 of the people** 👑 Chief Kodor of the state centred on what is now China dies at 60, after 32 years. Chief Tuko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 293,916 of the people** 👑 Chief Moim of the state centred on what is now India dies at 60, after 32 years. Chief Luel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,946 of the people** 👑 Chief Tuko of the state centred on what is now China dies at 60, after 32 years. Chief Oshar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 293,948 of the people** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
-- **year 293,948 of the people** 👑 Chief Luel of the state centred on what is now India dies at 60, after 32 years. Chief Anye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 293,979 of the people** 👑 Chief Oshar of the state centred on what is now China dies at 61, after 33 years. Chief Rimo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 293,980 of the people** 👑 Chief Anye of the state centred on what is now India dies at 60, after 32 years. Chief Shesa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,004 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,006 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,012 of the people** 👑 Chief Shesa of the state centred on what is now India dies at 60, after 32 years. Chief Elim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,012 of the people** 👑 Chief Rimo of the state centred on what is now China dies at 61, after 33 years. Chief Sador succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,044 of the people** 👑 Queen Elim of the kingdom centred on what is now India dies at 60, after 32 years. King Harel succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,045 of the people** 👑 Chief Sador of the state centred on what is now China dies at 61, after 33 years. Chief Dorko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,055 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,076 of the people** 👑 King Harel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Kaye succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,078 of the people** 👑 Chief Dorko of the state centred on what is now China dies at 61, after 33 years. Chief Bahar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,108 of the people** 👑 Queen Kaye of the kingdom centred on what is now India dies at 60, after 32 years. King Tensa succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 2
-- **year 294,111 of the people** 👑 Chief Bahar of the state centred on what is now China dies at 61, after 33 years. Chief Ramo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,140 of the people** 👑 King Tensa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Veim succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,144 of the people** 👑 Chief Ramo of the state centred on what is now China dies at 61, after 33 years. Chief Nidor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,155 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,157 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,172 of the people** 👑 Queen Veim of the kingdom centred on what is now India dies at 60, after 32 years. King Imel succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,177 of the people** 👑 Chief Nidor of the state centred on what is now China dies at 61, after 33 years. Chief Yeko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,195 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,204 of the people** 👑 King Imel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Koye succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,206 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,210 of the people** 👑 Chief Yeko of the state centred on what is now China dies at 61, after 33 years. Chief Mohar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,236 of the people** 👑 Queen Koye of the kingdom centred on what is now India dies at 60, after 32 years. King Tusa succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,243 of the people** 👑 Chief Mohar of the state centred on what is now China dies at 61, after 33 years. Chief Lumo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,268 of the people** 👑 King Tusa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Osim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,276 of the people** 👑 Chief Lumo of the state centred on what is now China dies at 61, after 33 years. Chief Andor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,300 of the people** 👑 Queen Osim of the kingdom centred on what is now India dies at 60, after 32 years. King Riel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,304 of the people** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
-- **year 294,306 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,308 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,309 of the people** 👑 Chief Andor of the state centred on what is now China dies at 61, after 33 years. Chief Sheko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,332 of the people** 👑 King Riel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Saye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,342 of the people** 👑 Chief Sheko of the state centred on what is now China dies at 61, after 33 years. Chief Elhar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,346 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,357 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,364 of the people** 👑 Queen Saye of the kingdom centred on what is now India dies at 60, after 32 years. King Dorsa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,375 of the people** 👑 Chief Elhar of the state centred on what is now China dies at 61, after 33 years. Chief Harmo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,396 of the people** 👑 King Dorsa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Baim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,408 of the people** 👑 King Harmo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Kador succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,408 of the people** 🤝 The state centred on what is now Japan and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 294,421 of the people** ⚔️ War: Queen Kador of the kingdom centred on what is now China takes what is now South Korea, ending the state there. About 415,000 die
-- **year 294,421 of the people** ☠️ Disease follows war in what is now South Korea and spreads to its neighbours: about 177,000 die
-- **year 294,428 of the people** 👑 Queen Baim of the kingdom centred on what is now India dies at 60, after 32 years. King Rael succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,441 of the people** 👑 Queen Kador of the kingdom centred on what is now China dies at 61, after 33 years. King Tenko succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 294,457 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,459 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,460 of the people** 👑 King Rael of the kingdom centred on what is now India dies at 60, after 32 years. Queen Niye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,474 of the people** 👑 King Tenko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Vehar succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 294,486 of the people** 🏯 China is unified under one emperor (the Qin, then the Han)
-- **year 294,492 of the people** 👑 Queen Niye of the kingdom centred on what is now India dies at 60, after 32 years. King Yesa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,497 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,507 of the people** 👑 Queen Vehar of the kingdom centred on what is now China dies at 61, after 33 years. King Immo succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 294,508 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,524 of the people** 👑 King Yesa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Moim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,540 of the people** 👑 King Immo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Kodor succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,545 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Iraq
-- **year 294,549 of the people** ⚔️ War: Queen Moim of the kingdom centred on what is now India takes what is now Bangladesh, ending the state there. About 544,000 die
-- **year 294,549 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 737,000 die
-- **year 294,550 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 294,550 of the people** 🤝 The state centred on what is now Ukraine and the state centred on what is now Pakistan ally against the kingdom centred on what is now Iraq
-- **year 294,553 of the people** 🥀 Famine in what is now Bangladesh: about 84,000 die. About 101,000 people leave for what is now India
-- **year 294,556 of the people** 👑 Queen Moim of the kingdom centred on what is now India dies at 60, after 32 years. King Luel succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 2
-- **year 294,559 of the people** 🤝 The state centred on what is now Japan and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 294,573 of the people** 👑 Queen Kodor of the kingdom centred on what is now China dies at 61, after 33 years. King Tuko succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,588 of the people** 👑 King Luel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Anye succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 2
-- **year 294,606 of the people** 👑 King Tuko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Oshar succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,608 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,610 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,612 of the people** 🏛️ Rome rules the whole Mediterranean. Rome and Han China each hold about 60 million people
-- **year 294,620 of the people** 👑 Queen Anye of the kingdom centred on what is now India dies at 60, after 32 years. King Shesa succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 2
-- **year 294,639 of the people** 👑 Queen Oshar of the kingdom centred on what is now China dies at 61, after 33 years. King Rimo succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,648 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,650 of the people** ✝️ Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers' faith becomes Christianity
-- **year 294,652 of the people** 👑 King Shesa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Elim succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 2
-- **year 294,659 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,672 of the people** 👑 King Rimo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Sador succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 294,684 of the people** 👑 Queen Elim of the kingdom centred on what is now India dies at 60, after 32 years. King Harel succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,699 of the people** 📄 Paper-making is recorded at the Han court
-- **year 294,701 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 294,701 of the people** 🤝 The state centred on what is now Ukraine and the state centred on what is now Pakistan ally against the kingdom centred on what is now Iraq
-- **year 294,705 of the people** 👑 Queen Sador of the kingdom centred on what is now China dies at 61, after 33 years. King Dorko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,716 of the people** 👑 King Harel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Kaye succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,738 of the people** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
-- **year 294,738 of the people** 👑 King Dorko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Bahar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,743 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Iraq
-- **year 294,748 of the people** 👑 Queen Kaye of the kingdom centred on what is now India dies at 60, after 32 years. King Tensa succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 2
-- **year 294,759 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,761 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,771 of the people** 👑 Queen Bahar of the kingdom centred on what is now China dies at 61, after 33 years. King Ramo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,780 of the people** 👑 King Tensa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Veim succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,799 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,804 of the people** 👑 King Ramo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Nidor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,810 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,812 of the people** 👑 Queen Veim of the kingdom centred on what is now India dies at 60, after 32 years. King Imel succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,837 of the people** 👑 Queen Nidor of the kingdom centred on what is now China dies at 61, after 33 years. King Yeko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,844 of the people** 👑 King Imel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Koye succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,852 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 294,852 of the people** 🤝 The state centred on what is now Ukraine and the state centred on what is now Pakistan ally against the kingdom centred on what is now Iraq
-- **year 294,870 of the people** 👑 King Yeko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Mohar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,876 of the people** 👑 Queen Koye of the kingdom centred on what is now India dies at 60, after 32 years. King Tusa succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 294,903 of the people** 👑 Queen Mohar of the kingdom centred on what is now China dies at 61, after 33 years. King Lumo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,908 of the people** 👑 King Tusa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Osim succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 294,910 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 294,912 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 294,936 of the people** 👑 King Lumo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Andor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,940 of the people** 👑 Queen Osim of the kingdom centred on what is now India dies at 60, after 32 years. King Riel succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 294,950 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 294,961 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 294,969 of the people** 👑 Queen Andor of the kingdom centred on what is now China dies at 61, after 33 years. King Sheko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 294,972 of the people** 👑 King Riel of the kingdom centred on what is now India dies at 60, after 32 years. Queen Saye succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 294,985 of the people** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
-- **year 294,988 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Iraq
-- **year 295,002 of the people** 👑 King Sheko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Elhar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,003 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
-- **year 295,004 of the people** 👑 Queen Saye of the kingdom centred on what is now India dies at 60, after 32 years. King Dorsa succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,035 of the people** 👑 Queen Elhar of the kingdom centred on what is now China dies at 61, after 33 years. King Harmo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,036 of the people** 👑 King Dorsa of the kingdom centred on what is now India dies at 60, after 32 years. Queen Baim succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,041 of the people** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
-- **year 295,061 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 295,063 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 295,068 of the people** 👑 Queen Baim of the kingdom centred on what is now India dies at 60, after 32 years. King Rael succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,068 of the people** 👑 King Harmo of the kingdom centred on what is now China dies at 61, after 33 years. Queen Kador succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,100 of the people** 👑 Emperor Rael of the empire centred on what is now India dies at 60, after 32 years. Empress Niye succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,101 of the people** 👑 Queen Kador of the kingdom centred on what is now China dies at 61, after 33 years. King Tenko succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,101 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Germany ally against the empire centred on what is now Italy
-- **year 295,112 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 295,132 of the people** 👑 Empress Niye of the empire centred on what is now India dies at 60, after 32 years. Emperor Yesa succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,134 of the people** 👑 King Tenko of the kingdom centred on what is now China dies at 61, after 33 years. Queen Vehar succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,139 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Iraq
-- **year 295,154 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the kingdom centred on what is now China
-- **year 295,164 of the people** 👑 Emperor Yesa of the empire centred on what is now India dies at 60, after 32 years. Empress Moim succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 2
-- **year 295,167 of the people** 👑 Empress Vehar of the empire centred on what is now China dies at 61, after 33 years. Emperor Immo succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 295,196 of the people** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
-- **year 295,196 of the people** 👑 Empress Moim of the empire centred on what is now India dies at 60, after 32 years. Emperor Luel succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,200 of the people** 👑 Emperor Immo of the empire centred on what is now China dies at 61, after 33 years. Empress Kodor succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 295,212 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 295,214 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 295,228 of the people** 👑 Emperor Luel of the empire centred on what is now India dies at 60, after 32 years. Empress Anye succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,233 of the people** 👑 Empress Kodor of the empire centred on what is now China dies at 61, after 33 years. Emperor Tuko succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 295,260 of the people** 👑 Empress Anye of the empire centred on what is now India dies at 60, after 32 years. Emperor Shesa succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,263 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 295,266 of the people** 👑 Emperor Tuko of the empire centred on what is now China dies at 61, after 33 years. Empress Oshar succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,292 of the people** 👑 Emperor Shesa of the empire centred on what is now India dies at 60, after 32 years. Empress Elim succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,299 of the people** 👑 Empress Oshar of the empire centred on what is now China dies at 61, after 33 years. Emperor Rimo succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,305 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 295,324 of the people** 👑 Empress Elim of the empire centred on what is now India dies at 60, after 32 years. Emperor Harel succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,332 of the people** 👑 Emperor Rimo of the empire centred on what is now China dies at 61, after 33 years. Empress Sador succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,356 of the people** 👑 Emperor Harel of the empire centred on what is now India dies at 60, after 32 years. Empress Kaye succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 2
-- **year 295,363 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 295,365 of the people** 👑 Empress Sador of the empire centred on what is now China dies at 61, after 33 years. Emperor Dorko succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,365 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 295,388 of the people** 👑 Empress Kaye of the empire centred on what is now India dies at 60, after 32 years. Emperor Tensa succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,398 of the people** 👑 Emperor Dorko of the empire centred on what is now China dies at 61, after 33 years. Empress Bahar succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,414 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 295,420 of the people** 👑 Emperor Tensa of the empire centred on what is now India dies at 60, after 32 years. Empress Veim succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,431 of the people** 👑 Empress Bahar of the empire centred on what is now China dies at 61, after 33 years. Emperor Ramo succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,452 of the people** 👑 Empress Veim of the empire centred on what is now India dies at 60, after 32 years. Emperor Imel succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 2
-- **year 295,456 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 295,464 of the people** 👑 Emperor Ramo of the empire centred on what is now China dies at 61, after 33 years. Empress Nidor succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 3
-- **year 295,484 of the people** 👑 Emperor Imel of the empire centred on what is now India dies at 60, after 32 years. Empress Koye succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,497 of the people** 👑 Empress Nidor of the empire centred on what is now China dies at 61, after 33 years. Emperor Yeko succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,514 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 295,516 of the people** 👑 Empress Koye of the empire centred on what is now India dies at 60, after 32 years. Emperor Tusa succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,516 of the people** 🤝 The state centred on what is now Syria and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 295,530 of the people** 👑 Emperor Yeko of the empire centred on what is now China dies at 61, after 33 years. Empress Mohar succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 3
-- **year 295,540 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Italy ally against the kingdom centred on what is now Egypt
-- **year 295,540 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
-- **year 295,548 of the people** 👑 Emperor Tusa of the empire centred on what is now India dies at 60, after 32 years. Empress Osim succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,563 of the people** 👑 Empress Mohar of the empire centred on what is now China dies at 61, after 33 years. Emperor Lumo succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 3, mana 3
-- **year 295,580 of the people** 👑 Empress Osim of the empire centred on what is now India dies at 60, after 32 years. Emperor Riel succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 2
-- **year 295,590 of the people** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
-- **year 295,592 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now France ally against the empire centred on what is now Italy
-- **year 295,592 of the people** 🤝 The state centred on what is now Ukraine and the empire centred on what is now Italy ally against the empire centred on what is now Germany
-- **year 295,592 of the people** 🤝 The kingdom centred on what is now DR Congo and the state centred on what is now Nigeria ally against the kingdom centred on what is now Egypt
-- **year 295,596 of the people** 👑 Emperor Lumo of the empire centred on what is now China dies at 61, after 33 years. Empress Andor succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,596 of the people** 🤝 The empire centred on what is now India and the state centred on what is now Japan ally against the empire centred on what is now China
-- **year 295,598 of the people** 👑 Emperor Yean of the empire centred on what is now Germany dies at 61, after 33 years. Empress Mora succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 3
-- **year 295,602 of the people** ⚔️ War: Emperor Riel of the empire centred on what is now India takes what is now Iran from the state centred on what is now Armenia. About 973,000 die
-- **year 295,602 of the people** ☠️ Disease follows war in what is now Iran and spreads to its neighbours: about 716,000 die
-- **year 295,606 of the people** 🤝 The empire centred on what is now Tanzania and the kingdom centred on what is now Nigeria ally against the empire centred on what is now Egypt
-- **year 295,607 of the people** ⚔️ War: Empress Andor of the empire centred on what is now China takes what is now Russia, ending the state there. About 2.4 million die
-- **year 295,607 of the people** ☠️ Disease follows war in what is now Russia and spreads to its neighbours: about 761,000 die
-- **year 295,610 of the people** 🥀 Famine in what is now Russia: about 292,000 die. About 351,000 people leave for what is now Kazakhstan
-- **year 295,610 of the people** 🤝 The state centred on what is now Ivory Coast and the kingdom centred on what is now Nigeria ally against the empire centred on what is now France
-- **year 295,612 of the people** 👑 Emperor Riel of the empire centred on what is now India dies at 60, after 32 years. Empress Saye succeeds: nerve 9; much ambition, little caution; war 4, rule 3, craft 3, mana 2
-- **year 295,616 of the people** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
-- **year 295,617 of the people** 🤝 The state centred on what is now Gambia and the empire centred on what is now Nigeria ally against the empire centred on what is now France
-- **year 295,621 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now Egypt ally against the empire centred on what is now Italy
-- **year 295,624 of the people** ⚔️ War: Empress Saye of the empire centred on what is now India takes what is now Pakistan, ending the state there. About 1.3 million die
-- **year 295,629 of the people** 👑 Empress Andor of the empire centred on what is now China dies at 61, after 33 years. Emperor Sheko succeeds: nerve 9; much ambition, little caution; war 4, rule 3, craft 3, mana 3
-- **year 295,631 of the people** 👑 Empress Mora of the empire centred on what is now Germany dies at 61, after 33 years. Emperor Luos succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 3
-- **year 295,637 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 295,644 of the people** 👑 Empress Saye of the empire centred on what is now India dies at 60, after 32 years. Emperor Dorsa succeeds: nerve 9; much ambition, little caution; war 6, rule 3, craft 3, mana 2
-- **year 295,644 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 295,648 of the people** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
-- **year 295,662 of the people** 👑 Emperor Sheko of the empire centred on what is now China dies at 61, after 33 years. Empress Elhar succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,664 of the people** 👑 Emperor Luos of the empire centred on what is now Germany dies at 61, after 33 years. Empress Anten succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 3
-- **year 295,673 of the people** 🤝 The state centred on what is now United Kingdom and the empire centred on what is now Italy ally against the empire centred on what is now Germany
-- **year 295,675 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 295,675 of the people** 🤝 The state centred on what is now Namibia and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 295,676 of the people** 👑 Emperor Dorsa of the empire centred on what is now India dies at 60, after 32 years. Empress Baim succeeds: nerve 9; much ambition, little caution, little mercy; war 6, rule 3, craft 3, mana 2
-- **year 295,676 of the people** ⚔️ War: Empress Anten of the empire centred on what is now Germany takes what is now Ukraine, ending the state there. About 396,000 die
-- **year 295,676 of the people** ☠️ Disease follows war in what is now Ukraine and spreads to its neighbours: about 509,000 die
-- **year 295,680 of the people** 🥀 Famine in what is now Ukraine: about 150,000 die. About 180,000 people leave for what is now Moldova
-- **year 295,681 of the people** ✊ What is now Ukraine breaks away from the empire centred on what is now Germany
-- **year 295,682 of the people** 🎭 Empress Anten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,695 of the people** 👑 Empress Elhar of the empire centred on what is now China dies at 61, after 33 years. Emperor Harmo succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,699 of the people** 👑 Empress Anten of the empire centred on what is now Germany dies at 63, after 35 years. Emperor Shean succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,704 of the people** 🤝 The state centred on what is now Namibia and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 295,708 of the people** 👑 Empress Baim of the empire centred on what is now India dies at 60, after 32 years. Emperor Rael succeeds: nerve 9; much ambition, little caution, little mercy; war 6, rule 3, craft 3, mana 2
-- **year 295,722 of the people** ⚔️ War: Emperor Shean of the empire centred on what is now Germany takes what is now Ukraine, ending the state there. About 368,000 die
-- **year 295,722 of the people** ☠️ Disease follows war in what is now Ukraine and spreads to its neighbours: about 539,000 die
-- **year 295,728 of the people** 👑 Emperor Harmo of the empire centred on what is now China dies at 61, after 33 years. Empress Kador succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,731 of the people** ⚔️ War: Empress Kador of the empire centred on what is now China takes what is now Indonesia from the state centred on what is now Timor-Leste. About 1.8 million die
-- **year 295,731 of the people** ☠️ Disease follows war in what is now Indonesia and spreads to its neighbours: about 440,000 die
-- **year 295,732 of the people** 👑 Emperor Shean of the empire centred on what is now Germany dies at 61, after 33 years. Empress Elra succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,740 of the people** 👑 Emperor Rael of the empire centred on what is now India dies at 60, after 32 years. Empress Niye succeeds: nerve 9; much ambition, little caution, little mercy; war 7, rule 3, craft 3, mana 2
-- **year 295,743 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now France ally against the empire centred on what is now Italy
-- **year 295,747 of the people** 🤝 The state centred on what is now Japan and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 295,761 of the people** 👑 Empress Kador of the empire centred on what is now China dies at 61, after 33 years. Emperor Tenko succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,765 of the people** 👑 Empress Elra of the empire centred on what is now Germany dies at 61, after 33 years. Emperor Haros succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3, mana 3
-- **year 295,765 of the people** ⚔️ War: Empress Niye of the empire centred on what is now India takes what is now Ethiopia, ending the state there. About 1.7 million die
-- **year 295,765 of the people** ☠️ Disease follows war in what is now Ethiopia and spreads to its neighbours: about 474,000 die
-- **year 295,768 of the people** 🥀 Famine in what is now Ethiopia: about 128,000 die. About 154,000 people leave for what is now Yemen
-- **year 295,768 of the people** ✊ What is now Ethiopia breaks away from the empire centred on what is now India
-- **year 295,769 of the people** 🎭 Empress Niye of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 295,772 of the people** 👑 Empress Niye of the empire centred on what is now India dies at 60, after 32 years. Emperor Yesa succeeds: nerve 9; much ambition, little caution, little mercy; war 7, rule 3, craft 3, mana 2
+- **year 292,363 of the people** ☠️ Disease follows famine and flight in what is now Iraq and spreads to its neighbours: about 71,000 die
+- **year 292,368 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 52,000 die
+- **year 292,369 of the people** 🥀 Famine in what is now China: about 114,000 die. About 137,000 people leave for what is now Myanmar
+- **year 292,377 of the people** 🥀 Famine in what is now Japan: about 24,000 die. About 29,000 people leave for what is now North Korea
+- **year 292,379 of the people** 🥀 Famine in what is now China: about 131,000 die. About 158,000 people leave for what is now Bhutan
+- **year 292,403 of the people** ☠️ Disease follows famine and flight in what is now Afghanistan and spreads to its neighbours: about 79,000 die
+- **year 292,415 of the people** 🥀 Famine in what is now Egypt: about 15,000 die. About 18,000 people leave for what is now Cyprus
+- **year 292,415 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 76,000 die
+- **year 292,419 of the people** 🥀 Famine in what is now India: about 97,000 die. About 117,000 people leave for what is now Bangladesh
+- **year 292,419 of the people** 🥀 Famine in what is now Iran: about 23,000 die. About 27,000 people leave for what is now Uzbekistan
+- **year 292,434 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 142,000 die
+- **year 292,445 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 52,000 die
+- **year 292,459 of the people** 🥀 Famine in what is now Indonesia: about 15,000 die. About 18,000 people leave for what is now Australia
+- **year 292,459 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 46,000 die
+- **year 292,461 of the people** 🥀 Famine in what is now Türkiye: about 12,000 die. About 14,000 people leave for what is now Cyprus
+- **year 292,461 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Syria ally against the state centred on what is now Iraq
+- **year 292,467 of the people** 🥀 Famine in what is now Sudan: about 10,000 die. About 12,000 people leave for what is now Ethiopia
+- **year 292,467 of the people** 🥀 Famine in what is now Algeria: about 11,000 die. About 13,000 people leave for what is now Mali
+- **year 292,482 of the people** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
+- **year 292,490 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 36,000 die
+- **year 292,496 of the people** 🥀 Famine in what is now China: about 162,000 die. About 194,000 people leave for what is now Myanmar
+- **year 292,496 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 350,000 die
+- **year 292,549 of the people** 🥀 Famine in what is now Türkiye: about 14,000 die. About 17,000 people leave for what is now Cyprus
+- **year 292,549 of the people** ☠️ Disease follows famine and flight in what is now Türkiye and spreads to its neighbours: about 50,000 die
+- **year 292,551 of the people** 🥀 Famine in what is now Algeria: about 14,000 die. About 17,000 people leave for what is now Spain
+- **year 292,553 of the people** ☠️ Disease follows famine and flight in what is now Afghanistan and spreads to its neighbours: about 84,000 die
+- **year 292,569 of the people** 🥀 Famine in what is now Pakistan: about 18,000 die. About 21,000 people leave for what is now Tajikistan
+- **year 292,569 of the people** 🥀 Famine in what is now Iran: about 17,000 die. About 20,000 people leave for what is now Turkmenistan
+- **year 292,578 of the people** 🥀 Famine in what is now Russia: about 27,000 die. About 32,000 people leave for what is now Kazakhstan
+- **year 292,578 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 52,000 die
+- **year 292,600 of the people** ☠️ Disease follows famine and flight in what is now Yemen and spreads to its neighbours: about 48,000 die
+- **year 292,619 of the people** 🥀 Famine in what is now India: about 78,000 die. About 94,000 people leave for what is now Sri Lanka
+- **year 292,619 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 286,000 die
+- **year 292,619 of the people** 🥀 Famine in what is now Pakistan: about 39,000 die. About 46,000 people leave for what is now Uzbekistan
+- **year 292,631 of the people** 🥀 Famine in what is now Japan: about 27,000 die. About 32,000 people leave for what is now Taiwan
+- **year 292,631 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 71,000 die
+- **year 292,632 of the people** 🥀 Famine in what is now China: about 106,000 die. About 127,000 people leave for what is now Myanmar
+- **year 292,648 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 42,000 die
+- **year 292,660 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Syria ally against the state centred on what is now Iraq
+- **year 292,664 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 39,000 die
+- **year 292,674 of the people** 🥀 Famine in what is now Russia: about 21,000 die. About 25,000 people leave for what is now Mongolia
+- **year 292,674 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 52,000 die
+- **year 292,681 of the people** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
+- **year 292,681 of the people** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
+- **year 292,689 of the people** 🥀 Famine in what is now Algeria: about 11,000 die. About 13,000 people leave for what is now Spain
+- **year 292,689 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 66,000 die
+- **year 292,727 of the people** ☠️ Disease follows famine and flight in what is now Afghanistan and spreads to its neighbours: about 94,000 die
+- **year 292,731 of the people** 🥀 Famine in what is now China: about 194,000 die. About 233,000 people leave for what is now Myanmar
+- **year 292,731 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 394,000 die
+- **year 292,732 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 47,000 die
+- **year 292,749 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 292,789 of the people** ☠️ Disease follows famine and flight in what is now Saudi Arabia and spreads to its neighbours: about 90,000 die
+- **year 292,790 of the people** 🥀 Famine in what is now Egypt: about 15,000 die. About 18,000 people leave for what is now Cyprus
+- **year 292,790 of the people** 🤝 The state centred on what is now Egypt and the state centred on what is now Iraq ally against the state centred on what is now Türkiye
+- **year 292,824 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 41,000 die
+- **year 292,840 of the people** 🥀 Famine in what is now India: about 83,000 die. About 99,000 people leave for what is now Pakistan
+- **year 292,840 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 318,000 die
+- **year 292,852 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 292,859 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 51,000 die
+- **year 292,870 of the people** 🥀 Famine in what is now Russia: about 13,000 die. About 15,000 people leave for what is now Mongolia
+- **year 292,870 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 57,000 die
+- **year 292,871 of the people** 🥀 Famine in what is now Egypt: about 22,000 die. About 26,000 people leave for what is now Libya
+- **year 292,871 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 92,000 die
+- **year 292,884 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 79,000 die
+- **year 292,884 of the people** 🤝 The state centred on what is now Azerbaijan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 292,902 of the people** 🤝 The state centred on what is now Saudi Arabia and the state centred on what is now Jordan ally against the state centred on what is now Iraq
+- **year 292,920 of the people** 🥀 Famine in what is now India: about 133,000 die. About 159,000 people leave for what is now Sri Lanka
+- **year 292,920 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 341,000 die
+- **year 292,920 of the people** 🥀 Famine in what is now Pakistan: about 53,000 die. About 64,000 people leave for what is now Uzbekistan
+- **year 292,920 of the people** 🥀 Famine in what is now Iran: about 18,000 die. About 22,000 people leave for what is now Uzbekistan
+- **year 292,941 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 43,000 die
+- **year 292,944 of the people** 🥀 Famine in what is now Japan: about 32,000 die. About 39,000 people leave for what is now Taiwan
+- **year 292,944 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 83,000 die
+- **year 292,946 of the people** 🏛️ Planned cities with drains and standard weights rise along the Indus
+- **year 292,959 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 292,966 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 292,967 of the people** 🥀 Famine in what is now China: about 143,000 die. About 171,000 people leave for what is now Myanmar
+- **year 292,972 of the people** 🔺 The Great Pyramid of Giza is completed
+- **year 292,975 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 70,000 die
+- **year 292,975 of the people** 🥀 Famine in what is now China: about 132,000 die. About 158,000 people leave for what is now Myanmar
+- **year 292,975 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 428,000 die
+- **year 292,980 of the people** 🥀 Famine in what is now Türkiye: about 13,000 die. About 16,000 people leave for what is now Syria
+- **year 292,980 of the people** 🥀 Famine in what is now Egypt: about 18,000 die. About 22,000 people leave for what is now Syria
+- **year 292,983 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Jordan ally against the state centred on what is now Egypt
+- **year 292,988 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Iraq ally against the kingdom centred on what is now Türkiye
+- **year 292,996 of the people** 🥀 Famine in what is now Russia: about 15,000 die. About 18,000 people leave for what is now Kazakhstan
+- **year 292,996 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 57,000 die
+- **year 293,004 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 293,022 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 55,000 die
+- **year 293,060 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 46,000 die
+- **year 293,061 of the people** 🤝 The state centred on what is now Azerbaijan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,081 of the people** ☠️ Disease follows famine and flight in what is now Iraq and spreads to its neighbours: about 95,000 die
+- **year 293,081 of the people** 🥀 Famine in what is now Egypt: about 19,000 die. About 23,000 people leave for what is now Jordan
+- **year 293,104 of the people** ☠️ Disease follows famine and flight in what is now Afghanistan and spreads to its neighbours: about 104,000 die
+- **year 293,110 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,113 of the people** 🥀 Famine in what is now Iran: about 20,000 die. About 24,000 people leave for what is now Afghanistan
+- **year 293,146 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 54,000 die
+- **year 293,147 of the people** 🥀 Famine in what is now Türkiye: about 29,000 die. About 35,000 people leave for what is now Cyprus
+- **year 293,147 of the people** ☠️ Disease follows famine and flight in what is now Türkiye and spreads to its neighbours: about 71,000 die
+- **year 293,149 of the people** 🥀 Famine in what is now China: about 213,000 die. About 255,000 people leave for what is now Myanmar
+- **year 293,149 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 540,000 die
+- **year 293,149 of the people** 🥀 Famine in what is now Japan: about 30,000 die. About 36,000 people leave for what is now Taiwan
+- **year 293,155 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,157 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,206 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 223,000 die
+- **year 293,245 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 94,000 die
+- **year 293,245 of the people** 🥀 Famine in what is now Türkiye: about 21,000 die. About 25,000 people leave for what is now Cyprus
+- **year 293,246 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 53,000 die
+- **year 293,250 of the people** 🤝 The state centred on what is now Iran and the state centred on what is now Nepal ally against the state centred on what is now Pakistan
+- **year 293,284 of the people** 🥀 Famine in what is now Russia: about 20,000 die. About 24,000 people leave for what is now Kazakhstan
+- **year 293,284 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 67,000 die
+- **year 293,294 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 60,000 die
+- **year 293,300 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,302 of the people** 🤝 The state centred on what is now Azerbaijan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,309 of the people** ☠️ Disease follows famine and flight in what is now Yemen and spreads to its neighbours: about 66,000 die
+- **year 293,334 of the people** 🥀 Famine in what is now China: about 470,000 die. About 564,000 people leave for what is now Bhutan
+- **year 293,334 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 594,000 die
+- **year 293,337 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Iran ally against the state centred on what is now Iraq
+- **year 293,356 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,360 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 60,000 die
+- **year 293,401 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,405 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,408 of the people** 🥀 Famine in what is now India: about 124,000 die. About 149,000 people leave for what is now Bangladesh
+- **year 293,408 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 434,000 die
+- **year 293,409 of the people** 🥀 Famine in what is now Iran: about 20,000 die. About 24,000 people leave for what is now Kuwait
+- **year 293,433 of the people** 🥀 Famine in what is now Türkiye: about 19,000 die. About 23,000 people leave for what is now Cyprus
+- **year 293,433 of the people** ☠️ Disease follows famine and flight in what is now Türkiye and spreads to its neighbours: about 79,000 die
+- **year 293,433 of the people** 🤝 The state centred on what is now Armenia and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,444 of the people** 🤝 The state centred on what is now Georgia and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,444 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 293,445 of the people** 🥀 Famine in what is now Russia: about 45,000 die. About 54,000 people leave for what is now Kyrgyzstan
+- **year 293,445 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 77,000 die
+- **year 293,453 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,457 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Iraq ally against the state centred on what is now Egypt
+- **year 293,459 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 64,000 die
+- **year 293,462 of the people** 🤝 The state centred on what is now Oman and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,475 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,485 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 58,000 die
+- **year 293,497 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 92,000 die
+- **year 293,497 of the people** 🥀 Famine in what is now China: about 194,000 die. About 233,000 people leave for what is now Bhutan
+- **year 293,514 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,514 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,518 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,519 of the people** 🥀 Famine in what is now Türkiye: about 17,000 die. About 20,000 people leave for what is now Georgia
+- **year 293,519 of the people** ☠️ Disease follows famine and flight in what is now Türkiye and spreads to its neighbours: about 77,000 die
+- **year 293,537 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 458,000 die
+- **year 293,549 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 29,000 die
+- **year 293,556 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,562 of the people** 🤝 The state centred on what is now Saudi Arabia and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,584 of the people** ☠️ Disease follows famine and flight in what is now Saudi Arabia and spreads to its neighbours: about 124,000 die
+- **year 293,607 of the people** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
+- **year 293,630 of the people** 🥀 Famine in what is now Russia: about 41,000 die. About 49,000 people leave for what is now Kazakhstan
+- **year 293,630 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 83,000 die
+- **year 293,631 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 275,000 die
+- **year 293,655 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 88,000 die
+- **year 293,655 of the people** 🥀 Famine in what is now Japan: about 39,000 die. About 47,000 people leave for what is now South Korea
+- **year 293,665 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,665 of the people** 🤝 The state centred on what is now Oman and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,669 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 107,000 die
+- **year 293,669 of the people** 🥀 Famine in what is now Türkiye: about 24,000 die. About 29,000 people leave for what is now Cyprus
+- **year 293,669 of the people** 🥀 Famine in what is now Egypt: about 31,000 die. About 38,000 people leave for what is now Cyprus
+- **year 293,684 of the people** 🤝 The state centred on what is now Azerbaijan and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,687 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 33,000 die
+- **year 293,689 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,695 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 68,000 die
+- **year 293,707 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,709 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 292,000 die
+- **year 293,709 of the people** 🥀 Famine in what is now Pakistan: about 47,000 die. About 56,000 people leave for what is now Turkmenistan
+- **year 293,709 of the people** 🥀 Famine in what is now Iran: about 31,000 die. About 37,000 people leave for what is now Turkmenistan
+- **year 293,709 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,711 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Iran ally against the state centred on what is now Iraq
+- **year 293,712 of the people** 🥀 Famine in what is now Japan: about 39,000 die. About 47,000 people leave for what is now South Korea
+- **year 293,712 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 118,000 die
+- **year 293,714 of the people** 🤝 The state centred on what is now United Arab Emirates and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,737 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 103,000 die
+- **year 293,748 of the people** 🥀 Famine in what is now Japan: about 24,000 die. About 29,000 people leave for what is now North Korea
+- **year 293,748 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 114,000 die
+- **year 293,751 of the people** 🤝 The state centred on what is now Sudan and the state centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 293,751 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,757 of the people** 🤝 The state centred on what is now Israel and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,783 of the people** 🤝 The state centred on what is now Oman and the state centred on what is now Pakistan ally against the state centred on what is now Iran
+- **year 293,793 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 69,000 die
+- **year 293,797 of the people** 🤝 The state centred on what is now Saudi Arabia and the state centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 293,833 of the people** 🥀 Famine in what is now Iran: about 24,000 die. About 29,000 people leave for what is now Armenia
+- **year 293,833 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 202,000 die
+- **year 293,833 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Iran ally against the state centred on what is now Pakistan
+- **year 293,835 of the people** 🤝 The state centred on what is now Azerbaijan and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,841 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 115,000 die
+- **year 293,841 of the people** 🤝 The state centred on what is now Iraq and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,849 of the people** ☠️ Disease follows famine and flight in what is now Germany and spreads to its neighbours: about 76,000 die
+- **year 293,851 of the people** 🥀 Famine in what is now India: about 288,000 die. About 346,000 people leave for what is now Nepal
+- **year 293,853 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 74,000 die
+- **year 293,860 of the people** 🤝 The state centred on what is now Afghanistan and the state centred on what is now Iraq ally against the state centred on what is now Iran
+- **year 293,864 of the people** 🥀 Famine in what is now Japan: about 30,000 die. About 36,000 people leave for what is now Taiwan
+- **year 293,864 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 131,000 die
+- **year 293,871 of the people** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
+- **year 293,871 of the people** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
+- **year 293,874 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 52,000 die
+- **year 293,879 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 105,000 die
+- **year 293,885 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Pakistan ally against the kingdom centred on what is now Iran
+- **year 293,891 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Iran
+- **year 293,905 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 293,926 of the people** 🤝 The kingdom centred on what is now Germany and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Türkiye
+- **year 293,928 of the people** 👑 Empress Elel of the empire centred on what is now Poland dies at 57, after 30 years. Empress Rini succeeds: nerve 9; much ambition, much honour; war 3, rule 4, craft 3, mana 2
+- **year 293,933 of the people** 🤝 The empire centred on what is now Poland and the kingdom centred on what is now Egypt ally against the kingdom centred on what is now Türkiye
+- **year 293,935 of the people** 🤝 The empire centred on what is now Poland and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 293,939 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 293,944 of the people** 🤝 The state centred on what is now Tunisia and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 293,944 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 293,955 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 293,958 of the people** 👑 Emperor Saye of the empire centred on what is now Türkiye dies at 67, after 43 years. Emperor Yeka succeeds: nerve 10; much ambition, little caution; war 4, rule 3, craft 5, mana 6
+- **year 293,967 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 293,969 of the people** ☠️ Disease follows famine and flight in what is now Iraq and spreads to its neighbours: about 170,000 die
+- **year 293,969 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 102,000 die
+- **year 293,970 of the people** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
+- **year 293,976 of the people** ⚔️ War: Queen Koye of the kingdom centred on what is now Japan takes what is now South Korea, ending the state there. About 149,000 die
+- **year 293,976 of the people** ☠️ Disease follows war in what is now South Korea and spreads to its neighbours: about 154,000 die
+- **year 293,988 of the people** 👑 Emperor Yeka of the empire centred on what is now Türkiye dies at 57, after 30 years. Empress Rave succeeds: nerve 9; much ambition, little caution, little honour; war 7, rule 3, craft 2, mana 6
+- **year 293,996 of the people** ⚔️ War: King Koim of the kingdom centred on what is now India takes what is now Bangladesh from the state centred on what is now Bhutan. About 413,000 die
+- **year 293,996 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 539,000 die
+- **year 293,997 of the people** ✊ What is now Bangladesh breaks away from the state centred on what is now India
+- **year 294,003 of the people** 🎭 Empress Yeel of the empire centred on what is now Poland chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,006 of the people** 🤝 The kingdom centred on what is now United Kingdom and the kingdom centred on what is now Italy ally against the kingdom centred on what is now Germany
+- **year 294,021 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 111,000 die
+- **year 294,026 of the people** ☠️ Disease follows famine and flight in what is now Germany and spreads to its neighbours: about 134,000 die
+- **year 294,030 of the people** 👑 Empress Rave of the empire centred on what is now Türkiye dies at 66, after 42 years. Empress Koel succeeds: nerve 10; much ambition, little caution; war 6, rule 5, craft 4, mana 6
+- **year 294,037 of the people** ⚔️ War: King Harel of the kingdom centred on what is now India takes what is now Bangladesh from the state centred on what is now Bhutan. About 370,000 die
+- **year 294,037 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 478,000 die
+- **year 294,042 of the people** 🥀 Famine in what is now Japan: about 53,000 die. About 64,000 people leave for what is now South Korea
+- **year 294,042 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 193,000 die
+- **year 294,045 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,056 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,066 of the people** 👑 Empress Koel of the empire centred on what is now Türkiye dies at 69, after 36 years. Emperor Shemo succeeds: nerve 7; much ambition, little caution; war 2, rule 5, craft 5, mana 6
+- **year 294,066 of the people** 🎭 Emperor Shemo of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 294,082 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 111,000 die
+- **year 294,084 of the people** 🎭 Emperor Luko of the empire centred on what is now Poland chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,090 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,097 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,097 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,099 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 145,000 die
+- **year 294,101 of the people** 👑 Emperor Luko of the empire centred on what is now Poland dies at 49, after 20 years. Empress Kamo succeeds: nerve 7; much ambition, much mercy, little stubborn; war 5, rule 2, craft 3, mana 2
+- **year 294,101 of the people** 🎭 Empress Kamo of the empire centred on what is now Poland chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,101 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 294,103 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,103 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,114 of the people** 👑 Emperor Shemo of the empire centred on what is now Türkiye dies at 73, after 48 years. Emperor Tulu succeeds: nerve 9; much ambition, little caution; war 2, rule 5, craft 2, mana 6
+- **year 294,116 of the people** 🤝 The kingdom centred on what is now Japan and the kingdom centred on what is now India ally against the state centred on what is now China
+- **year 294,120 of the people** 👑 Emperor Kora of the empire centred on what is now Germany dies at 58, after 25 years. Empress Tuel succeeds: nerve 8; much ambition, little caution, much mercy, much honour, little stubborn; war 4, rule 4, craft 3, mana 3
+- **year 294,123 of the people** 🤝 The empire centred on what is now Germany and the kingdom centred on what is now Iraq ally against the empire centred on what is now Türkiye
+- **year 294,130 of the people** 👑 Empress Kamo of the empire centred on what is now Poland dies at 59, after 29 years. Emperor Veim succeeds: nerve 8; little stubborn; war 3, rule 4, craft 4, mana 2
+- **year 294,147 of the people** 🥀 Famine in what is now Japan: about 55,000 die. About 66,000 people leave for what is now North Korea
+- **year 294,147 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 207,000 die
+- **year 294,148 of the people** 👑 Emperor Tulu of the empire centred on what is now Türkiye dies at 62, after 34 years. Emperor Baim succeeds: nerve 7; much ambition, little caution, much mercy; war 5, rule 4, craft 4, mana 6
+- **year 294,148 of the people** 🎭 Emperor Baim of the empire centred on what is now Türkiye chooses to keep the peace and put the realm in order, though the wiser course was to found schools to train the core
+- **year 294,148 of the people** 🤝 The empire centred on what is now Germany and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,150 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the state centred on what is now China
+- **year 294,158 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,159 of the people** 👑 Empress Tuel of the empire centred on what is now Germany dies at 63, after 39 years. Empress Dorko succeeds: nerve 7; much ambition, much mercy, much honour, little stubborn; war 2, rule 3, craft 3, mana 3
+- **year 294,159 of the people** 🎭 Empress Dorko of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,160 of the people** 👑 Emperor Veim of the empire centred on what is now Poland dies at 56, after 30 years. Emperor Saka succeeds: nerve 7; much ambition; war 3, rule 3, craft 4, mana 2
+- **year 294,160 of the people** 🎭 Emperor Saka of the empire centred on what is now Poland chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,165 of the people** 🥀 Famine in what is now Russia: about 56,000 die. About 67,000 people leave for what is now Kyrgyzstan
+- **year 294,165 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 152,000 die
+- **year 294,182 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 166,000 die
+- **year 294,182 of the people** 🥀 Famine in what is now China: about 552,000 die. About 662,000 people leave for what is now Bhutan
+- **year 294,185 of the people** 🥀 Famine in what is now Japan: about 60,000 die. About 72,000 people leave for what is now South Korea
+- **year 294,192 of the people** 👑 Emperor Baim of the empire centred on what is now Türkiye dies at 65, after 44 years. Empress Riel succeeds: nerve 9; much ambition, little caution, much mercy; war 2, rule 3, craft 2, mana 6
+- **year 294,192 of the people** 👑 Empress Dorko of the empire centred on what is now Germany dies at 65, after 33 years. Emperor Anshe succeeds: nerve 5; much ambition, much mercy; war 1, rule 4, craft 4, mana 3
+- **year 294,192 of the people** 🎭 Emperor Anshe of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 294,198 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Mongolia ally against the state centred on what is now China
+- **year 294,200 of the people** 👑 Emperor Saka of the empire centred on what is now Poland dies at 62, after 40 years. Empress Raim succeeds: nerve 8; much ambition, much caution, little stubborn; war 2, rule 1, craft 2, mana 2
+- **year 294,200 of the people** 🤝 The empire centred on what is now Poland and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,201 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,207 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,229 of the people** 👑 Empress Raim of the empire centred on what is now Poland dies at 63, after 29 years. Empress Rian succeeds: nerve 7; much ambition, little stubborn; war 2, rule 1, craft 2, mana 2
+- **year 294,229 of the people** 🎭 Empress Rian of the empire centred on what is now Poland chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,230 of the people** 👑 Empress Riel of the empire centred on what is now Türkiye dies at 68, after 38 years. Emperor Anni succeeds: nerve 10; much ambition, little caution; war 4, rule 1, craft 3, mana 6
+- **year 294,230 of the people** 👑 Emperor Anshe of the empire centred on what is now Germany dies at 65, after 38 years. Emperor Anni succeeds: nerve 7; little stubborn; war 4, rule 4, craft 2, mana 3
+- **year 294,230 of the people** 🎭 Emperor Anni of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,231 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 117,000 die
+- **year 294,234 of the people** ⚔️ War: King Rira of the kingdom centred on what is now Egypt takes what is now Sudan, ending the state there. About 175,000 die
+- **year 294,234 of the people** ☠️ Disease follows war in what is now Sudan and spreads to its neighbours: about 167,000 die
+- **year 294,235 of the people** 🤝 The state centred on what is now Tunisia and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,236 of the people** ✊ What is now Sudan breaks away from the kingdom centred on what is now Egypt
+- **year 294,241 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,248 of the people** 🤝 The empire centred on what is now Germany and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 294,254 of the people** 👑 Empress Rian of the empire centred on what is now Poland dies at 53, after 25 years. Emperor Elri succeeds: nerve 7; much ambition, little caution; war 4, rule 3, craft 3, mana 2
+- **year 294,254 of the people** 🎭 Emperor Elri of the empire centred on what is now Poland chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,259 of the people** 👑 Emperor Anni of the empire centred on what is now Germany dies at 63, after 29 years. Emperor Tuim succeeds: nerve 8; much ambition, little stubborn; war 3, rule 7, craft 3, mana 3
+- **year 294,259 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,260 of the people** 🥀 Famine in what is now Bangladesh: about 35,000 die. About 42,000 people leave for what is now Laos
+- **year 294,260 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 631,000 die
+- **year 294,263 of the people** 👑 Emperor Anni of the empire centred on what is now Türkiye dies at 56, after 33 years. Empress Yera succeeds: nerve 9; much ambition, little caution, much mercy; war 5, rule 2, craft 3, mana 6
+- **year 294,278 of the people** 👑 Emperor Elri of the empire centred on what is now Poland dies at 56, after 24 years. Emperor Raye succeeds: nerve 9; much ambition, much honour; war 3, rule 4, craft 4, mana 2
+- **year 294,280 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 68,000 die
+- **year 294,282 of the people** 🥀 Famine in what is now Japan: about 56,000 die. About 68,000 people leave for what is now North Korea
+- **year 294,282 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 219,000 die
+- **year 294,282 of the people** 🤝 The kingdom centred on what is now Japan and the kingdom centred on what is now India ally against the state centred on what is now China
+- **year 294,297 of the people** 👑 Empress Yera of the empire centred on what is now Türkiye dies at 56, after 34 years. Emperor Imten succeeds: nerve 9; much ambition, little caution; war 1, rule 1, craft 4, mana 6
+- **year 294,300 of the people** 🎭 Emperor Raye of the empire centred on what is now Poland chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
+- **year 294,300 of the people** 🎭 Emperor Tuim of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 294,304 of the people** 👑 Emperor Raye of the empire centred on what is now Poland dies at 60, after 26 years. Empress Osel succeeds: nerve 9; much ambition; war 2, rule 1, craft 2, mana 2
+- **year 294,306 of the people** 🎭 Emperor Imten of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 294,309 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,312 of the people** 👑 Emperor Tuim of the empire centred on what is now Germany dies at 75, after 53 years. Empress Kodor succeeds: nerve 9; much mercy; war 5, rule 4, craft 4, mana 3
+- **year 294,330 of the people** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
+- **year 294,330 of the people** 🥀 Famine in what is now Japan: about 64,000 die. About 77,000 people leave for what is now Taiwan
+- **year 294,330 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 234,000 die
+- **year 294,338 of the people** 🎭 Empress Niri of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,338 of the people** 🤝 The empire centred on what is now Germany and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,344 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 119,000 die
+- **year 294,345 of the people** 👑 Emperor Imten of the empire centred on what is now Türkiye dies at 69, after 48 years. Empress Kave succeeds: nerve 9; much ambition, little caution, much mercy; war 6, rule 2, craft 1, mana 6
+- **year 294,345 of the people** 👑 Empress Kodor of the empire centred on what is now Germany dies at 64, after 33 years. Emperor Kosa succeeds: nerve 8; much ambition, much mercy; war 2, rule 6, craft 4, mana 3
+- **year 294,345 of the people** 🤝 The state centred on what is now Italy and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,347 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 73,000 die
+- **year 294,350 of the people** 🎭 Emperor Kosa of the empire centred on what is now Germany chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,352 of the people** 🎭 Empress Kave of the empire centred on what is now Türkiye chooses to keep the peace and put the realm in order, though the wiser course was to found schools to train the core
+- **year 294,357 of the people** 👑 Empress Niri of the empire centred on what is now Nigeria dies at 63, after 38 years. Empress Nian succeeds: nerve 7; much ambition, much mercy, little stubborn; war 4, rule 2, craft 5, mana 3
+- **year 294,357 of the people** 🎭 Empress Nian of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,359 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 159,000 die
+- **year 294,362 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,363 of the people** 🥀 Famine in what is now Russia: about 74,000 die. About 89,000 people leave for what is now Kyrgyzstan
+- **year 294,363 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 186,000 die
+- **year 294,370 of the people** 🥀 Famine in what is now India: about 332,000 die. About 399,000 people leave for what is now Bangladesh
+- **year 294,370 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 1.2 million die
+- **year 294,370 of the people** 🥀 Famine in what is now Bangladesh: about 50,000 die. About 60,000 people leave for what is now Myanmar
+- **year 294,371 of the people** 🥀 Famine in what is now Pakistan: about 89,000 die. About 107,000 people leave for what is now Tajikistan
+- **year 294,377 of the people** 🥀 Famine in what is now Bangladesh: about 70,000 die. About 84,000 people leave for what is now Sri Lanka
+- **year 294,377 of the people** 👑 Emperor Kosa of the empire centred on what is now Germany dies at 60, after 32 years. Empress Tenten succeeds: nerve 9; much ambition, much honour; war 1, rule 3, craft 5, mana 3
+- **year 294,378 of the people** 🤝 The empire centred on what is now Germany and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,379 of the people** 🤝 The state centred on what is now Italy and the kingdom centred on what is now France ally against the empire centred on what is now Germany
+- **year 294,383 of the people** 👑 Empress Kave of the empire centred on what is now Türkiye dies at 62, after 38 years. Emperor Osri succeeds: nerve 8; much ambition, little caution, much mercy, much stubborn; war 1, rule 3, craft 3, mana 6
+- **year 294,391 of the people** 👑 Empress Nian of the empire centred on what is now Nigeria dies at 54, after 34 years. Empress Rira succeeds: nerve 8; much ambition; war 6, rule 2, craft 1, mana 3
+- **year 294,392 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,395 of the people** 🤝 The state centred on what is now Italy and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,396 of the people** 🎭 Empress Rira of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,404 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,404 of the people** 🤝 The empire centred on what is now Germany and the state centred on what is now Italy ally against the empire centred on what is now Türkiye
+- **year 294,413 of the people** 👑 Empress Tenten of the empire centred on what is now Germany dies at 62, after 36 years. Emperor Shelu succeeds: nerve 8; much ambition, little stubborn; war 6, rule 4, craft 4, mana 3
+- **year 294,419 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,419 of the people** 🤝 The kingdom centred on what is now France and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,422 of the people** 👑 Emperor Osri of the empire centred on what is now Türkiye dies at 68, after 39 years. Emperor Tutu succeeds: nerve 10; much ambition, little caution; war 6, rule 3, craft 4, mana 6
+- **year 294,424 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,427 of the people** 👑 Empress Rira of the empire centred on what is now Nigeria dies at 57, after 36 years. Emperor Veko succeeds: nerve 8; much ambition, little caution, much mercy; war 3, rule 2, craft 4, mana 3
+- **year 294,433 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,435 of the people** 🎭 Emperor Shelu of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 294,436 of the people** ☠️ Disease follows famine and flight in what is now Yemen and spreads to its neighbours: about 153,000 die
+- **year 294,436 of the people** 🥀 Famine in what is now Egypt: about 130,000 die. About 156,000 people leave for what is now Cyprus
+- **year 294,436 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,436 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,436 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Egypt
+- **year 294,437 of the people** 🎭 Emperor Tutu of the empire centred on what is now Türkiye chooses to open the stores to the hungry, though the wiser course was to found schools to train the core
+- **year 294,437 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Iran
+- **year 294,439 of the people** 🤝 The kingdom centred on what is now Egypt and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,439 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now France ally against the empire centred on what is now Türkiye
+- **year 294,442 of the people** 🤝 The state centred on what is now Saudi Arabia and the state centred on what is now Sudan ally against the kingdom centred on what is now Egypt
+- **year 294,454 of the people** 👑 Emperor Shelu of the empire centred on what is now Germany dies at 62, after 41 years. Emperor Tuel succeeds: nerve 8; much ambition; war 8, rule 1, craft 5, mana 3
+- **year 294,454 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the state centred on what is now China
+- **year 294,456 of the people** 🎭 Emperor Tuel of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 294,458 of the people** 👑 Emperor Veko of the empire centred on what is now Nigeria dies at 58, after 31 years. Emperor Balu succeeds: nerve 8; much ambition, little caution; war 4, rule 4, craft 5, mana 3
+- **year 294,459 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,460 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,461 of the people** 🤝 The kingdom centred on what is now Tanzania and the kingdom centred on what is now Yemen ally against the state centred on what is now Sudan
+- **year 294,464 of the people** 👑 Emperor Tutu of the empire centred on what is now Türkiye dies at 64, after 42 years. Emperor Vehar succeeds: nerve 8; much ambition, little caution, little honour; war 6, rule 2, craft 3, mana 6
+- **year 294,470 of the people** 🎭 Emperor Balu of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,479 of the people** 🤝 The kingdom centred on what is now Japan and the kingdom centred on what is now India ally against the state centred on what is now China
+- **year 294,490 of the people** 🤝 The kingdom centred on what is now Egypt and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,491 of the people** 👑 Emperor Balu of the empire centred on what is now Nigeria dies at 63, after 33 years. Empress Raye succeeds: nerve 5; much ambition, little caution, much mercy, little stubborn; war 5, rule 4, craft 4, mana 3
+- **year 294,491 of the people** 🎭 Empress Raye of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,492 of the people** 👑 Emperor Tuel of the empire centred on what is now Germany dies at 68, after 38 years. Empress Anko succeeds: nerve 9; much ambition, little caution; war 4, rule 5, craft 2, mana 3
+- **year 294,498 of the people** 🤝 The kingdom centred on what is now France and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,503 of the people** 🥀 Famine in what is now Japan: about 57,000 die. About 68,000 people leave for what is now Taiwan
+- **year 294,503 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 246,000 die
+- **year 294,504 of the people** 🎭 Emperor Vehar of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 294,505 of the people** 👑 Emperor Vehar of the empire centred on what is now Türkiye dies at 66, after 41 years. Emperor Baka succeeds: nerve 10; much ambition, little caution; war 5, rule 5, craft 4, mana 6
+- **year 294,511 of the people** 🎭 Empress Anko of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 294,514 of the people** 🏯 China is unified under one emperor (the Qin, then the Han)
+- **year 294,521 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 174,000 die
+- **year 294,522 of the people** 👑 Empress Anko of the empire centred on what is now Germany dies at 57, after 30 years. Emperor Riba succeeds: nerve 10; much ambition, little mercy; war 7, rule 4, craft 4, mana 3
+- **year 294,523 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 83,000 die
+- **year 294,528 of the people** 👑 Empress Raye of the empire centred on what is now Nigeria dies at 61, after 37 years. Emperor Rael succeeds: nerve 10; much ambition; war 3, rule 4, craft 3, mana 3
+- **year 294,535 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,542 of the people** ⚔️ War: Emperor Riba of the empire centred on what is now Germany takes what is now France from the kingdom centred on what is now Portugal. About 103,000 die
+- **year 294,542 of the people** ☠️ Disease follows war in what is now France and spreads to its neighbours: about 275,000 die
+- **year 294,545 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 135,000 die
+- **year 294,546 of the people** 🤝 The state centred on what is now Italy and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,550 of the people** 👑 Emperor Baka of the empire centred on what is now Türkiye dies at 69, after 45 years. Empress Imten succeeds: nerve 8; much ambition, little stubborn; war 5, rule 3, craft 4, mana 6
+- **year 294,555 of the people** 🥀 Famine in what is now Türkiye: about 60,000 die. About 72,000 people leave for what is now Cyprus
+- **year 294,555 of the people** ☠️ Disease follows famine and flight in what is now Türkiye and spreads to its neighbours: about 219,000 die
+- **year 294,555 of the people** 🤝 The kingdom centred on what is now Italy and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,561 of the people** 👑 Emperor Riba of the empire centred on what is now Germany dies at 64, after 39 years. Empress Tushe succeeds: nerve 9; much ambition, little mercy, little stubborn; war 6, rule 5, craft 2, mana 3
+- **year 294,569 of the people** 👑 Emperor Rael of the empire centred on what is now Nigeria dies at 65, after 41 years. Empress Moim succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 3
+- **year 294,573 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 208,000 die
+- **year 294,574 of the people** 🥀 Famine in what is now Japan: about 91,000 die. About 110,000 people leave for what is now South Korea
+- **year 294,577 of the people** 🥀 Famine in what is now China: about 908,000 die. About 1.1 million people leave for what is now Myanmar
+- **year 294,577 of the people** 🤝 The kingdom centred on what is now Iran and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,577 of the people** ✊ What is now South Korea breaks away from the state centred on what is now Japan
+- **year 294,578 of the people** 🥀 Famine in what is now Japan: about 89,000 die. About 107,000 people leave for what is now South Korea
+- **year 294,578 of the people** 🤝 The kingdom centred on what is now Italy and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 294,580 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,583 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 436,000 die
+- **year 294,587 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,588 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Iran
+- **year 294,594 of the people** ☠️ Disease follows famine and flight in what is now Germany and spreads to its neighbours: about 214,000 die
+- **year 294,594 of the people** 🎭 Empress Tushe of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 294,595 of the people** 👑 Empress Imten of the empire centred on what is now Türkiye dies at 68, after 45 years. Emperor Anve succeeds: nerve 10; much ambition, much honour, little stubborn; war 3, rule 4, craft 5, mana 6
+- **year 294,595 of the people** 🤝 The kingdom centred on what is now Egypt and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,599 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,600 of the people** 👑 Empress Tushe of the empire centred on what is now Germany dies at 64, after 39 years. Emperor Yehar succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 4, rule 4, craft 3, mana 3
+- **year 294,604 of the people** 🎭 Empress Moim of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,605 of the people** 🥀 Famine in what is now Pakistan: about 88,000 die. About 106,000 people leave for what is now Afghanistan
+- **year 294,606 of the people** 👑 Empress Moim of the empire centred on what is now Nigeria dies at 67, after 37 years. Emperor Iman succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 3, mana 3
+- **year 294,608 of the people** 🥀 Famine in what is now India: about 562,000 die. About 674,000 people leave for what is now Sri Lanka
+- **year 294,610 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,611 of the people** 🎭 Emperor Iman of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,612 of the people** ⚔️ War: Queen Bador of the kingdom centred on what is now Egypt takes what is now Sudan, ending the state there. About 216,000 die
+- **year 294,612 of the people** ☠️ Disease follows war in what is now Sudan and spreads to its neighbours: about 254,000 die
+- **year 294,613 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,620 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,621 of the people** ✊ What is now Sudan breaks away from the kingdom centred on what is now Egypt
+- **year 294,622 of the people** 👑 Emperor Yehar of the empire centred on what is now Germany dies at 56, after 22 years. Emperor Harni succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 3, rule 3, craft 5, mana 3
+- **year 294,622 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,627 of the people** 👑 Emperor Anve of the empire centred on what is now Türkiye dies at 61, after 32 years. Emperor Shesa succeeds: nerve 6; much ambition, little stubborn; war 5, rule 3, craft 2, mana 6
+- **year 294,627 of the people** 🎭 Emperor Shesa of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 294,630 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,640 of the people** 🎭 Emperor Harni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 294,641 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 190,000 die
+- **year 294,642 of the people** 🏛️ Rome rules the whole Mediterranean. Rome and Han China each hold about 60 million people
+- **year 294,645 of the people** ☠️ Disease follows famine and flight in what is now France and spreads to its neighbours: about 313,000 die
+- **year 294,645 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,654 of the people** 👑 Emperor Iman of the empire centred on what is now Nigeria dies at 69, after 48 years. Empress Anri succeeds: nerve 10; much ambition, little caution; war 4, rule 1, craft 2, mana 3
+- **year 294,659 of the people** 👑 Emperor Harni of the empire centred on what is now Germany dies at 59, after 37 years. Emperor Yetu succeeds: nerve 9; much ambition, little caution, little mercy; war 8, rule 1, craft 4, mana 3
+- **year 294,669 of the people** 👑 Emperor Shesa of the empire centred on what is now Türkiye dies at 64, after 42 years. Empress Harni succeeds: nerve 10; much mercy, much honour; war 3, rule 3, craft 3, mana 6
+- **year 294,673 of the people** ⚔️ War: King Veten of the kingdom centred on what is now China takes what is now South Korea, ending the state there. About 458,000 die
+- **year 294,680 of the people** ✝️ Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers' faith becomes Christianity
+- **year 294,681 of the people** 🎭 Emperor Yetu of the empire centred on what is now Germany chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 294,693 of the people** 👑 Emperor Yetu of the empire centred on what is now Germany dies at 63, after 34 years. Empress Vedor succeeds: nerve 10; much ambition, little mercy; war 7, rule 4, craft 1, mana 3
+- **year 294,695 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 155,000 die
+- **year 294,697 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 473,000 die
+- **year 294,697 of the people** 🤝 The kingdom centred on what is now Morocco and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,697 of the people** 🤝 The kingdom centred on what is now Italy and the kingdom centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 294,699 of the people** 👑 Empress Anri of the empire centred on what is now Nigeria dies at 67, after 45 years. Empress Tenri succeeds: nerve 10; much ambition, little caution; war 3, rule 3, craft 4, mana 3
+- **year 294,702 of the people** 🥀 Famine in what is now Bangladesh: about 50,000 die. About 60,000 people leave for what is now Myanmar
+- **year 294,709 of the people** 👑 Empress Harni of the empire centred on what is now Türkiye dies at 68, after 40 years. Empress Nishe succeeds: nerve 5; much mercy; war 5, rule 4, craft 4, mana 6
+- **year 294,709 of the people** 🎭 Empress Nishe of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 294,720 of the people** 🤝 The kingdom centred on what is now Italy and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,730 of the people** 📄 Paper-making is recorded at the Han court
+- **year 294,731 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,732 of the people** 👑 Empress Tenri of the empire centred on what is now Nigeria dies at 64, after 33 years. Empress Harlu succeeds: nerve 10; much ambition; war 5, rule 2, craft 3, mana 3
+- **year 294,740 of the people** 👑 Empress Vedor of the empire centred on what is now Germany dies at 69, after 47 years. Emperor Elka succeeds: nerve 9; much ambition, little caution, little mercy, little honour; war 6, rule 3, craft 3, mana 3
+- **year 294,750 of the people** 👑 Empress Koos of the empire centred on what is now Colombia dies at 64, after 37 years. Emperor Sael succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 2, mana 2
+- **year 294,751 of the people** 🎭 Emperor Sael of the empire centred on what is now Colombia chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 294,758 of the people** 🎭 Empress Harlu of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 294,762 of the people** 👑 Empress Nishe of the empire centred on what is now Türkiye dies at 74, after 53 years. Emperor Rahar succeeds: nerve 10; much ambition, much mercy; war 0, rule 2, craft 1, mana 6
+- **year 294,763 of the people** 👑 Empress Harlu of the empire centred on what is now Nigeria dies at 61, after 31 years. Empress Elni succeeds: nerve 10; much ambition, little caution, much mercy; war 2, rule 4, craft 2, mana 3
+- **year 294,766 of the people** 🥀 Famine in what is now Pakistan: about 87,000 die. About 104,000 people leave for what is now Tajikistan
+- **year 294,766 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.1 million die
+- **year 294,766 of the people** ⚔️ War: Queen Rishe of the kingdom centred on what is now India takes what is now Pakistan from the kingdom centred on what is now Uzbekistan. About 1.0 million die
+- **year 294,768 of the people** 👑 Emperor Elka of the empire centred on what is now Germany dies at 61, after 28 years. Empress Anko succeeds: nerve 10; much ambition; war 7, rule 2, craft 4, mana 3
+- **year 294,769 of the people** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
+- **year 294,770 of the people** 🥀 Famine in what is now Pakistan: about 171,000 die. About 205,000 people leave for what is now Nepal
+- **year 294,773 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,778 of the people** 👑 Emperor Sael of the empire centred on what is now Colombia dies at 57, after 28 years. Emperor Nian succeeds: nerve 10; much ambition; war 3, rule 4, craft 4, mana 2
+- **year 294,781 of the people** 🥀 Famine in what is now United States: about 84,000 die. About 100,000 people leave for what is now Canada
+- **year 294,781 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 225,000 die
+- **year 294,781 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Japan ally against the kingdom centred on what is now China
+- **year 294,784 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,788 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
+- **year 294,791 of the people** 👑 Empress Elni of the empire centred on what is now Nigeria dies at 54, after 28 years. Emperor Baim succeeds: nerve 8; much ambition, little stubborn; war 4, rule 2, craft 3, mana 3
+- **year 294,795 of the people** 🤝 The state centred on what is now Saudi Arabia and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,799 of the people** 👑 Empress Anko of the empire centred on what is now Germany dies at 59, after 31 years. Emperor Nisa succeeds: nerve 8; much ambition, much honour; war 6, rule 3, craft 1, mana 3
+- **year 294,802 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 256,000 die
+- **year 294,802 of the people** 🥀 Famine in what is now China: about 773,000 die. About 928,000 people leave for what is now Bhutan
+- **year 294,802 of the people** 🥀 Famine in what is now Japan: about 172,000 die. About 207,000 people leave for what is now North Korea
+- **year 294,802 of the people** 🤝 The kingdom centred on what is now Uzbekistan and the kingdom centred on what is now China ally against the kingdom centred on what is now India
+- **year 294,806 of the people** 👑 Emperor Nian of the empire centred on what is now Colombia dies at 61, after 28 years. Empress Nilu succeeds: nerve 9; much ambition; war 4, rule 3, craft 0, mana 2
+- **year 294,812 of the people** 👑 Emperor Rahar of the empire centred on what is now Türkiye dies at 76, after 50 years. Empress Samo succeeds: nerve 8; little caution, much mercy; war 3, rule 2, craft 4, mana 6
+- **year 294,818 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,821 of the people** 🎭 Emperor Nisa of the empire centred on what is now Germany chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 294,821 of the people** 👑 Emperor Baim of the empire centred on what is now Nigeria dies at 62, after 30 years. Empress Katen succeeds: nerve 9; much ambition, little stubborn; war 6, rule 4, craft 2, mana 3
+- **year 294,823 of the people** 🤝 The state centred on what is now Sudan and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,832 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 294,838 of the people** 👑 Emperor Nisa of the empire centred on what is now Germany dies at 68, after 39 years. Emperor Raye succeeds: nerve 9; much ambition, little caution, little stubborn; war 4, rule 4, craft 3, mana 3
+- **year 294,838 of the people** 👑 Empress Nilu of the empire centred on what is now Colombia dies at 59, after 32 years. Empress Imri succeeds: nerve 9; much ambition, little stubborn; war 5, rule 2, craft 2, mana 2
+- **year 294,850 of the people** 👑 Empress Katen of the empire centred on what is now Nigeria dies at 55, after 29 years. Empress Shera succeeds: nerve 8; much ambition; war 4, rule 4, craft 4, mana 3
+- **year 294,852 of the people** 👑 Empress Samo of the empire centred on what is now Türkiye dies at 65, after 40 years. Empress Yesa succeeds: nerve 10; much ambition, little caution, little honour; war 1, rule 4, craft 2, mana 6
+- **year 294,857 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 520,000 die
+- **year 294,863 of the people** 🎭 Empress Shera of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,865 of the people** 👑 Empress Imri of the empire centred on what is now Colombia dies at 60, after 27 years. Emperor Shelu succeeds: nerve 9; much ambition, little stubborn; war 2, rule 2, craft 4, mana 2
+- **year 294,870 of the people** 👑 Emperor Raye of the empire centred on what is now Germany dies at 62, after 32 years. Emperor Kalu succeeds: nerve 10; much ambition; war 5, rule 5, craft 3, mana 3
+- **year 294,875 of the people** 👑 Empress Shera of the empire centred on what is now Nigeria dies at 58, after 25 years. Emperor Kodor succeeds: nerve 9; much ambition, little caution; war 4, rule 2, craft 2, mana 3
+- **year 294,882 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,888 of the people** 👑 Emperor Shelu of the empire centred on what is now Colombia dies at 55, after 23 years. Emperor Kaan succeeds: nerve 10; much ambition; war 5, rule 2, craft 4, mana 2
+- **year 294,895 of the people** 👑 Empress Yesa of the empire centred on what is now Türkiye dies at 69, after 43 years. Empress Koba succeeds: nerve 9; much ambition, little caution; war 1, rule 3, craft 3, mana 6
+- **year 294,901 of the people** 👑 Emperor Kodor of the empire centred on what is now Nigeria dies at 52, after 26 years. Emperor Luel succeeds: nerve 9; much ambition; war 2, rule 4, craft 4, mana 3
+- **year 294,912 of the people** 🎭 Emperor Luel of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
+- **year 294,918 of the people** 👑 Emperor Kalu of the empire centred on what is now Germany dies at 73, after 48 years. Empress Harve succeeds: nerve 10; much ambition, little honour; war 7, rule 4, craft 3, mana 3
+- **year 294,919 of the people** 🤝 The kingdom centred on what is now Tanzania and the kingdom centred on what is now Yemen ally against the kingdom centred on what is now Ethiopia
+- **year 294,923 of the people** 👑 Emperor Kaan of the empire centred on what is now Colombia dies at 64, after 35 years. Empress Tura succeeds: nerve 9; much ambition; war 4, rule 1, craft 3, mana 2
+- **year 294,924 of the people** 🤝 The kingdom centred on what is now Tanzania and the state centred on what is now Sudan ally against the kingdom centred on what is now Ethiopia
+- **year 294,929 of the people** 👑 Empress Koba of the empire centred on what is now Türkiye dies at 67, after 34 years. Empress Kaos succeeds: nerve 8; much mercy; war 2, rule 1, craft 4, mana 6
+- **year 294,935 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,937 of the people** 👑 Emperor Luel of the empire centred on what is now Nigeria dies at 62, after 36 years. Empress Kaim succeeds: nerve 10; much ambition, little caution, much mercy; war 1, rule 6, craft 2, mana 3
+- **year 294,939 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the kingdom centred on what is now China
+- **year 294,946 of the people** 👑 Empress Harve of the empire centred on what is now Germany dies at 58, after 28 years. Emperor Nimo succeeds: nerve 9; much ambition; war 6, rule 5, craft 3, mana 3
+- **year 294,946 of the people** 👑 Empress Tura of the empire centred on what is now Colombia dies at 54, after 23 years. Empress Moni succeeds: nerve 8; much ambition; war 5, rule 5, craft 4, mana 2
+- **year 294,948 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Iran
+- **year 294,950 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now Saudi Arabia ally against the kingdom centred on what is now Iran
+- **year 294,958 of the people** 🤝 The kingdom centred on what is now Egypt and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 294,959 of the people** 🥀 Famine in what is now United States: about 79,000 die. About 95,000 people leave for what is now Mexico
+- **year 294,959 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 261,000 die
+- **year 294,959 of the people** 🎭 Empress Moni of the empire centred on what is now Colombia chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 294,960 of the people** 🤝 The kingdom centred on what is now Egypt and the kingdom centred on what is now Iran ally against the empire centred on what is now Türkiye
+- **year 294,962 of the people** 🥀 Famine in what is now Japan: about 140,000 die. About 169,000 people leave for what is now South Korea
+- **year 294,962 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 354,000 die
+- **year 294,963 of the people** 🥀 Famine in what is now China: about 938,000 die. About 1.1 million people leave for what is now Bhutan
+- **year 294,963 of the people** 🤝 The kingdom centred on what is now Uzbekistan and the kingdom centred on what is now China ally against the kingdom centred on what is now India
+- **year 294,968 of the people** 👑 Empress Kaos of the empire centred on what is now Türkiye dies at 63, after 39 years. Empress Imlu succeeds: nerve 9; an even temper; war 3, rule 2, craft 4, mana 6
+- **year 294,972 of the people** 🎭 Empress Imlu of the empire centred on what is now Türkiye chooses to take a neighbour's land, though the wiser course was to found schools to train the core
+- **year 294,972 of the people** 🎭 Emperor Nimo of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
+- **year 294,974 of the people** 👑 Empress Kaim of the empire centred on what is now Nigeria dies at 62, after 37 years. Emperor Anel succeeds: nerve 10; much ambition, much stubborn; war 3, rule 7, craft 3, mana 3
+- **year 294,980 of the people** 🤝 The kingdom centred on what is now Morocco and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 294,982 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 128,000 die
+- **year 294,989 of the people** 👑 Emperor Nimo of the empire centred on what is now Germany dies at 68, after 43 years. Emperor Rira succeeds: nerve 9; much ambition, little honour; war 4, rule 5, craft 1, mana 3
+- **year 294,993 of the people** 👑 Empress Moni of the empire centred on what is now Colombia dies at 68, after 47 years. Emperor Elri succeeds: nerve 7; little caution; war 5, rule 3, craft 2, mana 2
+- **year 294,993 of the people** 🎭 Emperor Elri of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 294,999 of the people** 👑 Empress Imlu of the empire centred on what is now Türkiye dies at 64, after 31 years. Empress Tuten succeeds: nerve 7; much mercy, little honour; war 0, rule 4, craft 3, mana 6
+- **year 294,999 of the people** 🎭 Empress Tuten of the empire centred on what is now Türkiye chooses to take a neighbour's land, though the wiser course was to found schools to train the core
+- **year 295,003 of the people** 🥀 Famine in what is now China: about 727,000 die. About 873,000 people leave for what is now Myanmar
+- **year 295,003 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 2.2 million die
+- **year 295,005 of the people** 🥀 Famine in what is now Bangladesh: about 109,000 die. About 130,000 people leave for what is now Thailand
+- **year 295,005 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 1.2 million die
+- **year 295,005 of the people** 🥀 Famine in what is now Pakistan: about 192,000 die. About 231,000 people leave for what is now Tajikistan
+- **year 295,006 of the people** 🥀 Famine in what is now India: about 1.2 million die. About 1.5 million people leave for what is now Bhutan
+- **year 295,006 of the people** ⚔️ War: Queen Dortu of the kingdom centred on what is now Egypt takes what is now Sudan, ending the state there. About 402,000 die
+- **year 295,006 of the people** ☠️ Disease follows war in what is now Sudan and spreads to its neighbours: about 399,000 die
+- **year 295,015 of the people** 👑 Emperor Elri of the empire centred on what is now Colombia dies at 54, after 22 years. Empress Dorka succeeds: nerve 9; much ambition, much honour; war 6, rule 4, craft 4, mana 2
+- **year 295,015 of the people** 🎭 Empress Harko of the empire centred on what is now DR Congo chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,015 of the people** 👑 Emperor Anel of the empire centred on what is now Nigeria dies at 64, after 41 years. Emperor Tutu succeeds: nerve 8; much ambition, much mercy, much honour; war 4, rule 3, craft 3, mana 3
+- **year 295,019 of the people** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
+- **year 295,024 of the people** 👑 Empress Tuten of the empire centred on what is now Türkiye dies at 58, after 25 years. Emperor Dorka succeeds: nerve 8; much ambition, little caution, little stubborn; war 4, rule 0, craft 5, mana 6
+- **year 295,029 of the people** 👑 Emperor Rira of the empire centred on what is now Germany dies at 68, after 40 years. Emperor Baten succeeds: nerve 7; much ambition, little honour, much stubborn; war 3, rule 3, craft 2, mana 3
+- **year 295,029 of the people** 🎭 Emperor Baten of the empire centred on what is now Germany chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,032 of the people** 🎭 Emperor Tutu of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,032 of the people** 🤝 The kingdom centred on what is now Ethiopia and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 295,036 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 295,051 of the people** 👑 Emperor Baten of the empire centred on what is now Germany dies at 54, after 22 years. Emperor Riye succeeds: nerve 10; much ambition, little mercy; war 6, rule 3, craft 5, mana 3
+- **year 295,051 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Iraq ally against the kingdom centred on what is now Egypt
+- **year 295,052 of the people** 👑 Empress Dorka of the empire centred on what is now Colombia dies at 63, after 37 years. Empress Kaan succeeds: nerve 9; much ambition, little caution, little mercy; war 1, rule 3, craft 6, mana 2
+- **year 295,052 of the people** 👑 Emperor Tutu of the empire centred on what is now Nigeria dies at 61, after 37 years. Empress Dorten succeeds: nerve 7; much ambition; war 2, rule 2, craft 3, mana 3
+- **year 295,052 of the people** 🎭 Empress Dorten of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,055 of the people** 👑 Emperor Dorka of the empire centred on what is now Türkiye dies at 63, after 31 years. Emperor Yeko succeeds: nerve 10; much ambition, little caution, much mercy; war 3, rule 0, craft 3, mana 6
+- **year 295,065 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 188,000 die
+- **year 295,071 of the people** 🤝 The kingdom centred on what is now Tanzania and the kingdom centred on what is now Yemen ally against the kingdom centred on what is now Ethiopia
+- **year 295,077 of the people** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
+- **year 295,079 of the people** 👑 Empress Dorten of the empire centred on what is now Nigeria dies at 57, after 27 years. Emperor Rishe succeeds: nerve 9; much ambition, little caution, much mercy, little honour; war 3, rule 2, craft 2, mana 3
+- **year 295,082 of the people** 👑 Emperor Yeko of the empire centred on what is now Türkiye dies at 60, after 27 years. Emperor Ellu succeeds: nerve 10; much ambition, much mercy, little stubborn; war 3, rule 2, craft 2, mana 6
+- **year 295,084 of the people** 👑 Empress Kaan of the empire centred on what is now Colombia dies at 57, after 32 years. Emperor Raye succeeds: nerve 7; an even temper; war 4, rule 2, craft 4, mana 2
+- **year 295,084 of the people** 🎭 Emperor Raye of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,086 of the people** 🥀 Famine in what is now United States: about 73,000 die. About 88,000 people leave for what is now Mexico
+- **year 295,086 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 289,000 die
+- **year 295,086 of the people** 🤝 The state centred on what is now Algeria and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,087 of the people** 🤝 The empire centred on what is now Colombia and the state centred on what is now United States ally against the kingdom centred on what is now Mexico
+- **year 295,088 of the people** 🤝 The state centred on what is now Japan and the kingdom centred on what is now India ally against the kingdom centred on what is now China
+- **year 295,093 of the people** 👑 Emperor Riye of the empire centred on what is now Germany dies at 72, after 42 years. Emperor Rael succeeds: nerve 8; much ambition, little mercy; war 4, rule 3, craft 3, mana 3
+- **year 295,105 of the people** 🎭 Emperor Rael of the empire centred on what is now Germany chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,109 of the people** 👑 Emperor Raye of the empire centred on what is now Colombia dies at 57, after 25 years. Emperor Elni succeeds: nerve 6; an even temper; war 2, rule 3, craft 3, mana 2
+- **year 295,109 of the people** 🎭 Emperor Elni of the empire centred on what is now Colombia chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,114 of the people** 👑 Emperor Yetu of the empire centred on what is now India dies at 60, after 39 years. Empress Kara succeeds: nerve 9; much ambition, little honour, little stubborn; war 1, rule 6, craft 4, mana 2
+- **year 295,120 of the people** 👑 Emperor Ellu of the empire centred on what is now Türkiye dies at 64, after 38 years. Empress Ratu succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 2, craft 4, mana 6
+- **year 295,121 of the people** 👑 Emperor Rael of the empire centred on what is now Germany dies at 62, after 28 years. Emperor Osye succeeds: nerve 9; much ambition, little caution, little mercy; war 3, rule 6, craft 2, mana 3
+- **year 295,124 of the people** 👑 Emperor Rishe of the empire centred on what is now Nigeria dies at 65, after 45 years. Empress Kotu succeeds: nerve 8; much ambition, much mercy; war 5, rule 1, craft 3, mana 3
+- **year 295,126 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the kingdom centred on what is now China
+- **year 295,133 of the people** 👑 Emperor Elni of the empire centred on what is now Colombia dies at 55, after 24 years. Emperor Yeka succeeds: nerve 9; an even temper; war 0, rule 2, craft 4, mana 2
+- **year 295,138 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 143,000 die
+- **year 295,138 of the people** 🎭 Emperor Yeka of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
+- **year 295,149 of the people** 🎭 Empress Kotu of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,150 of the people** 🤝 The kingdom centred on what is now Morocco and the kingdom centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,152 of the people** 👑 Emperor Osye of the empire centred on what is now Germany dies at 62, after 31 years. Emperor Elhar succeeds: nerve 9; much ambition, little mercy; war 5, rule 3, craft 3, mana 3
+- **year 295,153 of the people** 👑 Empress Kara of the empire centred on what is now India dies at 63, after 39 years. Emperor Ellu succeeds: nerve 7; much ambition, little stubborn; war 3, rule 6, craft 2, mana 2
+- **year 295,153 of the people** 🎭 Emperor Ellu of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,160 of the people** 👑 Emperor Yeka of the empire centred on what is now Colombia dies at 51, after 27 years. Emperor Rini succeeds: nerve 6; much ambition; war 2, rule 2, craft 5, mana 2
+- **year 295,160 of the people** 🎭 Emperor Rini of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,161 of the people** 👑 Empress Ratu of the empire centred on what is now Türkiye dies at 63, after 41 years. Empress Anos succeeds: nerve 8; much ambition, much mercy; war 3, rule 2, craft 4, mana 6
+- **year 295,164 of the people** 👑 Empress Kotu of the empire centred on what is now Nigeria dies at 62, after 40 years. Empress Sheba succeeds: nerve 8; much ambition; war 2, rule 4, craft 2, mana 3
+- **year 295,164 of the people** ⚔️ War: King Anka of the kingdom centred on what is now Iran takes what is now Saudi Arabia, ending the state there. About 242,000 die
+- **year 295,165 of the people** 🤝 The kingdom centred on what is now DR Congo and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Egypt
+- **year 295,168 of the people** ☠️ Disease follows famine and flight in what is now Saudi Arabia and spreads to its neighbours: about 368,000 die
+- **year 295,169 of the people** 🤝 The kingdom centred on what is now Yemen and the kingdom centred on what is now Iran ally against the kingdom centred on what is now Egypt
+- **year 295,181 of the people** 🎭 Emperor Anka of the empire centred on what is now Iran chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,183 of the people** 👑 Emperor Anka of the empire centred on what is now Iran dies at 53, after 26 years. Empress Imye succeeds: nerve 10; much ambition, little caution, much honour; war 4, rule 3, craft 1, mana 3
+- **year 295,183 of the people** 👑 Emperor Elhar of the empire centred on what is now Germany dies at 61, after 31 years. Empress Kohar succeeds: nerve 9; much ambition, little caution, little mercy; war 4, rule 4, craft 6, mana 3
+- **year 295,185 of the people** 👑 Emperor Ellu of the empire centred on what is now India dies at 59, after 32 years. Empress Dorko succeeds: nerve 6; much ambition, little stubborn; war 0, rule 3, craft 2, mana 2
+- **year 295,185 of the people** 🎭 Empress Dorko of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,187 of the people** 👑 Emperor Rini of the empire centred on what is now Colombia dies at 61, after 27 years. Empress Veka succeeds: nerve 8; much ambition, little caution, little mercy; war 3, rule 4, craft 3, mana 2
+- **year 295,187 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Germany ally against the empire centred on what is now Türkiye
+- **year 295,188 of the people** 👑 Empress Sheba of the empire centred on what is now Nigeria dies at 56, after 24 years. Empress Yeel succeeds: nerve 8; an even temper; war 2, rule 1, craft 1, mana 3
+- **year 295,193 of the people** 🥀 Famine in what is now United States: about 76,000 die. About 91,000 people leave for what is now Belize
+- **year 295,193 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 312,000 die
+- **year 295,193 of the people** 🎭 Empress Veka of the empire centred on what is now Colombia chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 295,193 of the people** 🤝 The kingdom centred on what is now Iraq and the kingdom centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,193 of the people** 🤝 The kingdom centred on what is now Morocco and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,197 of the people** 👑 Empress Tuos of the empire centred on what is now China dies at 54, after 21 years. Emperor Tenka succeeds: nerve 7; much ambition, little caution, little stubborn; war 3, rule 4, craft 3, mana 3
+- **year 295,197 of the people** 🎭 Emperor Tenka of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,197 of the people** 🎭 Empress Yeel of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,200 of the people** 👑 Empress Anos of the empire centred on what is now Türkiye dies at 66, after 39 years. Emperor Tutu succeeds: nerve 10; much ambition, little caution; war 5, rule 1, craft 2, mana 6
+- **year 295,201 of the people** 🤝 The state centred on what is now Finland and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,203 of the people** 🤝 The state centred on what is now Finland and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,214 of the people** 👑 Empress Yeel of the empire centred on what is now Nigeria dies at 53, after 26 years. Empress Harshe succeeds: nerve 10; much ambition; war 1, rule 3, craft 2, mana 3
+- **year 295,215 of the people** 👑 Empress Veka of the empire centred on what is now Colombia dies at 56, after 28 years. Empress Harlu succeeds: nerve 7; much ambition, little caution, little stubborn; war 3, rule 5, craft 2, mana 2
+- **year 295,215 of the people** 🎭 Empress Harlu of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,219 of the people** 👑 Empress Dorko of the empire centred on what is now India dies at 66, after 34 years. Empress Osye succeeds: nerve 8; much ambition, little stubborn; war 1, rule 2, craft 6, mana 2
+- **year 295,221 of the people** 👑 Empress Kohar of the empire centred on what is now Germany dies at 72, after 38 years. Empress Luri succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 6, rule 3, craft 3, mana 3
+- **year 295,222 of the people** 👑 Empress Imye of the empire centred on what is now Iran dies at 71, after 39 years. Emperor Katu succeeds: nerve 9; little caution, much honour; war 5, rule 1, craft 3, mana 3
+- **year 295,224 of the people** 👑 Emperor Sheye of the empire centred on what is now Egypt dies at 61, after 35 years. Emperor Katen succeeds: nerve 9; much ambition; war 4, rule 5, craft 3, mana 3
+- **year 295,230 of the people** 👑 Emperor Tenka of the empire centred on what is now China dies at 58, after 33 years. Emperor Dorim succeeds: nerve 10; much ambition, little caution; war 5, rule 3, craft 4, mana 3
+- **year 295,233 of the people** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
+- **year 295,234 of the people** 👑 Emperor Tutu of the empire centred on what is now Türkiye dies at 58, after 34 years. Emperor Saan succeeds: nerve 9; much ambition, little caution, much mercy, little stubborn; war 0, rule 4, craft 4, mana 6
+- **year 295,237 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,239 of the people** 🤝 The state centred on what is now Japan and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 295,244 of the people** 👑 Empress Osye of the empire centred on what is now India dies at 55, after 25 years. Emperor Ludor succeeds: nerve 9; much ambition, little caution, little stubborn; war 2, rule 3, craft 3, mana 2
+- **year 295,244 of the people** 👑 Empress Harshe of the empire centred on what is now Nigeria dies at 52, after 30 years. Emperor Rian succeeds: nerve 8; much caution; war 4, rule 4, craft 2, mana 3
+- **year 295,246 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 158,000 die
+- **year 295,252 of the people** 👑 Emperor Katu of the empire centred on what is now Iran dies at 58, after 30 years. Empress Veko succeeds: nerve 8; little caution; war 2, rule 2, craft 1, mana 3
+- **year 295,254 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,256 of the people** 👑 Empress Luri of the empire centred on what is now Germany dies at 68, after 35 years. Empress Sheos succeeds: nerve 10; much ambition, little caution, little stubborn; war 6, rule 2, craft 6, mana 3
+- **year 295,256 of the people** 👑 Empress Harlu of the empire centred on what is now Colombia dies at 67, after 41 years. Emperor Tuve succeeds: nerve 7; little caution, little stubborn; war 1, rule 5, craft 2, mana 2
+- **year 295,256 of the people** 🎭 Emperor Tuve of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,261 of the people** 👑 Emperor Dorim of the empire centred on what is now China dies at 53, after 31 years. Empress Anba succeeds: nerve 6; much ambition, little caution, little stubborn; war 4, rule 3, craft 1, mana 3
+- **year 295,261 of the people** 🎭 Empress Anba of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,271 of the people** 👑 Emperor Katen of the empire centred on what is now Egypt dies at 68, after 47 years. Emperor Dorim succeeds: nerve 9; much ambition; war 4, rule 5, craft 4, mana 3
+- **year 295,271 of the people** 👑 Emperor Ludor of the empire centred on what is now India dies at 60, after 27 years. Emperor Tenri succeeds: nerve 8; much ambition, little caution, little stubborn; war 2, rule 5, craft 4, mana 2
+- **year 295,273 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 295,275 of the people** 👑 Emperor Saan of the empire centred on what is now Türkiye dies at 63, after 41 years. Emperor Kahar succeeds: nerve 9; much ambition, little caution, much mercy; war 1, rule 2, craft 3, mana 6
+- **year 295,277 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 295,284 of the people** 👑 Empress Veko of the empire centred on what is now Iran dies at 63, after 32 years. Empress Dorlu succeeds: nerve 9; much ambition; war 2, rule 5, craft 0, mana 3
+- **year 295,285 of the people** 🥀 Famine in what is now Japan: about 87,000 die. About 105,000 people leave for what is now North Korea
+- **year 295,285 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 364,000 die
+- **year 295,286 of the people** 🥀 Famine in what is now India: about 819,000 die. About 982,000 people leave for what is now Nepal
+- **year 295,286 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 2.2 million die
+- **year 295,286 of the people** 🥀 Famine in what is now Bangladesh: about 76,000 die. About 91,000 people leave for what is now Thailand
+- **year 295,286 of the people** 🎭 Emperor Tenri of the empire centred on what is now India chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 295,287 of the people** 🥀 Famine in what is now Pakistan: about 120,000 die. About 144,000 people leave for what is now Uzbekistan
+- **year 295,287 of the people** 👑 Emperor Tuve of the empire centred on what is now Colombia dies at 62, after 31 years. Emperor Modor succeeds: nerve 7; little caution, little mercy, little stubborn; war 1, rule 2, craft 2, mana 2
+- **year 295,287 of the people** 🎭 Emperor Modor of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,289 of the people** 👑 Emperor Rian of the empire centred on what is now Nigeria dies at 68, after 45 years. Empress Harra succeeds: nerve 8; little mercy, much stubborn; war 6, rule 3, craft 5, mana 3
+- **year 295,295 of the people** 🥀 Famine in what is now China: about 1.3 million die. About 1.6 million people leave for what is now Bhutan
+- **year 295,295 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now China ally against the empire centred on what is now India
+- **year 295,296 of the people** 👑 Empress Moshe of the empire centred on what is now Tanzania dies at 66, after 38 years. Emperor Moni succeeds: nerve 10; little stubborn; war 4, rule 6, craft 4, mana 4
+- **year 295,298 of the people** 👑 Empress Sheos of the empire centred on what is now Germany dies at 65, after 42 years. Emperor Saan succeeds: nerve 8; much ambition, much mercy, much honour; war 5, rule 2, craft 1, mana 3
+- **year 295,299 of the people** 👑 Emperor Tenri of the empire centred on what is now India dies at 55, after 28 years. Empress Nini succeeds: nerve 10; much ambition, much honour; war 5, rule 5, craft 2, mana 2
+- **year 295,303 of the people** 👑 Empress Anba of the empire centred on what is now China dies at 73, after 42 years. Emperor Dordor succeeds: nerve 10; little caution, little stubborn; war 1, rule 4, craft 0, mana 3
+- **year 295,307 of the people** 👑 Emperor Dorim of the empire centred on what is now Egypt dies at 61, after 36 years. Emperor Moim succeeds: nerve 10; much ambition, little caution, much mercy, much honour; war 4, rule 3, craft 3, mana 3
+- **year 295,317 of the people** 🎭 Empress Harra of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,317 of the people** 🤝 The kingdom centred on what is now DR Congo and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,317 of the people** 🤝 The kingdom centred on what is now Ethiopia and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 295,318 of the people** 🤝 The empire centred on what is now Tanzania and the kingdom centred on what is now Yemen ally against the kingdom centred on what is now Ethiopia
+- **year 295,319 of the people** 🎭 Emperor Saan of the empire centred on what is now Germany chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,319 of the people** 👑 Emperor Modor of the empire centred on what is now Colombia dies at 61, after 32 years. Emperor Harni succeeds: nerve 7; much ambition, little caution, much honour; war 2, rule 2, craft 4, mana 2
+- **year 295,319 of the people** 🎭 Emperor Harni of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,320 of the people** 👑 Empress Harra of the empire centred on what is now Nigeria dies at 60, after 31 years. Emperor Imhar succeeds: nerve 8; much ambition, much honour; war 2, rule 5, craft 3, mana 3
+- **year 295,321 of the people** 👑 Emperor Kahar of the empire centred on what is now Türkiye dies at 68, after 46 years. Empress Imsa succeeds: nerve 9; much ambition, much mercy, little honour; war 4, rule 5, craft 1, mana 6
+- **year 295,321 of the people** 🤝 The kingdom centred on what is now Morocco and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,322 of the people** 👑 Empress Dorlu of the empire centred on what is now Iran dies at 70, after 38 years. Emperor Tuba succeeds: nerve 6; an even temper; war 5, rule 4, craft 4, mana 3
+- **year 295,322 of the people** 🎭 Emperor Tuba of the empire centred on what is now Iran chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,325 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,325 of the people** 🤝 The kingdom centred on what is now Ethiopia and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,328 of the people** 🤝 The empire centred on what is now Nigeria and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,332 of the people** 👑 Emperor Moim of the empire centred on what is now Egypt dies at 56, after 25 years. Empress Nilu succeeds: nerve 7; much ambition, little caution, much mercy; war 2, rule 3, craft 3, mana 3
+- **year 295,332 of the people** 🎭 Empress Nilu of the empire centred on what is now Egypt chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,332 of the people** 👑 Emperor Saan of the empire centred on what is now Germany dies at 62, after 34 years. Emperor Vean succeeds: nerve 10; much ambition, much honour; war 4, rule 4, craft 1, mana 3
+- **year 295,335 of the people** 🥀 Famine in what is now United States: about 79,000 die. About 95,000 people leave for what is now Mexico
+- **year 295,335 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 326,000 die
+- **year 295,336 of the people** 👑 Emperor Moni of the empire centred on what is now Tanzania dies at 62, after 40 years. Empress Koten succeeds: nerve 10; little caution, much mercy, little stubborn; war 3, rule 2, craft 4, mana 4
+- **year 295,341 of the people** 👑 Emperor Dordor of the empire centred on what is now China dies at 71, after 38 years. Emperor Koel succeeds: nerve 8; much ambition, little mercy; war 2, rule 5, craft 2, mana 3
+- **year 295,345 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,347 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 591,000 die
+- **year 295,350 of the people** 👑 Emperor Harni of the empire centred on what is now Colombia dies at 62, after 31 years. Empress Velu succeeds: nerve 9; much ambition, little caution, much mercy; war 1, rule 3, craft 5, mana 2
+- **year 295,358 of the people** 👑 Emperor Imhar of the empire centred on what is now Nigeria dies at 68, after 38 years. Emperor Ralu succeeds: nerve 8; much ambition, much honour, little stubborn; war 1, rule 2, craft 4, mana 3
+- **year 295,359 of the people** 👑 Empress Imsa of the empire centred on what is now Türkiye dies at 65, after 38 years. Empress Niel succeeds: nerve 10; much ambition, much mercy, little honour; war 2, rule 3, craft 0, mana 6
+- **year 295,365 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,366 of the people** 👑 Empress Nilu of the empire centred on what is now Egypt dies at 61, after 34 years. Empress Nira succeeds: nerve 9; much ambition, much mercy; war 3, rule 3, craft 2, mana 3
+- **year 295,366 of the people** 👑 Emperor Tuba of the empire centred on what is now Iran dies at 67, after 44 years. Emperor Koye succeeds: nerve 9; much ambition, little caution; war 1, rule 4, craft 2, mana 3
+- **year 295,367 of the people** 👑 Emperor Vean of the empire centred on what is now Germany dies at 64, after 35 years. Emperor Osan succeeds: nerve 10; much ambition; war 2, rule 5, craft 4, mana 3
+- **year 295,375 of the people** 👑 Empress Koten of the empire centred on what is now Tanzania dies at 66, after 39 years. Emperor Dortu succeeds: nerve 8; much ambition, little stubborn; war 3, rule 4, craft 3, mana 4
+- **year 295,377 of the people** 👑 Empress Velu of the empire centred on what is now Colombia dies at 56, after 27 years. Emperor Elan succeeds: nerve 10; much ambition, much mercy; war 3, rule 1, craft 3, mana 2
+- **year 295,380 of the people** 🤝 The state centred on what is now Iceland and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,384 of the people** 👑 Emperor Koel of the empire centred on what is now China dies at 72, after 43 years. Emperor Tenko succeeds: nerve 10; much ambition, little mercy; war 5, rule 6, craft 4, mana 3
+- **year 295,389 of the people** 👑 Empress Niel of the empire centred on what is now Türkiye dies at 63, after 30 years. Emperor Luve succeeds: nerve 10; little caution, much mercy, little honour; war 3, rule 3, craft 1, mana 6
+- **year 295,391 of the people** 👑 Empress Baim of the empire centred on what is now India dies at 56, after 27 years. Empress Moos succeeds: nerve 8; much ambition; war 4, rule 2, craft 0, mana 2
+- **year 295,393 of the people** 👑 Emperor Koye of the empire centred on what is now Iran dies at 59, after 27 years. Emperor Yeel succeeds: nerve 9; much ambition; war 1, rule 4, craft 3, mana 3
+- **year 295,398 of the people** 👑 Empress Nira of the empire centred on what is now Egypt dies at 56, after 32 years. Emperor Harshe succeeds: nerve 9; little ambition, little caution; war 2, rule 3, craft 3, mana 3
+- **year 295,399 of the people** 👑 Emperor Ralu of the empire centred on what is now Nigeria dies at 64, after 41 years. Empress Veri succeeds: nerve 8; much ambition; war 2, rule 4, craft 2, mana 3
+- **year 295,402 of the people** 🎭 Empress Veri of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,404 of the people** 👑 Emperor Osan of the empire centred on what is now Germany dies at 60, after 37 years. Empress Imhar succeeds: nerve 9; much ambition, little mercy, much honour, little stubborn; war 5, rule 2, craft 3, mana 3
+- **year 295,405 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,407 of the people** 🥀 Famine in what is now Pakistan: about 126,000 die. About 151,000 people leave for what is now Turkmenistan
+- **year 295,407 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.7 million die
+- **year 295,407 of the people** 🎭 Empress Moos of the empire centred on what is now India chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 295,412 of the people** 👑 Emperor Dortu of the empire centred on what is now Tanzania dies at 61, after 37 years. Emperor Moko succeeds: nerve 7; much ambition, much mercy; war 1, rule 3, craft 5, mana 4
+- **year 295,412 of the people** 🎭 Emperor Moko of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,414 of the people** 👑 Emperor Elan of the empire centred on what is now Colombia dies at 65, after 37 years. Empress Riye succeeds: nerve 7; much ambition; war 6, rule 1, craft 2, mana 2
+- **year 295,414 of the people** 🎭 Empress Riye of the empire centred on what is now Colombia chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,421 of the people** 👑 Empress Moos of the empire centred on what is now India dies at 62, after 30 years. Emperor Koba succeeds: nerve 7; little caution, little mercy; war 2, rule 1, craft 2, mana 2
+- **year 295,421 of the people** 🎭 Emperor Koba of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,426 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 62, after 42 years. Empress Tuos succeeds: nerve 8; much ambition, little mercy, little stubborn; war 3, rule 4, craft 2, mana 3
+- **year 295,427 of the people** 👑 Emperor Yeel of the empire centred on what is now Iran dies at 67, after 34 years. Emperor Rari succeeds: nerve 9; much ambition; war 3, rule 4, craft 1, mana 3
+- **year 295,428 of the people** 👑 Emperor Harshe of the empire centred on what is now Egypt dies at 61, after 30 years. Empress Rishe succeeds: nerve 9; an even temper; war 1, rule 3, craft 4, mana 3
+- **year 295,428 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 295,430 of the people** 👑 Emperor Luve of the empire centred on what is now Türkiye dies at 67, after 41 years. Emperor Saos succeeds: nerve 9; much ambition, much mercy; war 0, rule 3, craft 5, mana 6
+- **year 295,430 of the people** 👑 Empress Imhar of the empire centred on what is now Germany dies at 59, after 26 years. Emperor Riten succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 4, rule 2, craft 3, mana 3
+- **year 295,430 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Iraq ally against the empire centred on what is now Egypt
+- **year 295,436 of the people** 👑 Empress Veri of the empire centred on what is now Nigeria dies at 59, after 37 years. Empress Shelu succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 3, rule 6, craft 3, mana 3
+- **year 295,441 of the people** 🤝 The state centred on what is now Portugal and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,443 of the people** 🎭 Empress Shelu of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,444 of the people** 👑 Empress Riye of the empire centred on what is now Colombia dies at 56, after 30 years. Empress Sara succeeds: nerve 9; much ambition; war 3, rule 0, craft 3, mana 2
+- **year 295,445 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 213,000 die
+- **year 295,445 of the people** 👑 Emperor Koba of the empire centred on what is now India dies at 51, after 24 years. Emperor Lusa succeeds: nerve 6; an even temper; war 3, rule 3, craft 4, mana 2
+- **year 295,445 of the people** 🎭 Emperor Lusa of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,446 of the people** 🎭 Empress Tuos of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,448 of the people** ☠️ Disease follows famine and flight in what is now Nigeria and spreads to its neighbours: about 187,000 die
+- **year 295,452 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,454 of the people** 👑 Empress Tuos of the empire centred on what is now China dies at 58, after 28 years. Emperor Moos succeeds: nerve 10; little mercy, little stubborn; war 2, rule 2, craft 4, mana 3
+- **year 295,456 of the people** 🎭 Empress Sara of the empire centred on what is now Colombia chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 295,456 of the people** 🤝 The state centred on what is now Morocco and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,457 of the people** 🥀 Famine in what is now United States: about 102,000 die. About 123,000 people leave for what is now Belize
+- **year 295,457 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 349,000 die
+- **year 295,460 of the people** 👑 Emperor Rari of the empire centred on what is now Iran dies at 64, after 33 years. Empress Imdor succeeds: nerve 6; much ambition, much mercy; war 2, rule 4, craft 3, mana 3
+- **year 295,460 of the people** 🎭 Empress Imdor of the empire centred on what is now Iran chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,460 of the people** 👑 Emperor Moko of the empire centred on what is now Tanzania dies at 73, after 48 years. Empress Ostu succeeds: nerve 7; much ambition, much caution, much mercy, much honour, little stubborn; war 3, rule 5, craft 2, mana 4
+- **year 295,460 of the people** 🎭 Empress Ostu of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,461 of the people** 👑 Emperor Riten of the empire centred on what is now Germany dies at 59, after 31 years. Empress Sael succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 4, rule 1, craft 3, mana 3
+- **year 295,465 of the people** 👑 Empress Rishe of the empire centred on what is now Egypt dies at 58, after 37 years. Emperor Nitu succeeds: nerve 7; much ambition, much mercy, little stubborn; war 1, rule 4, craft 4, mana 3
+- **year 295,465 of the people** 🎭 Emperor Nitu of the empire centred on what is now Egypt chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,465 of the people** 🤝 The state centred on what is now Iceland and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,466 of the people** 👑 Emperor Saos of the empire centred on what is now Türkiye dies at 60, after 36 years. Emperor Moka succeeds: nerve 6; much mercy; war 0, rule 4, craft 4, mana 6
+- **year 295,466 of the people** 🎭 Emperor Moka of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,466 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Egypt
+- **year 295,466 of the people** 🤝 The state centred on what is now Finland and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,476 of the people** 👑 Empress Sara of the empire centred on what is now Colombia dies at 54, after 32 years. Emperor Bari succeeds: nerve 8; much ambition, little stubborn; war 3, rule 4, craft 5, mana 2
+- **year 295,482 of the people** 👑 Empress Shelu of the empire centred on what is now Nigeria dies at 67, after 46 years. Emperor Tuos succeeds: nerve 8; much ambition, much mercy, little honour, little stubborn; war 3, rule 4, craft 1, mana 3
+- **year 295,485 of the people** 👑 Emperor Lusa of the empire centred on what is now India dies at 63, after 40 years. Emperor Elye succeeds: nerve 8; little stubborn; war 3, rule 3, craft 2, mana 2
+- **year 295,491 of the people** 👑 Empress Ostu of the empire centred on what is now Tanzania dies at 60, after 31 years. Empress Doran succeeds: nerve 9; much ambition, much caution, much honour, little stubborn; war 0, rule 3, craft 1, mana 4
+- **year 295,496 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,498 of the people** 👑 Empress Sael of the empire centred on what is now Germany dies at 59, after 37 years. Emperor Nishe succeeds: nerve 8; much ambition; war 5, rule 2, craft 4, mana 3
+- **year 295,498 of the people** 👑 Emperor Moos of the empire centred on what is now China dies at 64, after 44 years. Emperor Anmo succeeds: nerve 8; much ambition, little mercy, much honour; war 1, rule 5, craft 1, mana 3
+- **year 295,500 of the people** 🎭 Emperor Nishe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,501 of the people** 👑 Empress Imdor of the empire centred on what is now Iran dies at 62, after 41 years. Emperor Niri succeeds: nerve 9; much mercy, much honour; war 2, rule 2, craft 2, mana 3
+- **year 295,501 of the people** 🎭 Emperor Bari of the empire centred on what is now Colombia chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,507 of the people** 👑 Emperor Nitu of the empire centred on what is now Egypt dies at 71, after 42 years. Empress Luim succeeds: nerve 7; much ambition, much mercy; war 1, rule 4, craft 3, mana 3
+- **year 295,507 of the people** 🎭 Empress Luim of the empire centred on what is now Egypt chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,509 of the people** 👑 Emperor Bari of the empire centred on what is now Colombia dies at 61, after 33 years. Emperor Dorim succeeds: nerve 10; much ambition, much honour; war 4, rule 4, craft 3, mana 2
+- **year 295,511 of the people** 🥀 Famine in what is now Pakistan: about 160,000 die. About 192,000 people leave for what is now Kyrgyzstan
+- **year 295,511 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.6 million die
+- **year 295,511 of the people** 🎭 Emperor Elye of the empire centred on what is now India chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 295,513 of the people** 🥀 Famine in what is now Bangladesh: about 108,000 die. About 130,000 people leave for what is now Nepal
+- **year 295,514 of the people** 🤝 The empire centred on what is now India and the state centred on what is now Japan ally against the empire centred on what is now China
+- **year 295,516 of the people** 👑 Emperor Tuos of the empire centred on what is now Nigeria dies at 62, after 34 years. Emperor Rara succeeds: nerve 7; much ambition, little stubborn; war 4, rule 3, craft 3, mana 3
+- **year 295,516 of the people** 🎭 Emperor Rara of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,520 of the people** 👑 Emperor Moka of the empire centred on what is now Türkiye dies at 77, after 54 years. Emperor Oshar succeeds: nerve 9; little caution, much mercy, much honour; war 0, rule 4, craft 3, mana 6
+- **year 295,521 of the people** 👑 Emperor Elye of the empire centred on what is now India dies at 67, after 36 years. Empress Dorsa succeeds: nerve 8; little caution, little honour; war 0, rule 3, craft 3, mana 2
+- **year 295,521 of the people** 🤝 The empire centred on what is now Nigeria and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,525 of the people** 👑 Emperor Anmo of the empire centred on what is now China dies at 55, after 27 years. Empress Koko succeeds: nerve 10; much ambition, little caution; war 6, rule 2, craft 3, mana 3
+- **year 295,525 of the people** 🤝 The state centred on what is now Ireland and the empire centred on what is now Egypt ally against the empire centred on what is now Germany
+- **year 295,528 of the people** 👑 Emperor Nishe of the empire centred on what is now Germany dies at 63, after 30 years. Empress Kamo succeeds: nerve 8; much ambition; war 4, rule 1, craft 2, mana 3
+- **year 295,528 of the people** 🤝 The empire centred on what is now Nigeria and the empire centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,529 of the people** 🤝 The kingdom centred on what is now Iraq and the empire centred on what is now Egypt ally against the empire centred on what is now Türkiye
+- **year 295,531 of the people** 🎭 Empress Kamo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,533 of the people** 👑 Empress Doran of the empire centred on what is now Tanzania dies at 71, after 42 years. Empress Kamo succeeds: nerve 8; much ambition, much honour; war 3, rule 4, craft 5, mana 4
+- **year 295,539 of the people** 👑 Emperor Dorim of the empire centred on what is now Colombia dies at 60, after 30 years. Empress Koni succeeds: nerve 9; much ambition, little stubborn; war 5, rule 4, craft 2, mana 2
+- **year 295,543 of the people** 👑 Emperor Niri of the empire centred on what is now Iran dies at 63, after 42 years. Emperor Basa succeeds: nerve 10; little caution, much mercy, much honour; war 3, rule 2, craft 5, mana 3
+- **year 295,544 of the people** 👑 Empress Dorsa of the empire centred on what is now India dies at 51, after 23 years. Emperor Osni succeeds: nerve 10; much ambition, little caution; war 2, rule 3, craft 4, mana 2
+- **year 295,545 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 225,000 die
+- **year 295,547 of the people** 🥀 Famine in what is now Egypt: about 85,000 die. About 102,000 people leave for what is now Cyprus
+- **year 295,547 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 442,000 die
+- **year 295,548 of the people** 👑 Emperor Oshar of the empire centred on what is now Türkiye dies at 58, after 28 years. Emperor Rashe succeeds: nerve 10; much mercy; war 3, rule 3, craft 2, mana 6
+- **year 295,548 of the people** 👑 Empress Kamo of the empire centred on what is now Germany dies at 52, after 20 years. Emperor Riim succeeds: nerve 7; much ambition, little caution; war 5, rule 3, craft 6, mana 3
+- **year 295,548 of the people** 🎭 Emperor Riim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,548 of the people** 👑 Emperor Rara of the empire centred on what is now Nigeria dies at 62, after 32 years. Emperor Luten succeeds: nerve 10; much ambition, little caution, much mercy; war 4, rule 5, craft 5, mana 3
+- **year 295,556 of the people** 🤝 The state centred on what is now Algeria and the empire centred on what is now Türkiye ally against the empire centred on what is now Germany
+- **year 295,561 of the people** 👑 Empress Luim of the empire centred on what is now Egypt dies at 76, after 54 years. Empress Tuye succeeds: nerve 7; much ambition, much mercy; war 3, rule 3, craft 3, mana 3
+- **year 295,561 of the people** 🎭 Empress Tuye of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,562 of the people** 👑 Empress Koko of the empire centred on what is now China dies at 62, after 37 years. Emperor Haran succeeds: nerve 10; much ambition, little caution, little stubborn; war 3, rule 4, craft 3, mana 3
+- **year 295,570 of the people** 👑 Emperor Basa of the empire centred on what is now Iran dies at 59, after 27 years. Empress Saos succeeds: nerve 9; little caution; war 1, rule 2, craft 4, mana 3
+- **year 295,572 of the people** 👑 Empress Kamo of the empire centred on what is now Tanzania dies at 68, after 39 years. Emperor Mori succeeds: nerve 8; an even temper; war 2, rule 6, craft 4, mana 4
+- **year 295,576 of the people** 👑 Emperor Osni of the empire centred on what is now India dies at 63, after 32 years. Empress Katu succeeds: nerve 6; little caution, little stubborn; war 3, rule 3, craft 2, mana 2
+- **year 295,576 of the people** 🎭 Empress Katu of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,577 of the people** 👑 Empress Koni of the empire centred on what is now Colombia dies at 60, after 38 years. Emperor Ossa succeeds: nerve 10; much ambition, much mercy, little stubborn; war 2, rule 1, craft 2, mana 2
+- **year 295,581 of the people** 👑 Emperor Luten of the empire centred on what is now Nigeria dies at 65, after 33 years. Emperor Saos succeeds: nerve 9; much ambition, much mercy; war 4, rule 2, craft 5, mana 3
+- **year 295,588 of the people** 👑 Emperor Haran of the empire centred on what is now China dies at 59, after 26 years. Emperor Raos succeeds: nerve 10; much ambition, little caution, little stubborn; war 0, rule 3, craft 5, mana 3
+- **year 295,590 of the people** 👑 Emperor Rashe of the empire centred on what is now Türkiye dies at 72, after 42 years. Emperor Dorye succeeds: nerve 9; little caution, much mercy, little stubborn; war 3, rule 4, craft 2, mana 6
+- **year 295,592 of the people** 👑 Emperor Riim of the empire centred on what is now Germany dies at 67, after 44 years. Emperor Dorel succeeds: nerve 10; much ambition, little caution; war 4, rule 3, craft 4, mana 3
+- **year 295,599 of the people** 👑 Empress Tuye of the empire centred on what is now Egypt dies at 62, after 38 years. Empress Tenlu succeeds: nerve 7; much ambition, little stubborn; war 1, rule 5, craft 3, mana 3
+- **year 295,599 of the people** 🎭 Empress Tenlu of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,599 of the people** 🎭 Emperor Mori of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,600 of the people** 👑 Emperor Ossa of the empire centred on what is now Colombia dies at 54, after 23 years. Empress Nive succeeds: nerve 8; much honour; war 4, rule 2, craft 5, mana 2
+- **year 295,600 of the people** 👑 Emperor Mori of the empire centred on what is now Tanzania dies at 61, after 28 years. Emperor Satu succeeds: nerve 8; much mercy; war 2, rule 3, craft 2, mana 4
+- **year 295,600 of the people** 🤝 The empire centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the kingdom centred on what is now United States
+- **year 295,604 of the people** 👑 Empress Saos of the empire centred on what is now Iran dies at 65, after 34 years. Empress Mohar succeeds: nerve 8; much mercy, much honour; war 0, rule 4, craft 1, mana 3
+- **year 295,606 of the people** 🎭 Empress Nive of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
+- **year 295,609 of the people** 👑 Emperor Saos of the empire centred on what is now Nigeria dies at 56, after 28 years. Emperor Imye succeeds: nerve 10; much ambition, little stubborn; war 3, rule 4, craft 0, mana 3
+- **year 295,611 of the people** 🥀 Famine in what is now United States: about 117,000 die. About 140,000 people leave for what is now Canada
+- **year 295,611 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 388,000 die
+- **year 295,614 of the people** 👑 Emperor Raos of the empire centred on what is now China dies at 53, after 26 years. Emperor Raos succeeds: nerve 8; much ambition; war 1, rule 4, craft 3, mana 3
+- **year 295,617 of the people** 🤝 The empire centred on what is now Nigeria and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now Egypt
+- **year 295,618 of the people** 👑 Empress Katu of the empire centred on what is now India dies at 68, after 42 years. Empress Ridor succeeds: nerve 8; little caution; war 2, rule 2, craft 3, mana 2
+- **year 295,621 of the people** 🥀 Famine in what is now Pakistan: about 122,000 die. About 147,000 people leave for what is now Afghanistan
+- **year 295,621 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.7 million die
+- **year 295,621 of the people** 👑 Empress Tenlu of the empire centred on what is now Egypt dies at 55, after 22 years. Empress Kamo succeeds: nerve 8; much ambition, much mercy, little honour; war 2, rule 2, craft 3, mana 3
+- **year 295,621 of the people** 🎭 Empress Ridor of the empire centred on what is now India chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 295,624 of the people** 🎭 Empress Mohar of the empire centred on what is now Iran chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
+- **year 295,626 of the people** 👑 Emperor Dorye of the empire centred on what is now Türkiye dies at 57, after 36 years. Empress Harko succeeds: nerve 9; much ambition, much honour, little stubborn; war 2, rule 5, craft 4, mana 6
+- **year 295,629 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 196,000 die
+- **year 295,630 of the people** 👑 Empress Nive of the empire centred on what is now Colombia dies at 64, after 30 years. Empress Harka succeeds: nerve 8; much ambition, much honour; war 3, rule 3, craft 3, mana 2
+- **year 295,630 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now Colombia
+- **year 295,630 of the people** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
+- **year 295,631 of the people** 🎭 Emperor Raos of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,632 of the people** 👑 Emperor Dorel of the empire centred on what is now Germany dies at 71, after 40 years. Empress Doran succeeds: nerve 9; much ambition, little caution; war 7, rule 3, craft 1, mana 3
+- **year 295,632 of the people** 👑 Emperor Satu of the empire centred on what is now Tanzania dies at 54, after 32 years. Emperor Yeim succeeds: nerve 8; little stubborn; war 0, rule 4, craft 3, mana 4
+- **year 295,632 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,639 of the people** ⚔️ War: Emperor Raos of the empire centred on what is now China takes what is now Russia, ending the state there. About 2.4 million die
+- **year 295,639 of the people** ☠️ Disease follows war in what is now Russia and spreads to its neighbours: about 724,000 die
+- **year 295,642 of the people** 🥀 Famine in what is now Russia: about 494,000 die. About 592,000 people leave for what is now Mongolia
+- **year 295,644 of the people** 👑 Emperor Imye of the empire centred on what is now Nigeria dies at 65, after 35 years. Emperor Anye succeeds: nerve 7; an even temper; war 3, rule 3, craft 3, mana 3
+- **year 295,644 of the people** 🎭 Emperor Anye of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,645 of the people** 🤝 The state centred on what is now Equatorial Guinea and the kingdom centred on what is now Iran ally against the empire centred on what is now Egypt
+- **year 295,647 of the people** ⚔️ War: Empress Ridor of the empire centred on what is now India takes what is now Iran from the kingdom centred on what is now Uzbekistan. About 1.3 million die
+- **year 295,648 of the people** 🤝 The kingdom centred on what is now Yemen and the empire centred on what is now Egypt ally against the kingdom centred on what is now Ethiopia
+- **year 295,648 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,649 of the people** 🤝 The state centred on what is now Djibouti and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,651 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 801,000 die
+- **year 295,651 of the people** 👑 Emperor Raos of the empire centred on what is now China dies at 66, after 37 years. Empress Yetu succeeds: nerve 8; much ambition; war 5, rule 2, craft 3, mana 3
+- **year 295,652 of the people** 👑 Empress Ridor of the empire centred on what is now India dies at 65, after 34 years. Emperor Lushe succeeds: nerve 7; much ambition; war 3, rule 3, craft 4, mana 2
+- **year 295,652 of the people** 🎭 Emperor Lushe of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,654 of the people** 🎭 Empress Harka of the empire centred on what is now Colombia chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,656 of the people** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
+- **year 295,656 of the people** 🎭 Emperor Yeim of the empire centred on what is now Tanzania chooses to open the stores to the hungry, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,656 of the people** 🤝 The state centred on what is now Equatorial Guinea and the empire centred on what is now Nigeria ally against the empire centred on what is now Egypt
+- **year 295,658 of the people** 🤝 The empire centred on what is now Türkiye and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 295,664 of the people** ⚔️ War: Empress Yetu of the empire centred on what is now China takes what is now Japan, ending the state there. About 2.0 million die
+- **year 295,664 of the people** ☠️ Disease follows war in what is now Japan and spreads to its neighbours: about 558,000 die
+- **year 295,665 of the people** 👑 Empress Kamo of the empire centred on what is now Egypt dies at 64, after 44 years. Emperor Harka succeeds: nerve 7; much caution, much mercy, little honour, little stubborn; war 1, rule 2, craft 4, mana 3
+- **year 295,665 of the people** 🎭 Emperor Harka of the empire centred on what is now Egypt chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,666 of the people** 👑 Empress Doran of the empire centred on what is now Germany dies at 60, after 34 years. Emperor Dorko succeeds: nerve 8; much ambition, little caution; war 6, rule 2, craft 2, mana 3
+- **year 295,667 of the people** 👑 Empress Harko of the empire centred on what is now Türkiye dies at 64, after 41 years. Emperor Yean succeeds: nerve 7; much mercy, little stubborn; war 3, rule 1, craft 2, mana 6
+- **year 295,667 of the people** 🎭 Emperor Yean of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,668 of the people** 🥀 Famine in what is now Japan: about 229,000 die. About 275,000 people leave for what is now North Korea
+- **year 295,668 of the people** 👑 Emperor Anye of the empire centred on what is now Nigeria dies at 56, after 24 years. Emperor Sani succeeds: nerve 6; much ambition, little caution; war 3, rule 4, craft 1, mana 3
+- **year 295,668 of the people** 🎭 Emperor Sani of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,669 of the people** 🤝 The state centred on what is now Djibouti and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,672 of the people** 👑 Empress Harka of the empire centred on what is now Colombia dies at 69, after 42 years. Emperor Tenko succeeds: nerve 7; much ambition, little caution, little mercy, much stubborn; war 2, rule 4, craft 4, mana 2
+- **year 295,672 of the people** 🎭 Emperor Tenko of the empire centred on what is now Colombia chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,673 of the people** 🎭 Empress Yetu of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,675 of the people** 🤝 The state centred on what is now Republic of the Congo and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,676 of the people** 👑 Emperor Lushe of the empire centred on what is now India dies at 52, after 24 years. Empress Harhar succeeds: nerve 8; much ambition, little mercy, much honour; war 3, rule 2, craft 3, mana 2
+- **year 295,677 of the people** 👑 Emperor Yeim of the empire centred on what is now Tanzania dies at 69, after 45 years. Empress Shedor succeeds: nerve 9; much honour, little stubborn; war 1, rule 5, craft 3, mana 4
+- **year 295,677 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Egypt ally against the kingdom centred on what is now Ethiopia
+- **year 295,682 of the people** 👑 Empress Yetu of the empire centred on what is now China dies at 57, after 31 years. Empress Imni succeeds: nerve 10; much ambition, much caution, little stubborn; war 4, rule 3, craft 5, mana 3
+- **year 295,682 of the people** 🤝 The state centred on what is now Guinea-Bissau and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 295,685 of the people** 🤝 The state centred on what is now Republic of the Congo and the empire centred on what is now Egypt ally against the kingdom centred on what is now Ethiopia
+- **year 295,686 of the people** 🤝 The state centred on what is now South Sudan and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,688 of the people** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
+- **year 295,692 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the kingdom centred on what is now United States
+- **year 295,696 of the people** 👑 Emperor Dorko of the empire centred on what is now Germany dies at 62, after 30 years. Empress Doros succeeds: nerve 9; much ambition; war 7, rule 4, craft 0, mana 3
+- **year 295,700 of the people** 👑 Emperor Doros of the empire centred on what is now United States dies at 65, after 42 years. Empress Kolu succeeds: nerve 10; much ambition; war 7, rule 6, craft 2, mana 1
+- **year 295,702 of the people** 👑 Emperor Harka of the empire centred on what is now Egypt dies at 64, after 37 years. Emperor Lura succeeds: nerve 6; much ambition, much mercy, little honour, little stubborn; war 4, rule 4, craft 3, mana 3
+- **year 295,702 of the people** 🎭 Emperor Lura of the empire centred on what is now Egypt chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,704 of the people** 👑 Emperor Tenko of the empire centred on what is now Colombia dies at 58, after 32 years. Empress Rani succeeds: nerve 8; little caution; war 4, rule 7, craft 2, mana 2
+- **year 295,706 of the people** 👑 Emperor Yean of the empire centred on what is now Türkiye dies at 66, after 39 years. Empress Luve succeeds: nerve 9; much mercy, little stubborn; war 2, rule 3, craft 3, mana 6
+- **year 295,709 of the people** 👑 Emperor Sani of the empire centred on what is now Nigeria dies at 72, after 41 years. Emperor Dorsa succeeds: nerve 10; much ambition, little caution, much mercy; war 3, rule 3, craft 3, mana 3
+- **year 295,712 of the people** 🎭 Empress Harhar of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,713 of the people** 👑 Empress Harhar of the empire centred on what is now India dies at 68, after 37 years. Empress Veka succeeds: nerve 10; much ambition, little mercy, much honour; war 7, rule 5, craft 3, mana 2
+- **year 295,715 of the people** 👑 Empress Shedor of the empire centred on what is now Tanzania dies at 59, after 38 years. Empress Niim succeeds: nerve 7; little mercy, little stubborn; war 2, rule 3, craft 3, mana 4
+- **year 295,715 of the people** 🎭 Empress Niim of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,721 of the people** 👑 Empress Imni of the empire centred on what is now China dies at 61, after 39 years. Empress Saka succeeds: nerve 9; much ambition, little stubborn; war 4, rule 1, craft 1, mana 3
+- **year 295,732 of the people** 👑 Empress Luve of the empire centred on what is now Türkiye dies at 56, after 26 years. Empress Yeri succeeds: nerve 10; much mercy, little stubborn; war 2, rule 4, craft 2, mana 6
+- **year 295,732 of the people** 👑 Emperor Lura of the empire centred on what is now Egypt dies at 62, after 30 years. Emperor Doros succeeds: nerve 9; much ambition; war 5, rule 6, craft 4, mana 3
+- **year 295,734 of the people** 🎭 Empress Saka of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,735 of the people** 👑 Empress Doros of the empire centred on what is now Germany dies at 65, after 39 years. Empress Sheel succeeds: nerve 7; much ambition, little caution, little mercy, little stubborn; war 1, rule 3, craft 4, mana 3
+- **year 295,735 of the people** 🎭 Empress Sheel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,739 of the people** 👑 Empress Kolu of the empire centred on what is now United States dies at 65, after 39 years. Empress Rive succeeds: nerve 10; much ambition; war 3, rule 4, craft 2, mana 1
+- **year 295,742 of the people** 🎭 Emperor Doros of the empire centred on what is now Egypt chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,745 of the people** 👑 Empress Rani of the empire centred on what is now Colombia dies at 72, after 41 years. Emperor Sheba succeeds: nerve 7; much ambition; war 2, rule 4, craft 3, mana 2
+- **year 295,745 of the people** 🎭 Emperor Sheba of the empire centred on what is now Colombia chooses to found schools to train the core, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,747 of the people** 👑 Emperor Dorsa of the empire centred on what is now Nigeria dies at 62, after 38 years. Empress Rako succeeds: nerve 6; much ambition, little caution, little honour, little stubborn; war 6, rule 2, craft 6, mana 3
+- **year 295,747 of the people** 🎭 Empress Rako of the empire centred on what is now Nigeria chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,749 of the people** 👑 Empress Veka of the empire centred on what is now India dies at 64, after 36 years. Emperor Osdor succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 4, rule 4, craft 4, mana 2
+- **year 295,749 of the people** 👑 Empress Saka of the empire centred on what is now China dies at 57, after 28 years. Empress Kaos succeeds: nerve 9; much ambition, little honour, little stubborn; war 3, rule 3, craft 0, mana 3
+- **year 295,750 of the people** 👑 Empress Niim of the empire centred on what is now Tanzania dies at 58, after 35 years. Empress Moye succeeds: nerve 9; much ambition; war 2, rule 3, craft 4, mana 4
+- **year 295,755 of the people** 🥀 Famine in what is now Japan: about 200,000 die. About 240,000 people leave for what is now North Korea
+- **year 295,755 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 750,000 die
+- **year 295,759 of the people** 👑 Emperor Doros of the empire centred on what is now Egypt dies at 56, after 27 years. Emperor Riel succeeds: nerve 9; much ambition, little honour, little stubborn; war 5, rule 3, craft 1, mana 3
+- **year 295,761 of the people** 🎭 Emperor Riel of the empire centred on what is now Egypt chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,771 of the people** 👑 Empress Rive of the empire centred on what is now United States dies at 61, after 32 years. Emperor Luni succeeds: nerve 7; much ambition; war 3, rule 5, craft 2, mana 1
+- **year 295,771 of the people** 🎭 Emperor Luni of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,771 of the people** ⚔️ War: Empress Kaos of the empire centred on what is now China takes what is now Indonesia from the state centred on what is now Timor-Leste. About 1.6 million die
+- **year 295,771 of the people** ☠️ Disease follows war in what is now Indonesia and spreads to its neighbours: about 453,000 die
+- **year 295,773 of the people** 👑 Empress Yeri of the empire centred on what is now Türkiye dies at 72, after 41 years. Emperor Anka succeeds: nerve 6; much mercy; war 4, rule 5, craft 3, mana 6
+- **year 295,773 of the people** 🎭 Emperor Anka of the empire centred on what is now Türkiye chooses to found schools to train the core, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,773 of the people** ✊ What is now Indonesia breaks away from the empire centred on what is now China
+- **year 295,774 of the people** 🎭 Empress Kaos of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
 - **year 295,775 of the people** 🏜️ A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt's Old Kingdom fall apart
-- **year 295,777 of the people** 🥀 Famine in what is now Egypt: about 241,000 die. About 289,000 people leave for what is now Cyprus
-- **year 295,777 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 484,000 die
-- **year 295,777 of the people** 🥀 Famine in what is now India: about 4.0 million die. About 4.8 million people leave for what is now Nepal
-- **year 295,777 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 6.4 million die
-- **year 295,777 of the people** 🥀 Famine in what is now Bangladesh: about 485,000 die. About 582,000 people leave for what is now Myanmar
-- **year 295,777 of the people** 🥀 Famine in what is now Pakistan: about 723,000 die. About 867,000 people leave for what is now Tajikistan
-- **year 295,777 of the people** 🥀 Famine in what is now Iran: about 273,000 die. About 328,000 people leave for what is now Turkmenistan
-- **year 295,777 of the people** 🎭 Emperor Yesa of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to open the stores to the hungry
-- **year 295,777 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now France ally against the empire centred on what is now Italy
+- **year 295,776 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 517,000 die
+- **year 295,776 of the people** 👑 Empress Rako of the empire centred on what is now Nigeria dies at 62, after 29 years. Empress Raka succeeds: nerve 7; much ambition, little caution, little stubborn; war 4, rule 3, craft 3, mana 3
+- **year 295,776 of the people** 🎭 Empress Raka of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,776 of the people** ⚔️ War: Emperor Anka of the empire centred on what is now Türkiye takes what is now Egypt from the kingdom centred on what is now Sudan. About 472,000 die
+- **year 295,777 of the people** 🥀 Famine in what is now Japan: about 251,000 die. About 302,000 people leave for what is now North Korea
+- **year 295,777 of the people** 🥀 Famine in what is now Bangladesh: about 380,000 die. About 456,000 people leave for what is now Myanmar
+- **year 295,777 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 3.3 million die
+- **year 295,777 of the people** 🥀 Famine in what is now Pakistan: about 1.1 million die. About 1.3 million people leave for what is now Tajikistan
+- **year 295,777 of the people** 🎭 Emperor Osdor of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,777 of the people** ✊ What is now Egypt breaks away from the empire centred on what is now Türkiye
 - **year 295,777 of the people** ✊ What is now Iran breaks away from the empire centred on what is now India
-- **year 295,778 of the people** 🥀 Famine in what is now China: about 5.2 million die. About 6.2 million people leave for what is now Myanmar
-- **year 295,778 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 7.1 million die
-- **year 295,778 of the people** 🎭 Emperor Tenko of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 295,778 of the people** 🤝 The empire centred on what is now France and the empire centred on what is now Italy ally against the empire centred on what is now Germany
-- **year 295,778 of the people** 🤝 The state centred on what is now Spain and the empire centred on what is now Nigeria ally against the empire centred on what is now Italy
-- **year 295,778 of the people** ⚔️ War: Emperor Haros of the empire centred on what is now Germany takes what is now United Kingdom from the state centred on what is now Ireland. About 666,000 die
-- **year 295,778 of the people** ☠️ Disease follows war in what is now United Kingdom and spreads to its neighbours: about 1.2 million die
-- **year 295,779 of the people** 🤝 The state centred on what is now Ethiopia and the empire centred on what is now Egypt ally against the empire centred on what is now Tanzania
-- **year 295,781 of the people** 🎭 Emperor Tenko of the empire centred on what is now China chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
-- **year 295,782 of the people** 🥀 Famine in what is now United Kingdom: about 290,000 die. About 348,000 people leave for what is now Luxembourg
-- **year 295,782 of the people** 🎭 Emperor Yesa of the empire centred on what is now India chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
-- **year 295,782 of the people** 🎭 Emperor Tenko of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,782 of the people** 🤝 The state centred on what is now Ethiopia and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 295,783 of the people** 🥀 Famine in what is now Japan: about 217,000 die. About 261,000 people leave for what is now Taiwan
-- **year 295,784 of the people** 🥀 Famine in what is now India: about 3.4 million die. About 4.1 million people leave for what is now Bangladesh
-- **year 295,784 of the people** 🥀 Famine in what is now Bangladesh: about 748,000 die. About 898,000 people leave for what is now Myanmar
-- **year 295,784 of the people** 🥀 Famine in what is now Pakistan: about 610,000 die. About 732,000 people leave for what is now Tajikistan
-- **year 295,784 of the people** ✊ What is now Bangladesh breaks away from the empire centred on what is now India
-- **year 295,785 of the people** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
-- **year 295,785 of the people** 🎭 Emperor Yesa of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,785 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Italy
-- **year 295,793 of the people** ⚔️ War: Emperor Haros of the empire centred on what is now Germany takes what is now Spain, ending the state there. About 835,000 die
-- **year 295,795 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 62, after 34 years. Empress Vehar succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 3
-- **year 295,795 of the people** ⚔️ War: Empress Vehar of the empire centred on what is now China takes what is now Japan, ending the state there. About 6.8 million die
-- **year 295,798 of the people** 🥀 Famine in what is now Japan: about 466,000 die. About 559,000 people leave for what is now South Korea
-- **year 295,798 of the people** 👑 Emperor Haros of the empire centred on what is now Germany dies at 61, after 33 years. Empress Katen succeeds: nerve 9; much ambition, little caution; war 5, rule 3, craft 3, mana 3
-- **year 295,805 of the people** 🥀 Famine in what is now Bangladesh: about 193,000 die. About 232,000 people leave for what is now Myanmar
-- **year 295,805 of the people** 👑 Emperor Yesa of the empire centred on what is now India dies at 61, after 33 years. Empress Moim succeeds: nerve 9; much ambition, little mercy; war 5, rule 3, craft 3, mana 2
-- **year 295,805 of the people** ⚙️ Machines are built that draw mana without a trained hand to guide them. Lands on the ley lines have power for nothing; lands far from them go on burning coal
-- **year 295,807 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now France ally against the empire centred on what is now Italy
-- **year 295,809 of the people** 💉 The first vaccine (Jenner, against smallpox)
-- **year 295,815 of the people** 🥀 Famine in what is now Bangladesh: about 195,000 die. About 234,000 people leave for what is now Myanmar
-- **year 295,815 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 3.5 million die
-- **year 295,825 of the people** ⚔️ War: Empress Vehar of the empire centred on what is now China takes what is now Bangladesh from the state centred on what is now Bhutan. About 3.8 million die
-- **year 295,826 of the people** 🥀 Famine in what is now Bangladesh: about 405,000 die. About 486,000 people leave for what is now Myanmar
-- **year 295,826 of the people** ✊ What is now Bangladesh breaks away from the empire centred on what is now China
-- **year 295,827 of the people** 🎭 Empress Vehar of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,828 of the people** 👑 Empress Vehar of the empire centred on what is now China dies at 61, after 33 years. Emperor Immo succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 3
-- **year 295,829 of the people** 🚂 The first public steam railway
-- **year 295,831 of the people** 👑 Empress Katen of the empire centred on what is now Germany dies at 61, after 33 years. Emperor Tenan succeeds: nerve 9; much ambition, little caution; war 5, rule 3, craft 3, mana 3
-- **year 295,837 of the people** 👑 Empress Moim of the empire centred on what is now India dies at 60, after 32 years. Emperor Luel succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 2
-- **year 295,843 of the people** 🥀 Famine in what is now India: about 1.8 million die. About 2.1 million people leave for what is now Bhutan
-- **year 295,843 of the people** 🥀 Famine in what is now Pakistan: about 316,000 die. About 380,000 people leave for what is now Tajikistan
-- **year 295,843 of the people** 🎭 Emperor Luel of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 295,844 of the people** 🎭 Emperor Luel of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 295,846 of the people** 👥 There are 1 billion people
-- **year 295,853 of the people** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
-- **year 295,856 of the people** 🥀 Famine in what is now Bangladesh: about 224,000 die. About 269,000 people leave for what is now Myanmar
-- **year 295,861 of the people** 👑 Emperor Immo of the empire centred on what is now China dies at 61, after 33 years. Empress Kodor succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 3
-- **year 295,865 of the people** 👑 Emperor Tenan of the empire centred on what is now Germany dies at 62, after 34 years. Empress Vera succeeds: nerve 9; much ambition, little caution; war 5, rule 3, craft 3, mana 3
-- **year 295,866 of the people** 💡 Electric light and power; within a decade the petrol engine and the car
-- **year 295,866 of the people** ⚔️ War: Empress Kodor of the empire centred on what is now China takes what is now Bangladesh, ending the state there. About 4.4 million die
-- **year 295,867 of the people** 🥀 Famine in what is now Bangladesh: about 537,000 die. About 645,000 people leave for what is now Myanmar
-- **year 295,867 of the people** 🎭 Empress Katen of the empire centred on what is now Italy chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 295,867 of the people** ✊ What is now Bangladesh breaks away from the empire centred on what is now China
-- **year 295,869 of the people** 🤝 The empire centred on what is now Brazil and the kingdom centred on what is now United States ally against the empire centred on what is now Mexico
-- **year 295,870 of the people** 👑 Emperor Luel of the empire centred on what is now India dies at 61, after 33 years. Empress Anye succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 2
-- **year 295,877 of the people** 🎭 Empress Anye of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 295,882 of the people** ✈️ The first powered aeroplane flight (the Wright brothers)
-- **year 295,886 of the people** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
-- **year 295,897 of the people** 👑 Empress Kodor of the empire centred on what is now China dies at 64, after 36 years. Emperor Tuko succeeds: nerve 9; much ambition; war 6, rule 3, craft 3, mana 3
-- **year 295,899 of the people** 💊 Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s
-- **year 295,903 of the people** 👑 Empress Vera of the empire centred on what is now Germany dies at 66, after 38 years. Emperor Imos succeeds: nerve 9; much ambition, little caution; war 5, rule 3, craft 3, mana 3
-- **year 295,906 of the people** 👥 There are 2 billion people
-- **year 295,907 of the people** 👑 Empress Anye of the empire centred on what is now India dies at 65, after 37 years. Emperor Shesa succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 2
-- **year 295,910 of the people** ☢️ The first nuclear weapons are built and used. For the first time people can destroy their own civilisation
-- **year 295,911 of the people** 🖥️ The first general-purpose electronic computers
-- **year 295,924 of the people** 🌾 The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America
-- **year 295,927 of the people** 🌕 People walk on the Moon (Apollo 11)
-- **year 295,929 of the people** 🤝 The empire centred on what is now France and the empire centred on what is now Italy ally against the empire centred on what is now Germany
-- **year 295,935 of the people** 🎉 Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out
-- **year 295,935 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 295,938 of the people** 👥 There are 4 billion people
-- **year 295,942 of the people** 🌐 The World Wide Web opens the internet to everyone
-- **year 295,948 of the people** 👑 Emperor Tuko of the empire centred on what is now China dies at 79, after 51 years. Empress Oshar succeeds: nerve 9; much ambition; war 5, rule 3, craft 3, mana 3
-- **year 295,956 of the people** 👑 Emperor Imos of the empire centred on what is now Germany dies at 81, after 53 years. Empress Koten succeeds: nerve 9; much ambition, little caution; war 4, rule 3, craft 3, mana 3
-- **year 295,956 of the people** 🤝 The state centred on what is now Chad and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 295,957 of the people** 🤝 The empire centred on what is now France and the state centred on what is now Türkiye ally against the empire centred on what is now Germany
-- **year 295,959 of the people** 👑 Emperor Shesa of the empire centred on what is now India dies at 80, after 52 years. Empress Elim succeeds: nerve 9; much ambition; war 4, rule 3, craft 3, mana 2
-- **year 295,959 of the people** 🎭 Empress Koten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,961 of the people** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
-- **year 295,963 of the people** 🤖 Machines that write and reason in ordinary language come into everyday use
-- **year 295,964 of the people** 🤝 The empire centred on what is now France and the empire centred on what is now Egypt ally against the empire centred on what is now Nigeria
-- **year 295,967 of the people** 👥 There are 8 billion people
-- **year 295,967 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 85, after 57 years. Emperor Harve succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 4
-- **year 295,968 of the people** 🤝 The state centred on what is now Bangladesh and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 295,976 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 295,976 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 295,980 of the people** 🤝 The state centred on what is now Australia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 295,991 of the people** 👑 Empress Osra of the empire centred on what is now Nigeria dies at 85, after 57 years. Emperor Rios succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,006 of the people** 👑 Empress Oshar of the empire centred on what is now China dies at 86, after 58 years. Emperor Rimo succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 3
-- **year 296,012 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,017 of the people** 👑 Empress Elim of the empire centred on what is now India dies at 86, after 58 years. Emperor Harel succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 2
-- **year 296,018 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,025 of the people** 🤝 The state centred on what is now Bangladesh and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,028 of the people** 👑 Emperor Harve of the empire centred on what is now Tanzania dies at 89, after 61 years. Empress Kashe succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 4
-- **year 296,031 of the people** 👥 There are 10 billion people
-- **year 296,036 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,051 of the people** 👑 Emperor Rios of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,054 of the people** 🌡️ The world is 1.5 °C warmer than before industry
-- **year 296,066 of the people** 👑 Emperor Rimo of the empire centred on what is now China dies at 88, after 60 years. Empress Sador succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 3
-- **year 296,077 of the people** 👑 Emperor Harel of the empire centred on what is now India dies at 88, after 60 years. Empress Kaye succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,086 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,089 of the people** 👑 Empress Kashe of the empire centred on what is now Tanzania dies at 89, after 61 years. Emperor Tenni succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,111 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Doran succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,126 of the people** 👑 Empress Sador of the empire centred on what is now China dies at 88, after 60 years. Emperor Dorko succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,127 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,127 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,137 of the people** 👑 Empress Kaye of the empire centred on what is now India dies at 88, after 60 years. Emperor Tensa succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,151 of the people** 👑 Emperor Tenni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Veri succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,169 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,171 of the people** 👑 Emperor Doran of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Bara succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,186 of the people** 👑 Emperor Dorko of the empire centred on what is now China dies at 88, after 60 years. Empress Bahar succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,187 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,197 of the people** 👑 Emperor Tensa of the empire centred on what is now India dies at 88, after 60 years. Empress Veim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,213 of the people** 👑 Empress Veri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Imve succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,231 of the people** 👑 Empress Bara of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Raos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,237 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,246 of the people** 👑 Empress Bahar of the empire centred on what is now China dies at 88, after 60 years. Emperor Ramo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,257 of the people** 👑 Empress Veim of the empire centred on what is now India dies at 88, after 60 years. Emperor Imel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,275 of the people** 👑 Emperor Imve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Koshe succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,278 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,278 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,291 of the people** 👑 Emperor Raos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Niten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,306 of the people** 👑 Emperor Ramo of the empire centred on what is now China dies at 88, after 60 years. Empress Nidor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,317 of the people** 👑 Emperor Imel of the empire centred on what is now India dies at 88, after 60 years. Empress Koye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,320 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,337 of the people** 👑 Empress Koshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tuni succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,338 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,351 of the people** 👑 Empress Niten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Yean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,366 of the people** 👑 Empress Nidor of the empire centred on what is now China dies at 88, after 60 years. Emperor Yeko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,377 of the people** 👑 Empress Koye of the empire centred on what is now India dies at 88, after 60 years. Emperor Tusa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,388 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,399 of the people** 👑 Emperor Tuni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Osri succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,411 of the people** 👑 Emperor Yean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Mora succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,426 of the people** 👑 Emperor Yeko of the empire centred on what is now China dies at 88, after 60 years. Empress Mohar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,429 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,429 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,437 of the people** 👑 Emperor Tusa of the empire centred on what is now India dies at 88, after 60 years. Empress Osim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,461 of the people** 👑 Empress Osri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rive succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,471 of the people** 👑 Empress Mora of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Luos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,471 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,486 of the people** 👑 Empress Mohar of the empire centred on what is now China dies at 88, after 60 years. Emperor Lumo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,489 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,497 of the people** 👑 Empress Osim of the empire centred on what is now India dies at 88, after 60 years. Emperor Riel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,523 of the people** 👑 Emperor Rive of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Sashe succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 4
-- **year 296,531 of the people** 👑 Emperor Luos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Anten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,539 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,546 of the people** 👑 Emperor Lumo of the empire centred on what is now China dies at 88, after 60 years. Empress Andor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,557 of the people** 👑 Emperor Riel of the empire centred on what is now India dies at 88, after 60 years. Empress Saye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,580 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,580 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,585 of the people** 👑 Empress Sashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Dorni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,591 of the people** 👑 Empress Anten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Shean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,606 of the people** 👑 Empress Andor of the empire centred on what is now China dies at 88, after 60 years. Emperor Sheko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,617 of the people** 👑 Empress Saye of the empire centred on what is now India dies at 88, after 60 years. Emperor Dorsa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,622 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,640 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,647 of the people** 👑 Emperor Dorni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Bari succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,651 of the people** 👑 Emperor Shean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Elra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,666 of the people** 👑 Emperor Sheko of the empire centred on what is now China dies at 88, after 60 years. Empress Elhar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,677 of the people** 👑 Emperor Dorsa of the empire centred on what is now India dies at 88, after 60 years. Empress Baim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,690 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,709 of the people** 👑 Empress Bari of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rave succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,711 of the people** 👑 Empress Elra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Haros succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,726 of the people** 👑 Empress Elhar of the empire centred on what is now China dies at 88, after 60 years. Emperor Harmo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,731 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,731 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,737 of the people** 👑 Empress Baim of the empire centred on what is now India dies at 88, after 60 years. Emperor Rael succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,771 of the people** 👑 Emperor Rave of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Nishe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,771 of the people** 👑 Emperor Haros of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Katen succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,773 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
+- **year 295,778 of the people** 🥀 Famine in what is now China: about 5.5 million die. About 6.6 million people leave for what is now Myanmar
+- **year 295,778 of the people** 🥀 Famine in what is now India: about 7.2 million die. About 8.7 million people leave for what is now Sri Lanka
+- **year 295,779 of the people** 👑 Empress Moye of the empire centred on what is now Tanzania dies at 62, after 29 years. Empress Ramo succeeds: nerve 8; much ambition, little stubborn; war 4, rule 3, craft 5, mana 4
+- **year 295,781 of the people** 🥀 Famine in what is now Japan: about 567,000 die. About 680,000 people leave for what is now South Korea
+- **year 295,781 of the people** ✊ What is now Japan breaks away from the empire centred on what is now China
+- **year 295,782 of the people** 🥀 Famine in what is now Bangladesh: about 400,000 die. About 480,000 people leave for what is now Laos
+- **year 295,782 of the people** 🥀 Famine in what is now Pakistan: about 364,000 die. About 437,000 people leave for what is now Kyrgyzstan
+- **year 295,782 of the people** ✊ What is now Bangladesh breaks away from the empire centred on what is now India
+- **year 295,782 of the people** ✊ What is now Pakistan breaks away from the empire centred on what is now India
+- **year 295,783 of the people** 👑 Empress Sheel of the empire centred on what is now Germany dies at 69, after 48 years. Emperor Imtu succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 4, craft 2, mana 3
+- **year 295,783 of the people** 👑 Empress Kaos of the empire centred on what is now China dies at 58, after 34 years. Empress Sheos succeeds: nerve 8; much ambition, much mercy, little stubborn; war 3, rule 6, craft 2, mana 3
+- **year 295,783 of the people** 🎭 Empress Ramo of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,783 of the people** 🤝 The state centred on what is now Egypt and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,785 of the people** ☠️ Disease follows famine and flight in what is now Poland and spreads to its neighbours: about 662,000 die
+- **year 295,785 of the people** 🥀 Famine in what is now China: about 2.4 million die. About 2.8 million people leave for what is now Myanmar
+- **year 295,785 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 5.9 million die
+- **year 295,785 of the people** 🥀 Famine in what is now India: about 3.8 million die. About 4.6 million people leave for what is now Pakistan
+- **year 295,785 of the people** 🎭 Empress Sheos of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 295,785 of the people** 🤝 The state centred on what is now Israel and the empire centred on what is now Türkiye ally against the empire centred on what is now India
+- **year 295,785 of the people** 🤝 The state centred on what is now Iraq and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 295,787 of the people** 🥀 Famine in what is now Bangladesh: about 365,000 die. About 438,000 people leave for what is now Bhutan
+- **year 295,787 of the people** 🤝 The state centred on what is now Iraq and the empire centred on what is now Türkiye ally against the empire centred on what is now India
+- **year 295,788 of the people** 👑 Emperor Osdor of the empire centred on what is now India dies after 39 years. The succession is fought over before Emperor Ritu holds the capital
+- **year 295,788 of the people** 🎭 Emperor Ritu of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,789 of the people** 🥀 Famine in what is now Japan: about 193,000 die. About 231,000 people leave for what is now South Korea
+- **year 295,789 of the people** 🤝 The state centred on what is now Jordan and the empire centred on what is now Türkiye ally against the empire centred on what is now India
+- **year 295,790 of the people** 🥀 Famine in what is now India: about 1.4 million die. About 1.6 million people leave for what is now Bangladesh
+- **year 295,790 of the people** 🤝 The state centred on what is now Iraq and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,790 of the people** 🤝 The state centred on what is now Egypt and the empire centred on what is now India ally against the empire centred on what is now Türkiye
+- **year 295,790 of the people** 🏚️ The empire centred on what is now India collapses into 11 separate lands
+- **year 295,791 of the people** 👑 Emperor Luni of the empire centred on what is now United States dies at 53, after 20 years. Emperor Ralu succeeds: nerve 9; little honour; war 5, rule 1, craft 3, mana 1
+- **year 295,792 of the people** 🤝 The state centred on what is now Israel and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,793 of the people** 🤝 The state centred on what is now Jordan and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,793 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,794 of the people** 🥀 Famine in what is now China: about 2.5 million die. About 3.0 million people leave for what is now Myanmar
+- **year 295,794 of the people** 👑 Emperor Sheba of the empire centred on what is now Colombia dies at 71, after 49 years. Empress Veni succeeds: nerve 9; much ambition; war 2, rule 4, craft 3, mana 2
+- **year 295,795 of the people** 🥀 Famine in what is now Japan: about 430,000 die. About 516,000 people leave for what is now Taiwan
+- **year 295,795 of the people** 🤝 The state centred on what is now Sudan and the empire centred on what is now Nigeria ally against the empire centred on what is now Ethiopia
+- **year 295,798 of the people** 🥀 Famine in what is now China: about 1.8 million die. About 2.2 million people leave for what is now Bhutan
+- **year 295,798 of the people** 🥀 Famine in what is now India: about 2.1 million die. About 2.6 million people leave for what is now Bhutan
+- **year 295,799 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the empire centred on what is now Ethiopia
+- **year 295,799 of the people** ⚔️ War: Empress Sheos of the empire centred on what is now China takes what is now India, ending the state there. About 9.9 million die
+- **year 295,800 of the people** 🤝 The state centred on what is now Georgia and the state centred on what is now Pakistan ally against the empire centred on what is now Türkiye
+- **year 295,800 of the people** ✊ What is now India breaks away from the empire centred on what is now China
+- **year 295,802 of the people** 🥀 Famine in what is now Bangladesh: about 790,000 die. About 947,000 people leave for what is now Nepal
+- **year 295,802 of the people** 🥀 Famine in what is now Pakistan: about 1.1 million die. About 1.3 million people leave for what is now Iran
+- **year 295,802 of the people** 🎭 Emperor Imtu of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
+- **year 295,802 of the people** 🤝 The state centred on what is now Saudi Arabia and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,805 of the people** 🏚️ The empire centred on what is now Türkiye collapses into 14 separate lands
+- **year 295,807 of the people** 👑 Empress Ramo of the empire centred on what is now Tanzania dies at 59, after 28 years. Emperor Kael succeeds: nerve 9; little stubborn; war 4, rule 5, craft 3, mana 4
+- **year 295,808 of the people** 🥀 Famine in what is now Pakistan: about 406,000 die. About 487,000 people leave for what is now Kyrgyzstan
+- **year 295,808 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 3.0 million die
+- **year 295,809 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 369,000 die
+- **year 295,809 of the people** 🥀 Famine in what is now Bangladesh: about 200,000 die. About 240,000 people leave for what is now India
+- **year 295,811 of the people** 👑 Empress Sheos of the empire centred on what is now China dies at 58, after 28 years. Emperor Dormo succeeds: nerve 8; much ambition; war 2, rule 4, craft 4, mana 3
+- **year 295,811 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,812 of the people** 👑 Empress Raka of the empire centred on what is now Nigeria dies at 70, after 36 years. Emperor Moba succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 5, mana 3
+- **year 295,813 of the people** 🎭 Emperor Moba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 295,814 of the people** 👑 Emperor Ralu of the empire centred on what is now United States dies at 53, after 23 years. Empress Nilu succeeds: nerve 9; little mercy; war 4, rule 1, craft 4, mana 1
+- **year 295,817 of the people** 🤝 The state centred on what is now Iraq and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,819 of the people** 🤝 The state centred on what is now Saudi Arabia and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,819 of the people** ⚔️ War: Emperor Dormo of the empire centred on what is now China takes what is now Iran, ending the state there. About 1.2 million die
+- **year 295,820 of the people** 🥀 Famine in what is now Japan: about 175,000 die. About 210,000 people leave for what is now South Korea
+- **year 295,820 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 750,000 die
+- **year 295,820 of the people** 🥀 Famine in what is now Pakistan: about 577,000 die. About 693,000 people leave for what is now India
+- **year 295,820 of the people** ✊ What is now Iran breaks away from the empire centred on what is now China
+- **year 295,821 of the people** 🎭 Emperor Dormo of the empire centred on what is now China chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
+- **year 295,822 of the people** 🥀 Famine in what is now China: about 2.1 million die. About 2.5 million people leave for what is now Bhutan
+- **year 295,822 of the people** 🥀 Famine in what is now Bangladesh: about 211,000 die. About 253,000 people leave for what is now Thailand
+- **year 295,822 of the people** ⚔️ War: Chief Vean of the state centred on what is now India takes what is now Bangladesh, ending the state there. About 1.2 million die
+- **year 295,823 of the people** ✊ What is now Bangladesh breaks away from the state centred on what is now India
+- **year 295,827 of the people** 👑 Emperor Imtu of the empire centred on what is now Germany dies at 69, after 44 years. Empress Shesa succeeds: nerve 9; much ambition; war 4, rule 3, craft 4, mana 3
+- **year 295,827 of the people** 🤝 The state centred on what is now Western Sahara and the empire centred on what is now Tanzania ally against the empire centred on what is now Nigeria
+- **year 295,827 of the people** ⚔️ War: Empress Shesa of the empire centred on what is now Germany takes what is now Ukraine from the kingdom centred on what is now Bulgaria. About 342,000 die
+- **year 295,827 of the people** ☠️ Disease follows war in what is now Ukraine and spreads to its neighbours: about 644,000 die
+- **year 295,829 of the people** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
+- **year 295,829 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,834 of the people** 👑 Empress Veni of the empire centred on what is now Colombia dies at 63, after 40 years. Emperor Raim succeeds: nerve 10; little stubborn; war 5, rule 4, craft 4, mana 2
+- **year 295,834 of the people** ⚔️ War: Chief Vean of the state centred on what is now India takes what is now Pakistan from the kingdom centred on what is now Nepal. About 3.7 million die
+- **year 295,835 of the people** 🤝 The state centred on what is now Somalia and the empire centred on what is now Tanzania ally against the kingdom centred on what is now Ethiopia
+- **year 295,839 of the people** 👑 Emperor Kael of the empire centred on what is now Tanzania dies at 59, after 32 years. Empress Elos succeeds: nerve 8; much ambition, much mercy, little stubborn; war 6, rule 3, craft 1, mana 4
+- **year 295,848 of the people** 👑 Emperor Dormo of the empire centred on what is now China dies at 66, after 37 years. Empress Tensa succeeds: nerve 7; much ambition, much caution; war 6, rule 4, craft 3, mana 3
+- **year 295,848 of the people** 🎭 Empress Tensa of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,850 of the people** ⚙️ Machines are built that draw mana without a trained hand to guide them. Lands on the ley lines have power for nothing; lands far from them go on burning coal
+- **year 295,851 of the people** 👑 Emperor Moba of the empire centred on what is now Nigeria dies at 70, after 39 years. Empress Koos succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 3, mana 3
+- **year 295,852 of the people** 👑 Empress Nilu of the empire centred on what is now United States dies at 62, after 38 years. Emperor Niko succeeds: nerve 9; an even temper; war 3, rule 2, craft 3, mana 1
+- **year 295,854 of the people** 💉 The first vaccine (Jenner, against smallpox)
+- **year 295,861 of the people** 🎭 Empress Elos of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 295,862 of the people** 👑 Empress Shesa of the empire centred on what is now Germany dies at 68, after 35 years. Emperor Saba succeeds: nerve 10; much ambition, little caution, little mercy; war 7, rule 3, craft 3, mana 3
+- **year 295,868 of the people** 🤝 The kingdom centred on what is now Türkiye and the kingdom centred on what is now India ally against the empire centred on what is now Germany
+- **year 295,872 of the people** 👑 Emperor Raim of the empire centred on what is now Colombia dies at 63, after 38 years. Emperor Harri succeeds: nerve 7; much mercy; war 1, rule 5, craft 3, mana 2
+- **year 295,872 of the people** 🎭 Emperor Harri of the empire centred on what is now Colombia chooses to found schools to train the core, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,874 of the people** 🚂 The first public steam railway
+- **year 295,877 of the people** 👑 Emperor Niko of the empire centred on what is now United States dies at 56, after 25 years. Emperor Sheten succeeds: nerve 9; an even temper; war 2, rule 5, craft 3, mana 1
+- **year 295,881 of the people** 👑 Empress Nimo of the empire centred on what is now India dies at 68, after 46 years. Emperor Dorri succeeds: nerve 8; much ambition; war 6, rule 3, craft 4, mana 2
+- **year 295,882 of the people** 👑 Empress Tensa of the empire centred on what is now China dies at 67, after 34 years. Empress Kaos succeeds: nerve 9; much ambition, much caution, little mercy; war 5, rule 3, craft 3, mana 3
+- **year 295,882 of the people** ⚔️ War: Empress Kaos of the empire centred on what is now China takes what is now Bangladesh, ending the state there. About 4.2 million die
+- **year 295,883 of the people** 🎭 Empress Koos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,885 of the people** 👑 Emperor Anni of the empire centred on what is now Ethiopia dies at 65, after 42 years. Emperor Tenten succeeds: nerve 7; much ambition, little honour; war 7, rule 3, craft 1, mana 6
+- **year 295,885 of the people** 🎭 Emperor Tenten of the empire centred on what is now Ethiopia chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,888 of the people** 👑 Empress Koos of the empire centred on what is now Nigeria dies at 59, after 37 years. Emperor Koni succeeds: nerve 9; much ambition, much honour, little stubborn; war 4, rule 2, craft 2, mana 3
+- **year 295,888 of the people** ⚔️ War: Empress Kaos of the empire centred on what is now China takes what is now Indonesia from the state centred on what is now Australia. About 4.6 million die
+- **year 295,889 of the people** 👑 Emperor Saba of the empire centred on what is now Germany dies at 61, after 27 years. Emperor Lura succeeds: nerve 8; much ambition, little caution, much stubborn; war 10, rule 1, craft 4, mana 3
+- **year 295,889 of the people** 👑 Empress Elos of the empire centred on what is now Tanzania dies at 70, after 50 years. Empress Dormo succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 5, rule 1, craft 4, mana 4
+- **year 295,890 of the people** 🎭 Emperor Koni of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,893 of the people** 👥 There are 1 billion people
+- **year 295,893 of the people** ⚔️ War: Empress Kaos of the empire centred on what is now China takes what is now Japan, ending the state there. About 6.6 million die
+- **year 295,898 of the people** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
+- **year 295,900 of the people** 🤝 The state centred on what is now Libya and the empire centred on what is now India ally against the empire centred on what is now Germany
+- **year 295,903 of the people** 🎭 Emperor Lura of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,905 of the people** 👑 Emperor Dorri of the empire centred on what is now India dies at 54, after 24 years. Empress Anko succeeds: nerve 9; much ambition; war 6, rule 3, craft 2, mana 2
+- **year 295,908 of the people** 🤝 The empire centred on what is now Nigeria and the empire centred on what is now India ally against the empire centred on what is now Germany
+- **year 295,910 of the people** 👑 Emperor Sheten of the empire centred on what is now United States dies at 54, after 33 years. Emperor Rishe succeeds: nerve 8; little caution; war 2, rule 5, craft 3, mana 1
+- **year 295,911 of the people** 💡 Electric light and power; within a decade the petrol engine and the car
+- **year 295,915 of the people** 👑 Empress Kaos of the empire centred on what is now China dies at 66, after 33 years. Emperor Tuba succeeds: nerve 9; much ambition; war 6, rule 4, craft 4, mana 3
+- **year 295,915 of the people** 👑 Emperor Harri of the empire centred on what is now Colombia dies at 73, after 43 years. Empress Mora succeeds: nerve 9; much ambition, little caution; war 0, rule 4, craft 3, mana 2
+- **year 295,917 of the people** 👑 Emperor Lura of the empire centred on what is now Germany dies at 60, after 28 years. Empress Sara succeeds: nerve 7; much ambition; war 7, rule 1, craft 3, mana 3
+- **year 295,917 of the people** 🎭 Empress Sara of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,917 of the people** 👑 Empress Dormo of the empire centred on what is now Tanzania dies at 53, after 28 years. Emperor Harri succeeds: nerve 8; much ambition, much honour, little stubborn; war 6, rule 3, craft 4, mana 4
+- **year 295,918 of the people** ✊ What is now Ukraine breaks away from the empire centred on what is now Germany
+- **year 295,919 of the people** ✊ What is now Spain breaks away from the empire centred on what is now Germany
+- **year 295,922 of the people** 🎭 Emperor Harri of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 295,923 of the people** 🎭 Empress Mora of the empire centred on what is now Colombia chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 295,924 of the people** 🎭 Emperor Rishe of the empire centred on what is now United States chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,927 of the people** ✈️ The first powered aeroplane flight (the Wright brothers)
+- **year 295,929 of the people** 👑 Emperor Koni of the empire centred on what is now Nigeria dies at 63, after 41 years. Empress Yeve succeeds: nerve 8; much ambition; war 2, rule 3, craft 4, mana 3
+- **year 295,929 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 295,932 of the people** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
+- **year 295,942 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Colombia ally against the empire centred on what is now United States
+- **year 295,945 of the people** 💊 Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s
+- **year 295,951 of the people** 👑 Empress Anko of the empire centred on what is now India dies at 70, after 46 years. Emperor Anve succeeds: nerve 8; much ambition; war 7, rule 1, craft 2, mana 2
+- **year 295,952 of the people** 👥 There are 2 billion people
+- **year 295,954 of the people** 👑 Empress Yeve of the empire centred on what is now Nigeria dies at 58, after 25 years. Empress Anhar succeeds: nerve 10; much ambition; war 4, rule 2, craft 0, mana 3
+- **year 295,956 of the people** ☢️ The first nuclear weapons are built and used. For the first time people can destroy their own civilisation
+- **year 295,957 of the people** 🖥️ The first general-purpose electronic computers
+- **year 295,957 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,960 of the people** 👑 Emperor Rishe of the empire centred on what is now United States dies at 78, after 50 years. Empress Harba succeeds: nerve 8; much ambition, little caution, little honour; war 6, rule 3, craft 3, mana 1
+- **year 295,962 of the people** 👑 Empress Sara of the empire centred on what is now Germany dies at 74, after 45 years. Empress Imve succeeds: nerve 8; much ambition, little caution, much stubborn; war 6, rule 1, craft 2, mana 3
+- **year 295,962 of the people** 👑 Emperor Tuba of the empire centred on what is now China dies at 69, after 47 years. Emperor Nishe succeeds: nerve 10; much ambition, little caution; war 9, rule 3, craft 4, mana 3
+- **year 295,963 of the people** 👑 Emperor Harri of the empire centred on what is now Tanzania dies at 73, after 46 years. Empress Baka succeeds: nerve 8; much ambition, much mercy, little stubborn; war 0, rule 2, craft 2, mana 4
+- **year 295,963 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 295,970 of the people** 🌾 The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America
+- **year 295,971 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 295,972 of the people** 🌕 People walk on the Moon (Apollo 11)
+- **year 295,980 of the people** 🎉 Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out
+- **year 295,984 of the people** 👥 There are 4 billion people
+- **year 295,987 of the people** 🌐 The World Wide Web opens the internet to everyone
+- **year 295,998 of the people** 👑 Empress Anhar of the empire centred on what is now Nigeria dies at 73, after 44 years. Emperor Tuten succeeds: nerve 9; much ambition; war 5, rule 3, craft 2, mana 3
+- **year 296,007 of the people** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
+- **year 296,009 of the people** 🤖 Machines that write and reason in ordinary language come into everyday use
+- **year 296,013 of the people** 👥 There are 8 billion people
+- **year 296,018 of the people** 👑 Emperor Anve of the empire centred on what is now India dies at 88, after 67 years. Empress Tuni succeeds: nerve 8; much ambition, little mercy, little honour; war 5, rule 3, craft 3, mana 2
+- **year 296,020 of the people** 👑 Empress Imve of the empire centred on what is now Germany dies at 84, after 58 years. Empress Rasa succeeds: nerve 10; much ambition, little caution, little mercy; war 2, rule 2, craft 5, mana 3
+- **year 296,024 of the people** 👑 Emperor Nishe of the empire centred on what is now China dies at 85, after 62 years. Emperor Sari succeeds: nerve 10; much ambition; war 4, rule 4, craft 4, mana 3
+- **year 296,029 of the people** 👑 Empress Harba of the empire centred on what is now United States dies at 92, after 69 years. Empress Elshe succeeds: nerve 8; much ambition, little caution; war 2, rule 5, craft 1, mana 1
+- **year 296,032 of the people** 👑 Empress Baka of the empire centred on what is now Tanzania dies at 94, after 69 years. Emperor Anka succeeds: nerve 9; much ambition, much mercy; war 2, rule 4, craft 4, mana 4
+- **year 296,033 of the people** 🤝 The state centred on what is now Timor-Leste and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 296,047 of the people** 🤝 The state centred on what is now Australia and the empire centred on what is now India ally against the empire centred on what is now China
+- **year 296,051 of the people** 🤝 The state centred on what is now Ukraine and the empire centred on what is now China ally against the empire centred on what is now India
+- **year 296,055 of the people** 👑 Emperor Tuten of the empire centred on what is now Nigeria dies at 81, after 57 years. Empress Kolu succeeds: nerve 10; much ambition, little stubborn; war 3, rule 3, craft 3, mana 3
+- **year 296,072 of the people** 👑 Empress Rasa of the empire centred on what is now Germany dies at 85, after 52 years. Empress Tushe succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 2, mana 3
+- **year 296,077 of the people** 👥 There are 10 billion people
+- **year 296,081 of the people** 👑 Emperor Sari of the empire centred on what is now China dies at 87, after 57 years. Empress Tuve succeeds: nerve 8; much ambition, little caution; war 5, rule 3, craft 2, mana 3
+- **year 296,081 of the people** ✊ What is now Vietnam breaks away from the empire centred on what is now China
+- **year 296,081 of the people** ✊ What is now Philippines breaks away from the empire centred on what is now China
+- **year 296,081 of the people** ✊ What is now Russia breaks away from the empire centred on what is now China
+- **year 296,081 of the people** ✊ What is now Bangladesh breaks away from the kingdom centred on what is now China
+- **year 296,081 of the people** ✊ What is now Indonesia breaks away from the state centred on what is now China
+- **year 296,082 of the people** 👑 Empress Elshe of the empire centred on what is now United States dies at 83, after 53 years. Emperor Dorba succeeds: nerve 7; much ambition, little caution, little mercy; war 3, rule 2, craft 4, mana 1
+- **year 296,082 of the people** 🎭 Emperor Dorba of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,082 of the people** 👑 Empress Tuni of the empire centred on what is now India dies at 86, after 64 years. Emperor Tenra succeeds: nerve 9; much ambition, little mercy; war 3, rule 4, craft 5, mana 2
+- **year 296,100 of the people** 🌡️ The world is 1.5 °C warmer than before industry
+- **year 296,103 of the people** 👑 Emperor Anka of the empire centred on what is now Tanzania dies at 92, after 71 years. Empress Tulu succeeds: nerve 10; much mercy, much honour, little stubborn; war 4, rule 6, craft 5, mana 4
+- **year 296,108 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,113 of the people** 👑 Empress Kolu of the empire centred on what is now Nigeria dies at 87, after 58 years. Empress Elten succeeds: nerve 9; much ambition, much mercy, little honour; war 2, rule 2, craft 2, mana 3
+- **year 296,124 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,125 of the people** 👑 Empress Tushe of the empire centred on what is now Germany dies at 87, after 53 years. Empress Tenye succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 3, rule 4, craft 5, mana 3
+- **year 296,141 of the people** 👑 Emperor Dorba of the empire centred on what is now United States dies at 81, after 59 years. Empress Vean succeeds: nerve 10; much ambition, little caution, little mercy; war 4, rule 3, craft 3, mana 1
+- **year 296,142 of the people** 👑 Emperor Tenra of the empire centred on what is now India dies at 86, after 60 years. Empress Harten succeeds: nerve 7; much ambition, little mercy, much honour, little stubborn; war 5, rule 4, craft 5, mana 2
+- **year 296,142 of the people** 🎭 Empress Harten of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,142 of the people** 🤝 The state centred on what is now Bangladesh and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,164 of the people** 👑 Empress Tulu of the empire centred on what is now Tanzania dies at 95, after 61 years. Emperor Saos succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 1, rule 3, craft 1, mana 4
+- **year 296,168 of the people** 👑 Empress Elten of the empire centred on what is now Nigeria dies at 86, after 55 years. Empress Lushe succeeds: nerve 9; much ambition, little honour, little stubborn; war 1, rule 5, craft 4, mana 3
+- **year 296,196 of the people** 👑 Empress Vean of the empire centred on what is now United States dies at 84, after 55 years. Emperor Osshe succeeds: nerve 9; much ambition, little caution, much honour; war 0, rule 3, craft 2, mana 1
+- **year 296,196 of the people** 👑 Empress Tenye of the empire centred on what is now Germany dies at 94, after 71 years. Empress Dorko succeeds: nerve 7; much ambition, little caution, little stubborn; war 2, rule 4, craft 3, mana 3
+- **year 296,196 of the people** 🎭 Empress Dorko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,205 of the people** 👑 Empress Harten of the empire centred on what is now India dies at 91, after 63 years. Emperor Balu succeeds: nerve 9; much ambition, little caution, much honour; war 2, rule 3, craft 3, mana 2
+- **year 296,218 of the people** 👑 Empress Lushe of the empire centred on what is now Nigeria dies at 83, after 50 years. Empress Tuan succeeds: nerve 9; little honour; war 3, rule 6, craft 4, mana 3
+- **year 296,218 of the people** 🤝 The state centred on what is now Myanmar and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,222 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,228 of the people** 👑 Emperor Saos of the empire centred on what is now Tanzania dies at 88, after 64 years. Emperor Harba succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 2, rule 3, craft 6, mana 4
+- **year 296,253 of the people** 👑 Emperor Osshe of the empire centred on what is now United States dies at 86, after 57 years. Emperor Tenim succeeds: nerve 8; little caution; war 3, rule 2, craft 4, mana 1
+- **year 296,257 of the people** 👑 Empress Dorko of the empire centred on what is now Germany dies at 91, after 61 years. Empress Kaba succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 5, craft 3, mana 3
+- **year 296,259 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,262 of the people** 👑 Emperor Balu of the empire centred on what is now India dies at 89, after 57 years. Emperor Salu succeeds: nerve 8; much ambition; war 4, rule 3, craft 2, mana 2
+- **year 296,275 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,283 of the people** 👑 Emperor Harba of the empire centred on what is now Tanzania dies at 86, after 55 years. Emperor Veri succeeds: nerve 9; much ambition, little caution, much mercy; war 3, rule 2, craft 4, mana 4
+- **year 296,283 of the people** 👑 Empress Tuan of the empire centred on what is now Nigeria dies at 91, after 65 years. Emperor Harni succeeds: nerve 9; an even temper; war 1, rule 3, craft 2, mana 3
+- **year 296,283 of the people** 🤝 The state centred on what is now Republic of the Congo and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,311 of the people** 👑 Emperor Tenim of the empire centred on what is now United States dies at 88, after 58 years. Empress Moni succeeds: nerve 8; little caution, little stubborn; war 1, rule 3, craft 2, mana 1
+- **year 296,321 of the people** 👑 Emperor Salu of the empire centred on what is now India dies at 80, after 59 years. Emperor Sashe succeeds: nerve 9; little stubborn; war 1, rule 4, craft 4, mana 2
+- **year 296,322 of the people** 👑 Empress Kaba of the empire centred on what is now Germany dies at 94, after 65 years. Empress Ratu succeeds: nerve 9; much ambition, much honour, little stubborn; war 3, rule 5, craft 5, mana 3
+- **year 296,337 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 296,344 of the people** 👑 Emperor Veri of the empire centred on what is now Tanzania dies at 89, after 61 years. Empress Dorba succeeds: nerve 9; much ambition, little caution, much mercy, much honour; war 1, rule 6, craft 3, mana 4
+- **year 296,344 of the people** 👑 Emperor Harni of the empire centred on what is now Nigeria dies at 92, after 61 years. Empress Dorten succeeds: nerve 6; an even temper; war 4, rule 3, craft 2, mana 3
+- **year 296,344 of the people** 🎭 Empress Dorten of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,367 of the people** 👑 Empress Moni of the empire centred on what is now United States dies at 79, after 56 years. Emperor Osve succeeds: nerve 9; much ambition, little stubborn; war 4, rule 1, craft 4, mana 1
+- **year 296,368 of the people** 🤝 The state centred on what is now Somalia and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,382 of the people** 👑 Emperor Sashe of the empire centred on what is now India dies at 89, after 61 years. Empress Veshe succeeds: nerve 9; little stubborn; war 2, rule 4, craft 5, mana 2
+- **year 296,385 of the people** 🤝 The state centred on what is now Myanmar and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,397 of the people** 👑 Empress Ratu of the empire centred on what is now Germany dies at 95, after 75 years. Emperor Tuim succeeds: nerve 9; little caution; war 2, rule 4, craft 2, mana 3
+- **year 296,401 of the people** 👑 Empress Dorten of the empire centred on what is now Nigeria dies at 89, after 57 years. Emperor Kako succeeds: nerve 9; little caution; war 2, rule 4, craft 4, mana 3
+- **year 296,407 of the people** 🤝 The state centred on what is now Bangladesh and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,409 of the people** 👑 Empress Dorba of the empire centred on what is now Tanzania dies at 86, after 65 years. Emperor Yeve succeeds: nerve 9; much ambition, much mercy; war 3, rule 5, craft 1, mana 4
+- **year 296,418 of the people** 🤝 The state centred on what is now Djibouti and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,426 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,432 of the people** 👑 Emperor Osve of the empire centred on what is now United States dies at 86, after 65 years. Emperor Imve succeeds: nerve 10; little caution; war 2, rule 3, craft 2, mana 1
+- **year 296,443 of the people** 👑 Empress Veshe of the empire centred on what is now India dies at 89, after 61 years. Emperor Yesa succeeds: nerve 8; little caution, little stubborn; war 3, rule 5, craft 3, mana 2
+- **year 296,452 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,459 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,466 of the people** 👑 Emperor Kako of the empire centred on what is now Nigeria dies at 89, after 65 years. Emperor Koan succeeds: nerve 6; little ambition, little caution, little stubborn; war 2, rule 4, craft 2, mana 3
+- **year 296,466 of the people** 🎭 Emperor Koan of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,468 of the people** 👑 Emperor Tuim of the empire centred on what is now Germany dies at 92, after 71 years. Empress Anye succeeds: nerve 9; little caution, little stubborn; war 3, rule 3, craft 5, mana 3
+- **year 296,473 of the people** 👑 Emperor Yeve of the empire centred on what is now Tanzania dies at 92, after 64 years. Empress Kako succeeds: nerve 7; much ambition, little stubborn; war 4, rule 3, craft 4, mana 4
+- **year 296,473 of the people** 🎭 Empress Kako of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 296,478 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,488 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 296,493 of the people** 👑 Emperor Imve of the empire centred on what is now United States dies at 83, after 61 years. Emperor Sashe succeeds: nerve 8; much ambition, little caution, little stubborn; war 2, rule 5, craft 4, mana 1
+- **year 296,497 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,514 of the people** 👑 Emperor Yesa of the empire centred on what is now India dies at 93, after 71 years. Empress Kosa succeeds: nerve 8; little caution, little stubborn; war 2, rule 2, craft 3, mana 2
+- **year 296,528 of the people** 👑 Empress Anye of the empire centred on what is now Germany dies at 93, after 60 years. Empress Saim succeeds: nerve 8; little caution, little stubborn; war 4, rule 4, craft 3, mana 3
+- **year 296,529 of the people** 👑 Emperor Koan of the empire centred on what is now Nigeria dies at 91, after 63 years. Emperor Kaba succeeds: nerve 10; little caution; war 2, rule 1, craft 4, mana 3
+- **year 296,531 of the people** 👑 Empress Kako of the empire centred on what is now Tanzania dies at 88, after 58 years. Empress Bani succeeds: nerve 8; an even temper; war 3, rule 2, craft 2, mana 4
+- **year 296,554 of the people** 👑 Emperor Sashe of the empire centred on what is now United States dies at 90, after 61 years. Emperor Lusa succeeds: nerve 8; much ambition, little caution, little stubborn; war 1, rule 2, craft 5, mana 1
+- **year 296,566 of the people** 👑 Empress Kosa of the empire centred on what is now India dies at 82, after 52 years. Emperor Kave succeeds: nerve 7; little caution; war 3, rule 0, craft 1, mana 2
+- **year 296,566 of the people** 🎭 Emperor Kave of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,569 of the people** 🤝 The state centred on what is now Bangladesh and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,577 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 296,590 of the people** 👑 Emperor Kaba of the empire centred on what is now Nigeria dies at 85, after 61 years. Empress Koim succeeds: nerve 7; much ambition, little caution, much stubborn; war 3, rule 3, craft 2, mana 3
+- **year 296,590 of the people** 🎭 Empress Koim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,596 of the people** 👑 Empress Bani of the empire centred on what is now Tanzania dies at 89, after 65 years. Empress Harni succeeds: nerve 6; much caution; war 3, rule 4, craft 3, mana 4
+- **year 296,596 of the people** 🎭 Empress Harni of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 296,597 of the people** 👑 Empress Saim of the empire centred on what is now Germany dies at 94, after 69 years. Empress Saye succeeds: nerve 7; little caution, much mercy; war 2, rule 7, craft 2, mana 3
+- **year 296,597 of the people** 🎭 Empress Saye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,610 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,614 of the people** 👑 Emperor Lusa of the empire centred on what is now United States dies at 91, after 60 years. Emperor Imra succeeds: nerve 8; much ambition, little caution, little mercy; war 3, rule 4, craft 6, mana 1
+- **year 296,621 of the people** 👑 Emperor Kave of the empire centred on what is now India dies at 89, after 55 years. Empress Osim succeeds: nerve 5; little caution, little mercy; war 4, rule 1, craft 5, mana 2
+- **year 296,621 of the people** 🎭 Empress Osim of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,628 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,662 of the people** 👑 Empress Harni of the empire centred on what is now Tanzania dies at 88, after 66 years. Emperor Dorim succeeds: nerve 7; much ambition; war 1, rule 4, craft 3, mana 4
+- **year 296,662 of the people** 🎭 Emperor Dorim of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 296,662 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,664 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 296,668 of the people** 👑 Empress Saye of the empire centred on what is now Germany dies at 103, after 71 years. Empress Dortu succeeds: nerve 10; much ambition; war 4, rule 4, craft 1, mana 3
+- **year 296,668 of the people** 👑 Empress Koim of the empire centred on what is now Nigeria dies at 105, after 78 years. Emperor Kohar succeeds: nerve 10; much ambition, little caution; war 1, rule 3, craft 2, mana 3
+- **year 296,677 of the people** 👑 Emperor Imra of the empire centred on what is now United States dies at 89, after 63 years. Emperor Elos succeeds: nerve 9; much ambition, little caution; war 3, rule 5, craft 2, mana 1
+- **year 296,680 of the people** 👑 Empress Osim of the empire centred on what is now India dies at 86, after 59 years. Empress Veba succeeds: nerve 8; little caution, little mercy, little honour; war 2, rule 3, craft 2, mana 2
+- **year 296,693 of the people** 🤝 The state centred on what is now Myanmar and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,695 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,719 of the people** 👑 Emperor Dorim of the empire centred on what is now Tanzania dies at 82, after 57 years. Empress Tumo succeeds: nerve 9; little honour; war 2, rule 1, craft 4, mana 4
+- **year 296,727 of the people** 👑 Empress Dortu of the empire centred on what is now Germany dies at 82, after 59 years. Empress Rios succeeds: nerve 8; much ambition, much honour; war 3, rule 4, craft 1, mana 3
+- **year 296,729 of the people** 👑 Emperor Kohar of the empire centred on what is now Nigeria dies at 93, after 61 years. Empress Dorshe succeeds: nerve 6; little caution, much mercy, little honour; war 0, rule 3, craft 1, mana 3
+- **year 296,729 of the people** 🎭 Empress Dorshe of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,742 of the people** 👑 Emperor Elos of the empire centred on what is now United States dies at 85, after 65 years. Emperor Koan succeeds: nerve 10; much ambition, little caution, little stubborn; war 2, rule 4, craft 5, mana 1
+- **year 296,747 of the people** 👑 Empress Veba of the empire centred on what is now India dies at 90, after 67 years. Empress Lura succeeds: nerve 9; much ambition, little honour; war 3, rule 3, craft 4, mana 2
 - **year 296,775 of the people** 🏜️ The eastern Mediterranean turns drier for more than a century
-- **year 296,786 of the people** 👑 Emperor Harmo of the empire centred on what is now China dies at 88, after 60 years. Empress Kador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,791 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,797 of the people** 👑 Emperor Rael of the empire centred on what is now India dies at 88, after 60 years. Empress Niye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,831 of the people** 👑 Empress Katen of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tenan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,833 of the people** 👑 Empress Nishe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Yeni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,841 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 296,846 of the people** 👑 Empress Kador of the empire centred on what is now China dies at 88, after 60 years. Emperor Tenko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,857 of the people** 👑 Empress Niye of the empire centred on what is now India dies at 88, after 60 years. Emperor Yesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,882 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 296,882 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 296,891 of the people** 👑 Emperor Tenan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Vera succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,895 of the people** 👑 Emperor Yeni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Mori succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,906 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 88, after 60 years. Empress Vehar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,917 of the people** 👑 Emperor Yesa of the empire centred on what is now India dies at 88, after 60 years. Empress Moim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,924 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,942 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 296,951 of the people** 👑 Empress Vera of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Imos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 296,957 of the people** 👑 Empress Mori of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Luve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 296,966 of the people** 👑 Empress Vehar of the empire centred on what is now China dies at 88, after 60 years. Emperor Immo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 296,977 of the people** 👑 Empress Moim of the empire centred on what is now India dies at 88, after 60 years. Emperor Luel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 296,992 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,011 of the people** 👑 Emperor Imos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Koten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,019 of the people** 👑 Emperor Luve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Anshe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,026 of the people** 👑 Emperor Immo of the empire centred on what is now China dies at 88, after 60 years. Empress Kodor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,033 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,033 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,037 of the people** 👑 Emperor Luel of the empire centred on what is now India dies at 88, after 60 years. Empress Anye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,071 of the people** 👑 Empress Koten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tuan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,075 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,081 of the people** 👑 Empress Anshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Sheni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,086 of the people** 👑 Empress Kodor of the empire centred on what is now China dies at 88, after 60 years. Emperor Tuko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,093 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,097 of the people** 👑 Empress Anye of the empire centred on what is now India dies at 88, after 60 years. Emperor Shesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,131 of the people** 👑 Emperor Tuan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Osra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,143 of the people** 👑 Emperor Sheni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Elri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,143 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,146 of the people** 👑 Emperor Tuko of the empire centred on what is now China dies at 88, after 60 years. Empress Oshar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,157 of the people** 👑 Emperor Shesa of the empire centred on what is now India dies at 88, after 60 years. Empress Elim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,184 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,184 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,191 of the people** 👑 Empress Osra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Rios succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,205 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Harve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,206 of the people** 👑 Empress Oshar of the empire centred on what is now China dies at 88, after 60 years. Emperor Rimo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,217 of the people** 👑 Empress Elim of the empire centred on what is now India dies at 88, after 60 years. Emperor Harel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,226 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,244 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,251 of the people** 👑 Emperor Rios of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,266 of the people** 👑 Emperor Rimo of the empire centred on what is now China dies at 88, after 60 years. Empress Sador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,267 of the people** 👑 Emperor Harve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Kashe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,277 of the people** 👑 Emperor Harel of the empire centred on what is now India dies at 88, after 60 years. Empress Kaye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,294 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,311 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Doran succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,326 of the people** 👑 Empress Sador of the empire centred on what is now China dies at 88, after 60 years. Emperor Dorko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,329 of the people** 👑 Empress Kashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tenni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,335 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,335 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,337 of the people** 👑 Empress Kaye of the empire centred on what is now India dies at 88, after 60 years. Emperor Tensa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,371 of the people** 👑 Emperor Doran of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Bara succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,377 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,386 of the people** 👑 Emperor Dorko of the empire centred on what is now China dies at 88, after 60 years. Empress Bahar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,391 of the people** 👑 Emperor Tenni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Veri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,395 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,397 of the people** 👑 Emperor Tensa of the empire centred on what is now India dies at 88, after 60 years. Empress Veim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,431 of the people** 👑 Empress Bara of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Raos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,445 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,446 of the people** 👑 Empress Bahar of the empire centred on what is now China dies at 88, after 60 years. Emperor Ramo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,453 of the people** 👑 Empress Veri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Imve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,457 of the people** 👑 Empress Veim of the empire centred on what is now India dies at 88, after 60 years. Emperor Imel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,486 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,486 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,491 of the people** 👑 Emperor Raos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Niten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,506 of the people** 👑 Emperor Ramo of the empire centred on what is now China dies at 88, after 60 years. Empress Nidor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,515 of the people** 👑 Emperor Imve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Koshe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,517 of the people** 👑 Emperor Imel of the empire centred on what is now India dies at 88, after 60 years. Empress Koye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,528 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,546 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,551 of the people** 👑 Empress Niten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Yean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,566 of the people** 👑 Empress Nidor of the empire centred on what is now China dies at 88, after 60 years. Emperor Yeko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,577 of the people** 👑 Empress Koye of the empire centred on what is now India dies at 88, after 60 years. Emperor Tusa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,577 of the people** 👑 Empress Koshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tuni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,596 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,611 of the people** 👑 Emperor Yean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Mora succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,626 of the people** 👑 Emperor Yeko of the empire centred on what is now China dies at 88, after 60 years. Empress Mohar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,637 of the people** 👑 Emperor Tusa of the empire centred on what is now India dies at 88, after 60 years. Empress Osim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,637 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,637 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,639 of the people** 👑 Emperor Tuni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Osri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,671 of the people** 👑 Empress Mora of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Luos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,679 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,686 of the people** 👑 Empress Mohar of the empire centred on what is now China dies at 88, after 60 years. Emperor Lumo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,697 of the people** 👑 Empress Osim of the empire centred on what is now India dies at 88, after 60 years. Emperor Riel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,697 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,701 of the people** 👑 Empress Osri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rive succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,731 of the people** 👑 Emperor Luos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Anten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,746 of the people** 👑 Emperor Lumo of the empire centred on what is now China dies at 88, after 60 years. Empress Andor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,747 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,757 of the people** 👑 Emperor Riel of the empire centred on what is now India dies at 88, after 60 years. Empress Saye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,763 of the people** 👑 Emperor Rive of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Sashe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,788 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,788 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,791 of the people** 👑 Empress Anten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Shean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,806 of the people** 👑 Empress Andor of the empire centred on what is now China dies at 88, after 60 years. Emperor Sheko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,817 of the people** 👑 Empress Saye of the empire centred on what is now India dies at 88, after 60 years. Emperor Dorsa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,825 of the people** 👑 Empress Sashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Dorni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,830 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,848 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,851 of the people** 👑 Emperor Shean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Elra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,866 of the people** 👑 Emperor Sheko of the empire centred on what is now China dies at 88, after 60 years. Empress Elhar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,877 of the people** 👑 Emperor Dorsa of the empire centred on what is now India dies at 88, after 60 years. Empress Baim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,887 of the people** 👑 Emperor Dorni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Bari succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,898 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 297,911 of the people** 👑 Empress Elra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Haros succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,926 of the people** 👑 Empress Elhar of the empire centred on what is now China dies at 88, after 60 years. Emperor Harmo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,937 of the people** 👑 Empress Baim of the empire centred on what is now India dies at 88, after 60 years. Emperor Rael succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,939 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 297,939 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 297,949 of the people** 👑 Empress Bari of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rave succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 297,971 of the people** 👑 Emperor Haros of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Katen succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 297,981 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,986 of the people** 👑 Emperor Harmo of the empire centred on what is now China dies at 88, after 60 years. Empress Kador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 297,997 of the people** 👑 Emperor Rael of the empire centred on what is now India dies at 88, after 60 years. Empress Niye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 297,999 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 298,011 of the people** 👑 Emperor Rave of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Nishe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,031 of the people** 👑 Empress Katen of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tenan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,046 of the people** 👑 Empress Kador of the empire centred on what is now China dies at 88, after 60 years. Emperor Tenko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,049 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,057 of the people** 👑 Empress Niye of the empire centred on what is now India dies at 88, after 60 years. Emperor Yesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,073 of the people** 👑 Empress Nishe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Yeni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,090 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,090 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,091 of the people** 👑 Emperor Tenan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Vera succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,106 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 88, after 60 years. Empress Vehar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,117 of the people** 👑 Emperor Yesa of the empire centred on what is now India dies at 88, after 60 years. Empress Moim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,132 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 298,135 of the people** 👑 Emperor Yeni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Mori succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,150 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 298,151 of the people** 👑 Empress Vera of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Imos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,166 of the people** 👑 Empress Vehar of the empire centred on what is now China dies at 88, after 60 years. Emperor Immo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,177 of the people** 👑 Empress Moim of the empire centred on what is now India dies at 88, after 60 years. Emperor Luel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,197 of the people** 👑 Empress Mori of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Luve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,200 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,211 of the people** 👑 Emperor Imos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Koten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,226 of the people** 👑 Emperor Immo of the empire centred on what is now China dies at 88, after 60 years. Empress Kodor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,237 of the people** 👑 Emperor Luel of the empire centred on what is now India dies at 88, after 60 years. Empress Anye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,241 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,241 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,259 of the people** 👑 Emperor Luve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Anshe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,271 of the people** 👑 Empress Koten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tuan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,283 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 298,286 of the people** 👑 Empress Kodor of the empire centred on what is now China dies at 88, after 60 years. Emperor Tuko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,297 of the people** 👑 Empress Anye of the empire centred on what is now India dies at 88, after 60 years. Emperor Shesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,301 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 298,321 of the people** 👑 Empress Anshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Sheni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,331 of the people** 👑 Emperor Tuan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Osra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,346 of the people** 👑 Emperor Tuko of the empire centred on what is now China dies at 88, after 60 years. Empress Oshar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,351 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,357 of the people** 👑 Emperor Shesa of the empire centred on what is now India dies at 88, after 60 years. Empress Elim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,383 of the people** 👑 Emperor Sheni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Elri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,391 of the people** 👑 Empress Osra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Rios succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,392 of the people** 🤝 The empire centred on what is now Italy and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,392 of the people** 🤝 The state centred on what is now Chad and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,406 of the people** 👑 Empress Oshar of the empire centred on what is now China dies at 88, after 60 years. Emperor Rimo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,417 of the people** 👑 Empress Elim of the empire centred on what is now India dies at 88, after 60 years. Emperor Harel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,434 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 298,445 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Harve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,451 of the people** 👑 Emperor Rios of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,452 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 298,466 of the people** 👑 Emperor Rimo of the empire centred on what is now China dies at 88, after 60 years. Empress Sador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,477 of the people** 👑 Emperor Harel of the empire centred on what is now India dies at 88, after 60 years. Empress Kaye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,502 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,507 of the people** 👑 Emperor Harve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Kashe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,511 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Doran succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
+- **year 296,776 of the people** 👑 Empress Tumo of the empire centred on what is now Tanzania dies at 88, after 57 years. Empress Kave succeeds: nerve 10; much ambition; war 1, rule 3, craft 1, mana 4
+- **year 296,776 of the people** 🤝 The state centred on what is now Central African Republic and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,794 of the people** 👑 Empress Rios of the empire centred on what is now Germany dies at 96, after 67 years. Emperor Dordor succeeds: nerve 7; much ambition, little caution; war 2, rule 3, craft 3, mana 3
+- **year 296,794 of the people** 🎭 Emperor Dordor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,800 of the people** 👑 Empress Dorshe of the empire centred on what is now Nigeria dies at 101, after 71 years. Empress Saten succeeds: nerve 9; much ambition, little caution, much mercy; war 0, rule 2, craft 2, mana 3
+- **year 296,801 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,807 of the people** 👑 Emperor Koan of the empire centred on what is now United States dies at 93, after 65 years. Empress Koan succeeds: nerve 8; much ambition, little caution, much honour, little stubborn; war 4, rule 5, craft 1, mana 1
+- **year 296,810 of the people** 👑 Empress Lura of the empire centred on what is now India dies at 89, after 63 years. Emperor Doros succeeds: nerve 8; little mercy; war 1, rule 4, craft 4, mana 2
+- **year 296,815 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 296,822 of the people** 🤝 The state centred on what is now Ukraine and the kingdom centred on what is now Ethiopia ally against the empire centred on what is now India
+- **year 296,823 of the people** 🎭 Emperor Doros of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 296,824 of the people** ✊ What is now Egypt breaks away from the kingdom centred on what is now Ethiopia
+- **year 296,824 of the people** ✊ What is now Iran breaks away from the empire centred on what is now India
+- **year 296,824 of the people** ✊ What is now Türkiye breaks away from the empire centred on what is now India
+- **year 296,825 of the people** 🎭 Empress Kave of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
+- **year 296,825 of the people** 🎭 Empress Saten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 296,825 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,826 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,831 of the people** 👑 Empress Kave of the empire centred on what is now Tanzania dies at 88, after 55 years. Emperor Lulu succeeds: nerve 8; much ambition, much mercy, much honour; war 0, rule 3, craft 4, mana 4
+- **year 296,860 of the people** 👑 Emperor Dordor of the empire centred on what is now Germany dies at 90, after 66 years. Emperor Nihar succeeds: nerve 8; much ambition, much stubborn; war 3, rule 5, craft 2, mana 3
+- **year 296,865 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 90, after 65 years. Empress Immo succeeds: nerve 9; much ambition; war 1, rule 5, craft 2, mana 3
+- **year 296,869 of the people** 👑 Empress Koan of the empire centred on what is now United States dies at 89, after 62 years. Empress Imten succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 6, mana 1
+- **year 296,902 of the people** 👑 Emperor Lulu of the empire centred on what is now Tanzania dies at 92, after 71 years. Emperor Rira succeeds: nerve 10; much ambition, much mercy; war 1, rule 4, craft 4, mana 4
+- **year 296,902 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 296,915 of the people** 👑 Emperor Nihar of the empire centred on what is now Germany dies at 84, after 55 years. Empress Yesa succeeds: nerve 10; much ambition, much mercy, little honour; war 2, rule 4, craft 2, mana 3
+- **year 296,928 of the people** 👑 Empress Imten of the empire centred on what is now United States dies at 81, after 59 years. Emperor Koni succeeds: nerve 10; much ambition, little caution; war 3, rule 2, craft 3, mana 1
+- **year 296,929 of the people** 👑 Empress Immo of the empire centred on what is now Nigeria dies at 86, after 64 years. Emperor Kahar succeeds: nerve 8; much caution, much mercy; war 2, rule 3, craft 2, mana 3
+- **year 296,955 of the people** 👑 Emperor Rira of the empire centred on what is now Tanzania dies at 82, after 53 years. Emperor Luos succeeds: nerve 8; little honour; war 1, rule 6, craft 2, mana 4
+- **year 296,966 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 296,967 of the people** 👑 Empress Yesa of the empire centred on what is now Germany dies at 85, after 52 years. Empress Elel succeeds: nerve 8; much ambition, little caution, little honour; war 1, rule 3, craft 2, mana 3
+- **year 296,979 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 296,985 of the people** 👑 Emperor Koni of the empire centred on what is now United States dies at 91, after 57 years. Emperor Moye succeeds: nerve 10; much ambition, little caution; war 3, rule 2, craft 3, mana 1
+- **year 296,991 of the people** 👑 Emperor Kahar of the empire centred on what is now Nigeria dies at 88, after 62 years. Empress Satu succeeds: nerve 8; much honour, little stubborn; war 2, rule 2, craft 3, mana 3
+- **year 296,996 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,023 of the people** 👑 Emperor Luos of the empire centred on what is now Tanzania dies at 101, after 68 years. Emperor Harra succeeds: nerve 9; little caution, much mercy; war 0, rule 6, craft 3, mana 4
+- **year 297,027 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,035 of the people** 👑 Empress Elel of the empire centred on what is now Germany dies at 94, after 68 years. Empress Harlu succeeds: nerve 10; much ambition, little caution, little honour; war 3, rule 4, craft 2, mana 3
+- **year 297,038 of the people** 👑 Emperor Moye of the empire centred on what is now United States dies at 87, after 53 years. Emperor Antu succeeds: nerve 9; much ambition, little caution; war 1, rule 0, craft 3, mana 1
+- **year 297,047 of the people** 👑 Empress Satu of the empire centred on what is now Nigeria dies at 87, after 56 years. Emperor Dorhar succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 2, mana 3
+- **year 297,077 of the people** 👑 Emperor Harra of the empire centred on what is now Tanzania dies at 88, after 54 years. Empress Vean succeeds: nerve 8; little caution, much mercy, little honour; war 3, rule 3, craft 2, mana 4
+- **year 297,077 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,094 of the people** 👑 Empress Harlu of the empire centred on what is now Germany dies at 87, after 59 years. Emperor Moim succeeds: nerve 7; much ambition, little caution, much mercy, little honour, little stubborn; war 2, rule 4, craft 0, mana 3
+- **year 297,094 of the people** 🎭 Emperor Moim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,101 of the people** 👑 Emperor Antu of the empire centred on what is now United States dies at 87, after 63 years. Emperor Kora succeeds: nerve 8; much ambition, little caution; war 1, rule 3, craft 3, mana 1
+- **year 297,106 of the people** 👑 Emperor Dorhar of the empire centred on what is now Nigeria dies at 91, after 59 years. Emperor Veve succeeds: nerve 6; much ambition; war 0, rule 5, craft 4, mana 3
+- **year 297,106 of the people** 🎭 Emperor Veve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,117 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,130 of the people** 👑 Empress Vean of the empire centred on what is now Tanzania dies at 86, after 53 years. Empress Anni succeeds: nerve 10; much ambition, much mercy, little stubborn; war 0, rule 4, craft 0, mana 4
+- **year 297,130 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 297,130 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,162 of the people** 👑 Emperor Kora of the empire centred on what is now United States dies at 89, after 61 years. Emperor Doros succeeds: nerve 10; much ambition, little caution, little mercy; war 1, rule 2, craft 3, mana 1
+- **year 297,163 of the people** 👑 Emperor Moim of the empire centred on what is now Germany dies at 96, after 69 years. Empress Risa succeeds: nerve 6; much ambition, little caution, much mercy; war 1, rule 2, craft 2, mana 3
+- **year 297,163 of the people** 🎭 Empress Risa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,167 of the people** 👑 Emperor Veve of the empire centred on what is now Nigeria dies at 90, after 61 years. Empress Nisa succeeds: nerve 9; much ambition, much honour; war 0, rule 3, craft 4, mana 3
+- **year 297,197 of the people** 👑 Empress Anni of the empire centred on what is now Tanzania dies at 97, after 67 years. Empress Ostu succeeds: nerve 7; little caution; war 4, rule 5, craft 3, mana 4
+- **year 297,197 of the people** 🎭 Empress Ostu of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,203 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,226 of the people** 👑 Empress Nisa of the empire centred on what is now Nigeria dies at 90, after 59 years. Emperor Shehar succeeds: nerve 9; much ambition, little caution; war 1, rule 5, craft 2, mana 3
+- **year 297,230 of the people** 👑 Emperor Doros of the empire centred on what is now United States dies at 90, after 68 years. Emperor Osten succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 3, craft 5, mana 1
+- **year 297,230 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,241 of the people** 👑 Empress Risa of the empire centred on what is now Germany dies at 101, after 78 years. Emperor Yeba succeeds: nerve 7; little caution, much mercy; war 1, rule 2, craft 6, mana 3
+- **year 297,241 of the people** 🎭 Emperor Yeba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,262 of the people** 👑 Empress Ostu of the empire centred on what is now Tanzania dies at 86, after 65 years. Emperor Harim succeeds: nerve 9; much ambition, much mercy; war 4, rule 3, craft 2, mana 4
+- **year 297,268 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,281 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,287 of the people** 👑 Emperor Shehar of the empire centred on what is now Nigeria dies at 92, after 61 years. Emperor Anlu succeeds: nerve 10; little caution, much mercy; war 1, rule 4, craft 2, mana 3
+- **year 297,292 of the people** 👑 Emperor Osten of the empire centred on what is now United States dies at 87, after 62 years. Empress Elka succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 3, rule 4, craft 2, mana 1
+- **year 297,308 of the people** 👑 Emperor Yeba of the empire centred on what is now Germany dies at 88, after 67 years. Empress Tenko succeeds: nerve 7; much ambition; war 4, rule 3, craft 3, mana 3
+- **year 297,308 of the people** 🎭 Empress Tenko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,319 of the people** 👑 Emperor Harim of the empire centred on what is now Tanzania dies at 85, after 57 years. Emperor Kaim succeeds: nerve 8; much ambition, much mercy, much stubborn; war 2, rule 3, craft 2, mana 4
+- **year 297,347 of the people** 👑 Empress Elka of the empire centred on what is now United States dies at 86, after 55 years. Emperor Veka succeeds: nerve 9; an even temper; war 3, rule 5, craft 5, mana 1
+- **year 297,354 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,357 of the people** 👑 Emperor Anlu of the empire centred on what is now Nigeria dies at 99, after 70 years. Emperor Vesa succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 2, rule 5, craft 5, mana 3
+- **year 297,383 of the people** 👑 Empress Tenko of the empire centred on what is now Germany dies at 97, after 75 years. Emperor Elko succeeds: nerve 7; much ambition; war 1, rule 4, craft 6, mana 3
+- **year 297,383 of the people** 🎭 Emperor Elko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,386 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,396 of the people** 👑 Emperor Kaim of the empire centred on what is now Tanzania dies at 99, after 77 years. Emperor Raim succeeds: nerve 10; much ambition, much mercy; war 2, rule 4, craft 4, mana 4
+- **year 297,397 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,401 of the people** 👑 Emperor Veka of the empire centred on what is now United States dies at 84, after 54 years. Emperor Yeni succeeds: nerve 9; much ambition; war 5, rule 4, craft 3, mana 1
+- **year 297,422 of the people** 👑 Emperor Vesa of the empire centred on what is now Nigeria dies at 91, after 65 years. Empress Sheka succeeds: nerve 9; much ambition, little caution, much mercy; war 1, rule 3, craft 1, mana 3
+- **year 297,432 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,441 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,451 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,456 of the people** 👑 Emperor Yeni of the empire centred on what is now United States dies at 80, after 55 years. Empress Kari succeeds: nerve 9; much ambition, little mercy, little stubborn; war 3, rule 6, craft 5, mana 1
+- **year 297,456 of the people** 👑 Emperor Elko of the empire centred on what is now Germany dies at 103, after 73 years. Emperor Luel succeeds: nerve 10; much ambition; war 2, rule 2, craft 5, mana 3
+- **year 297,466 of the people** 👑 Emperor Raim of the empire centred on what is now Tanzania dies at 100, after 70 years. Empress Elan succeeds: nerve 10; much ambition, little caution, much honour, much stubborn; war 5, rule 5, craft 2, mana 4
+- **year 297,490 of the people** 👑 Empress Sheka of the empire centred on what is now Nigeria dies at 94, after 68 years. Empress Vesa succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 4, craft 6, mana 3
+- **year 297,511 of the people** 👑 Empress Kari of the empire centred on what is now United States dies at 85, after 55 years. Empress Veka succeeds: nerve 10; much ambition, little stubborn; war 2, rule 6, craft 5, mana 1
+- **year 297,517 of the people** 👑 Emperor Luel of the empire centred on what is now Germany dies at 88, after 61 years. Empress Vean succeeds: nerve 8; much ambition, little caution, little honour; war 3, rule 4, craft 1, mana 3
+- **year 297,530 of the people** 👑 Empress Elan of the empire centred on what is now Tanzania dies at 86, after 64 years. Emperor Baba succeeds: nerve 7; little caution, much mercy, much honour, much stubborn; war 4, rule 4, craft 2, mana 4
+- **year 297,530 of the people** 🎭 Emperor Baba of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,537 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,550 of the people** 👑 Empress Vesa of the empire centred on what is now Nigeria dies at 86, after 60 years. Empress Osan succeeds: nerve 10; much ambition, little caution, much mercy, much honour; war 4, rule 5, craft 2, mana 3
+- **year 297,561 of the people** 👑 Empress Veka of the empire centred on what is now United States dies at 84, after 50 years. Emperor Moni succeeds: nerve 7; little caution; war 1, rule 5, craft 4, mana 1
+- **year 297,561 of the people** 🎭 Emperor Moni of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,561 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,579 of the people** 👑 Empress Vean of the empire centred on what is now Germany dies at 84, after 62 years. Emperor Koos succeeds: nerve 8; much ambition, little caution, little stubborn; war 4, rule 3, craft 4, mana 3
+- **year 297,588 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,592 of the people** 👑 Emperor Baba of the empire centred on what is now Tanzania dies at 86, after 62 years. Empress Eltu succeeds: nerve 6; much mercy; war 2, rule 6, craft 2, mana 4
+- **year 297,592 of the people** 🎭 Empress Eltu of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,592 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,623 of the people** 👑 Empress Osan of the empire centred on what is now Nigeria dies at 96, after 73 years. Emperor Nini succeeds: nerve 7; much ambition, much mercy, much honour; war 4, rule 4, craft 5, mana 3
+- **year 297,623 of the people** 🎭 Emperor Nini of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,639 of the people** 👑 Emperor Koos of the empire centred on what is now Germany dies at 87, after 60 years. Emperor Dorsa succeeds: nerve 7; little caution, much mercy; war 2, rule 6, craft 1, mana 3
+- **year 297,639 of the people** 🎭 Emperor Dorsa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,647 of the people** 👑 Emperor Moni of the empire centred on what is now United States dies at 106, after 86 years. Empress Rive succeeds: nerve 9; an even temper; war 3, rule 3, craft 2, mana 1
+- **year 297,676 of the people** 👑 Empress Eltu of the empire centred on what is now Tanzania dies at 110, after 84 years. Empress Haran succeeds: nerve 7; an even temper; war 1, rule 1, craft 2, mana 4
+- **year 297,676 of the people** 🎭 Empress Haran of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,687 of the people** 👑 Emperor Nini of the empire centred on what is now Nigeria dies at 92, after 64 years. Empress Kotu succeeds: nerve 9; much ambition; war 2, rule 4, craft 1, mana 3
+- **year 297,688 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,703 of the people** 👑 Empress Rive of the empire centred on what is now United States dies at 83, after 56 years. Emperor Raan succeeds: nerve 9; an even temper; war 2, rule 4, craft 4, mana 1
+- **year 297,713 of the people** 👑 Emperor Dorsa of the empire centred on what is now Germany dies at 104, after 74 years. Empress Tenan succeeds: nerve 7; little caution, much mercy; war 1, rule 4, craft 2, mana 3
+- **year 297,713 of the people** 🎭 Empress Tenan of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,714 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,727 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,743 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,747 of the people** 👑 Empress Kotu of the empire centred on what is now Nigeria dies at 85, after 60 years. Empress Veye succeeds: nerve 10; much ambition; war 3, rule 3, craft 3, mana 3
+- **year 297,753 of the people** 👑 Empress Haran of the empire centred on what is now Tanzania dies at 98, after 77 years. Empress Harsa succeeds: nerve 9; much ambition, little caution, much mercy, much honour; war 3, rule 2, craft 3, mana 4
+- **year 297,767 of the people** 👑 Emperor Raan of the empire centred on what is now United States dies at 88, after 64 years. Empress Imtu succeeds: nerve 6; much ambition, little stubborn; war 3, rule 4, craft 2, mana 1
+- **year 297,767 of the people** 🎭 Empress Imtu of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,771 of the people** 🤝 The state centred on what is now Somalia and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,772 of the people** 👑 Empress Tenan of the empire centred on what is now Germany dies at 91, after 59 years. Empress Niye succeeds: nerve 8; much ambition, little caution; war 1, rule 4, craft 3, mana 3
+- **year 297,775 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,798 of the people** 👑 Empress Veye of the empire centred on what is now Nigeria dies at 80, after 51 years. Emperor Sheba succeeds: nerve 7; much mercy, much stubborn; war 2, rule 5, craft 3, mana 3
+- **year 297,798 of the people** 🎭 Emperor Sheba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,804 of the people** 👑 Empress Harsa of the empire centred on what is now Tanzania dies at 82, after 51 years. Emperor Luel succeeds: nerve 9; much ambition, little caution, much mercy; war 2, rule 3, craft 2, mana 4
+- **year 297,832 of the people** 👑 Empress Imtu of the empire centred on what is now United States dies at 99, after 65 years. Empress Harim succeeds: nerve 10; much ambition; war 0, rule 4, craft 2, mana 1
+- **year 297,842 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 297,843 of the people** 👑 Empress Niye of the empire centred on what is now Germany dies at 92, after 71 years. Emperor Imri succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 2, rule 3, craft 2, mana 3
+- **year 297,846 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,868 of the people** 👑 Emperor Luel of the empire centred on what is now Tanzania dies at 84, after 64 years. Empress Elri succeeds: nerve 8; much ambition, little caution, much mercy; war 5, rule 5, craft 2, mana 4
+- **year 297,873 of the people** 👑 Emperor Sheba of the empire centred on what is now Nigeria dies at 97, after 75 years. Emperor Niko succeeds: nerve 8; much ambition, little caution, much mercy, much honour, much stubborn; war 0, rule 7, craft 5, mana 3
+- **year 297,897 of the people** 👑 Empress Harim of the empire centred on what is now United States dies at 91, after 65 years. Emperor Osshe succeeds: nerve 8; an even temper; war 0, rule 4, craft 1, mana 1
+- **year 297,899 of the people** 👑 Emperor Imri of the empire centred on what is now Germany dies at 80, after 56 years. Emperor Oska succeeds: nerve 9; much ambition, little caution, much mercy; war 1, rule 4, craft 4, mana 3
+- **year 297,912 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 297,922 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 297,927 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 92, after 59 years. Emperor Kodor succeeds: nerve 6; little caution, little honour, little stubborn; war 2, rule 5, craft 6, mana 4
+- **year 297,927 of the people** 🎭 Emperor Kodor of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,938 of the people** 👑 Emperor Niko of the empire centred on what is now Nigeria dies at 98, after 65 years. Empress Kael succeeds: nerve 10; much ambition, little caution, much mercy, much honour; war 2, rule 5, craft 3, mana 3
+- **year 297,950 of the people** 👑 Emperor Osshe of the empire centred on what is now United States dies at 86, after 53 years. Emperor Luos succeeds: nerve 8; much honour; war 5, rule 3, craft 6, mana 1
+- **year 297,958 of the people** 👑 Emperor Oska of the empire centred on what is now Germany dies at 85, after 59 years. Empress Ritu succeeds: nerve 7; little caution, much mercy, much honour, little stubborn; war 2, rule 4, craft 2, mana 3
+- **year 297,958 of the people** 🎭 Empress Ritu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,987 of the people** 👑 Emperor Kodor of the empire centred on what is now Tanzania dies at 84, after 60 years. Emperor Yeni succeeds: nerve 5; little caution; war 4, rule 2, craft 3, mana 4
+- **year 297,987 of the people** 🎭 Emperor Yeni of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,997 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 297,999 of the people** 👑 Empress Kael of the empire centred on what is now Nigeria dies at 87, after 61 years. Emperor Imlu succeeds: nerve 6; much ambition, little caution, much honour, little stubborn; war 3, rule 5, craft 1, mana 3
+- **year 297,999 of the people** 🎭 Emperor Imlu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,022 of the people** 👑 Emperor Luos of the empire centred on what is now United States dies at 92, after 72 years. Empress Saka succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 3, craft 5, mana 1
+- **year 298,023 of the people** 👑 Empress Ritu of the empire centred on what is now Germany dies at 97, after 65 years. Emperor Yeni succeeds: nerve 9; much ambition, little caution, much mercy, much honour; war 0, rule 4, craft 3, mana 3
+- **year 298,035 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 298,053 of the people** 👑 Emperor Yeni of the empire centred on what is now Tanzania dies at 93, after 66 years. Empress Baten succeeds: nerve 7; an even temper; war 1, rule 1, craft 2, mana 4
+- **year 298,053 of the people** 🎭 Empress Baten of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,070 of the people** 👑 Emperor Imlu of the empire centred on what is now Nigeria dies at 103, after 71 years. Empress Dorba succeeds: nerve 10; much ambition, much mercy, little stubborn; war 2, rule 5, craft 1, mana 3
+- **year 298,073 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,078 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,080 of the people** 👑 Empress Saka of the empire centred on what is now United States dies at 91, after 58 years. Empress Saan succeeds: nerve 8; much ambition, little caution, little honour, little stubborn; war 1, rule 4, craft 2, mana 1
+- **year 298,090 of the people** 👑 Emperor Yeni of the empire centred on what is now Germany dies at 91, after 67 years. Empress Bashe succeeds: nerve 9; much ambition, much mercy, much honour; war 2, rule 5, craft 4, mana 3
+- **year 298,127 of the people** 👑 Empress Baten of the empire centred on what is now Tanzania dies at 100, after 74 years. Empress Ossa succeeds: nerve 10; much honour, little stubborn; war 1, rule 3, craft 3, mana 4
+- **year 298,134 of the people** 👑 Empress Saan of the empire centred on what is now United States dies at 87, after 54 years. Emperor Yehar succeeds: nerve 8; little caution, little stubborn; war 0, rule 4, craft 4, mana 1
+- **year 298,134 of the people** 👑 Empress Dorba of the empire centred on what is now Nigeria dies at 88, after 64 years. Empress Elba succeeds: nerve 9; much ambition, little caution, little honour; war 3, rule 5, craft 2, mana 3
+- **year 298,158 of the people** 👑 Empress Bashe of the empire centred on what is now Germany dies at 91, after 68 years. Emperor Nishe succeeds: nerve 7; much ambition, much honour; war 4, rule 4, craft 3, mana 3
+- **year 298,158 of the people** 🎭 Emperor Nishe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,186 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 298,187 of the people** 👑 Empress Ossa of the empire centred on what is now Tanzania dies at 83, after 60 years. Emperor Nian succeeds: nerve 7; much honour, little stubborn; war 0, rule 4, craft 4, mana 4
+- **year 298,187 of the people** 🎭 Emperor Nian of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,187 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,188 of the people** 👑 Empress Elba of the empire centred on what is now Nigeria dies at 82, after 54 years. Empress Luka succeeds: nerve 8; much ambition, little caution, much mercy, little honour, little stubborn; war 0, rule 5, craft 3, mana 3
+- **year 298,201 of the people** 👑 Emperor Yehar of the empire centred on what is now United States dies at 90, after 67 years. Empress Modor succeeds: nerve 7; little caution, little mercy; war 2, rule 5, craft 3, mana 1
+- **year 298,201 of the people** 🎭 Empress Modor of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,215 of the people** 👑 Emperor Nishe of the empire centred on what is now Germany dies at 90, after 57 years. Emperor Risa succeeds: nerve 10; much ambition, much honour; war 2, rule 3, craft 2, mana 3
+- **year 298,226 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,250 of the people** 👑 Empress Modor of the empire centred on what is now United States dies at 82, after 49 years. Emperor Kaan succeeds: nerve 10; little caution, little mercy, much honour; war 2, rule 4, craft 2, mana 1
+- **year 298,250 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,251 of the people** 👑 Emperor Nian of the empire centred on what is now Tanzania dies at 88, after 64 years. Emperor Anel succeeds: nerve 7; much mercy, little stubborn; war 2, rule 6, craft 2, mana 4
+- **year 298,251 of the people** 🎭 Emperor Anel of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,252 of the people** 👑 Empress Luka of the empire centred on what is now Nigeria dies at 86, after 64 years. Emperor Rini succeeds: nerve 9; much ambition; war 1, rule 6, craft 5, mana 3
+- **year 298,271 of the people** 👑 Emperor Risa of the empire centred on what is now Germany dies at 86, after 56 years. Empress Imlu succeeds: nerve 9; much honour; war 3, rule 6, craft 2, mana 3
+- **year 298,301 of the people** 👑 Emperor Kaan of the empire centred on what is now United States dies at 80, after 51 years. Empress Ludor succeeds: nerve 10; little stubborn; war 2, rule 2, craft 2, mana 1
+- **year 298,306 of the people** 👑 Emperor Rini of the empire centred on what is now Nigeria dies at 85, after 54 years. Empress Lumo succeeds: nerve 10; little caution, much mercy; war 4, rule 3, craft 1, mana 3
+- **year 298,307 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,319 of the people** 👑 Emperor Anel of the empire centred on what is now Tanzania dies at 101, after 68 years. Empress Tuye succeeds: nerve 8; much mercy, little stubborn; war 1, rule 4, craft 2, mana 4
+- **year 298,332 of the people** 👑 Empress Imlu of the empire centred on what is now Germany dies at 90, after 61 years. Empress Bador succeeds: nerve 8; little caution, much mercy, much honour; war 0, rule 3, craft 4, mana 3
+- **year 298,366 of the people** 👑 Empress Ludor of the empire centred on what is now United States dies at 87, after 65 years. Emperor Tenten succeeds: nerve 9; much ambition, little mercy; war 2, rule 3, craft 2, mana 1
+- **year 298,371 of the people** 👑 Empress Lumo of the empire centred on what is now Nigeria dies at 93, after 65 years. Empress Osmo succeeds: nerve 7; little caution; war 3, rule 3, craft 3, mana 3
+- **year 298,371 of the people** 🎭 Empress Osmo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,374 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,386 of the people** 👑 Empress Tuye of the empire centred on what is now Tanzania dies at 93, after 67 years. Emperor Harel succeeds: nerve 8; much mercy, little stubborn; war 3, rule 5, craft 1, mana 4
+- **year 298,387 of the people** 👑 Empress Bador of the empire centred on what is now Germany dies at 88, after 55 years. Empress Tura succeeds: nerve 9; little caution; war 2, rule 1, craft 4, mana 3
+- **year 298,401 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,404 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,423 of the people** 👑 Emperor Tenten of the empire centred on what is now United States dies at 82, after 57 years. Emperor Luos succeeds: nerve 6; little caution, little mercy, little honour, little stubborn; war 2, rule 3, craft 2, mana 1
+- **year 298,423 of the people** 🎭 Emperor Luos of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,442 of the people** 👑 Empress Osmo of the empire centred on what is now Nigeria dies at 104, after 71 years. Emperor Imhar succeeds: nerve 7; little caution, little honour; war 2, rule 3, craft 3, mana 3
+- **year 298,442 of the people** 🎭 Emperor Imhar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,445 of the people** 👑 Empress Tura of the empire centred on what is now Germany dies at 90, after 58 years. Empress Moan succeeds: nerve 9; much honour; war 2, rule 5, craft 2, mana 3
+- **year 298,448 of the people** 👑 Emperor Harel of the empire centred on what is now Tanzania dies at 94, after 62 years. Emperor Raye succeeds: nerve 8; little caution, much mercy, little stubborn; war 3, rule 5, craft 4, mana 4
+- **year 298,458 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,477 of the people** 👑 Emperor Luos of the empire centred on what is now United States dies at 83, after 54 years. Empress Kaba succeeds: nerve 7; an even temper; war 4, rule 5, craft 2, mana 1
+- **year 298,477 of the people** 🎭 Empress Kaba of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,503 of the people** 👑 Empress Moan of the empire centred on what is now Germany dies at 86, after 58 years. Empress Tuhar succeeds: nerve 8; much ambition, much stubborn; war 2, rule 5, craft 4, mana 3
+- **year 298,510 of the people** 👑 Emperor Raye of the empire centred on what is now Tanzania dies at 85, after 62 years. Empress Mosa succeeds: nerve 9; much ambition, little caution, much mercy; war 5, rule 2, craft 3, mana 4
+- **year 298,510 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
 - **year 298,511 of the people** 🌫️ A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north
-- **year 298,512 of the people** 🥀 Famine in what is now Türkiye: about 2.1 million die. About 2.5 million people leave for what is now Georgia
-- **year 298,512 of the people** 🥀 Famine in what is now Egypt: about 2.7 million die. About 3.3 million people leave for what is now Libya
-- **year 298,513 of the people** 🎭 Queen Kaye of the kingdom centred on what is now India chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,513 of the people** 🎭 Empress Kashe of the empire centred on what is now Tanzania chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,513 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 298,513 of the people** 🤝 The state centred on what is now Somalia and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,514 of the people** 🤝 The state centred on what is now Iraq and the empire centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 298,516 of the people** 🎭 Queen Kaye of the kingdom centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,518 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,518 of the people** 🤝 The state centred on what is now Somalia and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,526 of the people** 👑 Empress Sador of the empire centred on what is now China dies at 88, after 60 years. Emperor Dorko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,526 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,526 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,537 of the people** 👑 Queen Kaye of the kingdom centred on what is now India dies at 88, after 60 years. King Tensa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,569 of the people** 👑 Empress Kashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tenni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,571 of the people** 👑 Emperor Doran of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Bara succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,586 of the people** 👑 Emperor Dorko of the empire centred on what is now China dies at 88, after 60 years. Empress Bahar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,597 of the people** 👑 King Tensa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Veim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,631 of the people** 👑 Emperor Tenni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Veri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,631 of the people** 👑 Empress Bara of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Raos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,646 of the people** 👑 Empress Bahar of the empire centred on what is now China dies at 88, after 60 years. Emperor Ramo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,653 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,657 of the people** 👑 Queen Veim of the kingdom centred on what is now India dies at 88, after 60 years. King Imel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,664 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 298,677 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,677 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,691 of the people** 👑 Emperor Raos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Niten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,693 of the people** 👑 Empress Veri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Imve succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,706 of the people** 👑 Emperor Ramo of the empire centred on what is now China dies at 88, after 60 years. Empress Nidor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,717 of the people** 👑 King Imel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Koye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,751 of the people** 👑 Empress Niten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Yean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,755 of the people** 👑 Emperor Imve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Koshe succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,766 of the people** 👑 Empress Nidor of the empire centred on what is now China dies at 88, after 60 years. Emperor Yeko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,777 of the people** 👑 Queen Koye of the kingdom centred on what is now India dies at 88, after 60 years. King Tusa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,804 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,811 of the people** 👑 Emperor Yean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Mora succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,815 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 298,817 of the people** 👑 Empress Koshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tuni succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,826 of the people** 👑 Emperor Yeko of the empire centred on what is now China dies at 88, after 60 years. Empress Mohar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,828 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,828 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,837 of the people** 👑 King Tusa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Osim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,871 of the people** 👑 Empress Mora of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Luos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,879 of the people** 👑 Emperor Tuni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Osri succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,886 of the people** 👑 Empress Mohar of the empire centred on what is now China dies at 88, after 60 years. Emperor Lumo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,897 of the people** 👑 Queen Osim of the kingdom centred on what is now India dies at 88, after 60 years. King Riel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,931 of the people** 👑 Emperor Luos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Anten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 298,941 of the people** 👑 Empress Osri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rive succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 298,946 of the people** 👑 Emperor Lumo of the empire centred on what is now China dies at 88, after 60 years. Empress Andor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 298,955 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 298,957 of the people** 👑 King Riel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Saye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 298,966 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 298,979 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 298,979 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 298,991 of the people** 👑 Empress Anten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Shean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,003 of the people** 👑 Emperor Rive of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Sashe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,006 of the people** 👑 Empress Andor of the empire centred on what is now China dies at 88, after 60 years. Emperor Sheko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,017 of the people** 👑 Queen Saye of the kingdom centred on what is now India dies at 88, after 60 years. King Dorsa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,051 of the people** 👑 Emperor Shean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Elra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,065 of the people** 👑 Empress Sashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Dorni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,066 of the people** 👑 Emperor Sheko of the empire centred on what is now China dies at 88, after 60 years. Empress Elhar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,077 of the people** 👑 King Dorsa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Baim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,106 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,111 of the people** 👑 Empress Elra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Haros succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,117 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,126 of the people** 👑 Empress Elhar of the empire centred on what is now China dies at 88, after 60 years. Emperor Harmo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,127 of the people** 👑 Emperor Dorni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Bari succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,130 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,130 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 299,137 of the people** 👑 Queen Baim of the kingdom centred on what is now India dies at 88, after 60 years. King Rael succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,171 of the people** 👑 Emperor Haros of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Katen succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,186 of the people** 👑 Emperor Harmo of the empire centred on what is now China dies at 88, after 60 years. Empress Kador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,189 of the people** 👑 Empress Bari of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rave succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,197 of the people** 👑 King Rael of the kingdom centred on what is now India dies at 88, after 60 years. Queen Niye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,231 of the people** 👑 Empress Katen of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tenan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
+- **year 298,516 of the people** 👑 Emperor Imhar of the empire centred on what is now Nigeria dies at 101, after 74 years. Empress Niye succeeds: nerve 7; little caution, much stubborn; war 3, rule 5, craft 2, mana 3
+- **year 298,516 of the people** 🎭 Empress Niye of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,530 of the people** 👑 Empress Kaba of the empire centred on what is now United States dies at 82, after 53 years. Empress Imel succeeds: nerve 7; little caution; war 0, rule 3, craft 1, mana 1
+- **year 298,530 of the people** 🎭 Empress Imel of the empire centred on what is now United States chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,552 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,562 of the people** 👑 Empress Tuhar of the empire centred on what is now Germany dies at 92, after 59 years. Emperor Elim succeeds: nerve 7; much ambition, little honour; war 0, rule 4, craft 2, mana 3
+- **year 298,562 of the people** 🎭 Emperor Elim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,568 of the people** 👑 Empress Mosa of the empire centred on what is now Tanzania dies at 86, after 58 years. Emperor Tenmo succeeds: nerve 9; much ambition, little caution, much mercy, little stubborn; war 2, rule 4, craft 4, mana 4
+- **year 298,591 of the people** 👑 Empress Niye of the empire centred on what is now Nigeria dies at 99, after 75 years. Emperor Niko succeeds: nerve 10; much ambition, little caution, much mercy, much stubborn; war 1, rule 3, craft 2, mana 3
+- **year 298,596 of the people** 👑 Empress Imel of the empire centred on what is now United States dies at 95, after 66 years. Emperor Koos succeeds: nerve 9; much ambition, little caution, much stubborn; war 4, rule 3, craft 2, mana 1
+- **year 298,608 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,632 of the people** 👑 Emperor Elim of the empire centred on what is now Germany dies at 96, after 70 years. Emperor Balu succeeds: nerve 9; much ambition, much mercy; war 2, rule 4, craft 2, mana 3
+- **year 298,639 of the people** 👑 Emperor Tenmo of the empire centred on what is now Tanzania dies at 98, after 71 years. Emperor Koko succeeds: nerve 7; much ambition, little caution, much mercy; war 2, rule 6, craft 4, mana 4
+- **year 298,639 of the people** 🎭 Emperor Koko of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,639 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,655 of the people** 👑 Emperor Niko of the empire centred on what is now Nigeria dies at 93, after 64 years. Empress Luos succeeds: nerve 10; much ambition, little caution, much stubborn; war 1, rule 3, craft 2, mana 3
+- **year 298,657 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,661 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,666 of the people** 👑 Emperor Koos of the empire centred on what is now United States dies at 93, after 70 years. Empress Tuni succeeds: nerve 7; little caution, much mercy; war 2, rule 5, craft 4, mana 1
+- **year 298,666 of the people** 🎭 Empress Tuni of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,693 of the people** 👑 Emperor Balu of the empire centred on what is now Germany dies at 90, after 61 years. Emperor Moka succeeds: nerve 6; much ambition; war 4, rule 6, craft 5, mana 3
+- **year 298,693 of the people** 🎭 Emperor Moka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,703 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,715 of the people** 👑 Empress Luos of the empire centred on what is now Nigeria dies at 84, after 60 years. Emperor Harri succeeds: nerve 8; little caution, little honour; war 2, rule 4, craft 5, mana 3
+- **year 298,718 of the people** 👑 Emperor Koko of the empire centred on what is now Tanzania dies at 100, after 79 years. Emperor Katu succeeds: nerve 10; much ambition, much mercy, little honour; war 1, rule 4, craft 2, mana 4
+- **year 298,737 of the people** 👑 Empress Tuni of the empire centred on what is now United States dies at 91, after 71 years. Emperor Kove succeeds: nerve 8; much ambition, little caution; war 3, rule 2, craft 4, mana 1
+- **year 298,759 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,772 of the people** 👑 Emperor Harri of the empire centred on what is now Nigeria dies at 91, after 57 years. Emperor Anel succeeds: nerve 9; much ambition, little caution, little mercy, little honour; war 3, rule 2, craft 5, mana 3
+- **year 298,776 of the people** 👑 Emperor Moka of the empire centred on what is now Germany dies at 110, after 83 years. Emperor Saim succeeds: nerve 10; much ambition, little caution; war 1, rule 5, craft 2, mana 3
+- **year 298,780 of the people** 👑 Emperor Katu of the empire centred on what is now Tanzania dies at 91, after 62 years. Empress Saan succeeds: nerve 9; much mercy; war 2, rule 3, craft 5, mana 4
+- **year 298,785 of the people** 👑 Emperor Kove of the empire centred on what is now United States dies at 77, after 48 years. Empress Tenhar succeeds: nerve 8; little caution, much stubborn; war 1, rule 2, craft 3, mana 1
+- **year 298,790 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,837 of the people** 👑 Emperor Anel of the empire centred on what is now Nigeria dies at 96, after 65 years. Empress Koel succeeds: nerve 8; much ambition, little caution, little mercy, little honour; war 2, rule 5, craft 5, mana 3
+- **year 298,838 of the people** 👑 Empress Saan of the empire centred on what is now Tanzania dies at 81, after 58 years. Emperor Osel succeeds: nerve 8; little stubborn; war 2, rule 4, craft 1, mana 4
+- **year 298,849 of the people** 👑 Emperor Saim of the empire centred on what is now Germany dies at 95, after 73 years. Empress Mosa succeeds: nerve 6; little caution, much mercy, much stubborn; war 1, rule 7, craft 3, mana 3
+- **year 298,849 of the people** 🎭 Empress Mosa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,852 of the people** 👑 Empress Tenhar of the empire centred on what is now United States dies at 87, after 67 years. Empress Lura succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 1, mana 1
+- **year 298,854 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 298,857 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 298,899 of the people** 👑 Empress Koel of the empire centred on what is now Nigeria dies at 89, after 62 years. Emperor Tenhar succeeds: nerve 10; much ambition, little caution, little honour; war 2, rule 2, craft 3, mana 3
+- **year 298,907 of the people** 👑 Emperor Osel of the empire centred on what is now Tanzania dies at 93, after 69 years. Empress Imel succeeds: nerve 7; an even temper; war 0, rule 4, craft 1, mana 4
+- **year 298,907 of the people** 🎭 Empress Imel of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,907 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,914 of the people** 👑 Empress Lura of the empire centred on what is now United States dies at 90, after 62 years. Empress Hartu succeeds: nerve 10; little caution; war 4, rule 6, craft 1, mana 1
+- **year 298,914 of the people** 👑 Empress Mosa of the empire centred on what is now Germany dies at 96, after 65 years. Emperor Rios succeeds: nerve 8; much mercy; war 3, rule 3, craft 5, mana 3
+- **year 298,943 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 298,963 of the people** 👑 Empress Hartu of the empire centred on what is now United States dies at 82, after 49 years. Emperor Kahar succeeds: nerve 7; much ambition, little caution, little stubborn; war 2, rule 4, craft 3, mana 1
+- **year 298,963 of the people** 🎭 Emperor Kahar of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,965 of the people** 👑 Emperor Tenhar of the empire centred on what is now Nigeria dies at 87, after 66 years. Empress Anmo succeeds: nerve 10; much ambition, little caution, little mercy, little honour; war 3, rule 1, craft 3, mana 3
+- **year 298,977 of the people** 👑 Emperor Rios of the empire centred on what is now Germany dies at 86, after 63 years. Emperor Bara succeeds: nerve 10; much ambition; war 1, rule 2, craft 4, mana 3
+- **year 298,978 of the people** 👑 Empress Imel of the empire centred on what is now Tanzania dies at 97, after 71 years. Emperor Baye succeeds: nerve 10; much ambition, little caution, much mercy; war 4, rule 4, craft 2, mana 4
+- **year 299,005 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,011 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,015 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 299,029 of the people** 👑 Empress Anmo of the empire centred on what is now Nigeria dies at 85, after 64 years. Emperor Mohar succeeds: nerve 8; much ambition, little caution; war 0, rule 1, craft 1, mana 3
+- **year 299,034 of the people** 👑 Emperor Kahar of the empire centred on what is now United States dies at 99, after 71 years. Emperor Luve succeeds: nerve 8; much ambition, little caution, little mercy, much honour, little stubborn; war 0, rule 3, craft 4, mana 1
+- **year 299,039 of the people** 👑 Emperor Bara of the empire centred on what is now Germany dies at 93, after 62 years. Empress Riten succeeds: nerve 6; little caution, much mercy; war 3, rule 5, craft 5, mana 3
+- **year 299,039 of the people** 🎭 Empress Riten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,052 of the people** 👑 Emperor Baye of the empire centred on what is now Tanzania dies at 95, after 74 years. Emperor Rios succeeds: nerve 10; much ambition, much mercy, little stubborn; war 1, rule 5, craft 4, mana 4
+- **year 299,069 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 299,085 of the people** 👑 Emperor Mohar of the empire centred on what is now Nigeria dies at 88, after 56 years. Empress Luba succeeds: nerve 9; little caution, much mercy, little honour; war 2, rule 5, craft 1, mana 3
+- **year 299,094 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,106 of the people** 👑 Emperor Luve of the empire centred on what is now United States dies at 98, after 72 years. Emperor Kotu succeeds: nerve 9; little stubborn; war 3, rule 2, craft 3, mana 1
+- **year 299,113 of the people** 👑 Empress Riten of the empire centred on what is now Germany dies at 101, after 74 years. Empress Raim succeeds: nerve 7; much ambition, much honour, much stubborn; war 2, rule 4, craft 6, mana 3
+- **year 299,113 of the people** 🎭 Empress Raim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,121 of the people** 👑 Emperor Rios of the empire centred on what is now Tanzania dies at 92, after 69 years. Empress Moba succeeds: nerve 8; much ambition, much mercy, much honour; war 3, rule 5, craft 3, mana 4
+- **year 299,121 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,154 of the people** 👑 Empress Luba of the empire centred on what is now Nigeria dies at 97, after 69 years. Emperor Tenye succeeds: nerve 9; much ambition, little caution; war 2, rule 4, craft 2, mana 3
+- **year 299,156 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,162 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,178 of the people** 👑 Emperor Kotu of the empire centred on what is now United States dies at 96, after 72 years. Emperor Riim succeeds: nerve 8; little mercy, little honour, little stubborn; war 3, rule 2, craft 1, mana 1
+- **year 299,183 of the people** 👑 Empress Moba of the empire centred on what is now Tanzania dies at 89, after 62 years. Emperor Imri succeeds: nerve 8; much ambition; war 2, rule 6, craft 2, mana 4
+- **year 299,190 of the people** 👑 Empress Raim of the empire centred on what is now Germany dies at 107, after 77 years. Empress Mori succeeds: nerve 9; much ambition, much caution, much mercy; war 3, rule 5, craft 3, mana 3
+- **year 299,197 of the people** 🤝 The state centred on what is now Somalia and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,219 of the people** 👑 Emperor Tenye of the empire centred on what is now Nigeria dies at 97, after 65 years. Emperor Tuel succeeds: nerve 8; an even temper; war 2, rule 3, craft 1, mana 3
 - **year 299,232 of the people** 🌋 The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide
-- **year 299,246 of the people** 👑 Empress Kador of the empire centred on what is now China dies at 88, after 60 years. Emperor Tenko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,251 of the people** 👑 Emperor Rave of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Nishe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,257 of the people** 👑 Queen Niye of the kingdom centred on what is now India dies at 88, after 60 years. King Yesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,257 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,268 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,281 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,281 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
+- **year 299,241 of the people** 👑 Emperor Riim of the empire centred on what is now United States dies at 94, after 63 years. Empress Dorten succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 1, mana 1
+- **year 299,241 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 299,250 of the people** 👑 Emperor Imri of the empire centred on what is now Tanzania dies at 100, after 67 years. Empress Niri succeeds: nerve 6; much ambition, much honour; war 1, rule 3, craft 4, mana 4
+- **year 299,250 of the people** 🎭 Empress Niri of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 299,265 of the people** 👑 Empress Mori of the empire centred on what is now Germany dies at 100, after 75 years. Emperor Komo succeeds: nerve 10; much ambition, much caution, much honour; war 3, rule 3, craft 2, mana 3
+- **year 299,272 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,280 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,284 of the people** 👑 Emperor Tuel of the empire centred on what is now Nigeria dies at 93, after 65 years. Empress Osri succeeds: nerve 10; much ambition, much mercy, much stubborn; war 0, rule 7, craft 1, mana 3
 - **year 299,290 of the people** 🌧️ Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies
-- **year 299,291 of the people** 👑 Emperor Tenan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Vera succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,306 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 88, after 60 years. Empress Vehar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,313 of the people** 👑 Empress Nishe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Yeni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,317 of the people** 👑 King Yesa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Moim succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,351 of the people** 👑 Empress Vera of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Imos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,366 of the people** 👑 Empress Vehar of the empire centred on what is now China dies at 88, after 60 years. Emperor Immo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,375 of the people** 👑 Emperor Yeni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Mori succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,377 of the people** 👑 Queen Moim of the kingdom centred on what is now India dies at 88, after 60 years. King Luel succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,408 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,411 of the people** 👑 Emperor Imos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Koten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,419 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,426 of the people** 👑 Emperor Immo of the empire centred on what is now China dies at 88, after 60 years. Empress Kodor succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,432 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,432 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 299,437 of the people** 👑 King Luel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Anye succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,437 of the people** 👑 Empress Mori of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Luve succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,471 of the people** 👑 Empress Koten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Tuan succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,486 of the people** 👑 Empress Kodor of the empire centred on what is now China dies at 88, after 60 years. Emperor Tuko succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,497 of the people** 👑 Queen Anye of the kingdom centred on what is now India dies at 88, after 60 years. King Shesa succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 2
-- **year 299,499 of the people** 👑 Emperor Luve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Anshe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,531 of the people** 👑 Emperor Tuan of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Osra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,546 of the people** 👑 Emperor Tuko of the empire centred on what is now China dies at 88, after 60 years. Empress Oshar succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,557 of the people** 👑 King Shesa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Elim succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,559 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,561 of the people** 👑 Empress Anshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Sheni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
+- **year 299,306 of the people** 👑 Empress Dorten of the empire centred on what is now United States dies at 93, after 65 years. Emperor Dordor succeeds: nerve 9; much ambition, little caution; war 4, rule 5, craft 4, mana 1
+- **year 299,307 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,316 of the people** 👑 Empress Niri of the empire centred on what is now Tanzania dies at 90, after 66 years. Emperor Vetu succeeds: nerve 10; much ambition, little caution, much mercy, much honour, little stubborn; war 1, rule 5, craft 4, mana 4
+- **year 299,324 of the people** 👑 Emperor Komo of the empire centred on what is now Germany dies at 87, after 59 years. Empress Shedor succeeds: nerve 7; much ambition, much mercy; war 0, rule 5, craft 4, mana 3
+- **year 299,324 of the people** 🎭 Empress Shedor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,352 of the people** 👑 Empress Osri of the empire centred on what is now Nigeria dies at 93, after 68 years. Empress Kave succeeds: nerve 6; much ambition, little caution, much honour; war 2, rule 5, craft 5, mana 3
+- **year 299,352 of the people** 🎭 Empress Kave of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,364 of the people** 👑 Emperor Dordor of the empire centred on what is now United States dies at 92, after 58 years. Emperor Osra succeeds: nerve 8; much ambition, little caution, much mercy; war 3, rule 5, craft 5, mana 1
+- **year 299,384 of the people** 👑 Emperor Vetu of the empire centred on what is now Tanzania dies at 91, after 68 years. Emperor Saye succeeds: nerve 10; much ambition, little caution, little stubborn; war 0, rule 4, craft 2, mana 4
+- **year 299,391 of the people** 👑 Empress Shedor of the empire centred on what is now Germany dies at 100, after 67 years. Emperor Tenel succeeds: nerve 9; much ambition, much mercy; war 3, rule 5, craft 3, mana 3
+- **year 299,417 of the people** 👑 Empress Kave of the empire centred on what is now Nigeria dies at 95, after 65 years. Emperor Yeve succeeds: nerve 7; much ambition, much honour; war 3, rule 5, craft 4, mana 3
+- **year 299,417 of the people** 🎭 Emperor Yeve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,430 of the people** 👑 Emperor Osra of the empire centred on what is now United States dies at 86, after 66 years. Empress Kaan succeeds: nerve 9; much ambition, little caution, much stubborn; war 2, rule 3, craft 1, mana 1
+- **year 299,431 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,444 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 299,452 of the people** 👑 Emperor Tenel of the empire centred on what is now Germany dies at 92, after 61 years. Empress Tenshe succeeds: nerve 6; much ambition, much mercy; war 3, rule 5, craft 2, mana 3
+- **year 299,452 of the people** 🎭 Empress Tenshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,455 of the people** 👑 Emperor Saye of the empire centred on what is now Tanzania dies at 92, after 71 years. Emperor Harve succeeds: nerve 10; much ambition, much mercy; war 3, rule 6, craft 4, mana 4
+- **year 299,455 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,458 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,466 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,488 of the people** 👑 Empress Kaan of the empire centred on what is now United States dies at 83, after 58 years. Emperor Mohar succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 3, mana 1
+- **year 299,494 of the people** 👑 Emperor Yeve of the empire centred on what is now Nigeria dies at 106, after 77 years. Emperor Koni succeeds: nerve 8; much ambition, little caution, much mercy; war 3, rule 4, craft 3, mana 3
+- **year 299,521 of the people** 👑 Emperor Harve of the empire centred on what is now Tanzania dies at 94, after 66 years. Empress Kaim succeeds: nerve 8; much ambition, much mercy; war 1, rule 6, craft 2, mana 4
+- **year 299,526 of the people** 👑 Empress Tenshe of the empire centred on what is now Germany dies at 106, after 74 years. Emperor Sheos succeeds: nerve 7; much ambition; war 2, rule 3, craft 4, mana 3
+- **year 299,526 of the people** 🎭 Emperor Sheos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,557 of the people** 👑 Emperor Mohar of the empire centred on what is now United States dies at 91, after 69 years. Empress Bador succeeds: nerve 10; much ambition, little caution; war 2, rule 3, craft 4, mana 1
+- **year 299,558 of the people** 👑 Emperor Koni of the empire centred on what is now Nigeria dies at 86, after 64 years. Emperor Osba succeeds: nerve 8; much ambition, little caution, much mercy; war 4, rule 3, craft 2, mana 3
 - **year 299,565 of the people** ❄️ The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations
-- **year 299,570 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,583 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,583 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 299,591 of the people** 👑 Empress Osra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Rios succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,606 of the people** 👑 Empress Oshar of the empire centred on what is now China dies at 88, after 60 years. Emperor Rimo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,617 of the people** 👑 Queen Elim of the kingdom centred on what is now India dies at 88, after 60 years. King Harel succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,623 of the people** 👑 Emperor Sheni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Elri succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,651 of the people** 👑 Emperor Rios of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,666 of the people** 👑 Emperor Rimo of the empire centred on what is now China dies at 88, after 60 years. Empress Sador succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,677 of the people** 👑 King Harel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Kaye succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,685 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Harve succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,710 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,711 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Doran succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,721 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,726 of the people** 👑 Empress Sador of the empire centred on what is now China dies at 88, after 60 years. Emperor Dorko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,734 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,734 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 299,737 of the people** 👑 Queen Kaye of the kingdom centred on what is now India dies at 88, after 60 years. King Tensa succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,747 of the people** 👑 Emperor Harve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Kashe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
+- **year 299,595 of the people** 👑 Empress Kaim of the empire centred on what is now Tanzania dies at 98, after 74 years. Emperor Hartu succeeds: nerve 8; much ambition; war 1, rule 4, craft 4, mana 4
+- **year 299,595 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 299,595 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,600 of the people** 👑 Emperor Sheos of the empire centred on what is now Germany dies at 97, after 74 years. Emperor Tenshe succeeds: nerve 8; much ambition, much mercy; war 0, rule 3, craft 4, mana 3
+- **year 299,603 of the people** 🎭 Emperor Tenshe of the empire centred on what is now Germany chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 299,609 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,614 of the people** 👑 Emperor Osba of the empire centred on what is now Nigeria dies at 81, after 56 years. Empress Rilu succeeds: nerve 9; much mercy, little stubborn; war 3, rule 2, craft 2, mana 3
+- **year 299,620 of the people** 👑 Empress Bador of the empire centred on what is now United States dies at 91, after 63 years. Empress Moye succeeds: nerve 8; little caution; war 2, rule 3, craft 3, mana 1
+- **year 299,655 of the people** 👑 Emperor Hartu of the empire centred on what is now Tanzania dies at 89, after 60 years. Emperor Niye succeeds: nerve 8; much ambition, little caution; war 2, rule 5, craft 3, mana 4
+- **year 299,664 of the people** 👑 Emperor Tenshe of the empire centred on what is now Germany dies at 87, after 64 years. Emperor Samo succeeds: nerve 9; much ambition, much mercy; war 1, rule 5, craft 1, mana 3
+- **year 299,678 of the people** 👑 Empress Moye of the empire centred on what is now United States dies at 89, after 58 years. Empress Tenel succeeds: nerve 9; much ambition, little caution, much stubborn; war 1, rule 3, craft 6, mana 1
+- **year 299,683 of the people** 👑 Empress Rilu of the empire centred on what is now Nigeria dies at 89, after 69 years. Empress Yean succeeds: nerve 10; much ambition, much mercy; war 2, rule 4, craft 3, mana 3
+- **year 299,718 of the people** 👑 Emperor Niye of the empire centred on what is now Tanzania dies at 91, after 63 years. Empress Kashe succeeds: nerve 8; much ambition, little caution; war 1, rule 7, craft 1, mana 4
+- **year 299,718 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,725 of the people** 👑 Emperor Samo of the empire centred on what is now Germany dies at 90, after 61 years. Empress Niko succeeds: nerve 9; little caution, much mercy, little honour; war 2, rule 5, craft 4, mana 3
+- **year 299,742 of the people** 👑 Empress Yean of the empire centred on what is now Nigeria dies at 89, after 59 years. Empress Kohar succeeds: nerve 9; an even temper; war 5, rule 4, craft 4, mana 3
+- **year 299,749 of the people** 👑 Empress Tenel of the empire centred on what is now United States dies at 91, after 71 years. Empress Yeka succeeds: nerve 9; much ambition; war 3, rule 4, craft 3, mana 1
 - **year 299,758 of the people** 🌋 The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe
-- **year 299,771 of the people** 👑 Emperor Doran of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Bara succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,786 of the people** 👑 Emperor Dorko of the empire centred on what is now China dies at 88, after 60 years. Empress Bahar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
+- **year 299,785 of the people** 👑 Empress Kashe of the empire centred on what is now Tanzania dies at 98, after 67 years. Emperor Dorel succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 2, rule 6, craft 4, mana 4
 - **year 299,790 of the people** 🌋 Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"
-- **year 299,797 of the people** 👑 King Tensa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Veim succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,809 of the people** 👑 Empress Kashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tenni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,831 of the people** 👑 Empress Bara of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Raos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,846 of the people** 👑 Empress Bahar of the empire centred on what is now China dies at 88, after 60 years. Emperor Ramo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
+- **year 299,791 of the people** 👑 Empress Niko of the empire centred on what is now Germany dies at 97, after 66 years. Empress Sheten succeeds: nerve 7; much ambition, little caution, much mercy, little honour; war 1, rule 3, craft 3, mana 3
+- **year 299,791 of the people** 🎭 Empress Sheten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,795 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 299,810 of the people** 👑 Empress Yeka of the empire centred on what is now United States dies at 82, after 61 years. Emperor Luye succeeds: nerve 6; little mercy, much stubborn; war 4, rule 4, craft 1, mana 1
+- **year 299,810 of the people** 🎭 Emperor Luye of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,812 of the people** 👑 Empress Kohar of the empire centred on what is now Nigeria dies at 93, after 70 years. Empress Koim succeeds: nerve 7; little honour; war 1, rule 2, craft 3, mana 3
+- **year 299,812 of the people** 🎭 Empress Koim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,831 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 299,847 of the people** 👑 Emperor Dorel of the empire centred on what is now Tanzania dies at 93, after 62 years. Emperor Anel succeeds: nerve 7; much ambition, little caution, little mercy, little stubborn; war 3, rule 5, craft 1, mana 4
+- **year 299,847 of the people** 🎭 Emperor Anel of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 299,847 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
 - **year 299,851 of the people** 🏜️ A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve
-- **year 299,852 of the people** 🥀 Famine in what is now China: about 9.6 million die. About 11 million people leave for what is now Myanmar
-- **year 299,852 of the people** 🎭 Emperor Ramo of the empire centred on what is now China chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 299,853 of the people** 🎭 Emperor Ramo of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 299,855 of the people** 🤝 The state centred on what is now Bangladesh and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,857 of the people** 👑 Queen Veim of the kingdom centred on what is now India dies at 88, after 60 years. King Imel succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,858 of the people** 🎭 Emperor Ramo of the empire centred on what is now China chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 299,861 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 299,871 of the people** 👑 Emperor Tenni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Veri succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,872 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 299,885 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 299,885 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 299,891 of the people** 👑 Emperor Raos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Niten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,907 of the people** 👑 Emperor Ramo of the empire centred on what is now China dies at 89, after 61 years. Empress Nidor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,917 of the people** 👑 King Imel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Koye succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,933 of the people** 👑 Empress Veri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Imve succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 299,951 of the people** 👑 Empress Niten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Yean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 299,967 of the people** 👑 Empress Nidor of the empire centred on what is now China dies at 88, after 60 years. Emperor Yeko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 299,977 of the people** 👑 Queen Koye of the kingdom centred on what is now India dies at 88, after 60 years. King Tusa succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 299,995 of the people** 👑 Emperor Imve of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Koshe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
+- **year 299,861 of the people** 👑 Empress Sheten of the empire centred on what is now Germany dies at 96, after 70 years. Empress Veba succeeds: nerve 10; much mercy, little honour, little stubborn; war 4, rule 3, craft 2, mana 3
+- **year 299,870 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,871 of the people** 👑 Emperor Luye of the empire centred on what is now United States dies at 85, after 61 years. Empress Baan succeeds: nerve 9; much ambition, much caution, much stubborn; war 2, rule 3, craft 5, mana 1
+- **year 299,888 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 299,889 of the people** 👑 Empress Koim of the empire centred on what is now Nigeria dies at 99, after 77 years. Empress Bahar succeeds: nerve 9; much ambition, much mercy; war 2, rule 1, craft 1, mana 3
+- **year 299,911 of the people** 👑 Emperor Anel of the empire centred on what is now Tanzania dies at 91, after 64 years. Emperor Tuel succeeds: nerve 7; much honour; war 2, rule 5, craft 5, mana 4
+- **year 299,911 of the people** 🎭 Emperor Tuel of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 299,916 of the people** 👑 Empress Veba of the empire centred on what is now Germany dies at 84, after 55 years. Empress Dorye succeeds: nerve 7; much mercy, little honour; war 1, rule 4, craft 2, mana 3
+- **year 299,916 of the people** 🎭 Empress Dorye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,928 of the people** 👑 Empress Baan of the empire centred on what is now United States dies at 86, after 57 years. Emperor Osri succeeds: nerve 8; much honour; war 2, rule 4, craft 3, mana 1
+- **year 299,946 of the people** 🤝 The kingdom centred on what is now Mexico and the kingdom centred on what is now Brazil ally against the empire centred on what is now United States
+- **year 299,948 of the people** 👑 Empress Bahar of the empire centred on what is now Nigeria dies at 85, after 59 years. Emperor Elri succeeds: nerve 9; little caution, much mercy; war 0, rule 4, craft 5, mana 3
+- **year 299,972 of the people** 👑 Empress Dorye of the empire centred on what is now Germany dies at 89, after 56 years. Empress Yeri succeeds: nerve 7; much caution, little stubborn; war 1, rule 3, craft 3, mana 3
+- **year 299,972 of the people** 🎭 Empress Yeri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,983 of the people** 👑 Emperor Tuel of the empire centred on what is now Tanzania dies at 100, after 72 years. Empress Yelu succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 4, craft 3, mana 4
+- **year 299,995 of the people** 👑 Emperor Osri of the empire centred on what is now United States dies at 89, after 67 years. Empress Move succeeds: nerve 8; little caution, much honour; war 2, rule 4, craft 5, mana 1
+- **year 299,998 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
 
 ### After today (projections)
 
-- **year 300,011 of the people** 👑 Emperor Yean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Mora succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,012 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,023 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 300,027 of the people** 👑 Emperor Yeko of the empire centred on what is now China dies at 88, after 60 years. Empress Mohar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,036 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 300,036 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 300,037 of the people** 👑 King Tusa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Osim succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,057 of the people** 👑 Empress Koshe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Tuni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,071 of the people** 👑 Empress Mora of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Luos succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,087 of the people** 👑 Empress Mohar of the empire centred on what is now China dies at 88, after 60 years. Emperor Lumo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,097 of the people** 👑 Queen Osim of the kingdom centred on what is now India dies at 88, after 60 years. King Riel succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,119 of the people** 👑 Emperor Tuni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Osri succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,131 of the people** 👑 Emperor Luos of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Anten succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,147 of the people** 👑 Emperor Lumo of the empire centred on what is now China dies at 88, after 60 years. Empress Andor succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,157 of the people** 👑 King Riel of the kingdom centred on what is now India dies at 88, after 60 years. Queen Saye succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,163 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,174 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 300,181 of the people** 👑 Empress Osri of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Rive succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,187 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 300,187 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 300,191 of the people** 👑 Empress Anten of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Shean succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,207 of the people** 👑 Empress Andor of the empire centred on what is now China dies at 88, after 60 years. Emperor Sheko succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,217 of the people** 👑 Queen Saye of the kingdom centred on what is now India dies at 88, after 60 years. King Dorsa succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,243 of the people** 👑 Emperor Rive of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Sashe succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,251 of the people** 👑 Emperor Shean of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Elra succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,267 of the people** 👑 Emperor Sheko of the empire centred on what is now China dies at 88, after 60 years. Empress Elhar succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,277 of the people** 👑 King Dorsa of the kingdom centred on what is now India dies at 88, after 60 years. Queen Baim succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,305 of the people** 👑 Empress Sashe of the empire centred on what is now Tanzania dies at 90, after 62 years. Emperor Dorni succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,311 of the people** 👑 Empress Elra of the empire centred on what is now Nigeria dies at 88, after 60 years. Emperor Haros succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,314 of the people** 🤝 The state centred on what is now Greenland and the empire centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,325 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the kingdom centred on what is now India
-- **year 300,327 of the people** 👑 Empress Elhar of the empire centred on what is now China dies at 88, after 60 years. Emperor Harmo succeeds: nerve 8; much ambition; war 2, rule 4, craft 3, mana 3
-- **year 300,337 of the people** 👑 Queen Baim of the kingdom centred on what is now India dies at 88, after 60 years. King Rael succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 2
-- **year 300,338 of the people** 🤝 The empire centred on what is now Egypt and the empire centred on what is now Nigeria ally against the empire centred on what is now Tanzania
-- **year 300,338 of the people** 🤝 The state centred on what is now Yemen and the state centred on what is now Ethiopia ally against the empire centred on what is now Tanzania
-- **year 300,367 of the people** 👑 Emperor Dorni of the empire centred on what is now Tanzania dies at 90, after 62 years. Empress Bari succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 4, craft 3, mana 4
-- **year 300,371 of the people** 👑 Emperor Haros of the empire centred on what is now Nigeria dies at 88, after 60 years. Empress Katen succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3, mana 3
-- **year 300,399 of the people** ✊ What is now Pakistan breaks away from the state centred on what is now India
-- **year 300,399 of the people** ✊ What is now Philippines breaks away from the kingdom centred on what is now China
-- **year 300,399 of the people** ✊ What is now Russia breaks away from the kingdom centred on what is now China
-- **year 300,399 of the people** ✊ What is now Indonesia breaks away from the kingdom centred on what is now China
+- **year 300,008 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 300,016 of the people** 👑 Emperor Elri of the empire centred on what is now Nigeria dies at 88, after 68 years. Empress Niel succeeds: nerve 10; much ambition, little caution, much mercy; war 0, rule 4, craft 4, mana 3
+- **year 300,037 of the people** 👑 Empress Yeri of the empire centred on what is now Germany dies at 88, after 65 years. Emperor Tushe succeeds: nerve 7; much ambition, much caution, much mercy, little stubborn; war 1, rule 6, craft 1, mana 3
+- **year 300,037 of the people** 🎭 Emperor Tushe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,047 of the people** 👑 Empress Yelu of the empire centred on what is now Tanzania dies at 85, after 64 years. Empress Rive succeeds: nerve 8; much ambition, little caution, little honour; war 1, rule 3, craft 3, mana 4
+- **year 300,047 of the people** 🤝 The state centred on what is now Yemen and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 300,060 of the people** 👑 Empress Move of the empire centred on what is now United States dies at 91, after 65 years. Empress Rari succeeds: nerve 7; an even temper; war 2, rule 4, craft 6, mana 1
+- **year 300,060 of the people** 🎭 Empress Rari of the empire centred on what is now United States chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,070 of the people** 👑 Empress Niel of the empire centred on what is now Nigeria dies at 81, after 54 years. Emperor Tuye succeeds: nerve 9; much ambition, little caution, much mercy, little honour; war 1, rule 5, craft 3, mana 3
+- **year 300,098 of the people** 👑 Empress Rive of the empire centred on what is now Tanzania dies at 83, after 51 years. Emperor Sahar succeeds: nerve 8; little honour; war 0, rule 3, craft 2, mana 4
+- **year 300,098 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 300,110 of the people** 👑 Emperor Tushe of the empire centred on what is now Germany dies at 96, after 73 years. Emperor Dordor succeeds: nerve 10; much ambition, much mercy, much honour, little stubborn; war 2, rule 3, craft 3, mana 3
+- **year 300,113 of the people** 👑 Empress Rari of the empire centred on what is now United States dies at 81, after 53 years. Emperor Kotu succeeds: nerve 8; much ambition; war 2, rule 3, craft 3, mana 1
+- **year 300,136 of the people** 👑 Emperor Tuye of the empire centred on what is now Nigeria dies at 91, after 66 years. Empress Luim succeeds: nerve 6; much ambition, little caution; war 2, rule 5, craft 3, mana 3
+- **year 300,136 of the people** 🎭 Empress Luim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,149 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 300,158 of the people** 👑 Emperor Sahar of the empire centred on what is now Tanzania dies at 84, after 60 years. Emperor Kaye succeeds: nerve 8; much ambition, little caution, little honour, little stubborn; war 1, rule 4, craft 0, mana 4
+- **year 300,159 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 300,170 of the people** 👑 Emperor Dordor of the empire centred on what is now Germany dies at 91, after 60 years. Emperor Elko succeeds: nerve 7; much ambition; war 3, rule 3, craft 2, mana 3
+- **year 300,170 of the people** 🎭 Emperor Elko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,180 of the people** 👑 Emperor Kotu of the empire centred on what is now United States dies at 90, after 67 years. Emperor Dorhar succeeds: nerve 8; much ambition; war 1, rule 3, craft 1, mana 1
+- **year 300,186 of the people** 🤝 The state centred on what is now Eritrea and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 300,206 of the people** 👑 Empress Luim of the empire centred on what is now Nigeria dies at 101, after 70 years. Emperor Osba succeeds: nerve 9; little caution; war 3, rule 5, craft 2, mana 3
+- **year 300,219 of the people** 👑 Emperor Kaye of the empire centred on what is now Tanzania dies at 92, after 61 years. Emperor Anba succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 1, rule 4, craft 5, mana 4
+- **year 300,232 of the people** 👑 Emperor Elko of the empire centred on what is now Germany dies at 87, after 62 years. Empress Harba succeeds: nerve 10; little caution; war 1, rule 4, craft 4, mana 3
+- **year 300,244 of the people** 👑 Emperor Dorhar of the empire centred on what is now United States dies at 93, after 64 years. Emperor Moim succeeds: nerve 8; much ambition, little caution; war 5, rule 2, craft 4, mana 1
+- **year 300,249 of the people** 🤝 The kingdom centred on what is now Brazil and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 300,260 of the people** 👑 Emperor Osba of the empire centred on what is now Nigeria dies at 82, after 54 years. Emperor Veko succeeds: nerve 8; much ambition, little caution, much honour; war 2, rule 5, craft 1, mana 3
+- **year 300,279 of the people** 👑 Emperor Anba of the empire centred on what is now Tanzania dies at 91, after 60 years. Emperor Sheshe succeeds: nerve 8; little stubborn; war 1, rule 5, craft 4, mana 4
+- **year 300,286 of the people** 🤝 The kingdom centred on what is now Colombia and the kingdom centred on what is now Mexico ally against the empire centred on what is now United States
+- **year 300,299 of the people** 👑 Emperor Moim of the empire centred on what is now United States dies at 83, after 55 years. Emperor Shetu succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 4, mana 1
+- **year 300,300 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now Nigeria ally against the kingdom centred on what is now Ethiopia
+- **year 300,307 of the people** 👑 Empress Harba of the empire centred on what is now Germany dies at 97, after 75 years. Emperor Dorsa succeeds: nerve 8; much mercy; war 1, rule 3, craft 3, mana 3
+- **year 300,310 of the people** 🤝 The kingdom centred on what is now Argentina and the kingdom centred on what is now Colombia ally against the kingdom centred on what is now Brazil
+- **year 300,323 of the people** 👑 Emperor Veko of the empire centred on what is now Nigeria dies at 95, after 63 years. Empress Saba succeeds: nerve 7; much ambition; war 3, rule 4, craft 1, mana 3
+- **year 300,323 of the people** 🎭 Empress Saba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,352 of the people** 👑 Emperor Sheshe of the empire centred on what is now Tanzania dies at 94, after 73 years. Empress Osye succeeds: nerve 8; an even temper; war 0, rule 4, craft 3, mana 4
+- **year 300,361 of the people** 👑 Emperor Shetu of the empire centred on what is now United States dies at 90, after 62 years. Emperor Tuten succeeds: nerve 8; much ambition, little caution; war 4, rule 4, craft 1, mana 1
+- **year 300,368 of the people** 👑 Emperor Dorsa of the empire centred on what is now Germany dies at 90, after 61 years. Emperor Baos succeeds: nerve 9; much ambition, little caution, much mercy; war 3, rule 3, craft 3, mana 3
 - **year 300,399 of the people** ✊ What is now Angola breaks away from the empire centred on what is now Tanzania
-- **year 300,399 of the people** ✊ What is now South Africa breaks away from the empire centred on what is now Tanzania
-- **year 300,399 of the people** ✊ What is now DR Congo breaks away from the empire centred on what is now Tanzania
-- **year 300,424 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 300,424 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 300,474 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,599 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 300,599 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 300,649 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,774 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 300,774 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 300,824 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 300,949 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 300,949 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 300,999 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,124 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,124 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 301,174 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,299 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,299 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 301,349 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,474 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,474 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 301,524 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,649 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,649 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 301,699 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,824 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,824 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 301,874 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 301,999 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 301,999 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,049 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 302,174 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 302,174 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,224 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 302,349 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 302,349 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,399 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 302,524 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 302,524 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,574 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 302,699 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 302,699 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,749 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 302,874 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 302,874 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 302,924 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,049 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,049 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,099 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,224 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,224 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,274 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,399 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,399 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,449 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,574 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,574 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,624 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,749 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,749 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,799 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 303,924 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 303,924 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 303,974 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,099 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,099 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 304,149 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,274 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,274 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 304,324 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,449 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,449 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 304,499 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,624 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,624 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 304,674 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,799 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,799 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 304,849 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 304,974 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 304,974 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,024 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 305,149 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 305,149 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,199 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 305,324 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 305,324 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,374 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 305,499 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 305,499 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,549 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 305,674 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 305,674 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,724 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 305,849 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 305,849 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 305,899 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,024 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,024 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,074 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,199 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,199 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,249 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,374 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,374 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,424 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,549 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,549 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,599 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,724 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,724 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,774 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 306,899 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 306,899 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 306,949 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,074 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,074 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,124 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,249 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,249 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,299 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,424 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,424 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,474 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,599 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,599 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,649 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,774 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,774 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,824 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 307,949 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 307,949 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 307,999 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,124 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,124 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 308,174 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,299 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,299 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 308,349 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,474 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,474 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 308,524 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,649 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,649 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 308,699 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,824 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,824 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 308,874 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 308,999 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 308,999 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,049 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 309,174 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 309,174 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,224 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 309,349 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 309,349 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,399 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 309,524 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 309,524 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,574 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 309,699 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 309,699 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,749 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 309,874 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 309,874 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 309,924 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,049 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,049 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,099 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,224 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,224 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,274 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,399 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,399 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,449 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,574 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,574 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,624 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,749 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,749 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,799 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 310,924 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 310,924 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 310,974 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,099 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,099 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 311,149 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,274 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,274 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 311,324 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,449 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,449 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 311,499 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,624 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,624 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 311,674 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,799 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,799 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 311,849 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 311,974 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 311,974 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 312,024 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 312,149 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 312,149 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
-- **year 312,199 of the people** 🤝 The state centred on what is now Canada and the state centred on what is now Mexico ally against the state centred on what is now United States
-- **year 312,324 of the people** 🤝 The state centred on what is now Yemen and the kingdom centred on what is now Tanzania ally against the state centred on what is now Ethiopia
-- **year 312,324 of the people** 🤝 The state centred on what is now Georgia and the kingdom centred on what is now Egypt ally against the state centred on what is now Türkiye
+- **year 300,399 of the people** ✊ What is now South Africa breaks away from the kingdom centred on what is now Tanzania
+- **year 300,399 of the people** ✊ What is now DR Congo breaks away from the kingdom centred on what is now Ethiopia
+- **year 300,399 of the people** ✊ What is now Pakistan breaks away from the kingdom centred on what is now India
+- **year 300,574 of the people** 🎭 Emperor Ludor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,724 of the people** 🎭 Empress Mohar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,874 of the people** 🎭 Emperor Harka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 301,099 of the people** 🎭 Empress Sashe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 301,249 of the people** 🎭 Emperor Yehar of the empire centred on what is now Germany chooses to take a neighbour's land, though the wiser course was to found schools to train the core
+- **year 301,324 of the people** 🎭 Emperor Elshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 301,474 of the people** 🎭 Empress Yeni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 301,699 of the people** 🎭 Emperor Saka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 302,474 of the people** 🎭 Emperor Yeko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 302,724 of the people** 🎭 Emperor Tentu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 302,974 of the people** 🎭 Emperor Veko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 303,049 of the people** 🎭 Empress Harye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 303,199 of the people** 🎭 Emperor Veel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 303,274 of the people** 🎭 Emperor Imri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 303,724 of the people** 🎭 Empress Osmo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 304,724 of the people** 🎭 Emperor Osel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 304,799 of the people** 🎭 Emperor Elmo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 304,874 of the people** 🎭 Emperor Dorni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 305,374 of the people** 🎭 Empress Tenten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 305,724 of the people** 🎭 Emperor Shelu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 305,999 of the people** 🎭 Empress Riba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 306,299 of the people** 🎭 Emperor Batu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 306,349 of the people** 🎭 Emperor Tuhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 306,549 of the people** 🎭 Emperor Imka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 306,924 of the people** 🎭 Emperor Luos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 307,349 of the people** 🎭 Emperor Osel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 308,124 of the people** 🎭 Empress Kaos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 308,174 of the people** 🎭 Emperor Dorba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 308,799 of the people** 🎭 Empress Rahar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 309,099 of the people** 🎭 Empress Moko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 309,549 of the people** 🎭 Empress Hartu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 309,624 of the people** 🎭 Emperor Anshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 309,699 of the people** 🎭 Emperor Dorka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 310,049 of the people** 🎭 Empress Bani of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 310,274 of the people** 🎭 Empress Anlu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 310,799 of the people** 🎭 Empress Koko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,074 of the people** 🎭 Empress Vemo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,424 of the people** 🎭 Emperor Luim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,574 of the people** 🎭 Emperor Ritu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,649 of the people** 🎭 Emperor Elka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,874 of the people** 🎭 Emperor Rini of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 312,574 of the people** 🎭 Empress Dorhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 312,649 of the people** 🎭 Empress Tenye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 313,499 of the people** 🎭 Emperor Vehar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 313,874 of the people** 🎭 Emperor Mosa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 314,474 of the people** 🎭 Emperor Rihar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 314,624 of the people** 🎭 Empress Yeka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 314,774 of the people** 🎭 Empress Veko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 314,849 of the people** 🎭 Empress Niko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 315,549 of the people** 🎭 Emperor Raba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 315,699 of the people** 🎭 Empress Ramo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 316,249 of the people** 🎭 Empress Osos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 316,524 of the people** 🎭 Emperor Koten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 316,749 of the people** 🎭 Emperor Mohar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 316,974 of the people** 🎭 Emperor Harko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 317,049 of the people** 🎭 Empress Nini of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 317,499 of the people** 🎭 Empress Sani of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 317,999 of the people** 🎭 Emperor Baim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 318,074 of the people** 🎭 Emperor Tenos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 318,374 of the people** 🎭 Emperor Oshar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 318,424 of the people** 🎭 Empress Tenka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 318,574 of the people** 🎭 Empress Anka of the empire centred on what is now Germany chooses to take a neighbour's land, though the wiser course was to found schools to train the core
+- **year 318,649 of the people** 🎭 Emperor Kari of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 318,874 of the people** 🎭 Emperor Imel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 319,049 of the people** 🎭 Empress Raka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 320,449 of the people** 🎭 Empress Elten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 320,524 of the people** 🎭 Empress Dorsa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 320,874 of the people** 🎭 Emperor Koba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 321,224 of the people** 🎭 Emperor Imhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 321,449 of the people** 🎭 Empress Osba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 321,849 of the people** 🎭 Empress Dorim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 322,074 of the people** 🎭 Empress Moan of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 322,574 of the people** 🎭 Emperor Osim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 322,799 of the people** 🎭 Empress Luve of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 322,874 of the people** 🎭 Emperor Tudor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,049 of the people** 🎭 Empress Imdor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,274 of the people** 🎭 Empress Vehar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,399 of the people** 🎭 Emperor Imlu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,599 of the people** 🎭 Empress Ellu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,749 of the people** 🎭 Empress Rian of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,824 of the people** 🎭 Emperor Elmo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 323,974 of the people** 🎭 Empress Dorhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,324 of the people** 🎭 Empress Tenhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,549 of the people** 🎭 Empress Koshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,624 of the people** 🎭 Emperor Imlu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,699 of the people** 🎭 Empress Osni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,899 of the people** 🎭 Emperor Moim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 325,049 of the people** 🎭 Empress Katen of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 325,299 of the people** 🎭 Empress Lura of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 326,874 of the people** 🎭 Empress Rilu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,024 of the people** 🎭 Emperor Veni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,174 of the people** 🎭 Emperor Tuos of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,249 of the people** 🎭 Empress Tenka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,374 of the people** 🎭 Empress Kove of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,524 of the people** 🎭 Empress Anim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 327,749 of the people** 🎭 Emperor Harten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 328,324 of the people** 🎭 Empress Tuye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 328,474 of the people** 🎭 Emperor Samo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 329,199 of the people** 🎭 Empress Eldor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 329,349 of the people** 🎭 Emperor Kaka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 329,849 of the people** 🎭 Emperor Sael of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 330,349 of the people** 🎭 Emperor Harri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 330,649 of the people** 🎭 Empress Baan of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 330,799 of the people** 🎭 Emperor Saba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 331,024 of the people** 🎭 Emperor Sheko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 331,174 of the people** 🎭 Empress Anri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 331,474 of the people** 🎭 Emperor Tuhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 331,949 of the people** 🎭 Emperor Koshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 332,074 of the people** 🎭 Empress Dortu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 332,149 of the people** 🎭 Empress Elhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 332,449 of the people** 🎭 Emperor Vean of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 332,724 of the people** 🎭 Emperor Imsa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 332,799 of the people** 🎭 Empress Riel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 333,774 of the people** 🎭 Emperor Tenim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 334,074 of the people** 🎭 Empress Osni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 334,299 of the people** 🎭 Emperor Bador of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 334,499 of the people** 🎭 Emperor Mohar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 334,574 of the people** 🎭 Emperor Sashe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 335,149 of the people** 🎭 Emperor Dorhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 335,799 of the people** 🎭 Empress Elshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 336,549 of the people** 🎭 Empress Luko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 337,149 of the people** 🎭 Emperor Rara of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 337,449 of the people** 🎭 Empress Imsa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 337,524 of the people** 🎭 Emperor Luye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 338,249 of the people** 🎭 Empress Rael of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 338,399 of the people** 🎭 Emperor Raka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 338,949 of the people** 🎭 Empress Kave of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 339,024 of the people** 🎭 Empress Osko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 339,074 of the people** 🎭 Empress Dormo of the empire centred on what is now Germany chooses to take a neighbour's land, though the wiser course was to found schools to train the core
+- **year 339,949 of the people** 🎭 Emperor Tuel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,024 of the people** 🎭 Empress Nika of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,174 of the people** 🎭 Emperor Kosa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,324 of the people** 🎭 Emperor Rian of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,874 of the people** 🎭 Emperor Tuim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,949 of the people** 🎭 Empress Saim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,174 of the people** 🎭 Emperor Rave of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,249 of the people** 🎭 Emperor Imka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,449 of the people** 🎭 Emperor Sashe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,524 of the people** 🎭 Empress Koshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,599 of the people** 🎭 Emperor Kasa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 342,024 of the people** 🎭 Emperor Tulu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 342,624 of the people** 🎭 Emperor Nira of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 342,699 of the people** 🎭 Emperor Rian of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 342,899 of the people** 🎭 Emperor Sheshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 345,374 of the people** 🎭 Empress Sashe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 345,524 of the people** 🎭 Empress Anshe of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 345,774 of the people** 🎭 Emperor Yeka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 345,849 of the people** 🎭 Emperor Shehar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 345,999 of the people** 🎭 Empress Kotu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 346,299 of the people** 🎭 Emperor Imim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 346,449 of the people** 🎭 Empress Dorri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 346,749 of the people** 🎭 Empress Imten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 347,299 of the people** 🎭 Emperor Tenten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 347,824 of the people** 🎭 Emperor Sheve of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 348,124 of the people** 🎭 Emperor Haran of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 348,274 of the people** 🎭 Empress Luel of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 349,274 of the people** 🎭 Emperor Rari of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 349,424 of the people** 🎭 Emperor Riba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 349,499 of the people** 🎭 Emperor Katen of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 349,724 of the people** 🎭 Empress Haran of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 349,949 of the people** 🎭 Emperor Elsa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 350,174 of the people** 🎭 Empress Kamo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 350,374 of the people** 🎭 Emperor Sheni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,049 of the people** 🎭 Empress Imri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,124 of the people** 🎭 Emperor Yedor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,649 of the people** 🎭 Emperor Tenhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,724 of the people** 🎭 Emperor Imba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,799 of the people** 🎭 Empress Haran of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 352,174 of the people** 🎭 Empress Vean of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 352,624 of the people** 🎭 Emperor Tuka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 352,999 of the people** 🎭 Emperor Tenba of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 353,199 of the people** 🎭 Empress Koko of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 353,624 of the people** 🎭 Empress Elka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 353,699 of the people** 🎭 Emperor Ossa of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 353,974 of the people** 🎭 Empress Kako of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 354,249 of the people** 🎭 Emperor Ritu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 354,474 of the people** 🎭 Empress Moim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 355,449 of the people** 🎭 Empress Luka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 355,749 of the people** 🎭 Empress Moim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 355,824 of the people** 🎭 Emperor Tenri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 356,374 of the people** 🎭 Empress Dormo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 356,449 of the people** 🎭 Empress Veni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 357,074 of the people** 🎭 Empress Ritu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 357,899 of the people** 🎭 Emperor Anlu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 358,424 of the people** 🎭 Empress Mohar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 358,499 of the people** 🎭 Emperor Kari of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 358,799 of the people** 🎭 Empress Tuye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 359,449 of the people** 🎭 Emperor Harri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 359,649 of the people** 🎭 Emperor Rave of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 360,099 of the people** 🎭 Emperor Luni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 360,324 of the people** 🎭 Empress Dorhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 360,599 of the people** 🎭 Emperor Nidor of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 361,274 of the people** 🎭 Emperor Harim of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 362,099 of the people** 🎭 Empress Tenmo of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 362,249 of the people** 🎭 Empress Tuten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 362,524 of the people** 🎭 Empress Bave of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 362,899 of the people** 🎭 Emperor Rive of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 362,974 of the people** 🎭 Empress Elhar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 363,324 of the people** 🎭 Emperor Hartu of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 363,374 of the people** 🎭 Empress Anni of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 364,149 of the people** 🎭 Emperor Doros of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 364,374 of the people** 🎭 Empress Tenri of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 364,574 of the people** 🎭 Empress Sheten of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 364,799 of the people** 🎭 Empress Moka of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 365,099 of the people** 🎭 Empress Anye of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 365,174 of the people** 🎭 Emperor Kohar of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 365,249 of the people** 🎭 Emperor Bael of the empire centred on what is now Germany chooses to found schools to train the core, though the wiser course was to take a neighbour's land
