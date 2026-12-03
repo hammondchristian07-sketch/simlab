@@ -79,6 +79,7 @@ const setRows = [...X.Universe.SETTINGS.map(c => ({ simulation: 'universe', sett
 const vRows = [...varRows('universe', X.Vocab.UNIVERSE), ...varRows('world', X.Vocab.WORLD), ...varRows('people', X.Vocab.PEOPLE)];
 let hb = `<p class="meta">How the three simulations work, the record they hold, and everything you can change.</p>
 <h2>How it works</h2>
+<div class="note"><b>Mana</b><small>One rule is added to the real universe: mana is the most efficient source of power there is. It caused the Big Bang, its amount is fixed, it gathers where matter is dense (stars, planet cores) and reaches the Earth's surface along ley lines. Life evolves 1.5 times as fast and is hardier; using mana takes a bloodline and training; the universe ends when all mana gathers again and a new one begins.</small></div>
 <div class="note"><b>Real data</b><small>Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</small></div>
 <div class="note"><b>Cause and effect</b><small>Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. A late cause makes everything after it late; a cause that never comes takes its effects with it. A few events have causes outside what is simulated (an asteroid's orbit, a mantle plume) and keep their real dates.</small></div>
 <div class="note"><b>The butterfly effect</b><small>Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. The same change always gives the same history.</small></div>

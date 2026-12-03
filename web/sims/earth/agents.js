@@ -24,21 +24,27 @@ const REACH = [[-3500, 500], [-1500, 900], [-500, 2200], [1000, 2600], [1500, 40
 // how many lands one government can run, by the same clock
 const SPAN = [[-3500, 3], [-500, 9], [1500, 12], [1900, 20]];
 const NEW = { NAM: 1, SAM: 1 };
+// LEY LINES: where the Earth's crust is thin and broken, mana from the core reaches the surface. These are real
+// plate boundaries, rifts and hot spots [lat, lon]; a land's ley strength falls off with distance from the nearest.
+const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
+const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
 
 function create(p, lands) {
-  const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r)
+  const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r).map(l => ({ ...l, ley: leyOf(l) }))
     .map((l, i) => ({ ...l, i, pop: 0, x: 1, stores: 0.3, crowd: 1, harvest: 1, unrest: 0, famine: 0, ruin: 0, ruinUntil: -1e9, state: -1, nb: [], lastFamine: -1e9 }));
   for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
   for (const a of L) for (const j of a.nb) if (!L[j].nb.includes(a.i)) L[j].nb.push(a.i);
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
+  for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
   return { L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
 }
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
 const stName = (A, s) => (s.lands.length >= 8 ? 'the empire' : s.lands.length >= 3 ? 'the kingdom' : 'the state') + ' centred on ' + landName(A.L[s.cap]);
-const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest), 0) * s.tech;
+// a state's strength: its people, its order, its craft, and the mana its lands can put in trained hands
+const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest) * (1 + 2 * (A.L[i].mana || 0)), 0) * s.tech;
 
 function note(p, y, icon, text, why, big) {
   const A = p.agents;
@@ -79,12 +85,12 @@ function tick(p, y, dt) {
         const dead = loss(p, y, l, Math.min(0.25, 0.25 * short), 3, 60);
         const to = l.nb.map(j => L[j]).filter(n => n.pop > 0).sort((a, b) => a.crowd - b.crowd)[0], share = Math.min(0.1, 0.3 * short);
         if (to && to.crowd < l.crowd) { const moved = share * l.pop; if (to.r === l.r) { to.x += Math.min(0.15, share * l.x * l.pop / Math.max(1, to.pop)); } l.x *= 1 - share; to.unrest = Math.min(1, to.unrest + 0.1 + share); 
-          if (l.pop > 2e4 && (l.pop > p.pop * 0.004 || short > 0.3)) note(p, y, '🥀', `Famine in ${landName(l)}` + (dead ? `: about ${G.People.fmtPop(dead)} die` : '') + `. About ${G.People.fmtPop(moved)} people leave for ${landName(to)}`, `harvest ${Math.round(l.harvest * 100)}% of normal, stores empty, ${Math.round(short * 100)}% short of food`, l.pop > p.pop * 0.03); }
+          if (l.pop > 2e4 && l.pop > p.pop * 0.01) note(p, y, '🥀', `Famine in ${landName(l)}` + (dead ? `: about ${G.People.fmtPop(dead)} die` : '') + `. About ${G.People.fmtPop(moved)} people leave for ${landName(to)}`, `harvest ${Math.round(l.harvest * 100)}% of normal, stores empty, ${Math.round(short * 100)}% short of food`, l.pop > p.pop * 0.03); }
         epidemic(p, y, l, 'famine and flight');
       }
     }
     // STATES: where the region has reached statehood, every land is someone's
-    if (R.clock >= STATEHOOD[r]) { const tech = interp(G.People.GDPT, R.clock, true) / 700; for (const l of lands) { if (l.state < 0 && l.pop > 0) found(A, l, tech); } for (const s of A.states) if (s.alive && L[s.cap].r === r) s.tech = tech; }
+    if (R.clock >= STATEHOOD[r]) { const tech = interp(G.People.GDPT, R.clock, true) / 700; for (const l of lands) l.mana = R.mana != null ? l.ley * Math.min(1, R.mages / 0.02) : 0; for (const l of lands) { if (l.state < 0 && l.pop > 0) found(A, l, tech); } for (const s of A.states) if (s.alive && L[s.cap].r === r) s.tech = tech; }
   }
   if (!A.states.length) return;
   const reachOf = s => interp(REACH, p.regions[L[s.cap].r].clock);
@@ -145,7 +151,7 @@ function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
   return { live: A.live, states: alive.length, wars: A.wars, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
-    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state]), log: A.log.slice(-60) };
+    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
 }
 G.Agents = { create, tick, reading, summary, STATEHOOD };
 })(typeof window !== 'undefined' ? window : self);

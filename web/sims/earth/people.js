@@ -118,6 +118,7 @@ const REC = [
   { id: 'thirty', emergent: true, y: 1618, kind: 'caused', after: 'press', name: 'Thirty Years\' War', hit: { EUR: 0.05 }, onset: 30, rec: 80, icon: '⚔️', text: 'The Thirty Years\' War: about 8 million die in central Europe' },
   { id: 'mingqing', emergent: true, y: 1630, kind: 'caused', after: 'gunpowder', name: 'Fall of the Ming', hit: { EAS: 0.15 }, onset: 30, rec: 80, icon: '⚔️', text: 'Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die' },
   { id: 'industrial', y: 1760, kind: 'caused', after: 'science', clock: true, name: 'Industrial Revolution', icon: '🏭', big: true, text: 'The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them' },
+  { id: 'engines', y: 1790, kind: 'caused', after: 'industrial', cond: p => !!p.manaFound, name: 'Mana engines', icon: '⚙️', big: true, text: 'Machines are built that draw mana without a trained hand to guide them. Lands on the ley lines have power for nothing; lands far from them go on burning coal', src: 'the mana rule' },
   { id: 'vaccine', y: 1796, kind: 'caused', after: 'science', name: 'Vaccination', icon: '💉', text: 'The first vaccine (Jenner, against smallpox)' },
   { id: 'rail', y: 1825, kind: 'caused', after: 'industrial', icon: '🚂', text: 'The first public steam railway' },
   { id: 'taiping', emergent: true, y: 1850, kind: 'caused', after: 'qin', name: 'Taiping Rebellion', hit: { EAS: 0.06 }, onset: 14, rec: 50, icon: '⚔️', text: 'The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history' },
@@ -140,7 +141,7 @@ const REC = [
   { id: 'ai', y: 2022, kind: 'caused', after: 'web', clock: true, icon: '🤖', text: 'Machines that write and reason in ordinary language come into everyday use' },
   { id: 'today', y: TODAY, open: true, icon: '📍', big: true, text: 'Today. From here on there is no record: only projections, and chance' },
 ];
-const SOURCES = ['Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
+const SOURCES = ['Mana (your rule): bloodline plus training; discovery emerges where a people of the blood is numerous enough on strong ley lines; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
 const SETTINGS = [];
 // real kernel of all real shocks on region r at record year y (used to take them out of the measured table)
 const realHits = REC.filter(d => d.hit);
@@ -168,6 +169,8 @@ function create(W, o) {
   for (const r of REGIONS) p.regions[r.id] = { id: r.id, name: r.name, pop: 0, settled: r.id === 'AFR', farming: false, clock: START, anchors: [[START, START]] };
   const defs = REC.map(d => ({ ...d, t: d.y }));
   p.g = Graph(p, defs, { name: 'people', prevent: o.prevent, start: START, rate: s => s.rate });
+  for (const r of RID) Object.assign(p.regions[r], { ley: 0.3, blood: 0, mana: null, mages: 0 });
+  p.manaShare = 0; p.manaPower = 0;
   const g = p.g;
   // every step is a cause: record when it happened, for the clocks
   for (const d of g.defs) { const fx0 = d.fx; d.fx = (sim, t) => {
@@ -195,6 +198,19 @@ function fmtYear(p, y) {
   if (a >= 12000) return (a + TODAY >= 1e6 ? ((a + TODAY) / 1e6).toFixed(2) + ' million' : Math.round((a + TODAY) / 1000).toLocaleString('en-US') + ',000') + ' years ago';
   return a.toLocaleString('en-US') + ' BCE';
 }
+// MANA among people. It takes a bloodline and training. A bloodline grows in a people who live, generation after
+// generation, on ground where the ley lines run strong. Mana is discovered (no date is set) when enough people of the
+// blood live together. After that the trained become more numerous, slowly, as teachers train pupils.
+function mana(p) {
+  const g = p.g, y = p.y; let users = 0, power = 0;
+  for (const r of RID) { const R = p.regions[r]; if (!R.settled || R.pop <= 0) continue;
+    R.blood = Math.min(1, R.blood + R.ley / 15000);                                   // about 600 generations on the strongest ground
+    if (R.mana == null && R.blood * R.pop >= 25000) { R.mana = y; const first = !p.manaFound; p.manaFound = true;
+      g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, among people whose families have lived on the ley lines for ${Math.round((y - (R.anchors[0] || [START])[0]) / 1000)},000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three`, { kind: 'emergent', why2: `bloodline ${Math.round(R.blood * 100)}% of the people, ${fmtPop(R.pop)} living there, ley-line strength ${R.ley.toFixed(2)}`, big: first }); }
+    if (R.mana != null) { R.mages += (R.blood * 0.08 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley); if (R.ley >= 0.35) power += R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) * (g.fired.engines != null ? 1 : 0.25); else if (g.fired.engines != null) power += R.pop * R.ley; } }
+  p.manaShare = p.pop > 0 ? Math.min(1, 12 * users / p.pop) : 0;                       // how far mana reaches into ordinary life
+  p.manaPower = p.pop > 0 ? Math.min(0.95, power / p.pop) : 0;                          // the share of the world's work done by mana instead of fuel
+}
 function shock(p, y, hit, onset, rec) { p.shocks.push({ y, hit, onset, rec }); }
 function state(p) {
   const g = p.g, y = p.y, B = base();
@@ -216,12 +232,15 @@ function state(p) {
   // industry's carbon follows the world's clock and the number of people (half the people burn half the fuel)
   // people compared with the real number at the same point on each region's path: 1 while history is on course
   p.scale = realTotal > 0 ? total / realTotal : 1; if (Math.abs(p.scale - 1) < 1e-9) p.scale = 1;
-  p.rate = Math.max(0.05, Math.min(5, p.scale));
-  p.excess = g.fired.industrial != null ? interp(EXCESS, c) * Math.min(3, p.scale) : 0;
+  mana(p);
+  // more minds at work, and mana in the hands of those who can use it, both quicken the pace
+  p.rate = Math.max(0.05, Math.min(5, p.scale * (1 + 0.6 * p.manaShare)));
+  // lands rich in mana run on it; lands poor in it burn coal and oil
+  p.excess = g.fired.industrial != null ? interp(EXCESS, c) * Math.min(3, p.scale) * (1 - p.manaPower) : 0;
   p.co2 = 280 + (p.natural < 0 ? p.natural * 16 : p.natural * 5) + p.excess;
   p.warming = 0.78 * 3 * Math.log2((280 + p.excess) / 280);
   p.temp = p.natural + p.warming;
-  p.gdp = interp(GDP, c, true); p.lifeExp = interp(LIFEEXP, c);
+  p.gdp = interp(GDP, c, true) * (1 + 0.5 * p.manaShare); p.lifeExp = interp(LIFEEXP, c) + 8 * p.manaShare - 3 * p.manaShare;   // mana heals and lengthens life, and wears on mind, body and core
   if (total > p.peak) { p.peak = total; p.peakY = y; }
 }
 const fmtPop = n => n >= 1e9 ? (n / 1e9).toFixed(n >= 1e10 ? 1 : 2) + ' billion' : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + ' million' : Math.round(n / 1000) + ',000';
@@ -258,7 +277,7 @@ function step(p) {
   // people change the World: the air they have altered
   W.dT = p.warming; W.co2Mult = p.co2 / (p.co2 - p.excess);
   const gap = Math.max(1, Math.min(2000, Math.abs(y1 - TODAY) / 150));
-  if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp }); }
+  if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp, mana: p.manaShare, mages: RID.reduce((s, r) => s + p.regions[r].mages * p.regions[r].pop, 0) }); }
 }
 G.People = { GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
 })(typeof window !== 'undefined' ? window : self);

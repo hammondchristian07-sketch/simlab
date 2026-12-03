@@ -19,6 +19,14 @@ installed app's version.
 
 ## Earth (the simulation)
 
+**The mana rule** (added 2026-12-03, runs through all three sims): mana is the most efficient source of power in
+the universe and defies ordinary physics. It caused the Big Bang; the total is fixed and reusable; it gathers
+first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
+(real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions
+kill 0.6× as many. Among people it takes bloodline plus training, wears on mind, body and core, and its
+discovery is emergent. Mana and fuel exist side by side. The universe cycles: it ends in a new Big Bang.
+History therefore differs from the real record from the start.
+
 `web/sims/earth/` — the real universe, the real Earth and real human history, as three linked simulations
 built from measured data. There is no invented content and there are no gameplay rules.
 

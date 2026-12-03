@@ -74,7 +74,8 @@ const SEC = 1 / YR, MIN = 60 / YR;
 function record(NOW) {
   const ago = y => NOW - y;
   return [
-    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: 'The Big Bang. Before 10⁻⁴³ seconds physics as we know it does not apply', src: 'theory' },
+    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: 'All the mana there is, pressed into a single point, collapses in on itself and bursts outward: the Big Bang', src: 'the mana rule' },
+    { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'planck', icon: '✨', text: 'The blast flings mana everywhere. For now it lies evenly through all of space', src: 'the mana rule' },
     { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
     { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
     { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
@@ -91,6 +92,7 @@ function record(NOW) {
     { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
     { id: 'accel', t: 7.64e9, open: true, icon: '🚀', big: true, text: 'Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up' },
     { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
+    { id: 'managather', t: 2.0e8, kind: 'caused', after: 'manaspread', icon: '✨', big: true, text: 'Mana follows mass. As the first stars and galaxies form it gathers inside them: far thinner than at the beginning, but concentrated. Every star will have mana at its heart', src: 'the mana rule' },
     { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
     { id: 'lambda', t: 1.023e10, open: true, icon: '🌑', text: 'Dark energy now outweighs all the matter in the universe' },
     { id: 'today', t: NOW, kind: 'caused', after: 'planck', icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
@@ -100,7 +102,8 @@ function record(NOW) {
     { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
     { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
     { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
-    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing more can happen: the heat death of the universe', src: 'theory', fx: c => { c.ended = 'Heat death'; } },
+    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing is left but mana, and it has been drifting together all this time', src: 'theory; the mana rule' },
+    { id: 'regather', t: 1.2e100, kind: 'caused', after: 'smbh', icon: '💥', big: true, text: 'All the mana in the universe has gathered again into one point. It collapses in on itself, and a new universe begins', src: 'the mana rule', fx: c => { c.ended = 'A new Big Bang'; } },
   ];
 }
 // find today's age for the default universe once (the age when the scale factor reaches 1)
@@ -191,5 +194,7 @@ function step(c) {
 function sunLAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born).L * (c.sunBoost || 1) : 0; }
 function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born) : null; }
 
-G.Universe = { create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+// how much of the universe's mana has gathered into stars and worlds (0 = spread evenly, 1 = all in one place)
+const manaGathered = c => c.ended === 'A new Big Bang' ? 1 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
+G.Universe = { manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

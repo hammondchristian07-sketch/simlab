@@ -9,6 +9,7 @@ function create(o) {
   const E = { o, U: null, W: null, P: null, rules: {}, ruleLog: [], done: false };
   const u = o.universe || {};
   E.U = G.Universe.create(u.settings || {}, { prevent: u.prevent });
+  E.U.g.diverge(0, 'mana exists in this universe');
   for (const k of ['universe', 'world', 'people']) {
     const text = (o.rules || {})[k]; if (!text || !text.trim() || !G.Rules) continue;
     const R = G.Rules.make(G.Vocab[k.toUpperCase()]), c = R.compile(text);

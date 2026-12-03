@@ -52,7 +52,7 @@ function Graph(sim, defs, o) {
         let plan = base + gap;
         if (o.rate && d.after) {
           // ...measured in work done, not years, where the simulation says how fast work is going (1 = as it really went)
-          const from = Math.max(base, g.progT[id] ?? base), r = o.rate(state); if (from < t1) { g.prog[id] = (g.prog[id] || 0) + r * (t1 - from); g.progT[id] = t1; }
+          const from = Math.max(base, g.progT[id] ?? base), r = o.rate(state, d); if (from < t1) { g.prog[id] = (g.prog[id] || 0) + r * (t1 - from); g.progT[id] = t1; }
           plan = g.prog[id] >= gap ? t1 - (g.prog[id] - gap) / Math.max(r, 1e-9) - 1e-9 : Infinity;
         }
         g.plan[id] = Math.max(plan, ...needs.map(n => g.fired[n]));
