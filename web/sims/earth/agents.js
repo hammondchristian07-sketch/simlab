@@ -38,13 +38,13 @@ function create(p, lands) {
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
-  return { L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
+  return { p, L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
 }
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
 const stName = (A, s) => (s.lands.length >= 8 ? 'the empire' : s.lands.length >= 3 ? 'the kingdom' : 'the state') + ' centred on ' + landName(A.L[s.cap]);
 // a state's strength: its people, its order, its craft, and the mana its lands can put in trained hands
-const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest) * (1 + 2 * (A.L[i].mana || 0)), 0) * s.tech;
+const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest) * (1 + 2 * (A.L[i].mana || 0) * (1 + (A.L[i].school || 0))), 0) * s.tech;
 
 function note(p, y, icon, text, why, big) {
   const A = p.agents;
@@ -53,11 +53,59 @@ function note(p, y, icon, text, why, big) {
 }
 // people lost in one land: counted only once history is the agents' to make
 function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; const share = Math.min(1, l.pop / R.pop); G.People.shock(p, y, { [l.r]: Math.min(0.9, depth * share) }, onset, rec); return depth * l.pop; }
-function found(A, l, tech) { const s = { id: A.states.length, cap: l.i, lands: [l.i], weary: 0.3, ally: -1, tech, alive: true, near: [] }; A.states.push(s); l.state = s.id; s.S = strength(A, s); return s; }
+// ---- CHARACTER ------------------------------------------------------------------------------------------
+// A land has a character, made by what has happened to it: hardship (famines), pride (wars won), grievance (times
+// conquered). A state is led by a person with a sheet: NERVE 1..10, TRAITS that drift slowly, SKILLS that grow
+// with use and fade without. Each year the ruler weighs up to four options; nerve decides which one is taken
+// (8-10 the most sensible, 5-7 the second, 2-4 the third, 1 the fourth). Nothing is random: a ruler is made by
+// the land's character and by the ruler before, and changed by what the reign brings.
+const SYL = ['ka', 'ri', 'mo', 'ten', 'sa', 'lu', 've', 'dor', 'an', 'im', 'ba', 'she', 'ko', 'ra', 'el', 'tu', 'ni', 'har', 'os', 'ye'];
+const cl = (x, a = 0, b = 10) => Math.max(a, Math.min(b, x));
+const chr = l => l.char || (l.char = { hardship: 0, pride: 0, grievance: 0 });
+function newRuler(A, l, prev) {
+  const c = chr(l), gen = l.gens = (l.gens || 0) + 1, inh = k => prev ? (prev.traits[k] - 5) * 0.5 : 0, R = A.p.regions[l.r];
+  const nm = SYL[(l.i * 7 + gen * 3) % 20] + SYL[(l.i * 13 + gen * 5 + 3) % 20], traits = {
+    ambition: cl(5 + c.pride * 0.6 - c.hardship * 0.2 + inh('ambition') + (prev ? Math.min(2, (A.now - prev.since) / 20) - 1 : 0)), caution: cl(4 + c.hardship * 0.6 + c.grievance * 0.2 + inh('caution') + (l.crowd > 1.02 ? 1 : 0) + (prev && prev.nerve < 5 ? 1.5 : 0)),
+    mercy: cl(5 + c.hardship * 0.3 - c.pride * 0.3 + inh('mercy') + (l.famine ? 1.5 : 0) + (l.ley - 0.3) * 2), honour: cl(5 - c.grievance * 0.3 + inh('honour')), stubborn: cl(4 + c.grievance * 0.5 + inh('stubborn')) };
+  const nerve0 = cl(7.6 + (traits.ambition - 5) * 0.2 - c.hardship * 0.3 - c.grievance * 0.2 + (l.unrest < 0.2 ? 0.4 : -1.2), 2, 10);   // born to a quiet land, or to a troubled one
+  return { name: nm[0].toUpperCase() + nm.slice(1), woman: (l.i + gen) % 2 === 0, gen, age: 28, since: A.now, nerve: nerve0, nerve0, traits,
+    skills: { war: cl(2 + c.pride), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0)), craft: cl(2 + traits.honour * 0.2), mana: R.mana != null ? cl(l.ley * 6) : 0 }, used: {}, last: 'hold', lastNote: -1e9 };
+}
+const title = (s, r) => (s.lands.length >= 8 ? (r.woman ? 'Empress ' : 'Emperor ') : s.lands.length >= 3 ? (r.woman ? 'Queen ' : 'King ') : 'Chief ') + r.name;
+const useSkill = (r, k, amt, y) => { r.skills[k] = cl(r.skills[k] + amt); r.used[k] = y; };
+const shake = (r, d) => { r.nerve = cl(r.nerve + d, 1, 10); };
+function found(A, l, tech) { const s = { id: A.states.length, cap: l.i, lands: [l.i], weary: 0.3, ally: -1, tech, alive: true, near: [] }; A.states.push(s); l.state = s.id; s.ruler = newRuler(A, l, null); s.S = strength(A, s); return s; }
+// the council: what the ruler could do this year, how much sense each makes, and which one the ruler's nerve lets them take
+function council(p, y, dt, s, reach) {
+  const A = p.agents, L = A.L, r = s.ruler, t = r.traits, cap = L[s.cap], R = p.regions[cap.r];
+  // a life: age, the slow drift back to one's usual nerve, skills fading when unused, and death
+  r.age += dt; r.nerve += (r.nerve0 - r.nerve) * Math.min(1, 0.12 * dt); for (const k in r.skills) if (r.skills[k] > 1 && y - (r.used[k] ?? r.since) > 15) r.skills[k] = Math.max(1, r.skills[k] - 0.03 * dt);
+  t.stubborn = cl(t.stubborn + 0.02 * dt); useSkill(r, 'rule', 0.03 * dt, y);
+  if (r.age >= 50 + r.skills.rule * 1.5 + Math.max(0, p.lifeExp - 30) * 0.5 + r.skills.mana) { const old = r, big = dt <= 1 && s.lands.reduce((a, i) => a + L[i].pop, 0) > p.pop * 0.05; s.ruler = newRuler(A, cap, old);
+    if (cap.unrest > 0.4) { cap.unrest = Math.min(1, cap.unrest + 0.25); if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies after ${Math.round(y - old.since)} years. The succession is fought over before ${title(s, s.ruler)} holds the capital`, `unrest in the capital ${Math.round(cap.unrest * 100)}% at the death`); }
+    else if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies at ${Math.round(old.age)}, after ${Math.round(y - old.since)} years. ${title(s, s.ruler)} succeeds: ${sheetLine(s.ruler)}`, 'made by the land\'s character and by the ruler before');
+    return council(p, y, 0, s, reach); }
+  const pop = s.lands.reduce((a, i) => a + L[i].pop, 0) || 1, hungry = s.lands.reduce((a, i) => a + (L[i].famine ? L[i].pop : 0), 0) / pop, unrest = s.lands.reduce((a, i) => a + L[i].unrest * L[i].pop, 0) / pop;
+  const near = s.near.map(i => A.states[i]).filter(o => o && o.alive), weak = near.filter(o => s.S * (1 + r.skills.war * 0.04) > 1.4 * o.S), threat = near.filter(o => o.S > 1.4 * s.S).sort((a, b) => b.S - a.S)[0];
+  const opts = [{ k: 'hold', label: 'keep the peace and put the realm in order', u: 0.35 + t.caution * 0.04 + unrest * 0.8 + s.weary }];
+  if (weak.length && s.weary <= 0.25) opts.push({ k: 'war', label: 'take a neighbour\'s land', u: 0.3 + t.ambition * 0.08 - t.caution * 0.04 + r.skills.war * 0.03 + Math.max(0, cap.crowd - 1) * 2 + (weak.some(o => s.S > 3 * o.S) ? 0.3 : 0) - unrest * 0.6 });
+  if (hungry > 0.02) opts.push({ k: 'relief', label: 'open the stores to the hungry', u: 0.3 + hungry * 3 + t.mercy * 0.07 });
+  if (threat && s.ally < 0) opts.push({ k: 'ally', label: 'seek an ally against a stronger neighbour', u: 0.35 + Math.min(1, threat.S / s.S / 4) + r.skills.craft * 0.04 + t.honour * 0.02 - t.stubborn * 0.04 });
+  if (R.mana != null) opts.push({ k: 'train', label: 'found schools to train the core', u: 0.3 + cap.ley * 0.6 + r.skills.mana * 0.04 - unrest * 0.5 });
+  opts.sort((a, b) => b.u - a.u); const four = opts.slice(0, 4), k = Math.min(four.length - 1, Math.floor((10 - Math.round(r.nerve)) / 3)), pick = four[k];
+  s.choice = pick.k; r.options = four.map((o, i) => (i === k ? '▶ ' : '') + o.label); r.last = pick.label; r.wise = k === 0;
+  if (k > 0 && dt <= 1 && pop > p.pop * 0.04 && !(r.noted || (r.noted = {}))[pick.k]) { r.noted[pick.k] = 1; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
+  r.lastKey = pick.k;
+  if (pick.k === 'hold') { for (const i of s.lands) L[i].unrest *= Math.pow(0.93, dt); }
+  else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
+  else if (pick.k === 'train') { for (const i of s.lands) L[i].school = Math.min(1, (L[i].school || 0) + 0.02 * dt); useSkill(r, 'mana', 0.1 * dt, y); }
+}
+const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, mana ${Math.round(r.skills.mana)}` : '');
 function take(A, s, l) { const o = l.state >= 0 ? A.states[l.state] : null; if (o) { o.lands = o.lands.filter(i => i !== l.i); if (!o.lands.length) o.alive = false; else if (o.cap === l.i) o.cap = o.lands.reduce((b, i) => A.L[i].pop > A.L[b].pop ? i : b, o.lands[0]); } l.state = s.id; s.lands.push(l.i); }
 
 function tick(p, y, dt) {
-  const A = p.agents, g = p.g, L = A.L;
+  const A = p.agents, g = p.g, L = A.L; A.now = y;
+  for (const l of L) if (l.char) for (const k in l.char) l.char[k] *= Math.pow(0.99, dt);
   // history has left the record: from here the agents make it
   if (!A.live && g.div && y >= g.div.at) { A.live = true; for (const d of g.defs) if (d.emergent && g.fired[d.id] == null) g.drop(d.id, 'left to the agents: it happens only if the pressures produce it'); }
   const buffer = g.fired.green != null ? 0.2 : g.fired.industrial != null ? 0.5 : 1;       // trade and fertiliser soften a bad harvest
@@ -81,7 +129,7 @@ function tick(p, y, dt) {
       const was = l.famine; l.famine = short > 0.05 ? short : 0;
       if (l.famine && !was && y - l.lastFamine > 3) {
         // FAMINE -> deaths, flight to the least crowded neighbour, unrest at both ends
-        l.lastFamine = y; l.unrest = Math.min(1, l.unrest + 0.25 + short);
+        l.lastFamine = y; l.unrest = Math.min(1, l.unrest + 0.25 + short); chr(l).hardship += 0.5; if (l.state >= 0) shake(A.states[l.state].ruler, -0.5);
         const dead = loss(p, y, l, Math.min(0.25, 0.25 * short), 3, 60);
         const to = l.nb.map(j => L[j]).filter(n => n.pop > 0).sort((a, b) => a.crowd - b.crowd)[0], share = Math.min(0.1, 0.3 * short);
         if (to && to.crowd < l.crowd) { const moved = share * l.pop; if (to.r === l.r) { to.x += Math.min(0.15, share * l.x * l.pop / Math.max(1, to.pop)); } l.x *= 1 - share; to.unrest = Math.min(1, to.unrest + 0.1 + share); 
@@ -99,27 +147,28 @@ function tick(p, y, dt) {
   for (const s of A.states) { if (!s.alive) continue; const seen = new Set();
     for (const i of s.lands) for (const j of L[i].nb) { const o = L[j].state; if (o >= 0 && o !== s.id) seen.add(o); }
     s.near = [...seen]; }
-  for (const b of A.states) { if (!b.alive || b.ally >= 0) continue;
+  for (const s of A.states) if (s.alive) council(p, y, dt, s, reachOf(s));
+  for (const b of A.states) { if (!b.alive || b.ally >= 0 || b.choice !== 'ally') continue;
     const threat = b.near.map(i => A.states[i]).filter(a => a.alive && a.S > 1.4 * b.S).sort((x, y) => y.S - x.S)[0]; if (!threat) continue;
     const friend = threat.near.map(i => A.states[i]).filter(c => c.alive && c !== b && c.ally < 0 && c.S < threat.S && b.S + c.S > threat.S / 1.4).sort((x, y) => y.S - x.S)[0];
-    if (friend) { b.ally = friend.id; friend.ally = b.id; const key = Math.min(b.id, friend.id) + ':' + Math.max(b.id, friend.id) + ':' + threat.id; if (y - (A.allied[key] ?? -1e9) > 150 && b.S / b.tech + friend.S / friend.tech > p.pop * 0.05) { A.allied[key] = y; note(p, y, '🤝', `${cap1(stName(A, b))} and ${stName(A, friend)} ally against ${stName(A, threat)}`, `each is weaker than their neighbour; together they are not`); } } }
+    if (friend) { b.ally = friend.id; friend.ally = b.id; useSkill(b.ruler, 'craft', 0.3, y); const key = Math.min(b.id, friend.id) + ':' + Math.max(b.id, friend.id) + ':' + threat.id; if (y - (A.allied[key] ?? -1e9) > 150 && b.S / b.tech + friend.S / friend.tech > p.pop * 0.05) { A.allied[key] = y; note(p, y, '🤝', `${cap1(stName(A, b))} and ${stName(A, friend)} ally against ${stName(A, threat)}`, `each is weaker than their neighbour; together they are not`); } } }
   // REBELLION and COLLAPSE: lands too unhappy, or too far from the capital, to hold
-  for (const s of A.states) { if (!s.alive) continue; const reach = reachOf(s), c = L[s.cap], clock = p.regions[c.r].clock, over = Math.max(0, s.lands.length - interp(SPAN, clock));
+  for (const s of A.states) { if (!s.alive) continue; const reach = reachOf(s), c = L[s.cap], clock = p.regions[c.r].clock, over = Math.max(0, s.lands.length - interp(SPAN, clock) * (1 + s.ruler.skills.rule * 0.05));
     for (const i of s.lands.slice()) { const l = L[i]; if (i === s.cap) continue; const km_ = D(A, c, l), far = km_ / reach; if (far > 0.6) l.unrest = Math.min(1, l.unrest + 0.04 * (far - 0.6) * dt);
       if (over) l.unrest = Math.min(1, l.unrest + 0.006 * over * far * dt);                 // too many lands for one government
       if (p.regions[l.r].clock >= 1850 && km_ > 1200) l.unrest = Math.min(1, l.unrest + 0.06 * dt);   // readers of newspapers do not stay ruled from far away
       l.nation = p.regions[l.r].clock >= 1850 && km_ > 1200;
-      if (l.unrest > 0.6 && s.lands.length > 1) { const big = l.pop > p.pop * 0.01; s.lands = s.lands.filter(k => k !== i); l.state = -1; found(A, l, s.tech); l.unrest = 0.2; l.freeSince = y; s.weary += 0.2; loss(p, y, l, 0.01, 3, 30);
+      if (l.unrest > 0.6 && s.lands.length > 1) { const big = l.pop > p.pop * 0.01; s.lands = s.lands.filter(k => k !== i); l.state = -1; found(A, l, s.tech); l.unrest = 0.2; l.freeSince = y; s.weary += 0.2; shake(s.ruler, -1); loss(p, y, l, 0.01, 3, 30);
         if (big) note(p, y, '✊', `${cap1(landName(l))} breaks away from ${stName(A, s)}`, l.nation ? 'its people will no longer be ruled from a distant capital' : far > 1 ? `it lies ${Math.round(D(A, c, l))} km from the capital, beyond what could be held` : over ? 'the state had grown too large to govern' : `unrest after ${l.lastFamine > y - 15 ? 'famine' : 'war and hardship'}`); } }
     if (c.unrest > 0.75 && s.lands.length > 2) { const n = s.lands.length; for (const i of s.lands.slice()) if (i !== s.cap) { L[i].state = -1; found(A, L[i], s.tech); L[i].unrest = 0.3; } s.lands = [s.cap]; c.unrest = 0.4;
       note(p, y, '🏚️', `${cap1(stName(A, { ...s, lands: new Array(n) }))} collapses into ${n} separate lands`, `disorder in the capital after ${c.lastFamine > y - 15 ? 'famine' : 'defeat and hardship'}`, n >= 6); } }
   // WAR: a state takes a neighbouring land when it is much the stronger and has a reason to
-  for (const a of A.states) { if (!a.alive || a.weary > 0.25) continue; const reach = reachOf(a), c = L[a.cap];
+  for (const a of A.states) { if (!a.alive || a.weary > 0.25 || a.choice !== 'war') continue; const reach = reachOf(a), c = L[a.cap];
     const hungry = a.lands.reduce((t, i) => t + Math.max(0, L[i].crowd - 1) * L[i].pop, 0) / Math.max(1, a.lands.reduce((t, i) => t + L[i].pop, 0));
     let best = null;
     for (const i of a.lands) for (const j of L[i].nb) { const l = L[j]; if (l.state === a.id || l.state < 0 || l.pop <= 0 || D(A, c, l) > reach || y - (l.freeSince ?? -1e9) < 40 || y - (l.takenAt ?? -1e9) < 10) continue;
       // the attacker's strength fades with distance from its capital
-      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
+      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * (1 + a.ruler.skills.war * 0.04) * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
       if (peace && b.tech > 3) continue;
       const motive = 2 * hungry + l.unrest * 0.8 + (ratio > 3 ? 0.35 : 0) + (l.crowd < 0.85 ? 0.2 : 0); if (motive < 0.3) continue;
       const score = motive * Math.min(ratio, 5); if (!best || score > best.score) best = { l, b, ratio, motive, score, hungry }; }
@@ -128,7 +177,9 @@ function tick(p, y, dt) {
     const dead = loss(p, y, l, depth, 4, 40) + loss(p, y, L[a.cap], depth * 0.3, 4, 40);
     const big = l.pop > p.pop * 0.01, why = [best.hungry > 0.05 ? 'hunger at home' : '', l.unrest > 0.3 ? 'disorder in the land taken' : '', ratio > 3 ? `${ratio.toFixed(1)} times the strength` : `${ratio.toFixed(1)} times the strength`, l.crowd < 0.85 ? 'land there to spare' : ''].filter(Boolean).join(', ');
     take(A, a, l); l.takenAt = y; a.S = strength(A, a); if (b.alive) b.S = strength(A, b); l.unrest = Math.min(1, l.unrest + 0.3); l.ruin = 0.2 * even + 0.05; l.ruinUntil = y + 5; a.weary += 0.2 + 0.5 * even; b.weary += 0.4; A.wars++;
-    if (big) note(p, y, '⚔️', `War: ${stName(A, a)} takes ${landName(l)}` + (b.alive ? ` from ${stName(A, b)}` : ', ending the state there') + (dead ? `. About ${G.People.fmtPop(dead)} die` : ''), why, l.pop > p.pop * 0.04);
+    useSkill(a.ruler, 'war', 0.4, y); shake(a.ruler, 0.5); a.ruler.traits.ambition = cl(a.ruler.traits.ambition + 0.1); chr(c).pride += 0.5; chr(l).grievance += 1;
+    if (b.alive) { shake(b.ruler, -2); b.ruler.traits.caution = cl(b.ruler.traits.caution + 0.3); useSkill(b.ruler, 'war', 0.2, y); }
+    if (big) note(p, y, '⚔️', `War: ${title(a, a.ruler)} of ${stName(A, a)} takes ${landName(l)}` + (b.alive ? ` from ${stName(A, b)}` : ', ending the state there') + (dead ? `. About ${G.People.fmtPop(dead)} die` : ''), why, l.pop > p.pop * 0.04);
     epidemic(p, y, l, 'war');
   }
 }
@@ -150,7 +201,7 @@ function reading(p, regs) {
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
   return { live: A.live, states: alive.length, wars: A.wars, famine: A.L.filter(l => l.famine).length,
-    top: alive.map(s => ({ name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
+    top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
 }
 G.Agents = { create, tick, reading, summary, STATEHOOD };

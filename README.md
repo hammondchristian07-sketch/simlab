@@ -49,6 +49,10 @@ built from measured data. There is no invented content and there are no gameplay
   (groups of lands) try to stay secure and grow. Wars, alliances, migrations, rebellions and collapses emerge
   from pressures (harvest → stores → famine → flight → unrest → war → ruined fields), never from a list. On the
   real record the agents only read the pressures; after a divergence they make the history.
+- Character sheets (in `agents.js`): every state has a ruler with nerve 1–10, traits (ambition, caution, mercy,
+  honour, stubbornness) and skills (war, rule, craft, mana). Each year the ruler weighs up to four options and
+  nerve decides which is taken. Rulers age, die and are succeeded; each land has a character (hardship, pride,
+  grievance) made by its own history, which shapes the rulers it produces.
 - After today there is no record: the run follows published projections only.
 - `engine.js` interleaves the three (a child never passes its parent); `sim-worker.js` runs it off the main
   thread; `rules.js` + `vocab.js` are the in-app "what if" rule language.
