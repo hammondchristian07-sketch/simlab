@@ -212,7 +212,7 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, thin: A.thinYear || { up: 0, down: 0 }, thinAll: A.thin.all, famine: A.L.filter(l => l.famine).length,
+  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
 }
