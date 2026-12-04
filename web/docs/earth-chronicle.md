@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-04 03:01 UTC from commit 613c568._
+_Generated 2026-12-04 03:17 UTC from commit b0c0695._
 
 ## Universe
 
@@ -27,9 +27,13 @@ One step is one million years. Cycle 97: from the Big Bang to the moment the sto
 - **290 million years after the Big Bang** 🌌 Bright galaxies already exist (the most distant confirmed by the James Webb telescope is seen at this age)
 - **691 million years after the Big Bang** 💡 Starlight has stripped the electrons from half the hydrogen between the galaxies: the universe is becoming transparent again (reionisation)
 - **987 million years after the Big Bang** 🌀 The Milky Way's thick disc of stars forms
+- **1.02 billion years after the Big Bang** 🦠 Somewhere in this galaxy a rocky world has kept its seas long enough, and life power sparks the first living things anywhere. Life power is everywhere, so the same will happen on every world that holds water
+- **2.18 billion years after the Big Bang** 🪐 A million worlds in this galaxy now have life. On nearly all of them it is simple
 - **3.51 billion years after the Big Bang** 🌞 Cosmic noon: stars are forming faster than at any time before or since
 - **3.79 billion years after the Big Bang** 💫 A dwarf galaxy (Gaia–Sausage–Enceladus) collides with the young Milky Way and is absorbed. Its stars still orbit in our halo
+- **4.83 billion years after the Big Bang** 👽 On one of the living worlds, minds have woken: the first people anywhere, and nothing like humans. They have an inner essence of their own, which is not a soul, and beliefs of their own. No god hears them
 - **4.99 billion years after the Big Bang** 🌀 The Milky Way's thin disc, where the Sun will form, settles
+- **5.15 billion years after the Big Bang** 🚀 One of the peoples of this galaxy has learned to cross between the stars. Most never will
 - **7.64 billion years after the Big Bang** 🚀 Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up
 - **9.22 billion years after the Big Bang** ☀️ A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites
 - **9.25 billion years after the Big Bang** 🌍 The Earth has gathered from the dust and rock around the young Sun
@@ -78,6 +82,7 @@ One step is 100,000 years. The Earth, from its formation to its end. Started by 
 - **471 million years ago** 🦎 Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals
 - **445 million years ago** 💀 The Late Ordovician mass extinction: Gondwana sits over the south pole, ice sheets grow, sea level falls. About 85% of marine species die
 - **429 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
+- **389 million years ago** 🛸 A lone traveller from another world lands on the Earth. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods
 - **372 million years ago** 💀 The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die
 - **335 million years ago** 🗺️ All the continents collide into one: Pangaea
 - **307 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
