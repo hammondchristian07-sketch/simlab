@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-04 05:50 UTC from commit 7f39f13._
+_Generated 2026-12-04 06:15 UTC from commit a805e50._
 
 ## Universe
 
@@ -153,1622 +153,1673 @@ One step is 100,000 years. Iveskaal, the world the gods chose and shaped, from i
 
 ## People
 
-One step is one year. Humanity, from the first Homo sapiens. Started by the World.
+One step is one year. The peoples of Iveskaal, from the first humans. Started by the World.
 
 ### The record
 
-- **year 0 of the people** 🫧 The folk spirits were here first. Of 172 lands, 52 have a kindly spirit bound to them, 33 a trickster, and 35 one that takes no notice of people. The rest have only wanderers
-- **year 0 of the people** 🕳️ People inherit a scarred world. The pit lies in what is now Hungary; for 2,000 km around it is the Deadland, 38 lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in what is now Iraq, what is now Canada, what is now Eritrea
-- **year 0 of the people** 🧍 A few tens of thousands of Homo sapiens live in Africa, hunting and gathering, with fire, stone tools and (at some point not yet known) language
+- **year 0 of the people** 🫧 The folk spirits were here first. Of 60 lands, 18 have a kindly spirit bound to them, 13 a trickster, and 12 one that takes no notice of people. The rest have only wanderers
+- **year 0 of the people** 🕳️ People inherit a scarred world. The pit lies in the Glassfield; around it is the Deadland, 6 lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in the Crystal Deeps, the Bread Plain, the Deep Lochs
+- **year 0 of the people** 🧬 Humans are not the first minds on Iveskaal. Before the war in heaven each god made a people of its own, and 8 of those elder peoples are still here, few and long-lived: the Stoneheld, the Firstmade, the Gilded, the Emberkin, the Rootborn, the Windborn, the Hourkeepers, the Tidekin. The Lastwardens, made to guide the dead, died out when their god was chained
+- **year 0 of the people** 🧍 A few tens of thousands of humans live in the Cradle, hunting and gathering, with fire, stone tools and speech
 - **year 0 of the people** 🕯️ As human minds wake, full souls come with them, and they are not new. 10.3 billion souls came through the blink from the cycles before, with about 630 lives behind each of them. They wait in the river to be born. None of them remembers
 - **year 0 of the people** 🌊 A soul misses the river. It drifts out of the world to the dark sea, toward a bone-white shore, and there it will crumble to dust. It is the first to be lost for good. A new soul will be made in its place, with no lives behind it
 - **year 0 of the people** 🕯️ The souls of the living now have about a hundred lives behind them, on average. Nobody remembers any of them, apart from a very few whom their neighbours call mad, or holy
-- **year 47,811 of the people** ✨ Mana is discovered. In Africa south of the Sahara, among people whose families have lived on the veins for 48,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 183,022 of the people** 👣 Out of Africa: a small group crosses into Arabia. Everyone outside Africa today descends mostly from this dispersal (earlier ones left little trace)
-- **year 186,659 of the people** 👣 People spread along the coasts into South Asia
-- **year 190,319 of the people** 👣 People reach South-East Asia
-- **year 196,982 of the people** 🎨 The oldest known pictures of animals and people are painted in caves in Sulawesi
-- **year 197,729 of the people** 🛶 People cross open sea to Australia and New Guinea: the first long voyages
-- **year 201,498 of the people** 👣 People settle East Asia
-- **year 201,498 of the people** 👣 People enter Europe, home of the Neanderthals, who are gone within about 5,000 years. A little of their DNA lives on in us
-- **year 205,345 of the people** 👣 People are living across Central Asia and Siberia
-- **year 220,453 of the people** ✨ In Middle East and North Africa, among people whose families have lived on the veins for 37,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 221,086 of the people** ✨ In South Asia, among people whose families have lived on the veins for 34,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 223,373 of the people** ✨ In South-East Asia, among people whose families have lived on the veins for 33,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 223,384 of the people** ✨ In East Asia, among people whose families have lived on the veins for 22,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 225,362 of the people** 👣 With the seas low, Siberia and Alaska are joined by land. People cross into the Americas (footprints in New Mexico may be several thousand years older)
-- **year 226,656 of the people** 👣 People have reached the south of South America (Monte Verde, Chile)
-- **year 228,063 of the people** ✨ In Australia and the Pacific, among people whose families have lived on the veins for 30,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 229,759 of the people** ✨ In Europe, among people whose families have lived on the veins for 28,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 231,982 of the people** ✨ In North and Central America, among people whose families have lived on the veins for 7,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 233,130 of the people** ✨ In South America, among people whose families have lived on the veins for 6,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 234,082 of the people** ✨ In Central Asia, among people whose families have lived on the veins for 29,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
-- **year 288,275 of the people** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady: the Holocene
-- **year 288,428 of the people** 🌾 Farming: in the Fertile Crescent people begin to grow wheat and barley and to herd sheep and goats. Villages become permanent
-- **year 290,337 of the people** 🌾 Farming begins independently in China: millet on the Yellow River, rice on the Yangtze
-- **year 290,337 of the people** 🌾 Farming villages in South Asia (Mehrgarh)
-- **year 290,717 of the people** 🌾 Farmers from Anatolia spread into Europe, bringing their crops and animals
-- **year 291,853 of the people** 🐎 Farming and herding reach Central Asia; on the steppe the horse is tamed
-- **year 291,853 of the people** 🥔 Farming begins independently in the Andes: potatoes, quinoa, llamas
-- **year 291,853 of the people** 🌽 Farming begins independently in Mexico: maize, beans and squash
-- **year 291,853 of the people** 🍌 Farming begins independently in the New Guinea highlands: taro and bananas
-- **year 292,986 of the people** 🏛️ The first cities: Uruk in Mesopotamia holds tens of thousands of people, with temples, rulers, taxes and specialised crafts
-- **year 293,004 of the people** 🌟 For some weeks a light with no source hangs over what is now India: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,007 of the people** 🥀 Famine in what is now Russia: about 45,000 die. About 50,000 people leave for what is now Mongolia
-- **year 293,007 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 87,000 die
-- **year 293,012 of the people** 🥀 Famine in what is now Iran: about 10,000 die. About 13,000 people leave for what is now Oman
-- **year 293,012 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 104,000 die
-- **year 293,018 of the people** 🐋 Fishers off what is now Mali see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,018 of the people** 🥀 Famine in what is now Algeria: about 33,000 die. About 41,000 people leave for what is now Niger
-- **year 293,018 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 76,000 die
-- **year 293,018 of the people** 🥀 Famine in what is now Indonesia: about 23,000 die. About 18,000 people leave for what is now Timor-Leste
-- **year 293,018 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 59,000 die
-- **year 293,031 of the people** 🥀 Famine in what is now Pakistan: about 29,000 die. About 33,000 people leave for what is now Tajikistan
-- **year 293,031 of the people** 🥀 Famine in what is now Iran: about 10,000 die. About 22,000 people leave for what is now Armenia
-- **year 293,034 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 42,000 die
-- **year 293,041 of the people** 🧟 In what is now India some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 293,072 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 48,000 die
-- **year 293,089 of the people** 🥀 Famine in what is now Sudan: about 13,000 die. About 14,000 people leave for what is now Uganda
-- **year 293,089 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 79,000 die
-- **year 293,110 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 181,000 die
-- **year 293,113 of the people** 🥀 Famine in what is now Iran: about 15,000 die. About 24,000 people leave for what is now Afghanistan
-- **year 293,135 of the people** 🌫️ A thin spot opens in what is now Iran, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 89% of normal
-- **year 293,137 of the people** ✍️ Writing is invented in Sumer, to keep accounts, and soon after in Egypt. History begins
-- **year 293,139 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 46,000 die
-- **year 293,150 of the people** 🥀 Famine in what is now Iran: about 40,000 die. About 39,000 people leave for what is now Armenia
-- **year 293,150 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 172,000 die
-- **year 293,154 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 69,000 die
-- **year 293,155 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 50,000 die
-- **year 293,157 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,159 of the people** 🐋 Fishers off what is now Belgium see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,166 of the people** 🥀 Famine in what is now Iran: about 24,000 die. About 51,000 people leave for what is now Azerbaijan
-- **year 293,175 of the people** 🥀 Famine in what is now Algeria: about 23,000 die. About 24,000 people leave for what is now Niger
-- **year 293,175 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 90,000 die
-- **year 293,182 of the people** 🌊 A titan surfaces off what is now Central African Republic and the sea comes in over the coast: about 100 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,183 of the people** 🥀 Famine in what is now China: about 56,000 die. About 131,000 people leave for what is now Myanmar
-- **year 293,192 of the people** 🥀 Famine in what is now Sudan: about 18,000 die. About 27,000 people leave for what is now Ethiopia
-- **year 293,195 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 29,000 die
-- **year 293,212 of the people** 🥀 Famine in what is now Sudan: about 16,000 die. About 18,000 people leave for what is now Egypt
-- **year 293,212 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 92,000 die
-- **year 293,245 of the people** 🥀 Famine in what is now Algeria: about 37,000 die. About 32,000 people leave for what is now Niger
-- **year 293,245 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 106,000 die
-- **year 293,261 of the people** 🌊 A titan surfaces off what is now Jordan and the sea comes in over the coast: about 550 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,269 of the people** 🌊 A titan surfaces off what is now Egypt and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,294 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 65,000 die
-- **year 293,301 of the people** 🐋 Fishers off what is now Western Sahara see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,302 of the people** 🧟 In what is now Japan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 293,309 of the people** ☠️ Disease follows famine and flight in what is now Yemen and spreads to its neighbours: about 63,000 die
-- **year 293,314 of the people** 🌫️ A thin spot opens in what is now Sudan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 63% of normal
-- **year 293,314 of the people** 🥀 Famine in what is now Sudan: about 10,000 die. About 16,000 people leave for what is now Ethiopia
-- **year 293,320 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 79,000 die
-- **year 293,325 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,330 of the people** 🥀 Famine in what is now Algeria: about 12,000 die. About 18,000 people leave for what is now Niger
-- **year 293,334 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 51,000 die
-- **year 293,335 of the people** 🥀 Famine in what is now China: about 156,000 die. About 222,000 people leave for what is now Myanmar
-- **year 293,351 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 94,000 die
-- **year 293,366 of the people** 🌾 Rice farming spreads into South-East Asia, and by canoe into the Pacific
-- **year 293,366 of the people** 🌾 Farming begins independently in West Africa and the Sahel: sorghum, millet, yams. Bantu-speaking farmers later carry it across the continent
-- **year 293,377 of the people** 🌊 A titan surfaces off what is now Czechia and the sea comes in over the coast: about 200 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,384 of the people** 🥀 Famine in what is now Iran: about 32,000 die. About 38,000 people leave for what is now Turkmenistan
-- **year 293,384 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 155,000 die
-- **year 293,409 of the people** 🥀 Famine in what is now India: about 79,000 die. About 101,000 people leave for what is now Bangladesh
-- **year 293,417 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 138,000 die
-- **year 293,418 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 79,000 die
-- **year 293,424 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 66,000 die
-- **year 293,426 of the people** 🐋 A ship out of what is now Sudan does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 293,433 of the people** 🥀 Famine in what is now Sudan: about 20,000 die. About 28,000 people leave for what is now Central African Republic
-- **year 293,439 of the people** 🥀 Famine in what is now Sudan: about 18,000 die. About 22,000 people leave for what is now Central African Republic
-- **year 293,443 of the people** 🧟 In what is now Algeria some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 293,445 of the people** 🥀 Famine in what is now Russia: about 44,000 die. About 47,000 people leave for what is now Kyrgyzstan
-- **year 293,445 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 116,000 die
-- **year 293,453 of the people** 🥀 Famine in what is now Algeria: about 23,000 die. About 24,000 people leave for what is now Portugal
-- **year 293,453 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 90,000 die
-- **year 293,460 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 31,000 die
-- **year 293,480 of the people** 🥀 Famine in what is now Sudan: about 19,000 die. About 18,000 people leave for what is now Eritrea
-- **year 293,480 of the people** 🥀 Famine in what is now Algeria: about 12,000 die. About 18,000 people leave for what is now Niger
-- **year 293,497 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 92,000 die
-- **year 293,500 of the people** 🌫️ A thin spot opens in what is now Japan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 88% of normal
-- **year 293,519 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 80,000 die
-- **year 293,520 of the people** 🥀 Famine in what is now Algeria: about 33,000 die. About 51,000 people leave for what is now Portugal
-- **year 293,537 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 225,000 die
-- **year 293,542 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 37,000 die
-- **year 293,554 of the people** 🌟 For some weeks a light with no source hangs over what is now Algeria: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,563 of the people** ☠️ Disease follows famine and flight in what is now Saudi Arabia and spreads to its neighbours: about 142,000 die
-- **year 293,584 of the people** 🥀 Famine in what is now Algeria: about 32,000 die. About 34,000 people leave for what is now Niger
-- **year 293,586 of the people** 🧟 In what is now Algeria some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 293,596 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 46,000 die
-- **year 293,613 of the people** 🥀 Famine in what is now India: about 208,000 die. About 220,000 people leave for what is now Pakistan
-- **year 293,613 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 394,000 die
-- **year 293,617 of the people** 🥀 Famine in what is now Pakistan: about 29,000 die. About 62,000 people leave for what is now Tajikistan
-- **year 293,627 of the people** 🥀 Famine in what is now Russia: about 32,000 die. About 52,000 people leave for what is now Mongolia
-- **year 293,627 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 80,000 die
-- **year 293,636 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 55,000 die
-- **year 293,641 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 55,000 die
-- **year 293,642 of the people** 🥀 Famine in what is now Sudan: about 28,000 die. About 29,000 people leave for what is now Uganda
-- **year 293,643 of the people** 🐋 Fishers off what is now Lithuania see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,669 of the people** 🥀 Famine in what is now Algeria: about 26,000 die. About 31,000 people leave for what is now Mali
-- **year 293,669 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 116,000 die
-- **year 293,670 of the people** 🏛️ Planned cities with drains and standard weights rise along the Indus
-- **year 293,676 of the people** ☠️ Disease follows famine and flight in what is now Australia and spreads to its neighbours: about 36,000 die
-- **year 293,695 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 68,000 die
-- **year 293,696 of the people** 🌫️ A thin spot opens in what is now Algeria, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
-- **year 293,696 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 85,000 die
-- **year 293,700 of the people** 🔺 The Great Pyramid of Giza is completed
-- **year 293,705 of the people** 🌟 For some weeks a light with no source hangs over what is now Iran: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,709 of the people** 🥀 Famine in what is now Pakistan: about 64,000 die. About 62,000 people leave for what is now Tajikistan
-- **year 293,709 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 261,000 die
-- **year 293,709 of the people** 🥀 Famine in what is now Iran: about 34,000 die. About 31,000 people leave for what is now Kuwait
-- **year 293,714 of the people** 🥀 Famine in what is now Algeria: about 34,000 die. About 27,000 people leave for what is now Portugal
-- **year 293,714 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 134,000 die
-- **year 293,721 of the people** 🧟 In what is now Algeria some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 293,739 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 108,000 die
-- **year 293,750 of the people** 🥀 Famine in what is now Iran: about 56,000 die. About 42,000 people leave for what is now Pakistan
-- **year 293,750 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 184,000 die
-- **year 293,752 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 54,000 die
-- **year 293,791 of the people** 🐋 Fishers off what is now Uruguay see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,830 of the people** 🥀 Famine in what is now Sudan: about 22,000 die. About 28,000 people leave for what is now Uganda
-- **year 293,830 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 121,000 die
-- **year 293,830 of the people** 🥀 Famine in what is now Algeria: about 20,000 die. About 23,000 people leave for what is now Portugal
-- **year 293,833 of the people** 🥀 Famine in what is now Iran: about 59,000 die. About 60,000 people leave for what is now Armenia
-- **year 293,833 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 182,000 die
-- **year 293,834 of the people** 🥀 Famine in what is now Sudan: about 41,000 die. About 29,000 people leave for what is now Libya
-- **year 293,849 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 51,000 die
-- **year 293,851 of the people** 🥀 Famine in what is now India: about 99,000 die. About 127,000 people leave for what is now Nepal
-- **year 293,855 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,856 of the people** 🧟 In what is now Russia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 293,884 of the people** 🌫️ A thin spot opens in what is now Algeria, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 73% of normal
-- **year 293,896 of the people** 🌊 A titan surfaces off what is now Portugal and the sea comes in over the coast: about 700 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,915 of the people** 🥀 Famine in what is now Sudan: about 34,000 die. About 29,000 people leave for what is now Chad
-- **year 293,915 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 143,000 die
-- **year 293,917 of the people** 🐋 Fishers off what is now Denmark see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,942 of the people** 🥀 Famine in what is now Pakistan: about 49,000 die. About 67,000 people leave for what is now Nepal
-- **year 293,942 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 322,000 die
-- **year 293,942 of the people** 🥀 Famine in what is now Iran: about 26,000 die. About 43,000 people leave for what is now Armenia
-- **year 293,959 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 78,000 die
-- **year 293,968 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 87,000 die
-- **year 293,975 of the people** 🥀 Famine in what is now Algeria: about 26,000 die. About 37,000 people leave for what is now Mali
-- **year 293,983 of the people** 🧟 In what is now Egypt some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 293,993 of the people** 🥀 Famine in what is now Sudan: about 19,000 die. About 28,000 people leave for what is now Ethiopia
-- **year 293,996 of the people** 🥀 Famine in what is now India: about 109,000 die. About 140,000 people leave for what is now Nepal
-- **year 293,996 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 405,000 die
-- **year 294,001 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 84,000 die
-- **year 294,024 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 86,000 die
-- **year 294,028 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 53,000 die
-- **year 294,029 of the people** 🌟 For some weeks a light with no source hangs over what is now Algeria: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,037 of the people** 🐋 A ship out of what is now Serbia does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,046 of the people** 🥀 Famine in what is now Sudan: about 16,000 die. About 21,000 people leave for what is now Egypt
-- **year 294,046 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 109,000 die
-- **year 294,060 of the people** 🌫️ A thin spot opens in what is now Egypt, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 87% of normal
-- **year 294,077 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 78,000 die
-- **year 294,078 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 431,000 die
-- **year 294,097 of the people** 🥀 Famine in what is now Algeria: about 22,000 die. About 34,000 people leave for what is now Spain
-- **year 294,097 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 114,000 die
-- **year 294,098 of the people** 🥀 Famine in what is now Sudan: about 15,000 die. About 25,000 people leave for what is now Egypt
-- **year 294,134 of the people** 🧟 In what is now Russia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,139 of the people** 🥀 Famine in what is now Sudan: about 32,000 die. About 45,000 people leave for what is now Ethiopia
-- **year 294,139 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 114,000 die
-- **year 294,157 of the people** 🐋 Fishers off what is now Netherlands see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,167 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 94,000 die
-- **year 294,168 of the people** 🥀 Famine in what is now Iran: about 17,000 die. About 23,000 people leave for what is now Uzbekistan
-- **year 294,168 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 152,000 die
-- **year 294,182 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 116,000 die
-- **year 294,186 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,214 of the people** 🌫️ A thin spot opens in what is now Algeria, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 87% of normal
-- **year 294,217 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 56,000 die
-- **year 294,218 of the people** 🥀 Famine in what is now Algeria: about 18,000 die. About 32,000 people leave for what is now Portugal
-- **year 294,218 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 95,000 die
-- **year 294,229 of the people** 🥀 Famine in what is now Sudan: about 17,000 die. About 26,000 people leave for what is now Egypt
-- **year 294,251 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 41,000 die
-- **year 294,278 of the people** 🥀 Famine in what is now Iran: about 17,000 die. About 36,000 people leave for what is now Kuwait
-- **year 294,278 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 147,000 die
-- **year 294,294 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 75,000 die
-- **year 294,306 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 79,000 die
-- **year 294,317 of the people** 🥀 Famine in what is now Sudan: about 17,000 die. About 27,000 people leave for what is now Ethiopia
-- **year 294,317 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 118,000 die
-- **year 294,321 of the people** 🐋 A ship out of what is now Burundi does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,330 of the people** 🥀 Famine in what is now Iran: about 43,000 die. About 26,000 people leave for what is now Uzbekistan
-- **year 294,330 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 306,000 die
-- **year 294,339 of the people** 🌟 For some weeks a light with no source hangs over what is now Sudan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,346 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 48,000 die
-- **year 294,349 of the people** 🌊 A titan surfaces off what is now Norway and the sea comes in over the coast: about 350 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 294,363 of the people** 🥀 Famine in what is now Russia: about 67,000 die. About 107,000 people leave for what is now Kyrgyzstan
-- **year 294,363 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 127,000 die
-- **year 294,377 of the people** 🧟 In what is now China some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,429 of the people** 🏛️ Bronze-working kingdoms on the Yellow River (the Shang), and the first Chinese writing
-- **year 294,435 of the people** 🥀 Famine in what is now Algeria: about 23,000 die. About 41,000 people leave for what is now Morocco
-- **year 294,435 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 102,000 die
-- **year 294,452 of the people** 🥀 Famine in what is now Sudan: about 46,000 die. About 55,000 people leave for what is now Chad
-- **year 294,454 of the people** 🥀 Famine in what is now Algeria: about 29,000 die. About 23,000 people leave for what is now Tunisia
-- **year 294,454 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 105,000 die
-- **year 294,466 of the people** 🌊 A titan surfaces off what is now Zambia and the sea comes in over the coast: about 600 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 294,469 of the people** 🐋 A ship out of what is now Azerbaijan does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,469 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 116,000 die
-- **year 294,481 of the people** 🌫️ A thin spot opens in what is now Egypt, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 117% of normal
-- **year 294,499 of the people** 🌟 For some weeks a light with no source hangs over what is now Japan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,501 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 182,000 die
-- **year 294,503 of the people** 🌊 A titan surfaces off what is now Mexico and the sea comes in over the coast: about 2,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 294,503 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 128,000 die
-- **year 294,521 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 132,000 die
-- **year 294,521 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 25,000 die
-- **year 294,536 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 146,000 die
-- **year 294,547 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 113,000 die
-- **year 294,570 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 107,000 die
-- **year 294,578 of the people** 🥀 Famine in what is now China: about 331,000 die. About 306,000 people leave for what is now Myanmar
-- **year 294,579 of the people** 🥀 Famine in what is now Iran: about 18,000 die. About 27,000 people leave for what is now Afghanistan
-- **year 294,579 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 185,000 die
-- **year 294,593 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 149,000 die
-- **year 294,603 of the people** 🥀 Famine in what is now India: about 270,000 die. About 309,000 people leave for what is now Bhutan
-- **year 294,605 of the people** 🥀 Famine in what is now Pakistan: about 45,000 die. About 44,000 people leave for what is now Afghanistan
-- **year 294,606 of the people** 🥀 Famine in what is now Iran: about 52,000 die. About 109,000 people leave for what is now Kuwait
-- **year 294,608 of the people** 🐋 Fishers off what is now Oman see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,608 of the people** ⚔️ War: Chief Dorshe of the state centred on what is now Pakistan takes what is now Afghanistan, ending the state there. About 131,000 die
-- **year 294,609 of the people** ✊ What is now Afghanistan breaks away from the state centred on what is now Pakistan
-- **year 294,617 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 68,000 die
-- **year 294,645 of the people** 🥀 Famine in what is now Russia: about 70,000 die. About 71,000 people leave for what is now Kyrgyzstan
-- **year 294,645 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 201,000 die
-- **year 294,659 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 141,000 die
-- **year 294,664 of the people** ⚔️ War: Chief Ritu of the state centred on what is now Pakistan takes what is now Afghanistan, ending the state there. About 109,000 die
-- **year 294,664 of the people** ☠️ Disease follows war in what is now Afghanistan and spreads to its neighbours: about 148,000 die
-- **year 294,681 of the people** 🌫️ A thin spot opens in what is now China, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 75% of normal
-- **year 294,694 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 146,000 die
-- **year 294,697 of the people** 🥀 Famine in what is now Iran: about 18,000 die. About 39,000 people leave for what is now Armenia
-- **year 294,697 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 235,000 die
-- **year 294,713 of the people** 🌟 For some weeks a light with no source hangs over what is now Japan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,722 of the people** 🧟 In what is now China some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 294,733 of the people** ⚒️ Iron-working spreads from Anatolia. Tools and weapons become cheap
-- **year 294,733 of the people** 🗿 The first cities of the Americas (the Olmec in Mexico; Caral in Peru is older still)
-- **year 294,734 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 287,000 die
-- **year 294,747 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 74,000 die
-- **year 294,765 of the people** 🐋 Fishers off what is now El Salvador see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,775 of the people** 🥀 Famine in what is now India: about 663,000 die. About 607,000 people leave for what is now Bangladesh
-- **year 294,775 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 1.2 million die
-- **year 294,787 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 190,000 die
-- **year 294,802 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 162,000 die
-- **year 294,822 of the people** ⚔️ War: Queen Dorye of the kingdom centred on what is now Japan takes what is now South Korea, ending the state there. About 71,000 die
-- **year 294,844 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 128,000 die
-- **year 294,846 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 146,000 die
-- **year 294,846 of the people** 🔤 The Phoenician alphabet: two dozen letters anyone can learn. Greek, Latin, Hebrew and Arabic scripts descend from it
-- **year 294,849 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 268,000 die
-- **year 294,868 of the people** 🧟 In what is now Egypt some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,883 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 209,000 die
-- **year 294,886 of the people** 🥀 Famine in what is now Russia: about 137,000 die. About 80,000 people leave for what is now Kyrgyzstan
-- **year 294,888 of the people** 👑 Emperor Raan of the empire centred on what is now Egypt dies at 66, after 38 years. Empress Tuhar succeeds: nerve 8; much ambition, much mercy; war 4, rule 3, craft 1, mana 1
-- **year 294,893 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 177,000 die
-- **year 294,894 of the people** 🌟 For some weeks a light with no source hangs over what is now Japan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,919 of the people** ⚔️ War: Queen Modor of the kingdom centred on what is now India takes what is now Bangladesh from the state centred on what is now Bhutan. About 366,000 die
-- **year 294,919 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 402,000 die
-- **year 294,920 of the people** ✊ What is now Bangladesh breaks away from the kingdom centred on what is now India
-- **year 294,923 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 110,000 die
-- **year 294,932 of the people** 🐋 A ship out of what is now Cuba does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,933 of the people** 👑 Empress Tuhar of the empire centred on what is now Egypt dies at 65, after 45 years. Empress Modor succeeds: nerve 7; much ambition; war 5, rule 6, craft 4, mana 1
-- **year 294,937 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 191,000 die
-- **year 294,940 of the people** 🌫️ A thin spot opens in what is now Russia, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 60% of normal
-- **year 294,940 of the people** 🥀 Famine in what is now Russia: about 108,000 die. About 137,000 people leave for what is now Mongolia
-- **year 294,940 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 367,000 die
-- **year 294,954 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 53,000 die
-- **year 294,958 of the people** 👑 Empress Kamo of the empire centred on what is now Poland dies at 56, after 26 years. Emperor Veim succeeds: nerve 7; much caution, little stubborn; war 4, rule 5, craft 4
-- **year 294,970 of the people** 👑 Empress Modor of the empire centred on what is now Egypt dies at 61, after 37 years. Emperor Anni succeeds: nerve 9; much ambition; war 4, rule 3, craft 4, mana 1
-- **year 294,979 of the people** 🤝 The kingdom centred on what is now India and the kingdom centred on what is now Japan ally against the kingdom centred on what is now China
-- **year 294,982 of the people** 👑 Emperor Veim of the empire centred on what is now Poland dies at 50, after 24 years. Emperor Saim succeeds: nerve 8; much ambition; war 5, rule 3, craft 4
-- **year 294,993 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 184,000 die
-- **year 294,996 of the people** 👑 Emperor Anni of the empire centred on what is now Egypt dies at 57, after 26 years. Emperor Anve succeeds: nerve 7; much ambition, little stubborn; war 3, rule 2, craft 4, mana 1
-- **year 295,004 of the people** ⚔️ War: Queen Luel of the kingdom centred on what is now India takes what is now Bangladesh, ending the state there. About 514,000 die
-- **year 295,004 of the people** ☠️ Disease follows war in what is now Bangladesh and spreads to its neighbours: about 675,000 die
-- **year 295,005 of the people** 🥀 Famine in what is now Pakistan: about 47,000 die. About 111,000 people leave for what is now Tajikistan
-- **year 295,005 of the people** ✊ What is now Bangladesh breaks away from the kingdom centred on what is now India
-- **year 295,006 of the people** 🥀 Famine in what is now India: about 249,000 die. About 443,000 people leave for what is now Bhutan
-- **year 295,008 of the people** 🧟 In what is now India some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,014 of the people** 👑 Emperor Saim of the empire centred on what is now Poland dies at 56, after 32 years. Empress Raim succeeds: nerve 8; much ambition, much caution, little stubborn; war 4, rule 1, craft 2
-- **year 295,021 of the people** 👑 Emperor Koba of the empire centred on what is now Guatemala dies at 74, after 51 years. Emperor Imve succeeds: nerve 9; much ambition, little caution, little stubborn; war 6, rule 3, craft 3, mana 2
-- **year 295,025 of the people** 👑 Emperor Anve of the empire centred on what is now Egypt dies at 60, after 29 years. Empress Bador succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 4, rule 2, craft 4, mana 1
-- **year 295,042 of the people** 👑 Emperor Imve of the empire centred on what is now Guatemala dies at 50, after 21 years. Emperor Luim succeeds: nerve 9; much ambition, much caution, little stubborn; war 5, rule 3, craft 3, mana 2
-- **year 295,046 of the people** 👑 Empress Raim of the empire centred on what is now Poland dies at 66, after 32 years. Empress Rian succeeds: nerve 7; much ambition, little mercy, little stubborn; war 3, rule 1, craft 2
-- **year 295,047 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the state centred on what is now China
-- **year 295,050 of the people** ⚔️ War: Queen Baim of the kingdom centred on what is now India takes what is now Bangladesh, ending the state there. About 289,000 die
-- **year 295,051 of the people** 👑 Empress Bador of the empire centred on what is now Egypt dies at 55, after 26 years. Emperor Riten succeeds: nerve 9; much ambition, little mercy; war 3, rule 6, craft 2, mana 1
-- **year 295,052 of the people** 🐋 A ship out of what is now Papua New Guinea does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 295,053 of the people** 🌟 For some weeks a light with no source hangs over what is now India: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,054 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 271,000 die
-- **year 295,054 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 597,000 die
-- **year 295,054 of the people** ⚔️ War: Emperor Riten of the empire centred on what is now Egypt takes what is now Sudan, ending the state there. About 232,000 die
-- **year 295,059 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 103,000 die
-- **year 295,063 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 188,000 die
-- **year 295,063 of the people** 🏚️ The kingdom centred on what is now Brazil collapses into 4 separate lands
-- **year 295,069 of the people** 👑 Empress Rian of the empire centred on what is now Poland dies at 51, after 23 years. Emperor Elri succeeds: nerve 7; much ambition, little mercy, much honour; war 5, rule 3, craft 4
-- **year 295,075 of the people** 👑 Emperor Luim of the empire centred on what is now Guatemala dies at 58, after 33 years. Empress Rini succeeds: nerve 8; much ambition, much caution, little stubborn; war 3, rule 3, craft 4, mana 2
-- **year 295,098 of the people** 👑 Emperor Elri of the empire centred on what is now Poland dies at 50, after 29 years. Emperor Raye succeeds: nerve 9; much ambition, much caution, much honour; war 4, rule 4, craft 4
-- **year 295,102 of the people** 👑 Empress Rini of the empire centred on what is now Guatemala dies at 52, after 27 years. Emperor Momo succeeds: nerve 7; an even temper; war 3, rule 0, craft 1, mana 2
-- **year 295,104 of the people** 👑 Emperor Riten of the empire centred on what is now Egypt dies at 74, after 53 years. Emperor Ossa succeeds: nerve 7; much ambition, little mercy, little honour; war 3, rule 5, craft 3, mana 1
-- **year 295,110 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 225,000 die
-- **year 295,113 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 172,000 die
-- **year 295,128 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 320,000 die
-- **year 295,129 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 170,000 die
-- **year 295,135 of the people** 👑 Emperor Raye of the empire centred on what is now Poland dies at 57, after 37 years. Empress Koel succeeds: nerve 9; much ambition; war 3, rule 1, craft 2
-- **year 295,140 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 82,000 die
-- **year 295,143 of the people** 👑 Emperor Ossa of the empire centred on what is now Egypt dies at 62, after 39 years. Emperor Imye succeeds: nerve 8; much ambition; war 0, rule 4, craft 3, mana 1
-- **year 295,148 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 145,000 die
-- **year 295,149 of the people** 👑 Emperor Tuni of the empire centred on what is now Germany dies at 80, after 58 years. Empress Kori succeeds: nerve 9; much ambition; war 6, rule 4, craft 4
-- **year 295,154 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 268,000 die
-- **year 295,165 of the people** 🌫️ A thin spot opens in what is now Pakistan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 94% of normal
-- **year 295,169 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 374,000 die
-- **year 295,170 of the people** 👑 Empress Koel of the empire centred on what is now Poland dies at 62, after 35 years. Empress Sheel succeeds: nerve 6; much ambition, little mercy; war 3, rule 3, craft 2
-- **year 295,171 of the people** 👑 Emperor Imye of the empire centred on what is now Egypt dies at 55, after 28 years. Emperor Dorlu succeeds: nerve 9; much ambition; war 6, rule 3, craft 2, mana 1
-- **year 295,178 of the people** 👑 Empress Kori of the empire centred on what is now Germany dies at 60, after 29 years. Emperor Tusa succeeds: nerve 8; much ambition; war 4, rule 6, craft 4
-- **year 295,189 of the people** 🎭 Emperor Dorlu of the empire centred on what is now Egypt chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 295,189 of the people** 👑 Empress Sheel of the empire centred on what is now Poland dies at 50, after 19 years. Empress Harka succeeds: nerve 8; much ambition, little mercy; war 2, rule 6, craft 4
-- **year 295,202 of the people** 👑 Emperor Dorlu of the empire centred on what is now Egypt dies at 54, after 31 years. Emperor Rilu succeeds: nerve 9; much ambition, little honour; war 3, rule 1, craft 1, mana 1
-- **year 295,202 of the people** 👑 Emperor Tusa of the empire centred on what is now Germany dies at 52, after 24 years. Empress Tenten succeeds: nerve 9; much ambition, much honour; war 2, rule 3, craft 6
-- **year 295,204 of the people** 🤝 The kingdom centred on what is now India and the kingdom centred on what is now Japan ally against the state centred on what is now China
-- **year 295,208 of the people** 👑 Empress Tenri of the empire centred on what is now Nigeria dies at 61, after 34 years. Empress Nian succeeds: nerve 7; much ambition, much mercy; war 4, rule 2, craft 5, mana 1
-- **year 295,209 of the people** 👑 Emperor Rilu of the empire centred on what is now Egypt dies at 41, after 7 years. Empress Ludor succeeds: nerve 8; much ambition, little stubborn; war 5, rule 1, craft 1, mana 1
-- **year 295,211 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 143,000 die
-- **year 295,224 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,224 of the people** 👑 Empress Harka of the empire centred on what is now Poland dies at 67, after 35 years. Emperor Niye succeeds: nerve 7; much ambition, little mercy, little honour, much stubborn; war 3, rule 3, craft 2
-- **year 295,230 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 159,000 die
-- **year 295,233 of the people** 🥀 Famine in what is now Bangladesh: about 85,000 die. About 97,000 people leave for what is now Laos
-- **year 295,233 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 724,000 die
-- **year 295,235 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the state centred on what is now China
-- **year 295,236 of the people** 👑 Empress Tenten of the empire centred on what is now Germany dies at 60, after 34 years. Emperor Shelu succeeds: nerve 8; much ambition, little stubborn; war 4, rule 3, craft 4
-- **year 295,239 of the people** 🧟 In what is now China some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 295,239 of the people** 👑 Empress Nian of the empire centred on what is now Nigeria dies at 51, after 31 years. Empress Rira succeeds: nerve 7; an even temper; war 5, rule 2, craft 1, mana 1
-- **year 295,244 of the people** 👑 Empress Ludor of the empire centred on what is now Egypt dies at 59, after 35 years. Emperor Tulu succeeds: nerve 9; much ambition, little caution, little mercy, little honour, little stubborn; war 6, rule 5, craft 4, mana 1
-- **year 295,246 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 39,000 die
-- **year 295,249 of the people** 👑 Emperor Niye of the empire centred on what is now Poland dies at 56, after 25 years. Empress Anshe succeeds: nerve 8; much ambition, little mercy, little honour; war 5, rule 3, craft 1
-- **year 295,253 of the people** 👑 Empress Kari of the empire centred on what is now Spain dies at 59, after 37 years. Emperor Veye succeeds: nerve 9; much ambition, little mercy; war 2, rule 3, craft 3
-- **year 295,254 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 218,000 die
-- **year 295,256 of the people** 🥀 Famine in what is now Japan: about 72,000 die. About 94,000 people leave for what is now Taiwan
-- **year 295,262 of the people** 📜 Within a few centuries, in separate lands: Confucius, the Buddha, the Hebrew prophets, the Greek philosophers
-- **year 295,269 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 175,000 die
-- **year 295,269 of the people** ⚔️ War: Queen Kako of the kingdom centred on what is now Algeria takes what is now Morocco from the state centred on what is now Western Sahara. About 94,000 die
-- **year 295,273 of the people** 👑 Empress Rira of the empire centred on what is now Nigeria dies at 55, after 34 years. Emperor Tenko succeeds: nerve 7; much ambition, little caution, much mercy; war 3, rule 2, craft 3, mana 1
-- **year 295,277 of the people** 👑 Emperor Veye of the empire centred on what is now Spain dies at 52, after 24 years. Empress Koten succeeds: nerve 7; little caution, little stubborn; war 5, rule 3, craft 4
-- **year 295,285 of the people** 👑 Emperor Tulu of the empire centred on what is now Egypt dies at 69, after 41 years. Empress Rador succeeds: nerve 10; much ambition, little caution, little honour, little stubborn; war 4, rule 2, craft 3, mana 1
-- **year 295,286 of the people** 🐋 A ship out of what is now Jamaica does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 295,286 of the people** 🥀 Famine in what is now India: about 507,000 die. About 517,000 people leave for what is now Nepal
-- **year 295,286 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 1.4 million die
-- **year 295,288 of the people** 🥀 Famine in what is now Russia: about 117,000 die. About 192,000 people leave for what is now Kyrgyzstan
-- **year 295,288 of the people** ☠️ Disease follows famine and flight in what is now Russia and spreads to its neighbours: about 283,000 die
-- **year 295,288 of the people** 🏚️ The empire centred on what is now Poland collapses into 9 separate lands
-- **year 295,292 of the people** ⚔️ War: Queen Saye of the kingdom centred on what is now India takes what is now Pakistan from the kingdom centred on what is now Afghanistan. About 1.3 million die
-- **year 295,295 of the people** 🥀 Famine in what is now Pakistan: about 105,000 die. About 204,000 people leave for what is now Iran
-- **year 295,295 of the people** ✊ What is now Pakistan breaks away from the kingdom centred on what is now India
-- **year 295,300 of the people** 👑 Emperor Tenko of the empire centred on what is now Nigeria dies at 54, after 27 years. Emperor Balu succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 5, mana 1
-- **year 295,301 of the people** 👑 Empress Rador of the empire centred on what is now Egypt dies at 49, after 16 years. Emperor Tenhar succeeds: nerve 10; much ambition, little caution, little stubborn; war 6, rule 4, craft 1, mana 1
-- **year 295,302 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 300,000 die
-- **year 295,306 of the people** 👑 Emperor Tuel of the empire centred on what is now Germany dies at 68, after 38 years. Empress Ansa succeeds: nerve 8; much ambition, little caution, little mercy; war 3, rule 5, craft 2
-- **year 295,316 of the people** 👑 Empress Osri of the empire centred on what is now Algeria dies at 55, after 25 years. Emperor Veri succeeds: nerve 9; much ambition, little stubborn; war 4, rule 4, craft 3
-- **year 295,325 of the people** 👑 Emperor Tenhar of the empire centred on what is now Egypt dies at 44, after 24 years. Empress Samo succeeds: nerve 7; much ambition, little caution, little mercy; war 7, rule 2, craft 5, mana 1
-- **year 295,325 of the people** 🎭 Empress Samo of the empire centred on what is now Egypt chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 295,326 of the people** 👑 Empress Ansa of the empire centred on what is now Germany dies at 47, after 20 years. Emperor Riba succeeds: nerve 9; much ambition, little mercy; war 6, rule 4, craft 4
-- **year 295,327 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 52,000 die
-- **year 295,330 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 124,000 die
-- **year 295,332 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 315,000 die
-- **year 295,332 of the people** 👑 Emperor Veel of the empire centred on what is now Spain dies at 55, after 29 years. Empress Tenmo succeeds: nerve 5; little caution; war 5, rule 2, craft 4
-- **year 295,338 of the people** 👑 Emperor Veri of the empire centred on what is now Algeria dies at 44, after 22 years. Empress Bashe succeeds: nerve 8; little caution, little stubborn; war 3, rule 5, craft 6
-- **year 295,341 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 447,000 die
-- **year 295,347 of the people** 👑 Empress Samo of the empire centred on what is now Egypt dies at 54, after 22 years. Empress Dortu succeeds: nerve 9; much ambition; war 4, rule 2, craft 5, mana 1
-- **year 295,349 of the people** 🥀 Famine in what is now United States: about 26,000 die. About 48,000 people leave for what is now Mexico
-- **year 295,349 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 129,000 die
-- **year 295,355 of the people** 🤝 The kingdom centred on what is now Japan and the kingdom centred on what is now India ally against the state centred on what is now China
-- **year 295,362 of the people** 👑 Emperor Riba of the empire centred on what is now Germany dies at 61, after 36 years. Empress Tushe succeeds: nerve 9; little mercy; war 4, rule 5, craft 2
-- **year 295,362 of the people** 👑 Empress Tenmo of the empire centred on what is now Spain dies at 59, after 30 years. Emperor Vesa succeeds: nerve 8; much ambition, little caution; war 3, rule 3, craft 2
-- **year 295,366 of the people** 👑 Empress Raye of the empire centred on what is now Nigeria dies at 57, after 23 years. Empress Rael succeeds: nerve 10; much ambition, little caution; war 4, rule 4, craft 3, mana 1
-- **year 295,369 of the people** 👑 Empress Bashe of the empire centred on what is now Algeria dies at 58, after 31 years. Empress Moim succeeds: nerve 9; much ambition, little caution, little stubborn; war 5, rule 5, craft 5
-- **year 295,382 of the people** 🌟 For some weeks a light with no source hangs over what is now Japan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,388 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 249,000 die
-- **year 295,390 of the people** 🤝 The state centred on what is now Russia and the kingdom centred on what is now India ally against the state centred on what is now China
-- **year 295,394 of the people** 👑 Empress Dortu of the empire centred on what is now Egypt dies at 75, after 47 years. Emperor Moba succeeds: nerve 10; much ambition, little caution; war 6, rule 4, craft 3, mana 1
-- **year 295,398 of the people** 👑 Empress Tushe of the empire centred on what is now Germany dies at 61, after 36 years. Emperor Yeshe succeeds: nerve 9; little caution, little mercy, little honour, little stubborn; war 1, rule 5, craft 3
-- **year 295,398 of the people** 👑 Emperor Vesa of the empire centred on what is now Spain dies at 57, after 36 years. Empress Luko succeeds: nerve 5; much ambition; war 3, rule 5, craft 0
-- **year 295,404 of the people** 🧟 In what is now Egypt some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,405 of the people** 👑 Empress Rael of the empire centred on what is now Nigeria dies at 63, after 39 years. Empress Moim succeeds: nerve 9; much ambition, little caution; war 4, rule 4, craft 3, mana 1
-- **year 295,406 of the people** 👑 Empress Moim of the empire centred on what is now Algeria dies at 64, after 37 years. Emperor Kasa succeeds: nerve 7; little caution; war 2, rule 4, craft 3
-- **year 295,407 of the people** ⚔️ War: Queen Rishe of the kingdom centred on what is now India takes what is now Pakistan from the state centred on what is now Afghanistan. About 911,000 die
-- **year 295,407 of the people** ☠️ Disease follows war in what is now Pakistan and spreads to its neighbours: about 1.2 million die
-- **year 295,408 of the people** 🥀 Famine in what is now Pakistan: about 142,000 die. About 88,000 people leave for what is now India
-- **year 295,409 of the people** 🐋 Fishers off what is now Latvia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,409 of the people** 👑 Emperor Yeshe of the empire centred on what is now Germany dies at 45, after 11 years. Emperor Harni succeeds: nerve 8; little caution, little mercy, little stubborn; war 0, rule 2, craft 5
-- **year 295,410 of the people** 🎭 Emperor Moba of the empire centred on what is now Egypt chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 295,411 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 245,000 die
-- **year 295,413 of the people** 🥀 Famine in what is now Russia: about 125,000 die. About 153,000 people leave for what is now Mongolia
-- **year 295,416 of the people** 🌊 A titan surfaces off what is now South Korea and the sea comes in over the coast: about 12,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,431 of the people** 👑 Emperor Kasa of the empire centred on what is now Algeria dies at 49, after 25 years. Empress Raten succeeds: nerve 8; little caution, much honour, little stubborn; war 1, rule 4, craft 4
-- **year 295,434 of the people** 👑 Emperor Moba of the empire centred on what is now Egypt dies at 61, after 40 years. Emperor Saba succeeds: nerve 7; much ambition, little mercy; war 4, rule 6, craft 2, mana 1
-- **year 295,434 of the people** 🎭 Emperor Saba of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 295,437 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 178,000 die
-- **year 295,438 of the people** 👑 Emperor Harni of the empire centred on what is now Germany dies at 51, after 29 years. Emperor Yeka succeeds: nerve 7; little mercy; war 5, rule 1, craft 4
-- **year 295,438 of the people** 👑 Empress Luko of the empire centred on what is now Spain dies at 67, after 40 years. Empress Salu succeeds: nerve 9; an even temper; war 5, rule 6, craft 3
-- **year 295,446 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 72,000 die
-- **year 295,447 of the people** 👑 Empress Moim of the empire centred on what is now Nigeria dies at 72, after 42 years. Emperor Iman succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 3, mana 1
-- **year 295,456 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 303,000 die
-- **year 295,457 of the people** 🥀 Famine in what is now United States: about 51,000 die. About 52,000 people leave for what is now Mexico
-- **year 295,457 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 208,000 die
-- **year 295,457 of the people** 👑 Empress Tenve of the empire centred on what is now Guatemala dies at 49, after 23 years. Emperor Kamo succeeds: nerve 6; little ambition; war 4, rule 4, craft 4, mana 2
-- **year 295,459 of the people** 👑 Emperor Koshe of the empire centred on what is now United Kingdom dies at 41, after 17 years. Emperor Imshe succeeds: nerve 6; much ambition, little mercy, much honour; war 6, rule 4, craft 3
-- **year 295,461 of the people** 👑 Empress Raten of the empire centred on what is now Algeria dies at 51, after 30 years. Emperor Luve succeeds: nerve 9; little caution, little mercy, much honour; war 3, rule 2, craft 2
-- **year 295,473 of the people** 👑 Emperor Yeka of the empire centred on what is now Germany dies at 64, after 35 years. Empress Vedor succeeds: nerve 10; much ambition, little mercy; war 5, rule 4, craft 2
-- **year 295,475 of the people** 🏯 China is unified under one emperor (the Qin, then the Han)
-- **year 295,478 of the people** 👑 Emperor Oslu of the empire centred on what is now India dies at 84, after 59 years. Empress Nidor succeeds: nerve 10; little caution, much honour; war 3, rule 5, craft 1
-- **year 295,482 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 146,000 die
-- **year 295,485 of the people** 👑 Emperor Saba of the empire centred on what is now Egypt dies at 72, after 51 years. Emperor Sheba succeeds: nerve 9; much ambition; war 3, rule 5, craft 2, mana 1
-- **year 295,490 of the people** 👑 Empress Salu of the empire centred on what is now Spain dies at 73, after 52 years. Empress Eltu succeeds: nerve 10; much ambition; war 3, rule 3, craft 4
-- **year 295,498 of the people** 🌫️ A thin spot opens in what is now Egypt, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 131% of normal
-- **year 295,499 of the people** 👑 Emperor Iman of the empire centred on what is now Nigeria dies at 73, after 52 years. Empress Anri succeeds: nerve 10; much ambition, little caution; war 5, rule 1, craft 1, mana 1
-- **year 295,503 of the people** 🌊 A titan surfaces off what is now Haiti and the sea comes in over the coast: about 300 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,505 of the people** 👑 Emperor Kamo of the empire centred on what is now Guatemala dies at 76, after 48 years. Empress Harra succeeds: nerve 9; little mercy, little honour; war 3, rule 4, craft 3, mana 2
-- **year 295,509 of the people** 👑 Emperor Luve of the empire centred on what is now Algeria dies at 73, after 48 years. Empress Saka succeeds: nerve 8; little stubborn; war 3, rule 5, craft 0
-- **year 295,510 of the people** 👑 Emperor Imshe of the empire centred on what is now United Kingdom dies at 77, after 51 years. Empress Luve succeeds: nerve 8; much ambition, little mercy; war 2, rule 3, craft 3
-- **year 295,511 of the people** 🥀 Famine in what is now Pakistan: about 78,000 die. About 117,000 people leave for what is now Uzbekistan
-- **year 295,511 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.0 million die
-- **year 295,511 of the people** 👑 Empress Nidor of the empire centred on what is now India dies at 62, after 33 years. Empress Kari succeeds: nerve 7; much ambition, little caution; war 3, rule 3, craft 3
-- **year 295,511 of the people** 🎭 Empress Kari of the empire centred on what is now India chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
-- **year 295,513 of the people** ⚔️ War: Emperor Sheba of the empire centred on what is now Egypt takes what is now Saudi Arabia from the state centred on what is now Somalia. About 287,000 die
-- **year 295,513 of the people** ☠️ Disease follows war in what is now Saudi Arabia and spreads to its neighbours: about 361,000 die
-- **year 295,515 of the people** ✊ What is now Saudi Arabia breaks away from the empire centred on what is now Egypt
-- **year 295,517 of the people** 🤝 The kingdom centred on what is now Japan and the empire centred on what is now India ally against the state centred on what is now China
-- **year 295,523 of the people** 👑 Empress Vedor of the empire centred on what is now Germany dies at 72, after 50 years. Emperor Elve succeeds: nerve 8; much ambition, little mercy, little honour; war 5, rule 3, craft 2
-- **year 295,526 of the people** 👑 Empress Eltu of the empire centred on what is now Spain dies at 58, after 36 years. Emperor Moye succeeds: nerve 10; much ambition, little honour; war 4, rule 3, craft 2
-- **year 295,531 of the people** 👑 Emperor Sheba of the empire centred on what is now Egypt dies at 77, after 46 years. Empress Mohar succeeds: nerve 7; much ambition, little mercy; war 4, rule 5, craft 2, mana 1
-- **year 295,531 of the people** 🎭 Empress Mohar of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 295,533 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,534 of the people** 👑 Empress Harra of the empire centred on what is now Guatemala dies at 52, after 29 years. Emperor Rari succeeds: nerve 7; much ambition, much honour; war 5, rule 2, craft 4, mana 2
-- **year 295,538 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 264,000 die
-- **year 295,545 of the people** 🐋 Fishers off what is now Benin see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,545 of the people** 👑 Emperor Elve of the empire centred on what is now Germany dies at 55, after 22 years. Empress Anko succeeds: nerve 9; much ambition; war 6, rule 2, craft 3
-- **year 295,547 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 156,000 die
-- **year 295,548 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 404,000 die
-- **year 295,548 of the people** 👑 Empress Anri of the empire centred on what is now Nigeria dies at 71, after 49 years. Empress Tenri succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 5, mana 1
-- **year 295,550 of the people** 🧟 In what is now Egypt some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
-- **year 295,550 of the people** 👑 Empress Mohar of the empire centred on what is now Egypt dies at 52, after 19 years. Emperor Yeye succeeds: nerve 9; much ambition; war 4, rule 7, craft 4, mana 1
-- **year 295,551 of the people** 👑 Empress Luri of the empire centred on what is now Tanzania dies at 63, after 33 years. Emperor Tuos succeeds: nerve 8; little honour; war 4, rule 1, craft 2, mana 2
-- **year 295,554 of the people** 👑 Emperor Moye of the empire centred on what is now Spain dies at 48, after 28 years. Empress Dorka succeeds: nerve 7; much ambition, little caution; war 4, rule 3, craft 1
-- **year 295,555 of the people** 👑 Empress Saka of the empire centred on what is now Algeria dies at 77, after 46 years. Empress Yeka succeeds: nerve 9; much ambition, little stubborn; war 4, rule 7, craft 3
-- **year 295,558 of the people** 👑 Emperor Rari of the empire centred on what is now Guatemala dies at 49, after 24 years. Empress Imim succeeds: nerve 9; little stubborn; war 4, rule 2, craft 3, mana 2
-- **year 295,559 of the people** 👑 Empress Kari of the empire centred on what is now India dies at 76, after 48 years. Empress Imba succeeds: nerve 6; much ambition, little caution; war 4, rule 5, craft 2
-- **year 295,559 of the people** 🎭 Empress Imba of the empire centred on what is now India chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 295,572 of the people** 👑 Empress Anko of the empire centred on what is now Germany dies at 55, after 27 years. Emperor Mosa succeeds: nerve 7; much ambition, much honour; war 5, rule 3, craft 1
-- **year 295,575 of the people** ⚔️ War: Emperor Yeye of the empire centred on what is now Egypt takes what is now Saudi Arabia from the state centred on what is now Somalia. About 129,000 die
-- **year 295,579 of the people** 👑 Emperor Yeye of the empire centred on what is now Egypt dies at 55, after 29 years. Emperor Katen succeeds: nerve 10; much ambition, little mercy; war 5, rule 6, craft 4, mana 1
-- **year 295,580 of the people** 👑 Empress Tenri of the empire centred on what is now Nigeria dies at 63, after 32 years. Emperor Harlu succeeds: nerve 10; much ambition; war 5, rule 2, craft 3, mana 1
-- **year 295,582 of the people** 🥀 Famine in what is now Pakistan: about 141,000 die. About 141,000 people leave for what is now Kyrgyzstan
-- **year 295,582 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 865,000 die
-- **year 295,587 of the people** 👑 Emperor Koba of the empire centred on what is now United Kingdom dies at 57, after 34 years. Emperor Nidor succeeds: nerve 6; much ambition, little mercy; war 4, rule 4, craft 1
-- **year 295,589 of the people** 👑 Empress Dorka of the empire centred on what is now Spain dies at 59, after 35 years. Emperor Salu succeeds: nerve 9; much ambition, little mercy; war 3, rule 1, craft 3
-- **year 295,592 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the state centred on what is now China
-- **year 295,593 of the people** 👑 Empress Imba of the empire centred on what is now India dies at 58, after 34 years. Empress Momo succeeds: nerve 7; much ambition, little caution; war 1, rule 3, craft 5
-- **year 295,593 of the people** 🎭 Empress Momo of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 295,593 of the people** 👑 Emperor Tuos of the empire centred on what is now Tanzania dies at 64, after 42 years. Empress Kora succeeds: nerve 9; much ambition, little caution; war 1, rule 2, craft 4, mana 2
-- **year 295,598 of the people** 👑 Empress Imim of the empire centred on what is now Guatemala dies at 69, after 40 years. Empress Sari succeeds: nerve 10; much ambition; war 4, rule 3, craft 4, mana 2
-- **year 295,613 of the people** 👑 Emperor Mosa of the empire centred on what is now Germany dies at 70, after 41 years. Emperor Rave succeeds: nerve 8; much ambition, little stubborn; war 4, rule 4, craft 3
-- **year 295,615 of the people** 👑 Emperor Harlu of the empire centred on what is now Nigeria dies at 58, after 35 years. Empress Veni succeeds: nerve 10; much ambition; war 3, rule 5, craft 2, mana 1
-- **year 295,618 of the people** 👑 Empress Momo of the empire centred on what is now India dies at 51, after 25 years. Empress Ritu succeeds: nerve 8; much ambition, little caution, much honour, little stubborn; war 3, rule 5, craft 4
-- **year 295,619 of the people** 🥀 Famine in what is now India: about 269,000 die. About 714,000 people leave for what is now Nepal
-- **year 295,619 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 857,000 die
-- **year 295,620 of the people** 👑 Empress Sari of the empire centred on what is now Guatemala dies at 52, after 22 years. Empress Nimo succeeds: nerve 7; much ambition, little stubborn; war 3, rule 4, craft 3, mana 2
-- **year 295,623 of the people** 🏛️ Rome rules the whole Mediterranean. Rome and Han China each hold about 60 million people
-- **year 295,624 of the people** 👑 Emperor Salu of the empire centred on what is now Spain dies at 62, after 35 years. Emperor Anos succeeds: nerve 10; much ambition, little mercy, little stubborn; war 4, rule 2, craft 4
-- **year 295,625 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 99,000 die
-- **year 295,627 of the people** 👑 Empress Kora of the empire centred on what is now Tanzania dies at 56, after 34 years. Empress Yesa succeeds: nerve 8; much ambition, little honour, little stubborn; war 0, rule 6, craft 1, mana 2
-- **year 295,628 of the people** 👑 Emperor Katen of the empire centred on what is now Egypt dies at 70, after 49 years. Emperor Dorim succeeds: nerve 9; much ambition; war 5, rule 5, craft 4, mana 1
-- **year 295,633 of the people** 👑 Emperor Riba of the empire centred on what is now Algeria dies at 67, after 38 years. Empress Harlu succeeds: nerve 8; much ambition, much honour; war 3, rule 4, craft 3
-- **year 295,633 of the people** 👑 Empress Veni of the empire centred on what is now Nigeria dies at 44, after 18 years. Emperor Moim succeeds: nerve 9; much ambition, little stubborn; war 4, rule 2, craft 3, mana 1
-- **year 295,642 of the people** 👑 Emperor Rave of the empire centred on what is now Germany dies at 57, after 29 years. Emperor Kalu succeeds: nerve 10; much ambition, much caution; war 5, rule 4, craft 3
-- **year 295,644 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 298,000 die
-- **year 295,645 of the people** 👑 Empress Imye of the empire centred on what is now Iran dies at 79, after 47 years. Emperor Katu succeeds: nerve 8; little caution, much honour; war 6, rule 1, craft 3, mana 1
-- **year 295,651 of the people** 👑 Empress Harlu of the empire centred on what is now Algeria dies at 50, after 18 years. Emperor Tuba succeeds: nerve 9; little caution, much honour; war 3, rule 3, craft 2
-- **year 295,656 of the people** 👑 Empress Nimo of the empire centred on what is now Guatemala dies at 60, after 36 years. Empress Kani succeeds: nerve 8; much ambition, little honour; war 4, rule 4, craft 1, mana 2
-- **year 295,658 of the people** 👑 Emperor Anos of the empire centred on what is now Spain dies at 56, after 34 years. Emperor Dorhar succeeds: nerve 10; much ambition; war 4, rule 3, craft 4
-- **year 295,658 of the people** 👑 Empress Yesa of the empire centred on what is now Tanzania dies at 63, after 31 years. Empress Tudor succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 6, craft 5, mana 2
-- **year 295,660 of the people** 👑 Empress Ritu of the empire centred on what is now India dies at 65, after 42 years. Empress Anve succeeds: nerve 9; much ambition, little stubborn; war 2, rule 3, craft 3
-- **year 295,661 of the people** 👑 Emperor Dorim of the empire centred on what is now Egypt dies at 58, after 33 years. Emperor Moim succeeds: nerve 10; much ambition, little caution, much honour; war 5, rule 3, craft 3, mana 1
-- **year 295,662 of the people** 👑 Emperor Moim of the empire centred on what is now Nigeria dies at 61, after 29 years. Empress Katen succeeds: nerve 10; much ambition, little mercy, little stubborn; war 5, rule 4, craft 2, mana 1
-- **year 295,667 of the people** ✝️ Jesus of Nazareth preaches in Roman Judaea and is crucified. His followers' faith becomes Christianity
-- **year 295,667 of the people** 👑 Emperor Katu of the empire centred on what is now Iran dies at 54, after 22 years. Empress Veni succeeds: nerve 7; little caution, little mercy; war 2, rule 2, craft 1, mana 1
-- **year 295,669 of the people** 👑 Emperor Tuba of the empire centred on what is now Algeria dies at 45, after 18 years. Empress Balu succeeds: nerve 9; much ambition, little caution, much honour; war 4, rule 2, craft 2
-- **year 295,671 of the people** 🧟 In what is now Bangladesh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,679 of the people** 👑 Empress Balu of the empire centred on what is now Algeria dies at 40, after 10 years. Emperor Elye succeeds: nerve 10; little caution, much honour; war 4, rule 4, craft 4
-- **year 295,683 of the people** 👑 Empress Katen of the empire centred on what is now Nigeria dies at 47, after 21 years. Empress Shera succeeds: nerve 8; much ambition, little mercy; war 4, rule 4, craft 4, mana 1
-- **year 295,684 of the people** 👑 Empress Anve of the empire centred on what is now India dies at 52, after 24 years. Emperor Shetu succeeds: nerve 8; much ambition, little stubborn; war 0, rule 3, craft 3
-- **year 295,686 of the people** 👑 Emperor Moim of the empire centred on what is now Egypt dies at 56, after 25 years. Empress Niye succeeds: nerve 7; much ambition, little caution; war 3, rule 4, craft 3, mana 1
-- **year 295,686 of the people** 🎭 Empress Niye of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 295,692 of the people** 🥀 Famine in what is now China: about 775,000 die. About 929,000 people leave for what is now Myanmar
-- **year 295,692 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 2.0 million die
-- **year 295,692 of the people** 👑 Emperor Dorhar of the empire centred on what is now Spain dies at 63, after 34 years. Emperor Kara succeeds: nerve 7; much ambition; war 2, rule 3, craft 6
-- **year 295,692 of the people** 🤝 The kingdom centred on what is now Yemen and the state centred on what is now China ally against the empire centred on what is now India
-- **year 295,699 of the people** 👑 Emperor Kalu of the empire centred on what is now Germany dies at 80, after 57 years. Empress Haran succeeds: nerve 10; much ambition, little mercy, little honour; war 8, rule 5, craft 3
-- **year 295,699 of the people** 👑 Empress Shera of the empire centred on what is now Nigeria dies at 49, after 16 years. Emperor Nidor succeeds: nerve 9; much ambition, little mercy; war 4, rule 1, craft 3, mana 1
-- **year 295,701 of the people** 👑 Emperor Kasa of the empire centred on what is now Guatemala dies at 50, after 16 years. Emperor Yeka succeeds: nerve 8; an even temper; war 4, rule 3, craft 4, mana 2
-- **year 295,704 of the people** 👑 Empress Veni of the empire centred on what is now Iran dies at 63, after 37 years. Empress Dortu succeeds: nerve 9; much ambition; war 2, rule 4, craft 0, mana 1
-- **year 295,709 of the people** 🌫️ A thin spot opens in what is now Russia, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 76% of normal
-- **year 295,711 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,711 of the people** 👑 Empress Niye of the empire centred on what is now Egypt dies at 52, after 25 years. Empress Elra succeeds: nerve 9; little caution; war 3, rule 3, craft 2, mana 1
-- **year 295,713 of the people** 👑 Emperor Elye of the empire centred on what is now Algeria dies at 61, after 34 years. Emperor Lusa succeeds: nerve 8; little caution; war 6, rule 4, craft 4
-- **year 295,713 of the people** 👑 Emperor Shetu of the empire centred on what is now India dies at 60, after 29 years. Empress Kara succeeds: nerve 8; much ambition, little honour, little stubborn; war 1, rule 6, craft 4
-- **year 295,716 of the people** 🐋 Fishers off what is now South Sudan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,716 of the people** 👑 Emperor Nidor of the empire centred on what is now Nigeria dies at 43, after 17 years. Emperor Luel succeeds: nerve 9; much ambition, little stubborn; war 2, rule 3, craft 5, mana 1
-- **year 295,717 of the people** 👑 Emperor Yeka of the empire centred on what is now Guatemala dies at 42, after 16 years. Empress Veba succeeds: nerve 7; an even temper; war 3, rule 1, craft 2, mana 2
-- **year 295,720 of the people** 👑 Empress Haran of the empire centred on what is now Germany dies at 51, after 21 years. Emperor Nimo succeeds: nerve 9; much ambition, much caution, little mercy, little honour; war 9, rule 5, craft 3
-- **year 295,724 of the people** 📄 Paper-making is recorded at the Han court
-- **year 295,729 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 307,000 die
-- **year 295,729 of the people** 🥀 Famine in what is now Bangladesh: about 64,000 die. About 92,000 people leave for what is now India
-- **year 295,729 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 1.0 million die
-- **year 295,731 of the people** 🥀 Famine in what is now Pakistan: about 127,000 die. About 203,000 people leave for what is now Iran
-- **year 295,731 of the people** 🎭 Empress Kara of the empire centred on what is now India chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 295,734 of the people** 👑 Emperor Kara of the empire centred on what is now Spain dies at 66, after 42 years. Empress Dortu succeeds: nerve 9; much ambition, little mercy; war 5, rule 4, craft 2
-- **year 295,736 of the people** 👑 Empress Elra of the empire centred on what is now Egypt dies at 49, after 25 years. Emperor Sashe succeeds: nerve 9; little caution, little mercy, little honour; war 3, rule 3, craft 2, mana 1
-- **year 295,737 of the people** 🎭 Emperor Sashe of the empire centred on what is now Egypt chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 295,741 of the people** 👑 Empress Veba of the empire centred on what is now Guatemala dies at 50, after 24 years. Emperor Moos succeeds: nerve 9; little mercy, much honour; war 1, rule 3, craft 4, mana 2
-- **year 295,743 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the state centred on what is now China
-- **year 295,746 of the people** 👑 Emperor Luel of the empire centred on what is now Nigeria dies at 56, after 30 years. Empress Kaim succeeds: nerve 9; much ambition, little caution, much mercy; war 1, rule 6, craft 1, mana 1
-- **year 295,747 of the people** 👑 Empress Kara of the empire centred on what is now India dies at 58, after 34 years. Emperor Elan succeeds: nerve 6; much ambition; war 3, rule 6, craft 2
-- **year 295,747 of the people** 🎭 Emperor Elan of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 295,749 of the people** 👑 Empress Dortu of the empire centred on what is now Iran dies at 77, after 45 years. Empress Tuba succeeds: nerve 7; much ambition, little mercy; war 6, rule 4, craft 5, mana 1
-- **year 295,757 of the people** 👑 Empress Dortu of the empire centred on what is now Spain dies at 48, after 23 years. Empress Luten succeeds: nerve 8; much ambition, little stubborn; war 3, rule 7, craft 5
-- **year 295,760 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 635,000 die
-- **year 295,763 of the people** 👑 Emperor Nimo of the empire centred on what is now Germany dies at 68, after 43 years. Emperor Rira succeeds: nerve 9; much ambition, little mercy, little honour; war 6, rule 5, craft 2
-- **year 295,770 of the people** ☠️ The Antonine Plague (probably smallpox) kills perhaps 5 to 10 million in the Roman Empire
-- **year 295,772 of the people** 👑 Emperor Sashe of the empire centred on what is now Egypt dies at 59, after 36 years. Empress Rishe succeeds: nerve 9; much ambition, little mercy; war 2, rule 3, craft 4, mana 1
-- **year 295,772 of the people** 👑 Emperor Elan of the empire centred on what is now India dies at 52, after 25 years. Empress Dorko succeeds: nerve 5; little stubborn; war 0, rule 3, craft 2
-- **year 295,772 of the people** 🎭 Empress Dorko of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 295,772 of the people** 👑 Emperor Moos of the empire centred on what is now Guatemala dies at 58, after 31 years. Emperor Dorye succeeds: nerve 7; little stubborn; war 3, rule 4, craft 6, mana 2
-- **year 295,775 of the people** 🏜️ A drought lasting generations strikes from Egypt to the Indus (the "4.2 ka event"; how widespread it was is debated). The Akkadian empire and Egypt's Old Kingdom fall apart
-- **year 295,776 of the people** 👑 Empress Kaim of the empire centred on what is now Nigeria dies at 52, after 30 years. Emperor Tuel succeeds: nerve 10; much honour, much stubborn; war 3, rule 6, craft 3, mana 1
-- **year 295,777 of the people** 🥀 Famine in what is now Bangladesh: about 136,000 die. About 182,000 people leave for what is now Myanmar
-- **year 295,777 of the people** ☠️ Disease follows famine and flight in what is now Bangladesh and spreads to its neighbours: about 1.1 million die
-- **year 295,777 of the people** 🥀 Famine in what is now Pakistan: about 652,000 die. About 588,000 people leave for what is now Tajikistan
-- **year 295,777 of the people** 🎭 Empress Rishe of the empire centred on what is now Egypt chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 295,778 of the people** 🥀 Famine in what is now Egypt: about 78,000 die. About 120,000 people leave for what is now Cyprus
-- **year 295,778 of the people** 🥀 Famine in what is now China: about 2.8 million die. About 1.6 million people leave for what is now Myanmar
-- **year 295,778 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 4.7 million die
-- **year 295,778 of the people** 🥀 Famine in what is now Japan: about 104,000 die. About 204,000 people leave for what is now Taiwan
-- **year 295,778 of the people** 🥀 Famine in what is now India: about 1.9 million die. About 3.5 million people leave for what is now Sri Lanka
-- **year 295,778 of the people** ✊ What is now Saudi Arabia breaks away from the empire centred on what is now Egypt
-- **year 295,781 of the people** ✊ What is now Sudan breaks away from the empire centred on what is now Egypt
-- **year 295,782 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 145,000 die
-- **year 295,782 of the people** 🥀 Famine in what is now Bangladesh: about 66,000 die. About 199,000 people leave for what is now Laos
-- **year 295,782 of the people** 🥀 Famine in what is now Pakistan: about 151,000 die. About 235,000 people leave for what is now Kyrgyzstan
-- **year 295,784 of the people** 🥀 Famine in what is now Egypt: about 703,000 die. About 464,000 people leave for what is now Cyprus
-- **year 295,784 of the people** ✊ What is now Morocco breaks away from the kingdom centred on what is now Algeria
-- **year 295,785 of the people** 🥀 Famine in what is now India: about 1.6 million die. About 2.3 million people leave for what is now Pakistan
-- **year 295,785 of the people** ⚔️ War: Empress Luten of the empire centred on what is now Spain takes what is now Algeria from the kingdom centred on what is now Niger. About 314,000 die
-- **year 295,786 of the people** 🏚️ The kingdom centred on what is now Egypt collapses into 6 separate lands
-- **year 295,786 of the people** ✊ What is now Algeria breaks away from the empire centred on what is now Spain
-- **year 295,787 of the people** 🥀 Famine in what is now Bangladesh: about 129,000 die. About 164,000 people leave for what is now Bhutan
-- **year 295,787 of the people** ✊ What is now Bangladesh breaks away from the kingdom centred on what is now India
-- **year 295,791 of the people** 🥀 Famine in what is now India: about 686,000 die. About 966,000 people leave for what is now Bangladesh
-- **year 295,794 of the people** ☠️ Disease follows famine and flight in what is now Yemen and spreads to its neighbours: about 241,000 die
-- **year 295,794 of the people** 🥀 Famine in what is now Egypt: about 109,000 die. About 154,000 people leave for what is now Israel
-- **year 295,798 of the people** 🥀 Famine in what is now Egypt: about 72,000 die. About 148,000 people leave for what is now Cyprus
-- **year 295,800 of the people** 🥀 Famine in what is now Pakistan: about 440,000 die. About 381,000 people leave for what is now Nepal
-- **year 295,802 of the people** 👑 Emperor Dorye of the empire centred on what is now Guatemala dies at 56, after 30 years. Empress Shean succeeds: nerve 9; much honour; war 2, rule 5, craft 4, mana 2
-- **year 295,802 of the people** 👑 Emperor Rira of the empire centred on what is now Germany dies at 67, after 39 years. Emperor Saten succeeds: nerve 7; much ambition, much caution, little mercy, little honour, much stubborn; war 5, rule 2, craft 3
-- **year 295,804 of the people** 👑 Empress Luten of the empire centred on what is now Spain dies at 73, after 47 years. Emperor Dorhar succeeds: nerve 10; much ambition, much honour; war 3, rule 5, craft 4
-- **year 295,807 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 388,000 die
-- **year 295,808 of the people** 🥀 Famine in what is now India: about 344,000 die. About 515,000 people leave for what is now Bhutan
-- **year 295,809 of the people** 🏚️ The kingdom centred on what is now India collapses into 4 separate lands
-- **year 295,812 of the people** 🥀 Famine in what is now Bangladesh: about 185,000 die. About 215,000 people leave for what is now Laos
-- **year 295,812 of the people** 🥀 Famine in what is now Pakistan: about 576,000 die. About 458,000 people leave for what is now Afghanistan
-- **year 295,813 of the people** ⚔️ War: Queen Koye of the kingdom centred on what is now India takes what is now Pakistan, ending the state there. About 1.1 million die
-- **year 295,814 of the people** ✊ What is now Pakistan breaks away from the state centred on what is now India
-- **year 295,815 of the people** 👑 Emperor Saten of the empire centred on what is now Germany dies at 45, after 13 years. Emperor Riye succeeds: nerve 10; much ambition, little mercy; war 8, rule 3, craft 5
-- **year 295,817 of the people** 👑 Emperor Tuel of the empire centred on what is now Nigeria dies at 64, after 41 years. Emperor Tutu succeeds: nerve 7; much ambition, much honour; war 4, rule 3, craft 4, mana 1
-- **year 295,819 of the people** 🥀 Famine in what is now Pakistan: about 150,000 die. About 317,000 people leave for what is now Kyrgyzstan
-- **year 295,820 of the people** 🥀 Famine in what is now China: about 705,000 die. About 767,000 people leave for what is now Myanmar
-- **year 295,820 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 2.2 million die
-- **year 295,821 of the people** 👑 Emperor Yeve of the empire centred on what is now Tanzania dies at 56, after 27 years. Emperor Baan succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 4, rule 2, craft 4, mana 2
-- **year 295,824 of the people** 🏚️ The kingdom centred on what is now Iran collapses into 6 separate lands
-- **year 295,824 of the people** ⚔️ War: Emperor Dorhar of the empire centred on what is now Spain takes what is now Morocco from the state centred on what is now Mauritania. About 170,000 die
-- **year 295,824 of the people** ☠️ Disease follows war in what is now Morocco and spreads to its neighbours: about 332,000 die
-- **year 295,826 of the people** 🥀 Famine in what is now Egypt: about 147,000 die. About 240,000 people leave for what is now Cyprus
-- **year 295,828 of the people** ⚔️ War: King Lulu of the kingdom centred on what is now India takes what is now Bangladesh, ending the state there. About 260,000 die
-- **year 295,829 of the people** 🥀 Famine in what is now India: about 573,000 die. About 800,000 people leave for what is now Nepal
-- **year 295,829 of the people** ✊ What is now Bangladesh breaks away from the state centred on what is now India
-- **year 295,829 of the people** ⚔️ War: King Haros of the kingdom centred on what is now Yemen takes what is now Iran, ending the state there. About 414,000 die
-- **year 295,830 of the people** ✊ What is now Iran breaks away from the kingdom centred on what is now Yemen
-- **year 295,831 of the people** 🥀 Famine in what is now Pakistan: about 195,000 die. About 184,000 people leave for what is now Tajikistan
-- **year 295,831 of the people** 👑 Empress Shean of the empire centred on what is now Guatemala dies at 50, after 29 years. Empress Doran succeeds: nerve 9; much mercy; war 3, rule 7, craft 1, mana 2
-- **year 295,832 of the people** ⚔️ War: Emperor Dorhar of the empire centred on what is now Spain takes what is now Algeria, ending the state there. About 135,000 die
-- **year 295,833 of the people** ✊ What is now Algeria breaks away from the empire centred on what is now Spain
-- **year 295,835 of the people** 🧟 In what is now India some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 295,835 of the people** 🥀 Famine in what is now India: about 415,000 die. About 913,000 people leave for what is now Sri Lanka
-- **year 295,837 of the people** 🥀 Famine in what is now Pakistan: about 87,000 die. About 100,000 people leave for what is now Turkmenistan
-- **year 295,837 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.4 million die
-- **year 295,837 of the people** 🏚️ The kingdom centred on what is now Pakistan collapses into 3 separate lands
-- **year 295,838 of the people** 👑 Emperor Dorhar of the empire centred on what is now Spain dies at 66, after 34 years. Emperor Tuel succeeds: nerve 10; much ambition, much honour; war 4, rule 4, craft 7
-- **year 295,846 of the people** 🥀 Famine in what is now India: about 1.2 million die. About 1.4 million people leave for what is now Nepal
-- **year 295,848 of the people** 🥀 Famine in what is now Egypt: about 106,000 die. About 169,000 people leave for what is now Cyprus
-- **year 295,849 of the people** 🥀 Famine in what is now Japan: about 99,000 die. About 149,000 people leave for what is now South Korea
-- **year 295,850 of the people** ☠️ Disease follows famine and flight in what is now South Korea and spreads to its neighbours: about 231,000 die
-- **year 295,853 of the people** 👑 Emperor Tutu of the empire centred on what is now Nigeria dies at 60, after 36 years. Empress Dorten succeeds: nerve 7; much ambition; war 3, rule 3, craft 3, mana 1
-- **year 295,854 of the people** 🥀 Famine in what is now India: about 429,000 die. About 577,000 people leave for what is now Bangladesh
-- **year 295,854 of the people** 🥀 Famine in what is now Pakistan: about 155,000 die. About 213,000 people leave for what is now Turkmenistan
-- **year 295,854 of the people** ⚔️ War: Chief Tenri of the state centred on what is now India takes what is now Pakistan from the state centred on what is now Uzbekistan. About 1.0 million die
-- **year 295,858 of the people** 🥀 Famine in what is now Pakistan: about 1.4 million die. About 641,000 people leave for what is now Iran
-- **year 295,858 of the people** ✊ What is now Pakistan breaks away from the state centred on what is now India
-- **year 295,859 of the people** 🥀 Famine in what is now Bangladesh: about 134,000 die. About 129,000 people leave for what is now India
-- **year 295,860 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 451,000 die
-- **year 295,862 of the people** 👑 Emperor Riye of the empire centred on what is now Germany dies at 77, after 47 years. Empress Raka succeeds: nerve 7; much ambition, little mercy; war 5, rule 3, craft 3
-- **year 295,863 of the people** 👑 Emperor Baan of the empire centred on what is now Tanzania dies at 64, after 42 years. Emperor Rari succeeds: nerve 10; much ambition, little stubborn; war 4, rule 4, craft 3, mana 2
-- **year 295,865 of the people** 🌟 For some weeks a light with no source hangs over what is now Pakistan: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,867 of the people** 🥀 Famine in what is now China: about 2.7 million die. About 2.7 million people leave for what is now Bhutan
-- **year 295,867 of the people** 🥀 Famine in what is now Japan: about 103,000 die. About 159,000 people leave for what is now North Korea
-- **year 295,868 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 508,000 die
-- **year 295,869 of the people** 🌫️ A thin spot opens in what is now Egypt, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 77% of normal
-- **year 295,869 of the people** 👑 Empress Doran of the empire centred on what is now Guatemala dies at 64, after 38 years. Empress Salu succeeds: nerve 8; much stubborn; war 2, rule 6, craft 1, mana 2
-- **year 295,873 of the people** ⚔️ War: Emperor Tuel of the empire centred on what is now Spain takes what is now Algeria, ending the state there. About 285,000 die
-- **year 295,874 of the people** 🐋 Fishers off what is now Guatemala see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,874 of the people** ✊ What is now Algeria breaks away from the empire centred on what is now Spain
-- **year 295,874 of the people** ⚔️ War: Chief Sheni of the state centred on what is now India takes what is now Bangladesh, ending the state there. About 369,000 die
-- **year 295,875 of the people** ✊ What is now Bangladesh breaks away from the state centred on what is now India
-- **year 295,877 of the people** 👑 Empress Dorten of the empire centred on what is now Nigeria dies at 54, after 24 years. Emperor Rishe succeeds: nerve 10; much ambition; war 2, rule 2, craft 2, mana 1
-- **year 295,882 of the people** 👑 Emperor Tuel of the empire centred on what is now Spain dies at 77, after 44 years. Empress Modor succeeds: nerve 10; much ambition; war 5, rule 4, craft 4
-- **year 295,890 of the people** 👑 Empress Raka of the empire centred on what is now Germany dies at 62, after 28 years. Emperor Osye succeeds: nerve 9; much ambition, little mercy; war 4, rule 5, craft 2
-- **year 295,898 of the people** 👑 Empress Salu of the empire centred on what is now Guatemala dies at 56, after 29 years. Empress Rihar succeeds: nerve 7; an even temper; war 4, rule 3, craft 4, mana 2
-- **year 295,903 of the people** 👑 Emperor Rari of the empire centred on what is now Tanzania dies at 71, after 40 years. Empress Satu succeeds: nerve 6; much ambition, little mercy, little stubborn; war 1, rule 6, craft 5, mana 2
-- **year 295,905 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 110,000 die
-- **year 295,905 of the people** 👑 Empress Modor of the empire centred on what is now Spain dies at 55, after 23 years. Empress Sador succeeds: nerve 8; much ambition, little mercy; war 3, rule 2, craft 5
-- **year 295,913 of the people** 👑 Emperor Rishe of the empire centred on what is now Nigeria dies at 69, after 36 years. Empress Imtu succeeds: nerve 8; much ambition; war 3, rule 1, craft 3, mana 1
-- **year 295,918 of the people** 🤝 The state centred on what is now India and the kingdom centred on what is now Pakistan ally against the kingdom centred on what is now China
-- **year 295,919 of the people** 👑 Emperor Osye of the empire centred on what is now Germany dies at 52, after 29 years. Emperor Elhar succeeds: nerve 9; much ambition, little mercy; war 6, rule 3, craft 3
-- **year 295,920 of the people** 👑 Empress Rihar of the empire centred on what is now Guatemala dies at 47, after 22 years. Empress Osel succeeds: nerve 7; an even temper; war 4, rule 1, craft 4, mana 2
-- **year 295,922 of the people** 🌊 A titan surfaces off what is now Eswatini and the sea comes in over the coast. It is gone again by morning. For a generation that shore is left empty
-- **year 295,922 of the people** 🤝 The state centred on what is now India and the state centred on what is now Russia ally against the kingdom centred on what is now China
-- **year 295,923 of the people** ⚔️ War: Queen Rive of the kingdom centred on what is now China takes what is now Bangladesh, ending the state there. About 736,000 die
-- **year 295,930 of the people** 🌊 A titan surfaces off what is now Tajikistan and the sea comes in over the coast: about 850 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,930 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 145,000 die
-- **year 295,936 of the people** 👑 Empress Sador of the empire centred on what is now Spain dies at 53, after 31 years. Emperor Raka succeeds: nerve 8; much ambition; war 4, rule 3, craft 4
-- **year 295,937 of the people** 👑 Empress Satu of the empire centred on what is now Tanzania dies at 67, after 34 years. Empress Turi succeeds: nerve 7; much ambition, little mercy, little stubborn; war 3, rule 3, craft 4, mana 2
-- **year 295,944 of the people** 👑 Empress Imtu of the empire centred on what is now Nigeria dies at 62, after 31 years. Empress Sheos succeeds: nerve 8; much ambition; war 1, rule 3, craft 2, mana 1
-- **year 295,946 of the people** 👑 Emperor Elhar of the empire centred on what is now Germany dies at 57, after 27 years. Empress Kohar succeeds: nerve 8; much ambition, little mercy, much honour; war 4, rule 4, craft 6
-- **year 295,947 of the people** 🌊 A titan surfaces off what is now Lesotho and the sea comes in over the coast: about 150 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,949 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 610,000 die
-- **year 295,952 of the people** 👑 Empress Osel of the empire centred on what is now Guatemala dies at 64, after 32 years. Emperor Niim succeeds: nerve 9; much honour; war 1, rule 1, craft 3, mana 2
-- **year 295,968 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 334,000 die
-- **year 295,970 of the people** 👑 Empress Sheos of the empire centred on what is now Nigeria dies at 52, after 26 years. Empress Yeel succeeds: nerve 8; an even temper; war 2, rule 1, craft 1, mana 1
-- **year 295,981 of the people** 👑 Empress Turi of the empire centred on what is now Tanzania dies at 68, after 44 years. Emperor Koko succeeds: nerve 8; much ambition; war 4, rule 3, craft 2, mana 2
-- **year 295,982 of the people** 👑 Emperor Niim of the empire centred on what is now Guatemala dies at 56, after 30 years. Empress Tenka succeeds: nerve 7; much ambition, much honour, little stubborn; war 2, rule 3, craft 4, mana 2
-- **year 295,982 of the people** 👑 Emperor Raka of the empire centred on what is now Spain dies at 74, after 46 years. Empress Kasa succeeds: nerve 8; much ambition, little caution, little mercy, much honour; war 4, rule 3, craft 2
-- **year 295,986 of the people** 👑 Empress Kohar of the empire centred on what is now Germany dies at 74, after 40 years. Empress Luri succeeds: nerve 9; much ambition, little caution, little mercy; war 7, rule 3, craft 3
-- **year 295,987 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 452,000 die
-- **year 295,987 of the people** 👑 Empress Yeel of the empire centred on what is now Nigeria dies at 44, after 17 years. Empress Harshe succeeds: nerve 10; much ambition, little mercy; war 1, rule 3, craft 2, mana 1
-- **year 295,988 of the people** 🥀 Famine in what is now United States: about 106,000 die. About 122,000 people leave for what is now Mexico
-- **year 295,988 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 301,000 die
-- **year 295,998 of the people** 👑 Empress Harshe of the empire centred on what is now Nigeria dies at 44, after 11 years. Emperor Raan succeeds: nerve 8; little mercy; war 4, rule 3, craft 2, mana 1
-- **year 296,000 of the people** 🌊 A titan surfaces off what is now Laos and the sea comes in over the coast: about 300 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,010 of the people** ☠️ Disease follows famine and flight in what is now Spain and spreads to its neighbours: about 437,000 die
-- **year 296,014 of the people** 👑 Emperor Koko of the empire centred on what is now Tanzania dies at 60, after 33 years. Emperor Moshe succeeds: nerve 8; much ambition, little caution, little stubborn; war 4, rule 6, craft 1, mana 2
-- **year 296,020 of the people** 👑 Empress Tenka of the empire centred on what is now Guatemala dies at 65, after 38 years. Emperor Yeka succeeds: nerve 8; an even temper; war 2, rule 5, craft 3, mana 2
-- **year 296,020 of the people** 👑 Empress Kasa of the empire centred on what is now Spain dies at 60, after 38 years. Emperor Sheve succeeds: nerve 7; much ambition, little caution, little mercy, little stubborn; war 4, rule 2, craft 2
-- **year 296,022 of the people** 👑 Emperor Tenos of the empire centred on what is now Saudi Arabia dies at 54, after 22 years. Empress Kalu succeeds: nerve 10; an even temper; war 3, rule 2, craft 2
-- **year 296,029 of the people** 🌟 For some weeks a light with no source hangs over what is now China: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,035 of the people** 👑 Empress Luri of the empire centred on what is now Germany dies at 74, after 49 years. Empress Sheos succeeds: nerve 9; much ambition, little mercy, little stubborn; war 6, rule 2, craft 5
-- **year 296,039 of the people** 🐋 Fishers off what is now Malaysia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,048 of the people** 👑 Emperor Raan of the empire centred on what is now Nigeria dies at 73, after 50 years. Empress Harra succeeds: nerve 8; little mercy, much stubborn; war 6, rule 4, craft 5, mana 1
-- **year 296,051 of the people** 👑 Emperor Moshe of the empire centred on what is now Tanzania dies at 65, after 37 years. Emperor Moel succeeds: nerve 10; little stubborn; war 5, rule 5, craft 4, mana 2
-- **year 296,057 of the people** 👑 Emperor Sheve of the empire centred on what is now Spain dies at 60, after 37 years. Emperor Osshe succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 3, rule 1, craft 2
-- **year 296,061 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 238,000 die
-- **year 296,061 of the people** 👑 Emperor Dortu of the empire centred on what is now China dies at 75, after 43 years. Emperor Iman succeeds: nerve 8; much ambition, little mercy; war 4, rule 5, craft 1, mana 1
-- **year 296,061 of the people** 👑 Empress Kalu of the empire centred on what is now Saudi Arabia dies at 60, after 39 years. Empress Niye succeeds: nerve 6; much ambition, little stubborn; war 6, rule 3, craft 2
-- **year 296,062 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 716,000 die
-- **year 296,065 of the people** 👑 Emperor Yeka of the empire centred on what is now Guatemala dies at 73, after 45 years. Emperor Osko succeeds: nerve 7; little stubborn; war 4, rule 4, craft 2, mana 2
-- **year 296,069 of the people** 🤝 The state centred on what is now India and the kingdom centred on what is now Pakistan ally against the empire centred on what is now China
-- **year 296,072 of the people** ☠️ The Plague of Justinian: bubonic plague kills tens of millions around the Mediterranean (how many is debated)
-- **year 296,073 of the people** ☠️ Disease follows famine and flight in what is now Morocco and spreads to its neighbours: about 398,000 die
-- **year 296,074 of the people** 👑 Emperor Moel of the empire centred on what is now Tanzania dies at 54, after 23 years. Empress Koten succeeds: nerve 10; much ambition, little caution, little stubborn; war 5, rule 2, craft 4, mana 2
-- **year 296,074 of the people** 👑 Empress Harra of the empire centred on what is now Nigeria dies at 55, after 26 years. Emperor Imhar succeeds: nerve 9; much ambition, little mercy, much honour; war 2, rule 5, craft 3, mana 1
-- **year 296,077 of the people** 👑 Empress Sheos of the empire centred on what is now Germany dies at 65, after 42 years. Emperor Saan succeeds: nerve 6; much ambition, much honour; war 5, rule 1, craft 1
-- **year 296,087 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 305,000 die
-- **year 296,097 of the people** 👑 Emperor Osko of the empire centred on what is now Guatemala dies at 54, after 32 years. Emperor Elim succeeds: nerve 8; much ambition, much mercy, little stubborn; war 0, rule 3, craft 6, mana 2
-- **year 296,097 of the people** 👑 Empress Niye of the empire centred on what is now Saudi Arabia dies at 61, after 36 years. Emperor Vean succeeds: nerve 9; much ambition, little mercy; war 6, rule 3, craft 3
-- **year 296,098 of the people** 👑 Emperor Osshe of the empire centred on what is now Spain dies at 62, after 41 years. Emperor Ellu succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 5, rule 2, craft 4
-- **year 296,109 of the people** 👑 Emperor Saan of the empire centred on what is now Poland dies at 60, after 32 years. Emperor Nios succeeds: nerve 8; much ambition, much honour; war 4, rule 4, craft 2
-- **year 296,109 of the people** 👑 Emperor Iman of the empire centred on what is now China dies at 77, after 48 years. Emperor Tenko succeeds: nerve 10; much ambition, little mercy; war 5, rule 6, craft 3, mana 1
-- **year 296,112 of the people** 👑 Empress Koten of the empire centred on what is now Tanzania dies at 65, after 38 years. Emperor Dortu succeeds: nerve 8; much ambition, little stubborn; war 4, rule 4, craft 4, mana 2
-- **year 296,112 of the people** 👑 Emperor Imhar of the empire centred on what is now Nigeria dies at 71, after 38 years. Emperor Rani succeeds: nerve 8; much ambition, much honour, little stubborn; war 1, rule 2, craft 4, mana 1
-- **year 296,120 of the people** 👑 Emperor Elim of the empire centred on what is now Guatemala dies at 46, after 23 years. Emperor Molu succeeds: nerve 7; an even temper; war 4, rule 3, craft 4, mana 2
-- **year 296,120 of the people** 👑 Emperor Vean of the empire centred on what is now Saudi Arabia dies at 55, after 23 years. Emperor Osve succeeds: nerve 6; much ambition, much caution; war 3, rule 3, craft 1
-- **year 296,133 of the people** 👑 Emperor Nios of the empire centred on what is now Poland dies at 46, after 24 years. Emperor Imtu succeeds: nerve 8; much ambition, much caution, little mercy, much honour; war 4, rule 4, craft 3
-- **year 296,137 of the people** ☪️ Muhammad founds the first Muslim community at Medina. Within a century Islam reaches from Spain to India
-- **year 296,139 of the people** 👑 Emperor Tenko of the empire centred on what is now China dies at 58, after 30 years. Empress Tuos succeeds: nerve 8; much ambition, little mercy, little stubborn; war 4, rule 4, craft 3, mana 1
-- **year 296,141 of the people** ☠️ Disease follows famine and flight in what is now Nigeria and spreads to its neighbours: about 184,000 die
-- **year 296,145 of the people** 👑 Emperor Rani of the empire centred on what is now Nigeria dies at 66, after 33 years. Empress Veri succeeds: nerve 6; much ambition; war 2, rule 4, craft 3, mana 1
-- **year 296,146 of the people** 👑 Emperor Ellu of the empire centred on what is now Spain dies at 73, after 48 years. Emperor Osdor succeeds: nerve 7; much ambition, little caution, little stubborn; war 6, rule 5, craft 2
-- **year 296,147 of the people** 🧟 In what is now Egypt some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 296,147 of the people** 👑 Emperor Osve of the empire centred on what is now Saudi Arabia dies at 55, after 27 years. Empress Niri succeeds: nerve 7; much ambition; war 6, rule 2, craft 2
-- **year 296,148 of the people** 👑 Emperor Dortu of the empire centred on what is now Tanzania dies at 57, after 36 years. Emperor Moko succeeds: nerve 7; much ambition; war 2, rule 3, craft 5, mana 2
-- **year 296,149 of the people** 👑 Emperor Molu of the empire centred on what is now Guatemala dies at 52, after 29 years. Emperor Niel succeeds: nerve 8; little caution, much honour; war 3, rule 3, craft 4, mana 2
-- **year 296,161 of the people** 👑 Emperor Imtu of the empire centred on what is now Poland dies at 60, after 28 years. Empress Veve succeeds: nerve 6; much ambition, much caution, little mercy; war 1, rule 4, craft 4
-- **year 296,161 of the people** 🎭 Empress Tuos of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,170 of the people** 👑 Empress Tuos of the empire centred on what is now China dies at 51, after 31 years. Emperor Moos succeeds: nerve 10; little mercy, much honour, little stubborn; war 2, rule 2, craft 4, mana 1
-- **year 296,174 of the people** 👑 Emperor Osdor of the empire centred on what is now Spain dies at 54, after 28 years. Empress Doran succeeds: nerve 8; much ambition, little caution, little mercy, little stubborn; war 5, rule 3, craft 3
-- **year 296,175 of the people** 👑 Empress Niri of the empire centred on what is now Saudi Arabia dies at 48, after 28 years. Empress Elve succeeds: nerve 7; much ambition, little caution; war 3, rule 3, craft 3
-- **year 296,180 of the people** 👑 Emperor Niel of the empire centred on what is now Guatemala dies at 64, after 31 years. Emperor Baos succeeds: nerve 8; much ambition, much mercy, much honour; war 6, rule 4, craft 5, mana 2
-- **year 296,181 of the people** 👑 Empress Veri of the empire centred on what is now Nigeria dies at 58, after 36 years. Empress Shelu succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 3, rule 6, craft 3, mana 1
-- **year 296,184 of the people** 🥀 Famine in what is now United States: about 210,000 die. About 189,000 people leave for what is now Belize
-- **year 296,184 of the people** ☠️ Disease follows famine and flight in what is now United States and spreads to its neighbours: about 436,000 die
-- **year 296,196 of the people** 👑 Emperor Moko of the empire centred on what is now Tanzania dies at 77, after 48 years. Empress Ostu succeeds: nerve 7; much ambition, much caution, much honour, little stubborn; war 3, rule 5, craft 3, mana 2
-- **year 296,203 of the people** 👑 Empress Veve of the empire centred on what is now Poland dies at 67, after 42 years. Emperor Imshe succeeds: nerve 6; much ambition, much caution; war 4, rule 1, craft 4
-- **year 296,206 of the people** 👑 Empress Elve of the empire centred on what is now Saudi Arabia dies at 65, after 31 years. Empress Ralu succeeds: nerve 10; little caution; war 1, rule 4, craft 5
-- **year 296,208 of the people** 🌟 For some weeks a light with no source hangs over what is now Bangladesh: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,210 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 437,000 die
-- **year 296,211 of the people** 👑 Empress Doran of the empire centred on what is now Spain dies at 62, after 37 years. Empress Veim succeeds: nerve 6; much ambition, much honour; war 6, rule 3, craft 5
-- **year 296,213 of the people** 🥀 Famine in what is now India: about 650,000 die. About 770,000 people leave for what is now Bangladesh
-- **year 296,213 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 2.2 million die
-- **year 296,216 of the people** 🐋 Fishers off what is now Cambodia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,218 of the people** 👑 Emperor Moos of the empire centred on what is now China dies at 68, after 48 years. Emperor Anmo succeeds: nerve 8; much ambition, little mercy, much honour, little stubborn; war 1, rule 5, craft 1, mana 1
-- **year 296,220 of the people** 🥀 Famine in what is now Bangladesh: about 78,000 die. About 90,000 people leave for what is now Myanmar
-- **year 296,220 of the people** 👑 Emperor Baos of the empire centred on what is now Guatemala dies at 66, after 40 years. Emperor Tuni succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 2, rule 1, craft 5, mana 2
-- **year 296,220 of the people** 🎭 Emperor Anmo of the empire centred on what is now China chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
-- **year 296,222 of the people** 👑 Empress Ostu of the empire centred on what is now Tanzania dies at 55, after 26 years. Emperor Doran succeeds: nerve 9; much caution, much honour, little stubborn; war 0, rule 3, craft 1, mana 2
-- **year 296,222 of the people** 👑 Emperor Mori of the empire centred on what is now Pakistan dies at 63, after 32 years. Emperor Harko succeeds: nerve 9; much ambition; war 3, rule 5, craft 2
-- **year 296,224 of the people** 🥀 Famine in what is now Bangladesh: about 86,000 die. About 119,000 people leave for what is now Laos
-- **year 296,226 of the people** 👑 Empress Ralu of the empire centred on what is now Saudi Arabia dies at 51, after 20 years. Emperor Osve succeeds: nerve 9; little mercy, little stubborn; war 3, rule 3, craft 3
-- **year 296,227 of the people** 👑 Empress Shelu of the empire centred on what is now Nigeria dies at 67, after 46 years. Emperor Tuos succeeds: nerve 8; much ambition, little honour, little stubborn; war 2, rule 4, craft 1, mana 1
-- **year 296,233 of the people** 👑 Emperor Imshe of the empire centred on what is now Romania dies at 57, after 30 years. Empress Sasa succeeds: nerve 8; much caution, little mercy; war 0, rule 4, craft 3
-- **year 296,235 of the people** 👑 Emperor Anmo of the empire centred on what is now China dies at 45, after 17 years. Empress Koko succeeds: nerve 10; little caution; war 5, rule 2, craft 3, mana 1
-- **year 296,236 of the people** 👑 Empress Veim of the empire centred on what is now Spain dies at 56, after 25 years. Empress Osye succeeds: nerve 8; much ambition, little mercy; war 4, rule 4, craft 4
-- **year 296,244 of the people** 👑 Emperor Harko of the empire centred on what is now Pakistan dies at 53, after 22 years. Empress Shelu succeeds: nerve 7; much ambition; war 0, rule 5, craft 2
-- **year 296,249 of the people** 🤝 The state centred on what is now India and the empire centred on what is now Pakistan ally against the empire centred on what is now China
-- **year 296,254 of the people** 👑 Emperor Osve of the empire centred on what is now Saudi Arabia dies at 54, after 28 years. Emperor Elmo succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 2, rule 4, craft 0
-- **year 296,258 of the people** 🌊 A titan surfaces off what is now Hungary and the sea comes in over the coast: about 1,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,258 of the people** 👑 Emperor Tuos of the empire centred on what is now Nigeria dies at 59, after 31 years. Emperor Rael succeeds: nerve 7; much ambition; war 3, rule 3, craft 3, mana 1
-- **year 296,260 of the people** 👑 Emperor Tuni of the empire centred on what is now Guatemala dies at 61, after 40 years. Empress Tushe succeeds: nerve 6; much ambition, much mercy, little stubborn; war 3, rule 2, craft 4, mana 2
-- **year 296,265 of the people** 👑 Emperor Doran of the empire centred on what is now Tanzania dies at 72, after 43 years. Empress Kamo succeeds: nerve 8; much ambition, much honour; war 3, rule 3, craft 5, mana 2
-- **year 296,268 of the people** 👑 Empress Osye of the empire centred on what is now Spain dies at 56, after 32 years. Empress Anan succeeds: nerve 8; much ambition, little caution, little mercy; war 6, rule 6, craft 5
-- **year 296,273 of the people** 👑 Empress Sasa of the empire centred on what is now Romania dies at 65, after 40 years. Empress Tenan succeeds: nerve 10; much caution, little stubborn; war 4, rule 5, craft 3
-- **year 296,274 of the people** 👑 Empress Tushe of the empire centred on what is now Guatemala dies at 47, after 14 years. Emperor Doros succeeds: nerve 9; much honour; war 1, rule 3, craft 1, mana 2
-- **year 296,275 of the people** 👑 Empress Koko of the empire centred on what is now China dies at 65, after 40 years. Emperor Hardor succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 4, craft 3, mana 1
-- **year 296,275 of the people** 👑 Emperor Elmo of the empire centred on what is now Saudi Arabia dies at 55, after 21 years. Emperor Rahar succeeds: nerve 9; little stubborn; war 1, rule 1, craft 0
-- **year 296,276 of the people** 🧟 In what is now India some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 296,278 of the people** 👑 Empress Shelu of the empire centred on what is now Pakistan dies at 58, after 34 years. Emperor Iman succeeds: nerve 8; much honour; war 3, rule 3, craft 5
-- **year 296,287 of the people** 👑 Emperor Rahar of the empire centred on what is now Saudi Arabia dies at 38, after 12 years. Emperor Luba succeeds: nerve 10; little stubborn; war 2, rule 1, craft 2
-- **year 296,288 of the people** 👑 Emperor Rael of the empire centred on what is now Nigeria dies at 60, after 30 years. Empress Luten succeeds: nerve 10; much ambition, little caution; war 2, rule 4, craft 5, mana 1
-- **year 296,291 of the people** 👑 Empress Tenan of the empire centred on what is now Romania dies at 44, after 18 years. Empress Lutu succeeds: nerve 8; little mercy, little stubborn; war 3, rule 5, craft 3
-- **year 296,295 of the people** 👑 Emperor Luba of the empire centred on what is now Saudi Arabia dies at 41, after 8 years. Empress Moba succeeds: nerve 10; little caution, little stubborn; war 2, rule 4, craft 1
-- **year 296,297 of the people** 👑 Emperor Hardor of the empire centred on what is now China dies at 55, after 22 years. Emperor Raos succeeds: nerve 10; much ambition, little caution, little stubborn; war 0, rule 3, craft 5, mana 1
-- **year 296,302 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 196,000 die
-- **year 296,304 of the people** 👑 Empress Anan of the empire centred on what is now Spain dies at 65, after 36 years. Empress Ostu succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 7, rule 3, craft 2
-- **year 296,304 of the people** 👑 Emperor Iman of the empire centred on what is now Pakistan dies at 59, after 26 years. Emperor Moel succeeds: nerve 8; much ambition, little caution; war 4, rule 3, craft 3
-- **year 296,305 of the people** 👑 Emperor Doros of the empire centred on what is now Guatemala dies at 59, after 31 years. Empress Sasa succeeds: nerve 6; much caution, much honour; war 2, rule 4, craft 3, mana 2
-- **year 296,308 of the people** 👑 Empress Kamo of the empire centred on what is now Tanzania dies at 72, after 43 years. Empress Mori succeeds: nerve 8; an even temper; war 3, rule 6, craft 4, mana 2
-- **year 296,313 of the people** 👑 Emperor Raos of the empire centred on what is now China dies at 43, after 16 years. Emperor Raos succeeds: nerve 8; much ambition, little caution; war 1, rule 4, craft 3, mana 1
-- **year 296,314 of the people** 🧨 Gunpowder is discovered by Chinese alchemists; woodblock printing is already in use
-- **year 296,315 of the people** 👑 Empress Moba of the empire centred on what is now Saudi Arabia dies at 48, after 20 years. Empress Tuten succeeds: nerve 9; little caution, little stubborn; war 3, rule 4, craft 3
-- **year 296,317 of the people** 🌫️ A thin spot opens in what is now Pakistan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 89% of normal
-- **year 296,321 of the people** 🎭 Emperor Raos of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,326 of the people** 👑 Empress Sasa of the empire centred on what is now Guatemala dies at 55, after 21 years. Empress Sheye succeeds: nerve 9; much ambition, much caution, little mercy; war 3, rule 3, craft 4, mana 2
-- **year 296,329 of the people** 👑 Empress Mori of the empire centred on what is now Tanzania dies at 54, after 21 years. Emperor Satu succeeds: nerve 7; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 296,331 of the people** 👑 Empress Luten of the empire centred on what is now Nigeria dies at 64, after 43 years. Emperor Saos succeeds: nerve 8; much ambition, much mercy; war 3, rule 1, craft 5, mana 1
-- **year 296,333 of the people** 👑 Emperor Moel of the empire centred on what is now Pakistan dies at 56, after 29 years. Emperor Vetu succeeds: nerve 7; much ambition, little caution, little honour; war 0, rule 2, craft 4
-- **year 296,335 of the people** 👑 Empress Ostu of the empire centred on what is now Spain dies at 61, after 31 years. Emperor Niri succeeds: nerve 10; much ambition, little caution, much stubborn; war 7, rule 5, craft 2
-- **year 296,345 of the people** 👑 Empress Lutu of the empire centred on what is now Sweden dies at 75, after 54 years. Empress Luten succeeds: nerve 9; little mercy; war 4, rule 3, craft 3
-- **year 296,349 of the people** 🐋 Fishers off what is now Botswana see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,353 of the people** 👑 Emperor Saos of the empire centred on what is now Nigeria dies at 50, after 22 years. Emperor Tenra succeeds: nerve 10; much ambition, little stubborn; war 4, rule 4, craft 0, mana 1
-- **year 296,355 of the people** 👑 Emperor Raos of the empire centred on what is now China dies at 71, after 42 years. Emperor Lutu succeeds: nerve 7; much ambition; war 4, rule 2, craft 3, mana 1
-- **year 296,355 of the people** 🎭 Emperor Lutu of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,358 of the people** 👑 Emperor Satu of the empire centred on what is now Tanzania dies at 51, after 29 years. Empress Yeim succeeds: nerve 8; little stubborn; war 0, rule 4, craft 3, mana 2
-- **year 296,363 of the people** 👑 Empress Sheye of the empire centred on what is now Guatemala dies at 65, after 37 years. Empress Imri succeeds: nerve 7; an even temper; war 0, rule 3, craft 1, mana 2
-- **year 296,365 of the people** 👑 Emperor Vetu of the empire centred on what is now Pakistan dies at 52, after 32 years. Emperor Koye succeeds: nerve 6; much ambition; war 4, rule 2, craft 2
-- **year 296,371 of the people** 🥀 Famine in what is now Pakistan: about 110,000 die. About 141,000 people leave for what is now Nepal
-- **year 296,371 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.1 million die
-- **year 296,371 of the people** ⚔️ War: King Ritu of the kingdom centred on what is now India takes what is now Pakistan from the kingdom centred on what is now Afghanistan. About 1.0 million die
-- **year 296,372 of the people** 🥀 Famine in what is now India: about 1.1 million die. About 808,000 people leave for what is now Nepal
-- **year 296,372 of the people** 👑 Emperor Niri of the empire centred on what is now Spain dies at 68, after 37 years. Empress Kaos succeeds: nerve 8; much ambition, little caution, little mercy, much honour; war 6, rule 4, craft 2
-- **year 296,372 of the people** 👑 Empress Tuten of the empire centred on what is now Saudi Arabia dies at 78, after 57 years. Emperor Niel succeeds: nerve 10; little caution, much mercy, little stubborn; war 0, rule 5, craft 3
-- **year 296,377 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 253,000 die
-- **year 296,378 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 316,000 die
-- **year 296,378 of the people** 🤝 The kingdom centred on what is now India and the state centred on what is now Russia ally against the empire centred on what is now China
-- **year 296,383 of the people** 👑 Emperor Lutu of the empire centred on what is now China dies at 54, after 28 years. Empress Imni succeeds: nerve 10; much ambition, much caution, little stubborn; war 1, rule 2, craft 5, mana 1
-- **year 296,388 of the people** 👑 Emperor Tenra of the empire centred on what is now Nigeria dies at 65, after 35 years. Emperor Harye succeeds: nerve 7; an even temper; war 3, rule 2, craft 3, mana 1
-- **year 296,395 of the people** 🤝 The state centred on what is now Japan and the kingdom centred on what is now India ally against the empire centred on what is now China
-- **year 296,398 of the people** 👑 Empress Imri of the empire centred on what is now Guatemala dies at 56, after 35 years. Empress Samo succeeds: nerve 8; little mercy, much honour; war 2, rule 3, craft 3, mana 2
-- **year 296,400 of the people** 👑 Emperor Harye of the empire centred on what is now Nigeria dies at 44, after 12 years. Emperor Saim succeeds: nerve 6; much ambition, little caution; war 2, rule 4, craft 2, mana 1
-- **year 296,401 of the people** 👑 Empress Kaos of the empire centred on what is now Spain dies at 63, after 29 years. Empress Yeko succeeds: nerve 9; much ambition, little mercy; war 7, rule 3, craft 3
-- **year 296,401 of the people** 👑 Empress Yeim of the empire centred on what is now Tanzania dies at 67, after 43 years. Empress Shedor succeeds: nerve 9; little stubborn; war 1, rule 5, craft 2, mana 2
-- **year 296,418 of the people** 🎭 Emperor Anan of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,421 of the people** 👑 Empress Imni of the empire centred on what is now China dies at 60, after 38 years. Empress Saka succeeds: nerve 9; much ambition, little stubborn; war 3, rule 1, craft 0, mana 1
-- **year 296,421 of the people** 👑 Emperor Niel of the empire centred on what is now Saudi Arabia dies at 81, after 49 years. Emperor Elri succeeds: nerve 8; much ambition, much mercy; war 2, rule 2, craft 3
-- **year 296,423 of the people** 👑 Emperor Anan of the empire centred on what is now India dies at 74, after 45 years. Empress Nimo succeeds: nerve 10; much ambition, little mercy, little stubborn; war 4, rule 3, craft 3
-- **year 296,425 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 272,000 die
-- **year 296,429 of the people** 👑 Empress Shedor of the empire centred on what is now Tanzania dies at 49, after 28 years. Emperor Niim succeeds: nerve 7; little mercy, little stubborn; war 3, rule 4, craft 3, mana 2
-- **year 296,430 of the people** 👑 Empress Yeko of the empire centred on what is now Spain dies at 58, after 29 years. Empress Kora succeeds: nerve 9; much ambition, little mercy, much honour, little stubborn; war 3, rule 1, craft 5
-- **year 296,436 of the people** 👑 Emperor Tenko of the empire centred on what is now Sweden dies at 66, after 42 years. Emperor Harri succeeds: nerve 9; much ambition; war 4, rule 3, craft 5
-- **year 296,437 of the people** 👑 Empress Samo of the empire centred on what is now Guatemala dies at 69, after 39 years. Empress Niim succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 0, rule 3, craft 5, mana 2
-- **year 296,441 of the people** 👑 Empress Saka of the empire centred on what is now China dies at 49, after 20 years. Empress Veos succeeds: nerve 8; much ambition, little caution, little honour, little stubborn; war 2, rule 3, craft 0, mana 1
-- **year 296,447 of the people** 👑 Emperor Saim of the empire centred on what is now Nigeria dies at 78, after 47 years. Emperor Dorel succeeds: nerve 10; little caution, much mercy; war 2, rule 3, craft 3, mana 1
-- **year 296,450 of the people** 🌟 For some weeks a light with no source hangs over what is now United States: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,455 of the people** 👑 Empress Kora of the empire centred on what is now Spain dies at 52, after 25 years. Emperor Yedor succeeds: nerve 10; much ambition, little mercy, much honour, little stubborn; war 8, rule 1, craft 3
-- **year 296,456 of the people** 👑 Emperor Niim of the empire centred on what is now Tanzania dies at 53, after 27 years. Empress Moye succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 4, mana 2
-- **year 296,465 of the people** 👑 Empress Veos of the empire centred on what is now China dies at 48, after 24 years. Empress Sheos succeeds: nerve 9; little stubborn; war 2, rule 6, craft 2, mana 1
-- **year 296,466 of the people** 👑 Emperor Elri of the empire centred on what is now Saudi Arabia dies at 73, after 45 years. Emperor Niko succeeds: nerve 10; much ambition; war 0, rule 4, craft 3
-- **year 296,472 of the people** 👑 Empress Nimo of the empire centred on what is now India dies at 71, after 49 years. Emperor Dorka succeeds: nerve 8; much ambition, little mercy; war 3, rule 4, craft 4
-- **year 296,472 of the people** 👑 Emperor Harri of the empire centred on what is now Sweden dies at 59, after 36 years. Emperor Osye succeeds: nerve 7; much ambition, little stubborn; war 3, rule 3, craft 3
-- **year 296,475 of the people** 👑 Empress Niim of the empire centred on what is now Guatemala dies at 62, after 38 years. Empress Osba succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 0, rule 2, craft 4, mana 2
-- **year 296,480 of the people** 👑 Empress Moye of the empire centred on what is now Tanzania dies at 57, after 24 years. Emperor Ramo succeeds: nerve 8; little mercy, little stubborn; war 1, rule 3, craft 6, mana 2
-- **year 296,483 of the people** 🎭 Emperor Dorka of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,483 of the people** 👑 Empress Sheos of the empire centred on what is now China dies at 48, after 18 years. Emperor Dormo succeeds: nerve 8; little caution; war 0, rule 4, craft 4, mana 1
-- **year 296,485 of the people** 👑 Emperor Dorel of the empire centred on what is now Nigeria dies at 62, after 38 years. Empress Rako succeeds: nerve 6; little caution, little honour, little stubborn; war 5, rule 2, craft 6, mana 1
-- **year 296,487 of the people** 👑 Emperor Yedor of the empire centred on what is now Spain dies at 65, after 32 years. Emperor Sari succeeds: nerve 7; much ambition, little caution, much honour; war 7, rule 2, craft 5
-- **year 296,496 of the people** 👑 Emperor Niko of the empire centred on what is now Saudi Arabia dies at 63, after 30 years. Empress Tenba succeeds: nerve 10; much ambition, much caution; war 4, rule 2, craft 4
-- **year 296,498 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 296,505 of the people** 👑 Emperor Ramo of the empire centred on what is now Tanzania dies at 56, after 25 years. Emperor Kael succeeds: nerve 8; little caution, little stubborn; war 2, rule 4, craft 3, mana 2
-- **year 296,508 of the people** 🐋 A ship out of what is now Qatar does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 296,511 of the people** 👑 Emperor Osye of the empire centred on what is now Sweden dies at 66, after 39 years. Empress Imim succeeds: nerve 9; much ambition; war 3, rule 3, craft 5
-- **year 296,516 of the people** 👑 Empress Osba of the empire centred on what is now Guatemala dies at 68, after 41 years. Empress Antu succeeds: nerve 8; much ambition, much honour, little stubborn; war 1, rule 3, craft 2, mana 2
-- **year 296,517 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 594,000 die
-- **year 296,517 of the people** 👑 Emperor Dormo of the empire centred on what is now China dies at 63, after 34 years. Empress Tensa succeeds: nerve 7; an even temper; war 3, rule 4, craft 4, mana 1
-- **year 296,517 of the people** 🎭 Empress Tensa of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,519 of the people** 🥀 Famine in what is now India: about 1.1 million die. About 1.4 million people leave for what is now Bhutan
-- **year 296,519 of the people** 🥀 Famine in what is now Bangladesh: about 110,000 die. About 123,000 people leave for what is now Laos
-- **year 296,519 of the people** 🥀 Famine in what is now Pakistan: about 202,000 die. About 232,000 people leave for what is now Kyrgyzstan
-- **year 296,519 of the people** 🎭 Empress Anko of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 296,526 of the people** 👑 Empress Rako of the empire centred on what is now Nigeria dies at 63, after 41 years. Empress Raka succeeds: nerve 7; much ambition, little caution, little stubborn; war 3, rule 3, craft 2, mana 1
-- **year 296,527 of the people** 👑 Emperor Kael of the empire centred on what is now Tanzania dies at 49, after 22 years. Empress Elos succeeds: nerve 8; little caution, little stubborn; war 3, rule 3, craft 1, mana 2
-- **year 296,529 of the people** 👑 Empress Tenba of the empire centred on what is now Saudi Arabia dies at 59, after 33 years. Empress Luos succeeds: nerve 9; much ambition, much caution; war 1, rule 4, craft 2
-- **year 296,529 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,530 of the people** ☠️ Disease follows famine and flight in what is now Nigeria and spreads to its neighbours: about 317,000 die
-- **year 296,533 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 325,000 die
-- **year 296,534 of the people** 👑 Emperor Sari of the empire centred on what is now Spain dies at 74, after 47 years. Emperor Veri succeeds: nerve 9; much ambition, little caution, little mercy; war 6, rule 4, craft 1
-- **year 296,538 of the people** 👑 Empress Anko of the empire centred on what is now India dies at 69, after 45 years. Empress Anve succeeds: nerve 7; little stubborn; war 3, rule 1, craft 2
-- **year 296,538 of the people** 🎭 Empress Anve of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,538 of the people** 👑 Empress Antu of the empire centred on what is now Guatemala dies at 52, after 22 years. Empress Katen succeeds: nerve 9; much ambition, much honour, little stubborn; war 2, rule 2, craft 2, mana 2
-- **year 296,545 of the people** 👑 Empress Tensa of the empire centred on what is now China dies at 61, after 28 years. Emperor Imdor succeeds: nerve 9; little mercy; war 2, rule 3, craft 3, mana 1
-- **year 296,547 of the people** 👑 Empress Luos of the empire centred on what is now Saudi Arabia dies at 51, after 18 years. Empress Luan succeeds: nerve 9; much caution, little mercy; war 2, rule 1, craft 3
-- **year 296,556 of the people** ☠️ Disease follows famine and flight in what is now Brazil and spreads to its neighbours: about 161,000 die
-- **year 296,559 of the people** 👑 Empress Imim of the empire centred on what is now Sweden dies at 71, after 48 years. Empress Imye succeeds: nerve 10; much ambition, little mercy; war 1, rule 2, craft 3
-- **year 296,560 of the people** 👑 Empress Raka of the empire centred on what is now Nigeria dies at 68, after 34 years. Emperor Raba succeeds: nerve 7; much ambition, little stubborn; war 1, rule 4, craft 5, mana 1
-- **year 296,566 of the people** 🌫️ A thin spot opens in what is now Pakistan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 91% of normal
-- **year 296,566 of the people** 👑 Emperor Veri of the empire centred on what is now Spain dies at 60, after 32 years. Empress Harra succeeds: nerve 9; much ambition, little mercy, little stubborn; war 5, rule 3, craft 4
-- **year 296,570 of the people** 🤝 The state centred on what is now Japan and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,571 of the people** 👑 Empress Katen of the empire centred on what is now Guatemala dies at 55, after 33 years. Empress Ansa succeeds: nerve 10; much honour; war 2, rule 3, craft 4, mana 2
-- **year 296,575 of the people** 👑 Emperor Imdor of the empire centred on what is now China dies at 63, after 30 years. Emperor Tuba succeeds: nerve 9; much ambition; war 1, rule 3, craft 4, mana 1
-- **year 296,576 of the people** 🥀 Famine in what is now Pakistan: about 174,000 die. About 152,000 people leave for what is now Iran
-- **year 296,576 of the people** ☠️ Disease follows famine and flight in what is now Pakistan and spreads to its neighbours: about 1.7 million die
-- **year 296,585 of the people** 👑 Empress Elos of the empire centred on what is now Tanzania dies at 78, after 58 years. Empress Dormo succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 3, rule 1, craft 3, mana 2
-- **year 296,589 of the people** 👑 Empress Anve of the empire centred on what is now India dies at 72, after 51 years. Empress Tuni succeeds: nerve 7; much ambition, little mercy, little honour; war 3, rule 3, craft 3
-- **year 296,589 of the people** 🎭 Empress Tuni of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,592 of the people** 👑 Empress Luan of the empire centred on what is now Saudi Arabia dies at 75, after 45 years. Empress Imhar succeeds: nerve 7; little mercy, much honour; war 3, rule 4, craft 3
-- **year 296,595 of the people** 👑 Empress Imye of the empire centred on what is now Sweden dies at 67, after 36 years. Emperor Harra succeeds: nerve 6; little stubborn; war 2, rule 3, craft 5
-- **year 296,595 of the people** 👑 Emperor Raba of the empire centred on what is now Nigeria dies at 66, after 35 years. Empress Koos succeeds: nerve 8; much ambition, little honour; war 2, rule 4, craft 3, mana 1
-- **year 296,601 of the people** 👑 Emperor Tuba of the empire centred on what is now China dies at 59, after 26 years. Emperor Dorshe succeeds: nerve 10; little caution; war 4, rule 3, craft 4, mana 1
-- **year 296,609 of the people** 👑 Empress Dormo of the empire centred on what is now Tanzania dies at 49, after 24 years. Emperor Harri succeeds: nerve 7; much honour, little stubborn; war 6, rule 3, craft 4, mana 2
-- **year 296,610 of the people** ☠️ Disease follows famine and flight in what is now Sudan and spreads to its neighbours: about 723,000 die
-- **year 296,611 of the people** 👑 Empress Ansa of the empire centred on what is now Guatemala dies at 69, after 40 years. Emperor Lumo succeeds: nerve 9; much mercy, much honour, little stubborn; war 1, rule 4, craft 4, mana 2
-- **year 296,611 of the people** ⚔️ War: King Anve of the kingdom centred on what is now Egypt takes what is now Sudan from the kingdom centred on what is now Libya. About 430,000 die
-- **year 296,614 of the people** 👑 Empress Harra of the empire centred on what is now Spain dies at 71, after 48 years. Emperor Tenni succeeds: nerve 8; much ambition; war 9, rule 0, craft 3
-- **year 296,615 of the people** ✊ What is now Sudan breaks away from the kingdom centred on what is now Egypt
-- **year 296,619 of the people** 👑 Empress Tuni of the empire centred on what is now India dies at 57, after 30 years. Emperor Kara succeeds: nerve 8; much ambition, little mercy; war 3, rule 4, craft 5
-- **year 296,627 of the people** 👑 Empress Imhar of the empire centred on what is now Saudi Arabia dies at 65, after 35 years. Emperor Harim succeeds: nerve 7; an even temper; war 1, rule 2, craft 4
-- **year 296,628 of the people** 🐋 Fishers off what is now Israel see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,628 of the people** 👑 Emperor Lumo of the empire centred on what is now Guatemala dies at 45, after 17 years. Empress Iman succeeds: nerve 8; much mercy; war 2, rule 4, craft 2, mana 2
-- **year 296,629 of the people** 👑 Empress Koos of the empire centred on what is now Nigeria dies at 56, after 34 years. Emperor Koni succeeds: nerve 9; much ambition, much honour, little stubborn; war 4, rule 2, craft 2, mana 1
-- **year 296,631 of the people** 🤝 The kingdom centred on what is now Indonesia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,632 of the people** 👑 Emperor Harra of the empire centred on what is now Sweden dies at 63, after 37 years. Emperor Niim succeeds: nerve 7; little stubborn; war 3, rule 4, craft 0
-- **year 296,639 of the people** 👑 Emperor Dorshe of the empire centred on what is now China dies at 61, after 38 years. Emperor Sari succeeds: nerve 9; much ambition, little stubborn; war 2, rule 3, craft 4, mana 1
-- **year 296,641 of the people** 👑 Emperor Tenni of the empire centred on what is now Spain dies at 51, after 27 years. Emperor Elni succeeds: nerve 7; much ambition, little caution, little mercy; war 8, rule 4, craft 3
-- **year 296,644 of the people** 👑 Emperor Kara of the empire centred on what is now India dies at 51, after 25 years. Empress Harten succeeds: nerve 7; much ambition, little mercy, much honour, little stubborn; war 5, rule 3, craft 5
-- **year 296,644 of the people** 🎭 Empress Harten of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 296,644 of the people** 👑 Emperor Harri of the empire centred on what is now Tanzania dies at 62, after 35 years. Empress Batu succeeds: nerve 7; much ambition, little caution, much mercy, little stubborn; war 0, rule 1, craft 2, mana 2
-- **year 296,660 of the people** 👑 Emperor Niim of the empire centred on what is now Sweden dies at 54, after 28 years. Empress Sari succeeds: nerve 7; an even temper; war 3, rule 4, craft 1
-- **year 296,663 of the people** 🌟 For some weeks a light with no source hangs over what is now United States: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,663 of the people** 👑 Emperor Sari of the empire centred on what is now China dies at 54, after 24 years. Empress Tuve succeeds: nerve 8; little caution; war 4, rule 3, craft 2, mana 1
-- **year 296,667 of the people** 👑 Emperor Koni of the empire centred on what is now Nigeria dies at 60, after 38 years. Empress Yeve succeeds: nerve 8; much ambition, little caution; war 4, rule 3, craft 4, mana 1
-- **year 296,669 of the people** 🥀 Famine in what is now China: about 829,000 die. About 2.2 million people leave for what is now Bhutan
-- **year 296,669 of the people** ☠️ Disease follows famine and flight in what is now China and spreads to its neighbours: about 1.5 million die
-- **year 296,669 of the people** 🎭 Empress Tuve of the empire centred on what is now China chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 296,669 of the people** 🤝 The kingdom centred on what is now Iran and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 296,672 of the people** 🧟 In what is now China some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 296,676 of the people** 👑 Emperor Harim of the empire centred on what is now Saudi Arabia dies at 70, after 49 years. Emperor Elba succeeds: nerve 9; much ambition; war 4, rule 3, craft 3
-- **year 296,678 of the people** 👑 Empress Iman of the empire centred on what is now Guatemala dies at 75, after 50 years. Empress Sheri succeeds: nerve 9; much ambition; war 4, rule 3, craft 0, mana 2
-- **year 296,678 of the people** 👑 Empress Yeve of the empire centred on what is now Nigeria dies at 44, after 11 years. Empress Dorhar succeeds: nerve 10; much ambition, little caution; war 5, rule 2, craft 0, mana 1
-- **year 296,680 of the people** 🤝 The state centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,685 of the people** 👑 Empress Harten of the empire centred on what is now India dies at 64, after 41 years. Empress Balu succeeds: nerve 9; much ambition, little caution, much honour; war 2, rule 3, craft 3
-- **year 296,692 of the people** 👑 Empress Sari of the empire centred on what is now Sweden dies at 56, after 32 years. Empress Kaka succeeds: nerve 9; much ambition, little mercy, little stubborn; war 4, rule 6, craft 2
-- **year 296,694 of the people** 👑 Emperor Elni of the empire centred on what is now Spain dies at 76, after 53 years. Emperor Riel succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3
-- **year 296,697 of the people** 👑 Empress Batu of the empire centred on what is now Tanzania dies at 78, after 53 years. Emperor Anka succeeds: nerve 8; much ambition, much mercy; war 2, rule 4, craft 4, mana 2
-- **year 296,698 of the people** 👑 Empress Dorhar of the empire centred on what is now Nigeria dies at 49, after 20 years. Emperor Tuten succeeds: nerve 8; much ambition; war 7, rule 3, craft 2, mana 1
-- **year 296,699 of the people** 👑 Emperor Elba of the empire centred on what is now Saudi Arabia dies at 55, after 23 years. Empress Vesa succeeds: nerve 8; little caution; war 4, rule 4, craft 2
-- **year 296,705 of the people** ☠️ Disease follows famine and flight in what is now Algeria and spreads to its neighbours: about 372,000 die
-- **year 296,707 of the people** 🌊 A titan surfaces off what is now Guyana and the sea comes in over the coast: about 100 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,709 of the people** 👑 Empress Tuve of the empire centred on what is now China dies at 79, after 46 years. Empress Lushe succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 2, rule 4, craft 4, mana 1
-- **year 296,711 of the people** ⚔️ War: King Yeim of the kingdom centred on what is now Egypt takes what is now Sudan, ending the state there. About 322,000 die
-- **year 296,716 of the people** 👑 Empress Balu of the empire centred on what is now India dies at 63, after 31 years. Emperor Salu succeeds: nerve 7; much ambition; war 5, rule 2, craft 2
-- **year 296,716 of the people** 🎭 Emperor Salu of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,717 of the people** 🎭 Empress Lushe of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 296,717 of the people** 🤝 The state centred on what is now Philippines and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,720 of the people** 🥀 Famine in what is now India: about 628,000 die. About 774,000 people leave for what is now Pakistan
-- **year 296,720 of the people** ☠️ Disease follows famine and flight in what is now India and spreads to its neighbours: about 2.4 million die
-- **year 296,721 of the people** 👑 Empress Sheri of the empire centred on what is now Guatemala dies at 69, after 43 years. Emperor Vera succeeds: nerve 8; much ambition, much honour; war 2, rule 2, craft 4, mana 2
-- **year 296,723 of the people** 🥀 Famine in what is now Pakistan: about 200,000 die. About 281,000 people leave for what is now Nepal
-- **year 296,724 of the people** 👑 Emperor Tuten of the empire centred on what is now Nigeria dies at 54, after 26 years. Empress Salu succeeds: nerve 10; much ambition, little stubborn; war 5, rule 3, craft 3, mana 1
-- **year 296,733 of the people** 👑 Empress Kaka of the empire centred on what is now Sweden dies at 62, after 41 years. Empress Yeba succeeds: nerve 9; little caution, little mercy; war 3, rule 4, craft 3
-- **year 296,740 of the people** 👑 Emperor Anka of the empire centred on what is now Tanzania dies at 64, after 43 years. Empress Tulu succeeds: nerve 9; much mercy, much honour, little stubborn; war 4, rule 6, craft 5, mana 2
-- **year 296,741 of the people** 👑 Emperor Riel of the empire centred on what is now Spain dies at 73, after 47 years. Empress Anye succeeds: nerve 9; much ambition, much honour; war 8, rule 2, craft 6
-- **year 296,744 of the people** 👑 Emperor Salu of the empire centred on what is now India dies at 48, after 28 years. Emperor Sashe succeeds: nerve 8; much caution, little stubborn; war 1, rule 3, craft 4
-- **year 296,746 of the people** 👑 Empress Yeba of the empire centred on what is now Sweden dies after 13 years. The succession is fought over before Emperor Rashe holds the capital
-- **year 296,746 of the people** 👑 Empress Vesa of the empire centred on what is now Saudi Arabia dies at 70, after 47 years. Emperor Dorlu succeeds: nerve 7; much honour, little stubborn; war 3, rule 3, craft 1
-- **year 296,749 of the people** 🥀 Famine in what is now Pakistan: about 132,000 die. About 193,000 people leave for what is now Tajikistan
-- **year 296,753 of the people** 👑 Empress Salu of the empire centred on what is now Nigeria dies at 58, after 29 years. Empress Koten succeeds: nerve 9; much ambition, little honour; war 4, rule 1, craft 2, mana 1
-- **year 296,757 of the people** 🐋 Fishers off what is now Bhutan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,759 of the people** 👑 Emperor Vera of the empire centred on what is now Guatemala dies at 65, after 38 years. Emperor Antu succeeds: nerve 10; much ambition, much caution, much honour; war 2, rule 3, craft 1, mana 2
-- **year 296,762 of the people** 🖨️ Printing with movable metal type (Gutenberg). Books become cheap and ideas travel fast
-- **year 296,763 of the people** 👑 Empress Lushe of the empire centred on what is now China dies at 74, after 54 years. Emperor Niim succeeds: nerve 6; much ambition, much honour; war 3, rule 2, craft 4, mana 1
-- **year 296,763 of the people** 🎭 Emperor Niim of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,764 of the people** 👑 Empress Anye of the empire centred on what is now Spain dies at 54, after 23 years. Empress Yesa succeeds: nerve 8; much ambition; war 7, rule 3, craft 2
-- **year 296,765 of the people** 🎭 Empress Yesa of the empire centred on what is now Spain chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 296,767 of the people** 👑 Emperor Rashe of the empire centred on what is now Sweden dies at 50, after 21 years. Empress Yeten succeeds: nerve 9; much ambition, little stubborn; war 2, rule 5, craft 3
-- **year 296,768 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 360,000 die
-- **year 296,770 of the people** 👑 Emperor Niim of the empire centred on what is now China dies at 39, after 7 years. Empress Osos succeeds: nerve 8; an even temper; war 0, rule 3, craft 5, mana 1
-- **year 296,773 of the people** 🎭 Empress Osos of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 296,774 of the people** 👑 Empress Tulu of the empire centred on what is now Tanzania dies at 68, after 34 years. Empress Sako succeeds: nerve 7; much ambition, little caution, little stubborn; war 2, rule 3, craft 1, mana 2
-- **year 296,775 of the people** 🏜️ The eastern Mediterranean turns drier for more than a century
-- **year 296,776 of the people** 👑 Emperor Sashe of the empire centred on what is now India dies at 60, after 32 years. Emperor Nilu succeeds: nerve 9; little ambition, much honour, little stubborn; war 3, rule 4, craft 5
-- **year 296,777 of the people** 👑 Empress Koten of the empire centred on what is now Nigeria dies at 55, after 24 years. Empress Lushe succeeds: nerve 10; much ambition, little honour, little stubborn; war 3, rule 4, craft 3, mana 1
-- **year 296,778 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 826,000 die
-- **year 296,778 of the people** 🏚️ The kingdom centred on what is now Iran collapses into 5 separate lands
-- **year 296,786 of the people** 🎭 Emperor Nilu of the empire centred on what is now India chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 296,786 of the people** 👑 Emperor Antu of the empire centred on what is now Guatemala dies at 52, after 27 years. Emperor Imel succeeds: nerve 9; much ambition, little mercy, much honour, little stubborn; war 2, rule 3, craft 3, mana 2
-- **year 296,788 of the people** 🏚️ The kingdom centred on what is now Egypt collapses into 4 separate lands
-- **year 296,790 of the people** 👑 Empress Osos of the empire centred on what is now China dies at 42, after 20 years. Empress Sheko succeeds: nerve 7; much honour; war 5, rule 2, craft 3, mana 1
-- **year 296,790 of the people** 🎭 Empress Sheko of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 296,791 of the people** 👑 Empress Lushe of the empire centred on what is now Nigeria dies at 47, after 14 years. Empress Tuhar succeeds: nerve 10; little mercy, little stubborn; war 6, rule 5, craft 4, mana 1
-- **year 296,792 of the people** ⚔️ War: Emperor Nilu of the empire centred on what is now India takes what is now Iran from the state centred on what is now Azerbaijan. About 1.2 million die
-- **year 296,792 of the people** ☠️ Disease follows war in what is now Iran and spreads to its neighbours: about 819,000 die
-- **year 296,792 of the people** ⛵ Ships from Europe reach the Americas (Columbus). Smallpox, measles and conquest kill most of the native peoples; maize and potatoes go the other way and feed the Old World
-- **year 296,793 of the people** 🧟 In what is now India some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 296,795 of the people** ✊ What is now Iran breaks away from the kingdom centred on what is now India
-- **year 296,796 of the people** 👑 Empress Yesa of the empire centred on what is now Spain dies at 60, after 32 years. Emperor Mori succeeds: nerve 8; much ambition, little mercy; war 5, rule 4, craft 5
-- **year 296,800 of the people** 🎭 Emperor Mori of the empire centred on what is now Spain chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 296,808 of the people** 👑 Empress Sako of the empire centred on what is now Tanzania dies at 58, after 34 years. Emperor Harba succeeds: nerve 8; much ambition, much honour; war 3, rule 2, craft 6, mana 2
-- **year 296,809 of the people** 🎭 Emperor Yeshe of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,814 of the people** 🌫️ A thin spot opens in what is now India, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 76% of normal
-- **year 296,827 of the people** 👑 Emperor Imel of the empire centred on what is now Guatemala dies at 68, after 41 years. Empress Yeten succeeds: nerve 7; much ambition, little mercy, much honour; war 2, rule 2, craft 6, mana 2
-- **year 296,827 of the people** 👑 Empress Tuhar of the empire centred on what is now Nigeria dies at 62, after 36 years. Emperor Harni succeeds: nerve 9; much ambition, little mercy, little stubborn; war 5, rule 2, craft 3, mana 1
-- **year 296,829 of the people** 👑 Emperor Harba of the empire centred on what is now Tanzania dies at 52, after 21 years. Emperor Veri succeeds: nerve 9; much ambition, little caution, much mercy; war 4, rule 2, craft 4, mana 2
-- **year 296,829 of the people** 🔭 The Scientific Revolution: Copernicus puts the Sun at the centre; Galileo, Kepler and Newton follow. Nature is tested by experiment
-- **year 296,831 of the people** 🤝 The kingdom centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,834 of the people** 👑 Emperor Mori of the empire centred on what is now Spain dies at 62, after 38 years. Emperor Riko succeeds: nerve 10; much ambition, little mercy; war 5, rule 4, craft 3
-- **year 296,835 of the people** 👑 Empress Sheko of the empire centred on what is now China dies at 75, after 45 years. Empress Ossa succeeds: nerve 9; much ambition; war 3, rule 1, craft 2, mana 1
-- **year 296,836 of the people** ⚔️ War: Empress Ossa of the empire centred on what is now China takes what is now Japan, ending the state there. About 3.9 million die
-- **year 296,841 of the people** ⚔️ War: Emperor Yeshe of the empire centred on what is now India takes what is now Iran, ending the state there. About 783,000 die
-- **year 296,841 of the people** ☠️ Disease follows war in what is now Iran and spreads to its neighbours: about 792,000 die
-- **year 296,853 of the people** 👑 Emperor Yeshe of the empire centred on what is now India dies at 69, after 47 years. Empress Kosa succeeds: nerve 8; much ambition, little caution, little mercy, little stubborn; war 5, rule 1, craft 2
-- **year 296,854 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 760,000 die
-- **year 296,854 of the people** ✊ What is now Iran breaks away from the empire centred on what is now India
-- **year 296,855 of the people** 🎭 Empress Kosa of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 296,858 of the people** 👑 Empress Yeten of the empire centred on what is now Guatemala dies at 58, after 31 years. Empress Raim succeeds: nerve 8; much ambition, much caution, little stubborn; war 4, rule 4, craft 1, mana 2
-- **year 296,859 of the people** 👑 Emperor Veri of the empire centred on what is now Tanzania dies at 58, after 30 years. Empress Riba succeeds: nerve 9; much ambition, little caution, much honour; war 3, rule 5, craft 3, mana 2
-- **year 296,865 of the people** 👑 Emperor Harni of the empire centred on what is now Nigeria dies at 69, after 38 years. Empress Dorten succeeds: nerve 7; much ambition, little mercy, little stubborn; war 8, rule 3, craft 2, mana 1
-- **year 296,868 of the people** 🌟 For some weeks a light with no source hangs over what is now China: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,868 of the people** 👑 Emperor Riko of the empire centred on what is now Spain dies at 66, after 34 years. Empress Moni succeeds: nerve 10; much ambition, little mercy, much honour; war 5, rule 3, craft 6
-- **year 296,868 of the people** 👑 Empress Ossa of the empire centred on what is now China dies at 67, after 33 years. Empress Imshe succeeds: nerve 10; much ambition, little caution; war 3, rule 1, craft 3, mana 1
-- **year 296,869 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 376,000 die
-- **year 296,871 of the people** 👑 Empress Kosa of the empire centred on what is now India dies at 48, after 18 years. Emperor Kalu succeeds: nerve 8; much ambition, little caution, little mercy, little stubborn; war 7, rule 0, craft 1
-- **year 296,873 of the people** 🎭 Emperor Kalu of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
-- **year 296,885 of the people** 👑 Empress Dorten of the empire centred on what is now Nigeria dies at 54, after 20 years. Empress Kako succeeds: nerve 10; much ambition, little caution, little mercy; war 5, rule 3, craft 4, mana 1
-- **year 296,887 of the people** 👑 Empress Riba of the empire centred on what is now Tanzania dies at 49, after 28 years. Emperor Tuve succeeds: nerve 7; much ambition; war 4, rule 5, craft 1, mana 2
-- **year 296,891 of the people** 👑 Empress Raim of the empire centred on what is now Guatemala dies at 59, after 33 years. Emperor Tentu succeeds: nerve 10; little caution, little stubborn; war 3, rule 6, craft 5, mana 2
-- **year 296,894 of the people** 👑 Empress Moni of the empire centred on what is now Spain dies at 54, after 26 years. Emperor Yelu succeeds: nerve 7; much ambition, little mercy; war 7, rule 3, craft 6
-- **year 296,894 of the people** 🎭 Emperor Yelu of the empire centred on what is now Spain chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 296,902 of the people** ☠️ Disease follows famine and flight in what is now Egypt and spreads to its neighbours: about 530,000 die
-- **year 296,902 of the people** 👑 Emperor Kalu of the empire centred on what is now India dies at 65, after 31 years. Empress Osba succeeds: nerve 6; much ambition, little caution, little mercy; war 7, rule 1, craft 5
-- **year 296,902 of the people** 🎭 Empress Osba of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 296,905 of the people** 👑 Empress Imshe of the empire centred on what is now China dies at 60, after 37 years. Empress Tuni succeeds: nerve 6; much ambition, little mercy; war 3, rule 2, craft 4, mana 1
-- **year 296,905 of the people** 🎭 Empress Tuni of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,908 of the people** ⚔️ War: Queen Kamo of the kingdom centred on what is now Russia takes what is now Iran from the state centred on what is now Armenia. About 1.1 million die
-- **year 296,911 of the people** 🐋 Fishers off what is now Uganda see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,911 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 1.2 million die
-- **year 296,911 of the people** ✊ What is now Iran breaks away from the kingdom centred on what is now Russia
-- **year 296,922 of the people** 👑 Empress Kako of the empire centred on what is now Nigeria dies at 61, after 37 years. Emperor Komo succeeds: nerve 6; little caution, little mercy, little stubborn; war 5, rule 3, craft 2, mana 1
-- **year 296,924 of the people** 👑 Empress Sheel of the empire centred on what is now Germany dies at 60, after 28 years. Emperor Imtu succeeds: nerve 9; much ambition, little mercy; war 5, rule 4, craft 2
-- **year 296,929 of the people** 👑 Emperor Lushe of the empire centred on what is now Ukraine dies at 69, after 45 years. Empress Rishe succeeds: nerve 9; much ambition; war 4, rule 4, craft 3
-- **year 296,930 of the people** 👑 Empress Tuni of the empire centred on what is now China dies at 57, after 25 years. Empress Saim succeeds: nerve 6; much ambition, little caution, little mercy; war 1, rule 2, craft 5, mana 1
-- **year 296,930 of the people** 🎭 Empress Saim of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 296,930 of the people** 👑 Empress Imsa of the empire centred on what is now Brazil dies at 42, after 11 years. Empress Imni succeeds: nerve 9; little caution; war 3, rule 2, craft 2
-- **year 296,930 of the people** 👑 Emperor Tuve of the empire centred on what is now Tanzania dies at 68, after 43 years. Empress Kako succeeds: nerve 8; much ambition, little stubborn; war 5, rule 2, craft 4, mana 2
-- **year 296,931 of the people** 👑 Emperor Tentu of the empire centred on what is now Guatemala dies at 74, after 40 years. Empress Luka succeeds: nerve 8; much ambition, much mercy, little stubborn; war 3, rule 5, craft 1, mana 2
-- **year 296,932 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 296,935 of the people** 👑 Empress Osba of the empire centred on what is now India dies at 60, after 33 years. Empress Veba succeeds: nerve 8; much ambition, little caution, little mercy, little honour, little stubborn; war 4, rule 3, craft 2
-- **year 296,937 of the people** 👑 Emperor Yelu of the empire centred on what is now Spain dies at 67, after 43 years. Emperor Sheten succeeds: nerve 10; much ambition, little mercy; war 5, rule 1, craft 2
-- **year 296,948 of the people** 🥀 Famine in what is now Japan: about 444,000 die. About 531,000 people leave for what is now North Korea
-- **year 296,948 of the people** ☠️ Disease follows famine and flight in what is now Japan and spreads to its neighbours: about 1.0 million die
-- **year 296,948 of the people** 👑 Emperor Komo of the empire centred on what is now Nigeria dies at 54, after 26 years. Emperor Kaba succeeds: nerve 10; much ambition, little mercy; war 4, rule 0, craft 4, mana 1
-- **year 296,952 of the people** ☠️ Disease follows famine and flight in what is now France and spreads to its neighbours: about 2.2 million die
-- **year 296,955 of the people** 👑 Empress Kako of the empire centred on what is now Tanzania dies at 55, after 25 years. Empress Rini succeeds: nerve 8; much ambition, much caution; war 5, rule 2, craft 2, mana 2
-- **year 296,957 of the people** ☠️ Disease follows famine and flight in what is now Indonesia and spreads to its neighbours: about 607,000 die
-- **year 296,966 of the people** 👑 Emperor Imtu of the empire centred on what is now Germany dies at 67, after 42 years. Empress Shesa succeeds: nerve 9; much ambition, little mercy; war 3, rule 3, craft 4
-- **year 296,969 of the people** 👑 Empress Luka of the empire centred on what is now Guatemala dies at 58, after 38 years. Emperor Koko succeeds: nerve 8; much ambition, little stubborn; war 1, rule 3, craft 4, mana 2
-- **year 296,969 of the people** 👑 Empress Saim of the empire centred on what is now China dies at 61, after 39 years. Empress Sheka succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 1, mana 1
-- **year 296,970 of the people** 👑 Emperor Vemo of the empire centred on what is now Russia dies at 61, after 28 years. Emperor Anra succeeds: nerve 10; much ambition, little caution, little mercy; war 4, rule 3, craft 5
-- **year 296,971 of the people** 👑 Emperor Sheten of the empire centred on what is now Spain dies at 54, after 34 years. Empress Nini succeeds: nerve 10; much ambition, little mercy, much stubborn; war 6, rule 1, craft 0
-- **year 296,973 of the people** ⚔️ War: Empress Veba of the empire centred on what is now India takes what is now Ethiopia from the state centred on what is now Eritrea. About 941,000 die
-- **year 296,976 of the people** ☠️ Disease follows famine and flight in what is now Ethiopia and spreads to its neighbours: about 644,000 die
-- **year 296,976 of the people** ⚔️ War: Empress Sheka of the empire centred on what is now China takes what is now Indonesia from the state centred on what is now Timor-Leste. About 2.1 million die
-- **year 296,977 of the people** 👑 Emperor Kaba of the empire centred on what is now Nigeria dies at 53, after 29 years. Empress Kodor succeeds: nerve 8; much ambition, little caution, little mercy; war 7, rule 3, craft 2, mana 1
-- **year 296,978 of the people** 👑 Empress Imni of the empire centred on what is now Brazil dies at 68, after 48 years. Emperor Riye succeeds: nerve 8; much ambition, little caution, little honour; war 2, rule 4, craft 4
-- **year 296,980 of the people** 👑 Empress Veba of the empire centred on what is now India dies at 65, after 45 years. Empress Lura succeeds: nerve 10; much ambition, little mercy, little honour; war 7, rule 3, craft 4
-- **year 296,981 of the people** ⚔️ War: Empress Lura of the empire centred on what is now India takes what is now Iran, ending the state there. About 1.0 million die
-- **year 296,982 of the people** 👑 Emperor Koko of the empire centred on what is now Guatemala dies at 43, after 13 years. Empress Nitu succeeds: nerve 8; little caution; war 0, rule 5, craft 1, mana 2
-- **year 296,982 of the people** 🤝 The empire centred on what is now Russia and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 296,984 of the people** 👑 Empress Sheka of the empire centred on what is now China dies at 43, after 15 years. Emperor Harel succeeds: nerve 8; much ambition, little caution, little mercy; war 4, rule 4, craft 1, mana 1
-- **year 296,985 of the people** ☠️ Disease follows famine and flight in what is now Iran and spreads to its neighbours: about 1.3 million die
-- **year 296,988 of the people** 🎭 Emperor Harel of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,989 of the people** 👑 Empress Rini of the empire centred on what is now Tanzania dies at 58, after 34 years. Empress Harni succeeds: nerve 6; much caution, little stubborn; war 4, rule 4, craft 3, mana 2
-- **year 296,989 of the people** 🏭 The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them
-- **year 296,991 of the people** 👑 Emperor Anra of the empire centred on what is now Russia dies at 49, after 21 years. Empress Luye succeeds: nerve 10; much ambition, little mercy, little honour; war 5, rule 4, craft 2
-- **year 296,997 of the people** ⚔️ War: Emperor Harel of the empire centred on what is now China takes what is now Russia from the empire centred on what is now Ukraine. About 5.3 million die
-- **year 296,997 of the people** ☠️ Disease follows war in what is now Russia and spreads to its neighbours: about 1.5 million die
-- **year 297,000 of the people** ⚔️ War: Empress Nini of the empire centred on what is now Spain takes what is now Germany from the kingdom centred on what is now Poland. About 1.2 million die
-- **year 297,006 of the people** 👑 Emperor Riye of the empire centred on what is now Brazil dies at 57, after 28 years. Emperor Moye succeeds: nerve 8; much ambition; war 1, rule 4, craft 3
-- **year 297,010 of the people** 👑 Empress Nitu of the empire centred on what is now Guatemala dies at 61, after 28 years. Emperor Elka succeeds: nerve 9; little caution; war 3, rule 5, craft 4, mana 2
-- **year 297,012 of the people** ⚙️ Machines are built that run on mana crystal dug from the veins, with no trained hand to guide them. Lands on the veins have power; lands far from them go on burning coal. The digging is deadly: tunnels collapse, and too much mana in the body brings crystal sickness, where the veins glow under the skin, then fever, then the body hardens. And a seam, once dug out, is gone
-- **year 297,015 of the people** 👑 Emperor Harel of the empire centred on what is now China dies at 53, after 31 years. Empress Kashe succeeds: nerve 7; much ambition, little caution, much honour, little stubborn; war 8, rule 3, craft 1, mana 1
-- **year 297,015 of the people** 🎭 Empress Kashe of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,017 of the people** 👑 Empress Lura of the empire centred on what is now India dies at 63, after 37 years. Emperor Doros succeeds: nerve 10; much ambition, little mercy; war 7, rule 4, craft 4
-- **year 297,017 of the people** 💉 The first vaccine (Jenner, against smallpox)
-- **year 297,019 of the people** 👑 Empress Nini of the empire centred on what is now Spain dies at 71, after 48 years. Emperor Moshe succeeds: nerve 9; much ambition, little mercy; war 9, rule 2, craft 5
-- **year 297,021 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,022 of the people** 👑 Empress Harni of the empire centred on what is now Tanzania dies at 55, after 33 years. Emperor Yetu succeeds: nerve 7; much ambition, little mercy; war 2, rule 3, craft 4, mana 2
-- **year 297,026 of the people** 👑 Empress Kodor of the empire centred on what is now Nigeria dies at 74, after 49 years. Emperor Kohar succeeds: nerve 10; much ambition, little caution, little mercy; war 4, rule 2, craft 1, mana 1
-- **year 297,033 of the people** 👑 Empress Kashe of the empire centred on what is now China dies at 47, after 18 years. Empress Yeos succeeds: nerve 9; much ambition, much honour, little stubborn; war 5, rule 4, craft 2, mana 1
-- **year 297,034 of the people** 👑 Emperor Moye of the empire centred on what is now Brazil dies at 60, after 28 years. Empress Doran succeeds: nerve 10; much ambition; war 1, rule 3, craft 3
-- **year 297,037 of the people** 👑 Emperor Elka of the empire centred on what is now Guatemala dies at 52, after 27 years. Empress Imdor succeeds: nerve 9; little caution, little mercy; war 1, rule 3, craft 4, mana 2
-- **year 297,040 of the people** 🚂 The first public steam railway
-- **year 297,040 of the people** 👑 Emperor Yetu of the empire centred on what is now Tanzania dies at 43, after 18 years. Empress Tuko succeeds: nerve 9; an even temper; war 3, rule 1, craft 4, mana 2
-- **year 297,051 of the people** 👥 There are 1 billion people
-- **year 297,054 of the people** 👑 Emperor Moshe of the empire centred on what is now Spain dies at 62, after 35 years. Empress Mora succeeds: nerve 8; much ambition, little caution, little mercy, much stubborn; war 9, rule 4, craft 3
-- **year 297,055 of the people** 👑 Emperor Doros of the empire centred on what is now India dies at 67, after 38 years. Empress Tendor succeeds: nerve 7; much ambition, little caution, little mercy, little honour; war 7, rule 5, craft 3
-- **year 297,055 of the people** 🎭 Empress Tendor of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,059 of the people** 👑 Empress Imdor of the empire centred on what is now Guatemala dies at 47, after 22 years. Emperor Tulu succeeds: nerve 9; little caution; war 2, rule 3, craft 0, mana 2
-- **year 297,065 of the people** 👑 Emperor Kohar of the empire centred on what is now Nigeria dies at 71, after 39 years. Empress Dorshe succeeds: nerve 7; much ambition, little caution, little honour; war 1, rule 3, craft 2, mana 1
-- **year 297,068 of the people** 🔬 Germ theory (Pasteur, Koch): diseases are caused by microbes. Clean water, sewers and antisepsis follow, and death rates begin a long fall
-- **year 297,068 of the people** 👑 Empress Doran of the empire centred on what is now Brazil dies at 56, after 34 years. Emperor Elka succeeds: nerve 9; much ambition, little caution; war 2, rule 0, craft 4
-- **year 297,068 of the people** 👑 Empress Tuko of the empire centred on what is now Tanzania dies at 59, after 28 years. Empress Tenve succeeds: nerve 10; much ambition; war 2, rule 3, craft 1, mana 2
-- **year 297,081 of the people** 💡 Electric light and power; within a decade the petrol engine and the car
-- **year 297,083 of the people** 🎭 Empress Mora of the empire centred on what is now Spain chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 297,086 of the people** 🌫️ A thin spot opens in what is now Pakistan, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 48% of normal
-- **year 297,086 of the people** 👑 Empress Yeos of the empire centred on what is now China dies at 81, after 53 years. Emperor Nian succeeds: nerve 7; much ambition, little stubborn; war 8, rule 4, craft 4, mana 1
-- **year 297,086 of the people** 🎭 Emperor Nian of the empire centred on what is now China chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,089 of the people** 👑 Emperor Elka of the empire centred on what is now Brazil dies at 54, after 21 years. Empress Osshe succeeds: nerve 8; much ambition, little stubborn; war 4, rule 3, craft 2
-- **year 297,090 of the people** 🐋 Fishers off what is now Gambia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,092 of the people** 👑 Empress Tenve of the empire centred on what is now Tanzania dies at 57, after 24 years. Emperor Lulu succeeds: nerve 8; much ambition, much honour; war 0, rule 3, craft 4, mana 2
-- **year 297,096 of the people** 👑 Emperor Tulu of the empire centred on what is now Guatemala dies at 58, after 37 years. Empress Shelu succeeds: nerve 9; much ambition, little caution; war 1, rule 6, craft 4, mana 2
-- **year 297,098 of the people** 👑 Empress Mora of the empire centred on what is now Spain dies at 67, after 44 years. Emperor Ludor succeeds: nerve 8; much ambition, little caution, little mercy; war 9, rule 3, craft 4
-- **year 297,100 of the people** ✈️ The first powered aeroplane flight (the Wright brothers)
-- **year 297,101 of the people** 👑 Empress Tendor of the empire centred on what is now India dies at 73, after 46 years. Empress Tenra succeeds: nerve 9; much ambition, much caution, little mercy; war 5, rule 3, craft 3
-- **year 297,105 of the people** 🧪 The Haber-Bosch process makes fertiliser from the nitrogen of the air. It now grows the food of about half of humanity
-- **year 297,105 of the people** ✊ What is now Indonesia breaks away from the empire centred on what is now China
-- **year 297,110 of the people** 👑 Empress Dorshe of the empire centred on what is now Nigeria dies at 69, after 45 years. Empress Saten succeeds: nerve 9; much ambition, little stubborn; war 1, rule 2, craft 1, mana 1
-- **year 297,120 of the people** 💊 Penicillin is discovered (Fleming); antibiotics are in wide use by the 1940s
-- **year 297,121 of the people** 👥 There are 2 billion people
-- **year 297,122 of the people** 👑 Empress Tenra of the empire centred on what is now India dies at 51, after 21 years. Emperor Veve succeeds: nerve 7; much ambition, much honour; war 5, rule 2, craft 2
-- **year 297,122 of the people** 🎭 Emperor Veve of the empire centred on what is now India chooses to seek an ally against a stronger neighbour, though the wiser course was to keep the peace and put the realm in order
-- **year 297,130 of the people** 🎭 Emperor Ludor of the empire centred on what is now Spain chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,133 of the people** ☢️ The first nuclear weapons are built and used. For the first time people can destroy their own civilisation
-- **year 297,133 of the people** 👑 Emperor Ludor of the empire centred on what is now Spain dies at 64, after 35 years. Empress Anve succeeds: nerve 8; much ambition, little mercy, little honour; war 9, rule 2, craft 2
-- **year 297,133 of the people** 🖥️ The first general-purpose electronic computers
-- **year 297,134 of the people** 👑 Empress Osshe of the empire centred on what is now Brazil dies at 69, after 45 years. Empress Sara succeeds: nerve 8; much ambition; war 6, rule 3, craft 4
-- **year 297,142 of the people** 👑 Empress Shelu of the empire centred on what is now Guatemala dies at 74, after 46 years. Emperor Satu succeeds: nerve 9; much ambition, little caution, little mercy; war 3, rule 4, craft 2, mana 2
-- **year 297,145 of the people** 👑 Emperor Lulu of the empire centred on what is now Tanzania dies at 74, after 53 years. Emperor Rira succeeds: nerve 10; much ambition; war 1, rule 4, craft 4, mana 2
-- **year 297,148 of the people** 🌾 The Green Revolution: new high-yield wheat and rice, with fertiliser and irrigation, more than double harvests in Asia and Latin America
-- **year 297,151 of the people** 🌕 People walk on the Moon (Apollo 11)
-- **year 297,154 of the people** 👑 Emperor Nian of the empire centred on what is now China dies at 97, after 68 years. Empress Luni succeeds: nerve 10; much ambition, little caution, little stubborn; war 5, rule 6, craft 4, mana 1
-- **year 297,160 of the people** 🎉 Smallpox, which killed about 300 million people in the 20th century alone, is declared wiped out
-- **year 297,160 of the people** 👥 There are 4 billion people
-- **year 297,160 of the people** 🎭 Empress Anve of the empire centred on what is now Spain chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,164 of the people** 👑 Empress Saten of the empire centred on what is now Nigeria dies at 79, after 54 years. Empress Imos succeeds: nerve 9; much ambition; war 2, rule 5, craft 2, mana 1
-- **year 297,168 of the people** 🌐 The World Wide Web opens the internet to everyone
-- **year 297,175 of the people** 👑 Empress Anve of the empire centred on what is now Spain dies at 63, after 42 years. Emperor Yeim succeeds: nerve 10; much ambition; war 4, rule 3, craft 3
-- **year 297,177 of the people** 👑 Emperor Veve of the empire centred on what is now India dies at 85, after 55 years. Emperor Elim succeeds: nerve 10; much ambition; war 3, rule 2, craft 3
-- **year 297,179 of the people** 👑 Emperor Rira of the empire centred on what is now Tanzania dies at 63, after 34 years. Emperor Luos succeeds: nerve 8; little honour; war 2, rule 5, craft 3, mana 2
-- **year 297,190 of the people** 😷 The COVID-19 pandemic: about 20 to 27 million excess deaths. Vaccines are made within a year
-- **year 297,190 of the people** 👑 Emperor Satu of the empire centred on what is now Guatemala dies at 78, after 48 years. Empress Sheve succeeds: nerve 6; much ambition, little caution, little stubborn; war 4, rule 3, craft 3, mana 2
-- **year 297,191 of the people** 🤖 Machines that write and reason in ordinary language come into everyday use
-- **year 297,193 of the people** 🤝 The state centred on what is now Timor-Leste and the empire centred on what is now India ally against the empire centred on what is now China
-- **year 297,194 of the people** 👥 There are 8 billion people
-- **year 297,195 of the people** 👑 Empress Sara of the empire centred on what is now Brazil dies at 86, after 61 years. Emperor Anve succeeds: nerve 8; much ambition, little stubborn; war 3, rule 2, craft 4
-- **year 297,208 of the people** 🌡️ The world is 1.5 °C warmer than before industry
-- **year 297,209 of the people** ✊ What is now South Africa breaks away from the empire centred on what is now Tanzania
-- **year 297,211 of the people** 👑 Empress Luni of the empire centred on what is now China dies at 79, after 57 years. Empress Tenni succeeds: nerve 8; much ambition, little caution; war 3, rule 7, craft 1, mana 1
-- **year 297,219 of the people** 👑 Empress Imos of the empire centred on what is now Nigeria dies at 77, after 55 years. Emperor Kahar succeeds: nerve 8; much ambition, much caution; war 3, rule 3, craft 2, mana 1
-- **year 297,223 of the people** 🌟 For some weeks a light with no source hangs over what is now Brazil: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,224 of the people** 🤝 The state centred on what is now Egypt and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,226 of the people** 🐋 Fishers off what is now Zimbabwe see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,228 of the people** 👑 Emperor Yeim of the empire centred on what is now Spain dies at 77, after 53 years. Empress Riten succeeds: nerve 8; much ambition, little mercy; war 2, rule 3, craft 3
-- **year 297,228 of the people** 🎭 Empress Tenni of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,239 of the people** 🧟 In what is now Russia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 297,239 of the people** 👑 Emperor Elim of the empire centred on what is now India dies at 83, after 62 years. Emperor Tuan succeeds: nerve 10; much ambition, little caution, little mercy; war 4, rule 2, craft 4
-- **year 297,239 of the people** ✊ What is now Russia breaks away from the empire centred on what is now China
-- **year 297,243 of the people** 🌡️ The world is 2 °C warmer than before industry
-- **year 297,244 of the people** 🤝 The state centred on what is now Kyrgyzstan and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,247 of the people** 👑 Emperor Luos of the empire centred on what is now Tanzania dies at 101, after 68 years. Emperor Rara succeeds: nerve 9; little caution, much mercy; war 1, rule 7, craft 3, mana 2
-- **year 297,247 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,251 of the people** 🎭 Emperor Kahar of the empire centred on what is now Nigeria chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 297,255 of the people** 👥 There are 10 billion people
-- **year 297,262 of the people** 👑 Emperor Anve of the empire centred on what is now Brazil dies at 95, after 67 years. Empress Modor succeeds: nerve 7; much ambition, little caution; war 1, rule 2, craft 4
-- **year 297,270 of the people** 👑 Empress Tenni of the empire centred on what is now China dies at 89, after 59 years. Empress Niba succeeds: nerve 9; much ambition, little caution, little honour; war 1, rule 4, craft 2, mana 1
-- **year 297,272 of the people** 👑 Empress Riten of the empire centred on what is now Spain dies at 70, after 44 years. Empress Osba succeeds: nerve 9; much ambition, little mercy; war 4, rule 3, craft 4
-- **year 297,276 of the people** 👑 Emperor Kahar of the empire centred on what is now Nigeria dies at 83, after 57 years. Empress Sako succeeds: nerve 8; much ambition, much honour, little stubborn; war 2, rule 2, craft 3, mana 1
-- **year 297,285 of the people** 🌫️ A thin spot opens in what is now Nigeria, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 63% of normal
-- **year 297,285 of the people** 👑 Emperor Tuan of the empire centred on what is now India dies at 74, after 46 years. Emperor Osni succeeds: nerve 8; much ambition, little caution, little mercy, little stubborn; war 3, rule 2, craft 4
-- **year 297,294 of the people** 👑 Emperor Rara of the empire centred on what is now Tanzania dies at 81, after 47 years. Empress Imdor succeeds: nerve 8; little caution, much mercy; war 4, rule 2, craft 2, mana 2
-- **year 297,300 of the people** 🎭 Empress Sako of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,311 of the people** 👑 Empress Niba of the empire centred on what is now China dies at 74, after 41 years. Emperor Tuni succeeds: nerve 8; much ambition; war 3, rule 5, craft 1, mana 1
-- **year 297,316 of the people** 👑 Empress Osba of the empire centred on what is now Spain dies at 70, after 44 years. Empress Imten succeeds: nerve 10; little mercy; war 2, rule 4, craft 0
-- **year 297,320 of the people** 👑 Empress Modor of the empire centred on what is now Brazil dies at 79, after 58 years. Emperor Yeos succeeds: nerve 7; much ambition, little caution, much mercy; war 3, rule 4, craft 3
-- **year 297,325 of the people** 🤝 The state centred on what is now Ethiopia and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,326 of the people** 👑 Empress Sako of the empire centred on what is now Nigeria dies at 81, after 50 years. Emperor Dorhar succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 2, mana 1
-- **year 297,332 of the people** 🎭 Emperor Tuni of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,338 of the people** 🌊 A titan surfaces off what is now Malaysia and the sea comes in over the coast: about 138,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,340 of the people** 👑 Emperor Osni of the empire centred on what is now India dies at 86, after 55 years. Empress Tenka succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3
-- **year 297,340 of the people** 👑 Empress Imdor of the empire centred on what is now Tanzania dies at 79, after 46 years. Emperor Anni succeeds: nerve 10; much ambition, little stubborn; war 1, rule 3, craft 1, mana 2
-- **year 297,342 of the people** 🎭 Empress Tenka of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,361 of the people** 👑 Empress Imten of the empire centred on what is now Spain dies at 73, after 45 years. Empress Sheni succeeds: nerve 9; little stubborn; war 2, rule 2, craft 2
-- **year 297,362 of the people** ✊ What is now Angola breaks away from the empire centred on what is now Tanzania
-- **year 297,374 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,379 of the people** 👑 Emperor Yeos of the empire centred on what is now Brazil dies at 82, after 59 years. Empress Saim succeeds: nerve 9; much ambition, little caution, much mercy; war 3, rule 4, craft 2
-- **year 297,382 of the people** 👑 Emperor Tuni of the empire centred on what is now China dies at 91, after 71 years. Empress Sheten succeeds: nerve 10; much ambition, little caution, little mercy; war 5, rule 3, craft 4, mana 1
-- **year 297,386 of the people** 👑 Emperor Dorhar of the empire centred on what is now Nigeria dies at 92, after 60 years. Emperor Sheve succeeds: nerve 6; much ambition; war 0, rule 5, craft 4, mana 1
-- **year 297,386 of the people** 🎭 Emperor Sheve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,403 of the people** 🐋 A ship out of what is now Vanuatu does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 297,403 of the people** 👑 Empress Tenka of the empire centred on what is now India dies at 84, after 63 years. Emperor Nilu succeeds: nerve 9; little caution, little stubborn; war 2, rule 3, craft 4
-- **year 297,410 of the people** 👑 Emperor Anni of the empire centred on what is now Tanzania dies at 100, after 70 years. Emperor Osye succeeds: nerve 7; much ambition, little caution; war 4, rule 5, craft 4, mana 2
-- **year 297,410 of the people** 🎭 Emperor Osye of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,418 of the people** 🤝 The empire centred on what is now Tanzania and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,423 of the people** ✊ What is now Sudan breaks away from the empire centred on what is now Tanzania
-- **year 297,427 of the people** 👑 Empress Saim of the empire centred on what is now Brazil dies at 74, after 48 years. Empress Luye succeeds: nerve 9; much ambition, much mercy; war 2, rule 4, craft 5
-- **year 297,437 of the people** 👑 Emperor Sheve of the empire centred on what is now Nigeria dies at 73, after 51 years. Empress Niri succeeds: nerve 9; much ambition, little caution, much honour; war 0, rule 3, craft 4, mana 1
-- **year 297,450 of the people** 👑 Empress Sheten of the empire centred on what is now China dies at 90, after 68 years. Empress Tenri succeeds: nerve 6; much ambition, little caution, little honour; war 3, rule 5, craft 0, mana 1
-- **year 297,450 of the people** 🎭 Empress Tenri of the empire centred on what is now China chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,464 of the people** 👑 Emperor Nilu of the empire centred on what is now India dies at 84, after 61 years. Empress Tuni succeeds: nerve 7; little caution, much mercy; war 1, rule 4, craft 4
-- **year 297,464 of the people** 🎭 Empress Tuni of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,465 of the people** 🌫️ A thin spot opens in what is now Indonesia, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 77% of normal
-- **year 297,468 of the people** 👑 Emperor Osye of the empire centred on what is now Tanzania dies at 79, after 58 years. Emperor Harim succeeds: nerve 9; much ambition; war 4, rule 3, craft 2, mana 2
-- **year 297,470 of the people** 👑 Empress Luye of the empire centred on what is now Brazil dies at 72, after 43 years. Emperor Niel succeeds: nerve 7; much ambition, much mercy; war 2, rule 4, craft 4
-- **year 297,476 of the people** 🤝 The empire centred on what is now China and the state centred on what is now Ethiopia ally against the empire centred on what is now India
-- **year 297,499 of the people** 👑 Empress Niri of the empire centred on what is now Nigeria dies at 93, after 62 years. Empress Kahar succeeds: nerve 9; much ambition, little caution; war 1, rule 5, craft 2, mana 1
-- **year 297,511 of the people** 👑 Empress Tenri of the empire centred on what is now China dies at 86, after 61 years. Emperor Rios succeeds: nerve 8; much ambition, little caution; war 3, rule 2, craft 4, mana 1
-- **year 297,511 of the people** ✊ What is now Philippines breaks away from the empire centred on what is now China
-- **year 297,513 of the people** 👑 Emperor Niel of the empire centred on what is now Brazil dies at 74, after 43 years. Empress Niel succeeds: nerve 10; much ambition, little caution, much mercy, little honour, little stubborn; war 1, rule 4, craft 3
-- **year 297,518 of the people** 👑 Empress Tuni of the empire centred on what is now India dies at 84, after 54 years. Empress Sari succeeds: nerve 9; little caution, much honour; war 3, rule 6, craft 3
-- **year 297,518 of the people** 👑 Emperor Harim of the empire centred on what is now Tanzania dies at 78, after 50 years. Emperor Kaim succeeds: nerve 8; much ambition, much mercy; war 2, rule 3, craft 2, mana 2
-- **year 297,527 of the people** 🌟 For some weeks a light with no source hangs over what is now China: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,545 of the people** 🧟 In what is now Russia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 297,553 of the people** 🐋 A ship out of what is now Poland does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 297,561 of the people** 👑 Empress Kahar of the empire centred on what is now Nigeria dies at 93, after 62 years. Emperor Anlu succeeds: nerve 9; much ambition, little caution; war 1, rule 4, craft 2, mana 1
-- **year 297,571 of the people** 👑 Emperor Rios of the empire centred on what is now China dies at 85, after 60 years. Emperor Dorve succeeds: nerve 7; little caution, much stubborn; war 2, rule 6, craft 1, mana 1
-- **year 297,571 of the people** 🎭 Emperor Dorve of the empire centred on what is now China chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,580 of the people** 👑 Empress Sari of the empire centred on what is now India dies at 86, after 62 years. Empress Baye succeeds: nerve 7; little caution, much honour; war 1, rule 5, craft 2
-- **year 297,580 of the people** 🎭 Empress Baye of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,599 of the people** ✊ What is now Bangladesh breaks away from the empire centred on what is now China
-- **year 297,602 of the people** 👑 Emperor Kaim of the empire centred on what is now Tanzania dies at 106, after 84 years. Emperor Raim succeeds: nerve 10; much ambition, little caution; war 2, rule 5, craft 4, mana 2
-- **year 297,627 of the people** 🤝 The state centred on what is now Ethiopia and the empire centred on what is now China ally against the empire centred on what is now India
-- **year 297,631 of the people** 🤝 The empire centred on what is now China and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 297,636 of the people** 👑 Emperor Dorve of the empire centred on what is now China dies at 91, after 65 years. Emperor Riko succeeds: nerve 7; little caution, much honour; war 2, rule 2, craft 5, mana 1
-- **year 297,636 of the people** 🎭 Emperor Riko of the empire centred on what is now China chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,638 of the people** 🌫️ A thin spot opens in what is now China, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 116% of normal
-- **year 297,639 of the people** 👑 Emperor Anlu of the empire centred on what is now Nigeria dies at 107, after 78 years. Emperor Vesa succeeds: nerve 8; much honour; war 2, rule 5, craft 5, mana 1
-- **year 297,653 of the people** 👑 Empress Baye of the empire centred on what is now India dies at 96, after 73 years. Empress Rael succeeds: nerve 8; much ambition, little caution; war 1, rule 3, craft 5
-- **year 297,660 of the people** 🎭 Empress Rael of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,678 of the people** 🐋 Fishers off what is now Thailand see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,678 of the people** 👑 Emperor Raim of the empire centred on what is now Tanzania dies at 106, after 76 years. Emperor Elan succeeds: nerve 10; much ambition, little caution, much honour, much stubborn; war 5, rule 5, craft 3, mana 2
-- **year 297,683 of the people** 👑 Emperor Riko of the empire centred on what is now China dies at 78, after 47 years. Empress Moim succeeds: nerve 8; little caution, much honour; war 3, rule 0, craft 2, mana 1
-- **year 297,686 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,695 of the people** 👑 Emperor Vesa of the empire centred on what is now Nigeria dies at 88, after 56 years. Empress Sheos succeeds: nerve 9; much ambition, little caution; war 1, rule 3, craft 2, mana 1
-- **year 297,699 of the people** ⛏️ The crystal seams of Africa south of the Sahara are worked out, 687 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 297,702 of the people** 👑 Empress Rael of the empire centred on what is now India dies at 81, after 49 years. Emperor Osra succeeds: nerve 6; an even temper; war 3, rule 4, craft 1
-- **year 297,702 of the people** 🎭 Emperor Osra of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,739 of the people** 🎭 Empress Moim of the empire centred on what is now China chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,739 of the people** 👑 Emperor Elan of the empire centred on what is now Tanzania dies at 83, after 61 years. Emperor Baba succeeds: nerve 6; little caution, much honour, much stubborn; war 3, rule 4, craft 3, mana 2
-- **year 297,739 of the people** 🎭 Emperor Baba of the empire centred on what is now Tanzania chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,748 of the people** 🧟 In what is now India some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 297,761 of the people** 👑 Emperor Osra of the empire centred on what is now India dies at 82, after 59 years. Emperor Vedor succeeds: nerve 6; an even temper; war 0, rule 2, craft 1
-- **year 297,761 of the people** 🎭 Emperor Vedor of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,768 of the people** 👑 Empress Sheos of the empire centred on what is now Nigeria dies at 99, after 73 years. Empress Veshe succeeds: nerve 9; much ambition, little caution, little stubborn; war 2, rule 4, craft 6, mana 1
-- **year 297,781 of the people** 🤝 The state centred on what is now Ethiopia and the kingdom centred on what is now China ally against the empire centred on what is now India
-- **year 297,783 of the people** 👑 Emperor Baba of the empire centred on what is now Tanzania dies at 77, after 44 years. Empress Eldor succeeds: nerve 7; an even temper; war 2, rule 6, craft 1, mana 2
-- **year 297,783 of the people** 🎭 Empress Eldor of the empire centred on what is now Tanzania chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,792 of the people** 🌊 A titan surfaces off what is now Spain and the sea comes in over the coast: about 199,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,809 of the people** 🐋 Fishers off what is now Switzerland see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,817 of the people** 👑 Emperor Vedor of the empire centred on what is now India dies at 79, after 56 years. Empress Imim succeeds: nerve 6; little caution; war 1, rule 3, craft 3
-- **year 297,817 of the people** 🎭 Empress Imim of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,827 of the people** 👑 Empress Veshe of the empire centred on what is now Nigeria dies at 85, after 59 years. Empress Osan succeeds: nerve 9; much ambition, little caution, much honour; war 4, rule 5, craft 2, mana 1
-- **year 297,831 of the people** 🌫️ A thin spot opens in what is now DR Congo, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 112% of normal
-- **year 297,840 of the people** 🌟 For some weeks a light with no source hangs over what is now Egypt: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,849 of the people** ✊ What is now DR Congo breaks away from the empire centred on what is now Nigeria
-- **year 297,863 of the people** ⛏️ The crystal seams of South Asia are worked out, 851 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 297,865 of the people** 👑 Empress Eldor of the empire centred on what is now Tanzania dies at 108, after 82 years. Emperor Haran succeeds: nerve 7; much honour; war 1, rule 2, craft 2, mana 2
-- **year 297,869 of the people** 🎭 Empress Osan of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,879 of the people** 🧟 In what is now DR Congo some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 297,892 of the people** 👑 Empress Imim of the empire centred on what is now India dies at 96, after 75 years. Empress Motu succeeds: nerve 8; little caution; war 2, rule 4, craft 3
-- **year 297,905 of the people** 👑 Empress Osan of the empire centred on what is now Nigeria dies at 101, after 78 years. Emperor Nini succeeds: nerve 7; much ambition, much honour; war 4, rule 4, craft 5, mana 1
-- **year 297,905 of the people** 🎭 Emperor Nini of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,931 of the people** 👑 Emperor Haran of the empire centred on what is now Tanzania dies at 92, after 66 years. Empress Harsa succeeds: nerve 9; much ambition, little caution; war 3, rule 2, craft 4, mana 2
-- **year 297,932 of the people** 🤝 The state centred on what is now Ethiopia and the kingdom centred on what is now China ally against the empire centred on what is now India
-- **year 297,938 of the people** 👑 Empress Motu of the empire centred on what is now India dies at 72, after 46 years. Emperor Sael succeeds: nerve 8; much ambition, little caution, little honour; war 1, rule 1, craft 2
-- **year 297,940 of the people** 🐋 Fishers off what is now Haiti see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,941 of the people** ✊ What is now Iran breaks away from the empire centred on what is now India
-- **year 297,942 of the people** 🎭 Emperor Sael of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,952 of the people** 👑 Emperor Nini of the empire centred on what is now Nigeria dies at 75, after 47 years. Empress Koka succeeds: nerve 9; much ambition; war 2, rule 4, craft 1, mana 1
-- **year 297,953 of the people** 🌊 A titan surfaces off what is now Uzbekistan and the sea comes in over the coast: about 141,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,973 of the people** 👑 Empress Harsa of the empire centred on what is now Tanzania dies at 73, after 42 years. Emperor Luel succeeds: nerve 9; much ambition, little caution, little stubborn; war 2, rule 2, craft 2, mana 2
-- **year 297,992 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,999 of the people** 🌫️ A thin spot opens in what is now India, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
-- **year 298,001 of the people** 👑 Emperor Sael of the empire centred on what is now India dies at 88, after 63 years. Empress Anos succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 5
-- **year 298,003 of the people** 👑 Empress Koka of the empire centred on what is now Nigeria dies at 76, after 51 years. Empress Veye succeeds: nerve 10; much ambition; war 2, rule 4, craft 2, mana 1
-- **year 298,030 of the people** 👑 Emperor Luel of the empire centred on what is now Tanzania dies at 77, after 57 years. Empress Elri succeeds: nerve 8; much ambition, little caution; war 6, rule 4, craft 2, mana 2
-- **year 298,042 of the people** 🎭 Empress Anos of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,043 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 298,043 of the people** ✊ What is now Pakistan breaks away from the empire centred on what is now India
-- **year 298,044 of the people** 👑 Empress Anos of the empire centred on what is now India dies at 69, after 43 years. Emperor Nini succeeds: nerve 8; much ambition; war 4, rule 1, craft 2
-- **year 298,051 of the people** 🌊 A titan surfaces off what is now Ethiopia and the sea comes in over the coast: about 1,070,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,054 of the people** 👑 Empress Veye of the empire centred on what is now Nigeria dies at 73, after 51 years. Empress Shesa succeeds: nerve 7; an even temper; war 2, rule 5, craft 3, mana 1
-- **year 298,054 of the people** 🎭 Empress Shesa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,061 of the people** 🐋 Fishers off what is now Jordan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,078 of the people** 🤝 The state centred on what is now Ethiopia and the empire centred on what is now Tanzania ally against the empire centred on what is now India
-- **year 298,083 of the people** 👑 Empress Elri of the empire centred on what is now Tanzania dies at 86, after 53 years. Emperor Kador succeeds: nerve 6; little caution, little honour, little stubborn; war 2, rule 5, craft 6, mana 2
-- **year 298,103 of the people** 👑 Emperor Nini of the empire centred on what is now India dies at 81, after 59 years. Empress Yeba succeeds: nerve 9; much ambition, much honour; war 3, rule 2, craft 2
-- **year 298,120 of the people** 👑 Empress Shesa of the empire centred on what is now Nigeria dies at 88, after 66 years. Empress Niten succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 0, rule 7, craft 5, mana 1
-- **year 298,132 of the people** 👑 Emperor Kador of the empire centred on what is now Tanzania dies at 73, after 49 years. Emperor Yeni succeeds: nerve 5; little caution; war 4, rule 2, craft 3, mana 2
-- **year 298,157 of the people** 🌟 For some weeks a light with no source hangs over what is now Indonesia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,180 of the people** 🎭 Empress Niten of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,184 of the people** 🐋 Fishers off what is now Liberia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,189 of the people** 👑 Empress Niten of the empire centred on what is now Nigeria dies at 102, after 69 years. Empress Yeel succeeds: nerve 10; much ambition, little caution, much honour; war 2, rule 5, craft 3, mana 1
-- **year 298,204 of the people** 👑 Emperor Yeni of the empire centred on what is now Tanzania dies at 92, after 72 years. Empress Baten succeeds: nerve 7; an even temper; war 1, rule 1, craft 2, mana 2
-- **year 298,233 of the people** 🤝 The empire centred on what is now Tanzania and the state centred on what is now Ethiopia ally against the kingdom centred on what is now India
-- **year 298,243 of the people** 🌫️ A thin spot opens in what is now United States, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 117% of normal
-- **year 298,243 of the people** 👑 Empress Yeel of the empire centred on what is now Nigeria dies at 80, after 54 years. Emperor Imlu succeeds: nerve 6; much ambition, little caution, much honour, little stubborn; war 3, rule 4, craft 2, mana 1
-- **year 298,243 of the people** 🎭 Emperor Imlu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,259 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 298,276 of the people** 👑 Empress Baten of the empire centred on what is now Tanzania dies at 98, after 72 years. Empress Ossa succeeds: nerve 9; much honour, little stubborn; war 1, rule 3, craft 4, mana 2
-- **year 298,306 of the people** 👑 Emperor Imlu of the empire centred on what is now Nigeria dies at 94, after 63 years. Empress Dorba succeeds: nerve 10; much ambition, little stubborn; war 1, rule 5, craft 1, mana 1
-- **year 298,310 of the people** 🌟 For some weeks a light with no source hangs over what is now Brazil: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,331 of the people** 👑 Empress Ossa of the empire centred on what is now Tanzania dies at 76, after 55 years. Empress Nian succeeds: nerve 7; little mercy, much honour, little stubborn; war 0, rule 4, craft 4, mana 2
-- **year 298,340 of the people** 🐋 Fishers off what is now Uganda see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,364 of the people** 👑 Empress Dorba of the empire centred on what is now Nigeria dies at 82, after 58 years. Empress Elba succeeds: nerve 9; much ambition, little caution, little honour; war 2, rule 5, craft 2, mana 1
-- **year 298,388 of the people** 🤝 The empire centred on what is now Tanzania and the state centred on what is now Ethiopia ally against the kingdom centred on what is now India
-- **year 298,389 of the people** 👑 Empress Nian of the empire centred on what is now Tanzania dies at 82, after 58 years. Emperor Anel succeeds: nerve 7; little stubborn; war 3, rule 5, craft 2, mana 2
-- **year 298,393 of the people** 🧟 In what is now DR Congo some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 298,412 of the people** 👑 Empress Elba of the empire centred on what is now Nigeria dies at 76, after 48 years. Empress Ludor succeeds: nerve 8; much ambition, little caution, little honour, little stubborn; war 0, rule 5, craft 3, mana 1
-- **year 298,425 of the people** 🎭 Empress Ludor of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,450 of the people** 🌊 A titan surfaces off what is now Belgium and the sea comes in over the coast: about 24,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,450 of the people** 👑 Emperor Anel of the empire centred on what is now Tanzania dies at 94, after 61 years. Empress Tuye succeeds: nerve 8; much mercy, little stubborn; war 0, rule 4, craft 2, mana 2
-- **year 298,463 of the people** 🌫️ A thin spot opens in what is now Brazil, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
-- **year 298,473 of the people** 👑 Empress Ludor of the empire centred on what is now Nigeria dies at 83, after 61 years. Emperor Koni succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 6, craft 5, mana 1
-- **year 298,476 of the people** 🐋 Fishers off what is now Bhutan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,490 of the people** 🌟 For some weeks a light with no source hangs over what is now Indonesia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,511 of the people** 🌫️ A great eruption veils the Sun for a year and a half; a second follows in 540. The coldest decade in 2,000 years, and harvests fail across the north
-- **year 298,518 of the people** 👑 Emperor Koni of the empire centred on what is now Nigeria dies at 76, after 45 years. Empress Lumo succeeds: nerve 10; little caution; war 3, rule 3, craft 1, mana 1
-- **year 298,530 of the people** 🧟 In what is now India some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 298,539 of the people** 🤝 The kingdom centred on what is now Tanzania and the state centred on what is now Ethiopia ally against the kingdom centred on what is now India
-- **year 298,556 of the people** 🌊 A titan surfaces off what is now Puerto Rico and the sea comes in over the coast: about 450 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,585 of the people** 🌊 A titan surfaces off what is now Suriname and the sea comes in over the coast: about 3,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,590 of the people** 👑 Empress Lumo of the empire centred on what is now Nigeria dies at 97, after 72 years. Empress Osmo succeeds: nerve 7; little caution; war 3, rule 3, craft 3, mana 1
-- **year 298,590 of the people** 🎭 Empress Osmo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 298,639 of the people** 🐋 Fishers off what is now Luxembourg see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,666 of the people** 👑 Empress Osmo of the empire centred on what is now Nigeria dies at 109, after 76 years. Emperor Imhar succeeds: nerve 7; little caution, little honour; war 2, rule 4, craft 3, mana 1
-- **year 298,666 of the people** 🎭 Emperor Imhar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 298,692 of the people** 🧟 In what is now Russia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 298,697 of the people** 🌟 For some weeks a light with no source hangs over what is now India: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,726 of the people** 🌫️ A thin spot opens in what is now Indonesia, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 85% of normal
-- **year 298,740 of the people** 👑 Emperor Imhar of the empire centred on what is now Nigeria dies at 101, after 74 years. Emperor Niye succeeds: nerve 6; little caution, much stubborn; war 3, rule 5, craft 2, mana 1
-- **year 298,740 of the people** 🎭 Emperor Niye of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 298,798 of the people** 🐋 Fishers off what is now Rwanda see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,811 of the people** 👑 Emperor Niye of the empire centred on what is now Nigeria dies at 95, after 71 years. Empress Niko succeeds: nerve 10; much ambition, little caution, little honour, much stubborn; war 1, rule 3, craft 2, mana 1
-- **year 298,874 of the people** 👑 Empress Niko of the empire centred on what is now Nigeria dies at 94, after 63 years. Empress Luos succeeds: nerve 10; much ambition, little caution, much stubborn; war 1, rule 3, craft 3, mana 1
-- **year 298,887 of the people** 🌟 For some weeks a light with no source hangs over what is now United States: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,929 of the people** 👑 Empress Luos of the empire centred on what is now Nigeria dies at 79, after 55 years. Emperor Harko succeeds: nerve 7; little caution, little mercy, little honour; war 1, rule 4, craft 5, mana 1
-- **year 298,929 of the people** 🎭 Emperor Harko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 298,938 of the people** 🌊 A titan surfaces off what is now Nicaragua and the sea comes in over the coast: about 28,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,958 of the people** 🐋 Fishers off what is now Benin see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,992 of the people** 👑 Emperor Harko of the empire centred on what is now Nigeria dies at 97, after 63 years. Emperor Anel succeeds: nerve 9; much ambition, little caution, little mercy, little honour; war 3, rule 3, craft 5, mana 1
-- **year 299,003 of the people** 🌫️ A thin spot opens in what is now China, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 85% of normal
-- **year 299,023 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 299,025 of the people** ⛏️ The crystal seams of Middle East and North Africa are worked out, 2,013 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,045 of the people** 🌟 For some weeks a light with no source hangs over what is now Russia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,063 of the people** 👑 Emperor Anel of the empire centred on what is now Nigeria dies at 102, after 71 years. Empress Kotu succeeds: nerve 8; much ambition, little caution, little mercy; war 2, rule 5, craft 4, mana 1
-- **year 299,097 of the people** ⛏️ The crystal seams of East Asia are worked out, 2,085 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,111 of the people** 🐋 Fishers off what is now Taiwan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,125 of the people** 👑 Empress Kotu of the empire centred on what is now Nigeria dies at 89, after 62 years. Emperor Tenhar succeeds: nerve 10; much ambition, little caution, little honour, much stubborn; war 3, rule 2, craft 4, mana 1
-- **year 299,161 of the people** 🧟 In what is now Brazil some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 299,188 of the people** 👑 Emperor Tenhar of the empire centred on what is now Nigeria dies at 84, after 63 years. Empress Ansa succeeds: nerve 10; much ambition, little caution, little mercy; war 3, rule 1, craft 2, mana 1
-- **year 299,198 of the people** 🌟 For some weeks a light with no source hangs over what is now Brazil: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,232 of the people** 🌋 The Samalas volcano in Indonesia erupts, among the largest eruptions of the last 10,000 years. Cold summers follow worldwide
-- **year 299,242 of the people** 🐋 Fishers off what is now Jordan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,252 of the people** 🌫️ A thin spot opens in what is now India, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 116% of normal
-- **year 299,255 of the people** 👑 Empress Ansa of the empire centred on what is now Nigeria dies at 88, after 67 years. Emperor Motu succeeds: nerve 8; much ambition, little caution; war 0, rule 1, craft 1, mana 1
-- **year 299,288 of the people** 🌊 A titan surfaces off what is now Zambia and the sea comes in over the coast: about 274,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 299,290 of the people** 🌧️ Three years of rain rot the crops of northern Europe: the Great Famine, in which perhaps one person in ten dies
-- **year 299,306 of the people** 🧟 In what is now Ethiopia some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 299,313 of the people** 👑 Emperor Motu of the empire centred on what is now Nigeria dies at 90, after 58 years. Empress Luba succeeds: nerve 9; little caution, little honour; war 2, rule 5, craft 1, mana 1
-- **year 299,364 of the people** 🌟 For some weeks a light with no source hangs over what is now United States: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,383 of the people** 🐋 Fishers off what is now Japan see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,387 of the people** 👑 Empress Luba of the empire centred on what is now Nigeria dies at 98, after 74 years. Emperor Tenye succeeds: nerve 9; much ambition, little caution; war 2, rule 4, craft 2, mana 1
-- **year 299,419 of the people** ⛏️ The crystal seams of North and Central America are worked out, 2,407 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,426 of the people** 🌊 A titan surfaces off what is now Eritrea and the sea comes in over the coast: about 14,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 299,458 of the people** 👑 Emperor Tenye of the empire centred on what is now Nigeria dies at 103, after 71 years. Emperor Tuos succeeds: nerve 8; much ambition; war 2, rule 3, craft 1, mana 1
-- **year 299,475 of the people** 🧟 In what is now Nigeria some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
-- **year 299,479 of the people** 🌫️ A thin spot opens in what is now Brazil, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 83% of normal
-- **year 299,496 of the people** 🌊 A titan surfaces off what is now Greenland and the sea comes in over the coast: about 550 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 299,522 of the people** 🐋 A ship out of what is now Qatar does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 299,528 of the people** 👑 Emperor Tuos of the empire centred on what is now Nigeria dies at 98, after 70 years. Empress Osri succeeds: nerve 10; much ambition, much honour, much stubborn; war 0, rule 7, craft 1, mana 1
-- **year 299,529 of the people** 🌟 For some weeks a light with no source hangs over what is now Nigeria: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,565 of the people** ❄️ The coldest stretch of the Little Ice Age: short summers, failed harvests and frozen rivers across the north for two generations
-- **year 299,593 of the people** 👑 Empress Osri of the empire centred on what is now Nigeria dies at 90, after 65 years. Empress Kave succeeds: nerve 6; much ambition, little caution, much honour; war 2, rule 5, craft 5, mana 1
-- **year 299,593 of the people** 🎭 Empress Kave of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 299,603 of the people** 🧟 In what is now Egypt some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 299,654 of the people** 👑 Empress Kave of the empire centred on what is now Nigeria dies at 91, after 61 years. Emperor Yeve succeeds: nerve 6; much ambition, much honour; war 3, rule 5, craft 4, mana 1
-- **year 299,654 of the people** 🎭 Emperor Yeve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,675 of the people** ⛏️ The crystal seams of South-East Asia are worked out, 2,663 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,688 of the people** 🐋 A ship out of what is now Colombia does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 299,703 of the people** 🌟 For some weeks a light with no source hangs over what is now DR Congo: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,710 of the people** 🌫️ A thin spot opens in what is now India, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
-- **year 299,723 of the people** 👑 Emperor Yeve of the empire centred on what is now Nigeria dies at 98, after 69 years. Empress Kani succeeds: nerve 8; much ambition, little caution, much mercy; war 3, rule 3, craft 3, mana 1
-- **year 299,758 of the people** 🌋 The Laki fissure in Iceland pours out lava and poison gas for eight months; harvests fail across Europe
-- **year 299,764 of the people** 🎭 Empress Kani of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 299,782 of the people** 👑 Empress Kani of the empire centred on what is now Nigeria dies at 81, after 59 years. Emperor Osba succeeds: nerve 8; much ambition, little caution, much mercy; war 4, rule 3, craft 2, mana 1
-- **year 299,790 of the people** 🌋 Tambora erupts, the largest eruption in recorded history. 1816 is the "year without a summer"
-- **year 299,812 of the people** 🐋 Fishers off what is now Uganda see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,825 of the people** 👑 Emperor Osba of the empire centred on what is now Nigeria dies at 73, after 43 years. Empress Rilu succeeds: nerve 9; much mercy, little stubborn; war 3, rule 1, craft 2, mana 1
-- **year 299,834 of the people** 🧟 In what is now Pakistan some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 299,851 of the people** 🏜️ A great El Niño brings three years of drought from India and China to Brazil. Thirty to fifty million people starve
-- **year 299,853 of the people** 🌊 A titan surfaces off what is now Czechia and the sea comes in over the coast: about 29,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 299,862 of the people** 🌫️ A thin spot opens in what is now Brazil, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 81% of normal
-- **year 299,896 of the people** 👑 Empress Rilu of the empire centred on what is now Nigeria dies at 91, after 71 years. Empress Yean succeeds: nerve 10; much ambition; war 1, rule 4, craft 3, mana 1
-- **year 299,919 of the people** 🌟 For some weeks a light with no source hangs over what is now Indonesia: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,955 of the people** 👑 Empress Yean of the empire centred on what is now Nigeria dies at 89, after 59 years. Emperor Kohar succeeds: nerve 9; an even temper; war 5, rule 4, craft 4, mana 1
-- **year 299,957 of the people** ⛏️ The crystal seams of Europe are worked out, 2,945 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,981 of the people** 🧟 In what is now Brazil some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 13,426 of the people** 🧬 In the Deep Caves a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Batkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them. People will call such races beast-born, and mean it as an insult
+- **year 21,301 of the people** 🧬 The people of the Greenmarsh have lived apart there for 21,000 years, and are no longer quite human: the Fenwise. They are the first people to branch from the human root. There will be dozens
+- **year 74,280 of the people** ✨ Mana is discovered. In the southern Cradle, among people whose families have lived on the veins for 74,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 199,859 of the people** 👣 A small group leaves the south of the Cradle for its northern shore. Most people outside the Cradle will descend from them
+- **year 203,621 of the people** 👣 People follow the coasts of the Gold Sea into the White Reach
+- **year 207,401 of the people** 👣 People reach the nearer isles of the Stormreach
+- **year 214,264 of the people** 🎨 The oldest known pictures of beasts and people are painted in caves in the Stormreach
+- **year 215,031 of the people** 🛶 People cross open sea to the outer isles of the Stormreach: the first long voyages
+- **year 218,895 of the people** 👣 People settle the Emberlands
+- **year 218,895 of the people** 👣 People enter the Heartland
+- **year 221,476 of the people** 🧬 The people of the First Cities have lived apart there for 22,000 years, and are no longer quite human: the Founders
+- **year 222,823 of the people** 👣 People are living on the rim of the Deadland, the only part of it that feeds anyone
+- **year 232,601 of the people** 🧬 The people of the Ice Edge have lived apart there for 29,000 years, and are no longer quite human: the Floe-folk
+- **year 238,976 of the people** 🧬 The people of the Smoking Isles have lived apart there for 24,000 years, and are no longer quite human: the Cone-folk
+- **year 239,396 of the people** ✨ In the northern Cradle, among people whose families have lived on the veins for 40,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 240,807 of the people** ✨ In the outer Stormreach, among people whose families have lived on the veins for 26,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 241,357 of the people** ✨ In the Emberlands, among people whose families have lived on the veins for 22,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 242,247 of the people** ✨ In the White Reach, among people whose families have lived on the veins for 39,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 243,045 of the people** 👣 With the seas low, a bridge of land and ice joins the far north to the Greatwood. People cross the Deep on foot
+- **year 244,366 of the people** 👣 People have reached the far south of the Greatwood
+- **year 246,217 of the people** ✨ In the Stormreach, among people whose families have lived on the veins for 39,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 246,826 of the people** 🧬 The people of the White Pans have lived apart there for 43,000 years, and are no longer quite human: the Oasis-born
+- **year 247,303 of the people** ✨ In the Heartland, among people whose families have lived on the veins for 28,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 249,582 of the people** ✨ In the northern Greatwood, among people whose families have lived on the veins for 7,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 249,709 of the people** ✨ In the southern Greatwood, among people whose families have lived on the veins for 5,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
+- **year 254,426 of the people** 🧬 The people of the Bread Plain have lived apart there for 35,000 years, and are no longer quite human: the Broadfolk
+- **year 258,951 of the people** 🧬 The people of the Storm Teeth have lived apart there for 44,000 years, and are no longer quite human: the Wreckers
+- **year 271,226 of the people** 🧬 In the Great Bog a kind of beast that has lived beside people for 27,000 years, on ground where mana rises, has woken to a mind of its own: the Beaverkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
+- **year 288,275 of the people** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady
+- **year 288,442 of the people** 🌾 Farming: in the river country of the First Cities people begin to grow grain and to herd. Villages become permanent
+- **year 290,518 of the people** 🌾 Farming begins independently in the Emberlands, on the Wallow Plains and the Gold Mouths
+- **year 290,518 of the people** 🌾 Farming villages along the Pilgrim river in the White Reach
+- **year 290,931 of the people** 🌾 Farmers from the Cradle spread into the Heartland, bringing their crops and animals
+- **year 292,166 of the people** 🐎 Herding reaches the Springring, on the living rim of the Deadland
+- **year 292,166 of the people** 🥔 Farming begins independently in the clearings of the Greatwood
+- **year 292,166 of the people** 🌽 Farming begins independently on the northern edges of the Greatwood
+- **year 292,166 of the people** 🍌 Farming begins independently on the outer isles of the Stormreach
+- **year 293,396 of the people** 🏛️ The first cities rise in the Cradle: tens of thousands of people in one place, with temples, rulers, taxes and crafts
+- **year 293,405 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 177,000 die
+- **year 293,405 of the people** 🌫️ A thin spot opens in the Steamfields, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 74% of normal
+- **year 293,408 of the people** 🐋 Fishers off the White Pans see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,408 of the people** 🧟 In the Three Valleys some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 293,408 of the people** 🥀 Famine in the Pilgrim river: about 68,000 die. About 39,000 people leave for the White Shore
+- **year 293,408 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 304,000 die
+- **year 293,409 of the people** 🥀 Famine in the Steamfields: about 42,000 die. About 64,000 people leave for the Crystal Deeps
+- **year 293,409 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 285,000 die
+- **year 293,412 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 109,000 die
+- **year 293,412 of the people** 🥀 Famine in the Wallow Plains: about 26,000 die. About 36,000 people leave for the Bone Plain
+- **year 293,414 of the people** 🌟 For some weeks a light with no source hangs over the Steamfields: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,420 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 51,000 die
+- **year 293,433 of the people** 🥀 Famine in the First Cities: about 43,000 die. About 60,000 people leave for the Round Lakes
+- **year 293,433 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 214,000 die
+- **year 293,436 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 126,000 die
+- **year 293,445 of the people** ☠️ Disease follows famine and flight in the Mother river and spreads to its neighbours: about 129,000 die
+- **year 293,448 of the people** 🥀 Famine in the White Shore: about 36,000 die. About 36,000 people leave for the Sunwall
+- **year 293,448 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 197,000 die
+- **year 293,459 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 34,000 die
+- **year 293,474 of the people** 🥀 Famine in the Long Pines: about 45,000 die. About 34,000 people leave for the Sunplains
+- **year 293,482 of the people** 🥀 Famine in the First Cities: about 79,000 die. About 97,000 people leave for the Deep Caves
+- **year 293,482 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 252,000 die
+- **year 293,482 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 232,000 die
+- **year 293,489 of the people** ☠️ Disease follows famine and flight in the Greenmarsh and spreads to its neighbours: about 198,000 die
+- **year 293,536 of the people** 🥀 Famine in the Long Pines: about 31,000 die. About 32,000 people leave for the Sunwall
+- **year 293,536 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 271,000 die
+- **year 293,541 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 115,000 die
+- **year 293,542 of the people** 🧟 In the Sunwall some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 1,000 lives. Nobody there trusts a grave for a generation
+- **year 293,543 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 81,000 die
+- **year 293,553 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 159,000 die
+- **year 293,564 of the people** ✍️ Writing is invented in the First Cities, to keep accounts. History begins
+- **year 293,577 of the people** 🌟 For some weeks a light with no source hangs over the Sunplains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,577 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 226,000 die
+- **year 293,581 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 120,000 die
+- **year 293,602 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 69,000 die
+- **year 293,614 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 74% of normal
+- **year 293,631 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 91,000 die
+- **year 293,637 of the people** 🥀 Famine in the Steamfields: about 55,000 die. About 56,000 people leave for the Crystal Deeps
+- **year 293,637 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 263,000 die
+- **year 293,642 of the people** 🥀 Famine in the First Cities: about 63,000 die. About 65,000 people leave for the Greenmarsh
+- **year 293,642 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 342,000 die
+- **year 293,643 of the people** 🐋 Fishers off the Greatwood east see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,658 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 225,000 die
+- **year 293,668 of the people** 🧟 In the Sunwall some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 293,678 of the people** 🥀 Famine in the Long Pines: about 23,000 die. About 20,000 people leave for the Barrens
+- **year 293,678 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 255,000 die
+- **year 293,695 of the people** 🥀 Famine in the Steamfields: about 16,000 die. About 22,000 people leave for the Crystal Deeps
+- **year 293,695 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 321,000 die
+- **year 293,697 of the people** 🥀 The Founders of the First Cities are gone: they raised the first city, and three hundred years later its streets stand empty. Nobody knows where they went
+- **year 293,701 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 117,000 die
+- **year 293,709 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 198,000 die
+- **year 293,709 of the people** 🥀 Famine in the Long Pines: about 11,000 die. About 19,000 people leave for the Sunwall
+- **year 293,722 of the people** 🥀 Famine in the Long Pines: about 22,000 die. About 31,000 people leave for the Ice Edge
+- **year 293,739 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 157,000 die
+- **year 293,742 of the people** 🌟 For some weeks a light with no source hangs over the Long Pines: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,744 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 287,000 die
+- **year 293,747 of the people** ☠️ Disease follows famine and flight in the Ice Edge and spreads to its neighbours: about 200,000 die
+- **year 293,780 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 80,000 die
+- **year 293,784 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 251,000 die
+- **year 293,791 of the people** 🐋 Fishers off the Springring see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,810 of the people** 🧟 In the White Shore some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 293,812 of the people** 🥀 Famine in the Long Pines: about 25,000 die. About 16,000 people leave for the White Pans
+- **year 293,812 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 296,000 die
+- **year 293,814 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 167,000 die
+- **year 293,815 of the people** 🌾 Farming spreads through the Stormreach, by boat from isle to isle
+- **year 293,815 of the people** 🌾 Farming begins independently in the south of the Cradle, and spreads across it
+- **year 293,834 of the people** 🥀 Famine in the First Cities: about 167,000 die. About 118,000 people leave for the Firsthills
+- **year 293,834 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 409,000 die
+- **year 293,850 of the people** 🥀 Famine in the Long Pines: about 36,000 die. About 45,000 people leave for the Sunwall
+- **year 293,850 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 305,000 die
+- **year 293,853 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 64,000 die
+- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 278,000 die
+- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 256,000 die
+- **year 293,860 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 88% of normal
+- **year 293,896 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 1,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 293,896 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 146,000 die
+- **year 293,897 of the people** 🧬 Traders, tinkers and players who have lived on the road for twenty generations no longer belong to any land: the Roadfolk
+- **year 293,902 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,910 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 61,000 die
+- **year 293,917 of the people** 🐋 Fishers off the wood edges see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,926 of the people** 🥀 Famine in the Blacksand Coast: about 29,000 die. About 37,000 people leave for the Crystal Deeps
+- **year 293,926 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 225,000 die
+- **year 293,930 of the people** 🥀 Famine in the Blacksand Coast: about 20,000 die. About 28,000 people leave for the Steamfields
+- **year 293,945 of the people** 🥀 Famine in the Pilgrim river: about 88,000 die. About 100,000 people leave for the Sunwall
+- **year 293,945 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 264,000 die
+- **year 293,947 of the people** 🥀 Famine in the Long Pines: about 36,000 die. About 34,000 people leave for the Barrens
+- **year 293,948 of the people** 🥀 Famine in the Sunwall: about 11,000 die. About 17,000 people leave for the Pilgrim river
+- **year 293,984 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 117,000 die
+- **year 293,989 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 86,000 die
+- **year 293,993 of the people** 🥀 Famine in the First Cities: about 51,000 die. About 75,000 people leave for the Round Lakes
+- **year 293,993 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 307,000 die
+- **year 293,995 of the people** 🧟 In the Firsthills some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 293,995 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 331,000 die
+- **year 293,996 of the people** 🥀 Famine in the Long Pines: about 21,000 die. About 33,000 people leave for the Barrens
+- **year 293,996 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 322,000 die
+- **year 293,996 of the people** 🥀 Famine in the White Shore: about 26,000 die. About 56,000 people leave for the Sunwall
+- **year 293,997 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 262,000 die
+- **year 293,998 of the people** 🥀 Famine in the Steamfields: about 35,000 die. About 39,000 people leave for the Wallow Plains
+- **year 294,018 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
+- **year 294,026 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 127,000 die
+- **year 294,037 of the people** 🐋 A ship out of the Sea-cliffs does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,058 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,059 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 301,000 die
+- **year 294,061 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 107,000 die
+- **year 294,096 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 310,000 die
+- **year 294,102 of the people** 🥀 Famine in the Three Valleys: about 36,000 die. About 48,000 people leave for the Greenmarsh
+- **year 294,102 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 263,000 die
+- **year 294,110 of the people** 🥀 Famine in the Heartland towns: about 65,000 die. About 38,000 people leave for Scarwall
+- **year 294,110 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 206,000 die
+- **year 294,121 of the people** 🥀 Famine in the Long Pines: about 34,000 die. About 31,000 people leave for the Sunwall
+- **year 294,121 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 313,000 die
+- **year 294,122 of the people** 🧟 In the Sunplains some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,139 of the people** 🥀 Famine in the First Cities: about 68,000 die. About 96,000 people leave for the Greenmarsh
+- **year 294,139 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 339,000 die
+- **year 294,147 of the people** 🥀 Famine in the Steamfields: about 91,000 die. About 49,000 people leave for the Gold Mouths
+- **year 294,147 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 480,000 die
+- **year 294,149 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 37,000 die
+- **year 294,149 of the people** 🏛️ Planned cities with drains and standard weights rise along the Pilgrim river
+- **year 294,150 of the people** 🥀 Famine in the Long Pines: about 20,000 die. About 22,000 people leave for the Ice Edge
+- **year 294,157 of the people** 🐋 Fishers off the Clearings see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,164 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 124,000 die
+- **year 294,171 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 373,000 die
+- **year 294,183 of the people** 🔺 The greatest tomb in the Cradle is completed
+- **year 294,186 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 91% of normal
+- **year 294,208 of the people** 🌟 For some weeks a light with no source hangs over the White Pans: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,222 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 357,000 die
+- **year 294,261 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 31,000 people leave for the Sunplains
+- **year 294,261 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 314,000 die
+- **year 294,266 of the people** 🥀 Famine in the Heartland towns: about 57,000 die. About 32,000 people leave for the Windmoors
+- **year 294,266 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 243,000 die
+- **year 294,285 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 283,000 die
+- **year 294,300 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 178,000 die
+- **year 294,303 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 131,000 die
+- **year 294,315 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 319,000 die
+- **year 294,318 of the people** 🥀 Famine in the First Cities: about 78,000 die. About 100,000 people leave for the Greenmarsh
+- **year 294,318 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 345,000 die
+- **year 294,321 of the people** 🐋 A ship out of the Pilgrim river does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,330 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 289,000 die
+- **year 294,330 of the people** ⚔️ War: Chief Luhar of the state centred on the Pilgrim river takes the Ice Edge, ending the state there. About 84,000 die
+- **year 294,330 of the people** ☠️ Disease follows war in the Ice Edge and spreads to its neighbours: about 351,000 die
+- **year 294,332 of the people** 🧟 In the Mistwood some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,333 of the people** 🥀 Famine in the Steamfields: about 43,000 die. About 42,000 people leave for the Gravelwaste
+- **year 294,349 of the people** 🌊 A titan surfaces off Scarwall and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 294,349 of the people** 🌫️ A thin spot opens in the Long Pines, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
+- **year 294,350 of the people** 🥀 Famine in the Long Pines: about 43,000 die. About 36,000 people leave for the Sunwall
+- **year 294,352 of the people** 🥀 Famine in the Heartland towns: about 9,000 die. About 18,000 people leave for the Mother river
+- **year 294,352 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 193,000 die
+- **year 294,384 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,394 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 186,000 die
+- **year 294,395 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 86,000 die
+- **year 294,431 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 444,000 die
+- **year 294,452 of the people** 🥀 Famine in the First Cities: about 121,000 die. About 146,000 people leave for the Shell Isles
+- **year 294,452 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 421,000 die
+- **year 294,452 of the people** 🥀 Famine in the Three Valleys: about 37,000 die. About 32,000 people leave for the Shell Isles
+- **year 294,452 of the people** 🥀 Famine in the Bellcliffs: about 33,000 die. About 29,000 people leave for the Windmoors
+- **year 294,456 of the people** 🧟 In the Anvils some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 294,462 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 397,000 die
+- **year 294,466 of the people** 🌊 A titan surfaces off the Sunplains and the sea comes in over the coast: about 13,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 294,468 of the people** 🥀 Famine in the White Pans: about 42,000 die. About 48,000 people leave for the Long Pines
+- **year 294,468 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 469,000 die
+- **year 294,469 of the people** 🐋 A ship out of the Mistglens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,485 of the people** 🥀 Famine in the Long Pines: about 67,000 die. About 58,000 people leave for the Barrens
+- **year 294,494 of the people** 🥀 Famine in the Heartland towns: about 36,000 die. About 27,000 people leave for the Windmoors
+- **year 294,494 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 239,000 die
+- **year 294,500 of the people** 🌫️ A thin spot opens in the Steamfields, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 69% of normal
+- **year 294,502 of the people** 🥀 Famine in the Steamfields: about 53,000 die. About 104,000 people leave for the Gravelwaste
+- **year 294,502 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 472,000 die
+- **year 294,503 of the people** 🌊 A titan surfaces off the Grey Bowl and the sea comes in over the coast: about 300 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 294,524 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 212,000 die
+- **year 294,528 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 144,000 die
+- **year 294,546 of the people** 🥀 Famine in the First Cities: about 134,000 die. About 129,000 people leave for the Deep Caves
+- **year 294,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 454,000 die
+- **year 294,558 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,574 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 344,000 die
+- **year 294,578 of the people** 🥀 Famine in the Blacksand Coast: about 17,000 die. About 20,000 people leave for the Gold Mouths
+- **year 294,584 of the people** 🧟 In the Three Valleys some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,596 of the people** 🥀 Famine in the Heartland towns: about 36,000 die. About 45,000 people leave for the Mother river
+- **year 294,596 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 217,000 die
+- **year 294,607 of the people** 🥀 Famine in the Long Pines: about 28,000 die. About 30,000 people leave for the White Shore
+- **year 294,607 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 478,000 die
+- **year 294,608 of the people** 🐋 Fishers off the Barrens see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,608 of the people** 🥀 Famine in the White Pans: about 27,000 die. About 30,000 people leave for the Barrens
+- **year 294,612 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 591,000 die
+- **year 294,631 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 237,000 die
+- **year 294,651 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 150,000 die
+- **year 294,660 of the people** 🥀 Famine in the Heartland towns: about 23,000 die. About 36,000 people leave for the Barrens
+- **year 294,666 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 384,000 die
+- **year 294,695 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 87,000 die
+- **year 294,697 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 407,000 die
+- **year 294,697 of the people** 🥀 Famine in the Long Pines: about 34,000 die. About 40,000 people leave for the Sunwall
+- **year 294,697 of the people** 🥀 Famine in the White Shore: about 52,000 die. About 80,000 people leave for the Sunwall
+- **year 294,702 of the people** 🥀 Famine in the Sunwall: about 45,000 die. About 55,000 people leave for the Burning Sands
+- **year 294,709 of the people** 🌟 For some weeks a light with no source hangs over the Heartland towns: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,717 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 237,000 die
+- **year 294,721 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 460,000 die
+- **year 294,730 of the people** 🧟 In the Paddy Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,738 of the people** 🥀 Famine in the Long Pines: about 33,000 die. About 30,000 people leave for the Sunwall
+- **year 294,738 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 402,000 die
+- **year 294,744 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 90% of normal
+- **year 294,754 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 476,000 die
+- **year 294,765 of the people** 🐋 Fishers off the Fallen Wall see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,775 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 400,000 die
+- **year 294,775 of the people** 🥀 Famine in the Pilgrim river: about 71,000 die. About 66,000 people leave for the Ice Edge
+- **year 294,775 of the people** ⚔️ War: Chief Yeye of the state centred on the Sunplains takes the Burning Sands, ending the state there. About 122,000 die
+- **year 294,801 of the people** 🥀 Famine in the Mistwood: about 23,000 die. About 35,000 people leave for the Gravelwaste
+- **year 294,801 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 487,000 die
+- **year 294,802 of the people** 🥀 Famine in the Wallow Plains: about 148,000 die. About 200,000 people leave for the Bone Plain
+- **year 294,821 of the people** 🥀 Famine in the Heartland towns: about 20,000 die. About 21,000 people leave for the Barrens
+- **year 294,821 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 238,000 die
+- **year 294,844 of the people** 🥀 Famine in the First Cities: about 58,000 die. About 89,000 people leave for the Firsthills
+- **year 294,844 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 368,000 die
+- **year 294,856 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,857 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 611,000 die
+- **year 294,859 of the people** 🥀 Famine in the White Shore: about 14,000 die. About 35,000 people leave for the Sunwall
+- **year 294,859 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 319,000 die
+- **year 294,868 of the people** 🌟 For some weeks a light with no source hangs over the White Pans: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,883 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 162,000 die
+- **year 294,884 of the people** 🥀 Famine in the Heartland towns: about 37,000 die. About 38,000 people leave for the Windmoors
+- **year 294,884 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 266,000 die
+- **year 294,914 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 479,000 die
+- **year 294,932 of the people** 🐋 A ship out of the Firsthills does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,934 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 323,000 die
+- **year 294,936 of the people** 🥀 Famine in the First Cities: about 101,000 die. About 70,000 people leave for the Three Valleys
+- **year 294,936 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 673,000 die
+- **year 294,940 of the people** 🌫️ A thin spot opens in the Paddy Coast, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 54% of normal
+- **year 294,940 of the people** 🥀 Famine in the Paddy Coast: about 61,000 die. About 78,000 people leave for the First Cities
+- **year 294,940 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 577,000 die
+- **year 294,959 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 437,000 die
+- **year 294,985 of the people** 🏛️ Bronze-working kingdoms on the Wallow Plains, and the first writing of the Emberlands
+- **year 294,987 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 295,000 of the people** 🥀 Famine in the Blacksand Coast: about 63,000 die. About 50,000 people leave for the Anvils
+- **year 295,000 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 445,000 die
+- **year 295,003 of the people** 🥀 Famine in the Steamfields: about 35,000 die. About 46,000 people leave for the Gravelwaste
+- **year 295,004 of the people** 🥀 Famine in the Pilgrim river: about 50,000 die. About 79,000 people leave for the Sunwall
+- **year 295,004 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 544,000 die
+- **year 295,005 of the people** 🥀 Famine in the Long Pines: about 63,000 die. About 67,000 people leave for the Pilgrim river
+- **year 295,005 of the people** ⚔️ War: King Anve of the kingdom centred on the Sunplains takes the Long Pines, ending the state there. About 235,000 die
+- **year 295,006 of the people** 🥀 Famine in the Sunplains: about 64,000 die. About 112,000 people leave for the Barrens
+- **year 295,006 of the people** 🥀 Famine in the White Pans: about 45,000 die. About 69,000 people leave for the Barrens
+- **year 295,006 of the people** 🥀 Famine in the White Shore: about 106,000 die. About 111,000 people leave for the Ice Edge
+- **year 295,006 of the people** 🥀 Famine in the Sunwall: about 33,000 die. About 44,000 people leave for the Ice Edge
+- **year 295,012 of the people** 🥀 Famine in the Long Pines: about 41,000 die. About 35,000 people leave for the White Shore
+- **year 295,018 of the people** 🌟 For some weeks a light with no source hangs over the Paddy Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,040 of the people** 🥀 Famine in the Pilgrim river: about 74,000 die. About 87,000 people leave for the Long Pines
+- **year 295,040 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 663,000 die
+- **year 295,047 of the people** 🥀 Famine in the Steamfields: about 141,000 die. About 121,000 people leave for the Gravelwaste
+- **year 295,047 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 537,000 die
+- **year 295,050 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 234,000 die
+- **year 295,051 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 429,000 die
+- **year 295,052 of the people** 🐋 A ship out of the White Crowns does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 295,054 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 122,000 die
+- **year 295,088 of the people** 🥀 Famine in the Heartland towns: about 27,000 die. About 38,000 people leave for the Barrens
+- **year 295,088 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 288,000 die
+- **year 295,089 of the people** 🥀 Famine in the Three Valleys: about 23,000 die. About 41,000 people leave for the Paddy Coast
+- **year 295,089 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 467,000 die
+- **year 295,092 of the people** 🌫️ A thin spot opens in the Long Pines, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
+- **year 295,093 of the people** 🥀 Famine in the Long Pines: about 16,000 die. About 29,000 people leave for the Ice Edge
+- **year 295,093 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 507,000 die
+- **year 295,103 of the people** 🥀 Famine in the Blacksand Coast: about 16,000 die. About 25,000 people leave for the Crystal Deeps
+- **year 295,103 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 397,000 die
+- **year 295,116 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 188,000 die
+- **year 295,129 of the people** 🧟 In the Hearth and the Bellows some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 295,168 of the people** 🌟 For some weeks a light with no source hangs over the White Pans: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,173 of the people** 🥀 Famine in the Heartland towns: about 38,000 die. About 57,000 people leave for the Barrens
+- **year 295,173 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 320,000 die
+- **year 295,178 of the people** 🥀 Famine in the First Cities: about 63,000 die. About 89,000 people leave for the Paddy Coast
+- **year 295,178 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 519,000 die
+- **year 295,180 of the people** 🥀 Famine in the Long Pines: about 51,000 die. About 62,000 people leave for the Barrens
+- **year 295,180 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 597,000 die
+- **year 295,198 of the people** 🥀 Famine in the Mistwood: about 21,000 die. About 33,000 people leave for the Steamfields
+- **year 295,198 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 499,000 die
+- **year 295,204 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 120,000 die
+- **year 295,240 of the people** 🥀 Famine in the First Cities: about 170,000 die. About 302,000 people leave for the Deep Caves
+- **year 295,240 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 579,000 die
+- **year 295,248 of the people** 🌫️ A thin spot opens in the Three Valleys, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 66% of normal
+- **year 295,248 of the people** 🥀 Famine in the Three Valleys: about 53,000 die. About 67,000 people leave for the Firsthills
+- **year 295,253 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 440,000 die
+- **year 295,253 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 709,000 die
+- **year 295,285 of the people** 🥀 Famine in the Sunplains: about 87,000 die. About 81,000 people leave for the White Pans
+- **year 295,285 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 660,000 die
+- **year 295,285 of the people** 🥀 Famine in the Pilgrim river: about 59,000 die. About 69,000 people leave for the White Pans
+- **year 295,285 of the people** 🥀 Famine in the White Pans: about 47,000 die. About 38,000 people leave for the Ice Edge
+- **year 295,285 of the people** 🥀 Famine in the Long Pines: about 43,000 die. About 85,000 people leave for the Ice Edge
+- **year 295,286 of the people** 🐋 A ship out of the First Cities does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 295,294 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 112,000 die
+- **year 295,295 of the people** 🥀 Famine in the Steamfields: about 145,000 die. About 124,000 people leave for the Hearth and the Bellows
+- **year 295,295 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 722,000 die
+- **year 295,320 of the people** ⚒️ Iron-working spreads from the Cradle. Tools and weapons become cheap
+- **year 295,320 of the people** 🗿 The first cities of the Greatwood
+- **year 295,320 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 295,320 of the people** 🌟 For some weeks a light with no source hangs over the Blacksand Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,340 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 403,000 die
+- **year 295,340 of the people** 🥀 Famine in the Long Pines: about 62,000 die. About 68,000 people leave for the Barrens
+- **year 295,340 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 685,000 die
+- **year 295,348 of the people** ⚔️ War: Chief Kosa of the state centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 222,000 die
+- **year 295,348 of the people** ☠️ Disease follows war in the Blacksand Coast and spreads to its neighbours: about 469,000 die
+- **year 295,349 of the people** 🥀 Famine in the Blacksand Coast: about 47,000 die. About 57,000 people leave for the Gold Mouths
+- **year 295,359 of the people** ⚔️ War: Chief Yedor of the state centred on the Steamfields takes the Crystal Deeps, ending the state there. About 162,000 die
+- **year 295,382 of the people** 🥀 Famine in the Bellcliffs: about 26,000 die. About 37,000 people leave for the Round Lakes
+- **year 295,382 of the people** ☠️ Disease follows famine and flight in the Bellcliffs and spreads to its neighbours: about 727,000 die
+- **year 295,388 of the people** 🥀 Famine in the First Cities: about 108,000 die. About 175,000 people leave for the Bellcliffs
+- **year 295,390 of the people** ⚔️ War: King Koim of the kingdom centred on the Steamfields takes the Gravelwaste, ending the state there. About 102,000 die
+- **year 295,392 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 670,000 die
+- **year 295,396 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 128,000 die
+- **year 295,407 of the people** 🥀 Famine in the Sunplains: about 167,000 die. About 243,000 people leave for the Long Pines
+- **year 295,407 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 784,000 die
+- **year 295,407 of the people** 🥀 Famine in the Pilgrim river: about 281,000 die. About 271,000 people leave for the Long Pines
+- **year 295,407 of the people** 🥀 Famine in the White Pans: about 76,000 die. About 63,000 people leave for the Long Pines
+- **year 295,407 of the people** 🥀 Famine in the Long Pines: about 68,000 die. About 94,000 people leave for the Sunwall
+- **year 295,408 of the people** ⚔️ War: Queen Saka of the kingdom centred on the Sunplains takes the White Pans, ending the state there. About 208,000 die
+- **year 295,409 of the people** 🐋 Fishers off the Greatwood east see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 295,411 of the people** ⚔️ War: King Koim of the kingdom centred on the Steamfields takes the Anvils, ending the state there. About 177,000 die
+- **year 295,413 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 366,000 die
+- **year 295,413 of the people** 🥀 Famine in the Heartland towns: about 30,000 die. About 50,000 people leave for Scarwall
+- **year 295,413 of the people** 🥀 Famine in the Long Pines: about 35,000 die. About 49,000 people leave for the Sunwall
+- **year 295,413 of the people** ⚔️ War: Chief Antu of the state centred on the Mother river takes Scarwall, ending the state there. About 165,000 die
+- **year 295,414 of the people** 🥀 Famine in the Anvils: about 48,000 die. About 68,000 people leave for the Gold Mouths
+- **year 295,416 of the people** 🌊 A titan surfaces off the Steamfields and the sea comes in over the coast: about 14,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,417 of the people** ⚔️ War: Queen Saka of the kingdom centred on the Sunplains takes the Barrens, ending the state there. About 145,000 die
+- **year 295,437 of the people** 🥀 Famine in the Long Pines: about 48,000 die. About 46,000 people leave for the Ice Edge
+- **year 295,437 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 649,000 die
+- **year 295,441 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 295,442 of the people** ⚔️ War: Queen Kove of the kingdom centred on the Sunplains takes the Pilgrim river from the state centred on the Ice Edge. About 701,000 die
+- **year 295,444 of the people** 🔤 A script of two dozen letters that anyone can learn spreads along the Gold Sea
+- **year 295,445 of the people** 🥀 Famine in the Pilgrim river: about 527,000 die. About 458,000 people leave for the Barrens
+- **year 295,453 of the people** 🌫️ A thin spot opens in the Pilgrim river, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 86% of normal
+- **year 295,456 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 150,000 die
+- **year 295,457 of the people** ⚔️ War: Empress Kove of the empire centred on the Sunplains takes the White Shore, ending the state there. About 268,000 die
+- **year 295,461 of the people** 👑 Empress Kove of the empire centred on the Sunplains dies at 55, after 27 years. Empress Riel succeeds: nerve 7; much ambition, little caution; war 6, rule 3, craft 2
+- **year 295,461 of the people** 🎭 Empress Riel of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 295,484 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 446,000 die
+- **year 295,493 of the people** 🌟 For some weeks a light with no source hangs over the Heartland towns: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,497 of the people** 👑 Empress Riel of the empire centred on the Sunplains dies at 66, after 36 years. Empress Dormo succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 2, rule 2, craft 3
+- **year 295,497 of the people** ⚔️ War: Empress Dormo of the empire centred on the Sunplains takes the Sunwall, ending the state there. About 232,000 die
+- **year 295,499 of the people** 🥀 Famine in the Sunwall: about 156,000 die. About 87,000 people leave for the Ice Edge
+- **year 295,499 of the people** ☠️ Disease follows famine and flight in the Sunwall and spreads to its neighbours: about 1.0 million die
+- **year 295,503 of the people** 🌊 A titan surfaces off the Green Hills and the sea comes in over the coast: about 5,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,522 of the people** 👑 Empress Dormo of the empire centred on the Sunplains dies at 58, after 25 years. Empress Rara succeeds: nerve 8; little caution; war 4, rule 2, craft 2
+- **year 295,534 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 346,000 die
+- **year 295,542 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.1 million die
+- **year 295,545 of the people** 🐋 Fishers off the Three Valleys see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 295,546 of the people** 🥀 Famine in the First Cities: about 393,000 die. About 270,000 people leave for the Bellcliffs
+- **year 295,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 903,000 die
+- **year 295,550 of the people** 👑 Empress Rara of the empire centred on the Sunplains dies at 58, after 28 years. Empress Baka succeeds: nerve 7; little caution; war 1, rule 5, craft 3
+- **year 295,550 of the people** 🎭 Empress Baka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,573 of the people** 🧟 In the Bellcliffs some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 295,575 of the people** 🥀 Famine in the Bellcliffs: about 89,000 die. About 74,000 people leave for the Round Lakes
+- **year 295,575 of the people** ⚔️ War: Chief Osel of the state centred on the First Cities takes the Bellcliffs, ending the state there. About 402,000 die
+- **year 295,576 of the people** ✊ The Bellcliffs breaks away from the state centred on the First Cities
+- **year 295,579 of the people** 🥀 Famine in the Heartland towns: about 193,000 die. About 135,000 people leave for the Barrens
+- **year 295,579 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 631,000 die
+- **year 295,584 of the people** 👑 Empress Baka of the empire centred on the Sunplains dies at 60, after 34 years. Emperor Doros succeeds: nerve 8; much ambition; war 0, rule 3, craft 5
+- **year 295,614 of the people** 👑 Emperor Doros of the empire centred on the Sunplains dies at 57, after 30 years. Empress Baye succeeds: nerve 7; much ambition; war 4, rule 3, craft 4
+- **year 295,614 of the people** 🎭 Empress Baye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,616 of the people** 🥀 Famine in the Long Pines: about 101,000 die. About 133,000 people leave for the Ice Edge
+- **year 295,616 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 996,000 die
+- **year 295,622 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 769,000 die
+- **year 295,632 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
+- **year 295,638 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 123,000 die
+- **year 295,644 of the people** 🌟 For some weeks a light with no source hangs over the Three Valleys: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,655 of the people** 👑 Empress Baye of the empire centred on the Sunplains dies at 63, after 41 years. Emperor Tuim succeeds: nerve 8; much ambition, little caution; war 4, rule 5, craft 2
+- **year 295,669 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 826,000 die
+- **year 295,679 of the people** 👑 Emperor Tuim of the empire centred on the Sunplains dies at 58, after 24 years. Empress Oska succeeds: nerve 6; much ambition, little caution; war 3, rule 2, craft 3
+- **year 295,679 of the people** 🎭 Empress Oska of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 295,695 of the people** 🥀 Famine in the Steamfields: about 121,000 die. About 144,000 people leave for the Anvils
+- **year 295,696 of the people** 🥀 Famine in the Heartland towns: about 114,000 die. About 107,000 people leave for the Barrens
+- **year 295,696 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 486,000 die
+- **year 295,696 of the people** 🥀 Famine in the Mistwood: about 75,000 die. About 109,000 people leave for the Crystal Deeps
+- **year 295,697 of the people** 🧟 In the Steamfields some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 295,699 of the people** 🥀 Famine in the Long Pines: about 41,000 die. About 92,000 people leave for the Sunwall
+- **year 295,699 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 892,000 die
+- **year 295,704 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.0 million die
+- **year 295,716 of the people** 🐋 Fishers off the Sea-cliffs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 295,719 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 181,000 die
+- **year 295,727 of the people** ⚔️ War: King Imka of the kingdom centred on the Steamfields takes the Mistwood, ending the state there. About 190,000 die
+- **year 295,728 of the people** 🥀 Famine in the Long Pines: about 67,000 die. About 60,000 people leave for the Ice Edge
+- **year 295,728 of the people** 👑 Empress Oska of the empire centred on the Sunplains dies at 74, after 49 years. Emperor Shemo succeeds: nerve 8; much ambition, little caution; war 2, rule 2, craft 2
+- **year 295,729 of the people** 🎭 Emperor Shemo of the empire centred on the Sunplains chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 295,730 of the people** 🥀 Famine in the Mistwood: about 47,000 die. About 52,000 people leave for the Hearth and the Bellows
+- **year 295,732 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 957,000 die
+- **year 295,738 of the people** 🥀 Famine in the First Cities: about 113,000 die. About 205,000 people leave for the Shell Isles
+- **year 295,738 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 750,000 die
+- **year 295,751 of the people** ⚔️ War: Queen Bael of the kingdom centred on the First Cities takes the Greenmarsh, ending the state there. About 125,000 die
+- **year 295,751 of the people** ☠️ Disease follows war in the Greenmarsh and spreads to its neighbours: about 454,000 die
+- **year 295,759 of the people** ⚔️ War: Queen Bael of the kingdom centred on the First Cities takes the Round Lakes, ending the state there. About 156,000 die
+- **year 295,768 of the people** 👑 Emperor Shemo of the empire centred on the Sunplains dies at 70, after 40 years. Emperor Doran succeeds: nerve 10; an even temper; war 1, rule 4, craft 5
+- **year 295,770 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 585,000 die
+- **year 295,770 of the people** ⚔️ War: Chief Dorye of the state centred on the Bread Plain takes the White Crowns, ending the state there. About 160,000 die
+- **year 295,773 of the people** ⚔️ War: Queen Bael of the kingdom centred on the First Cities takes the Paddy Coast, ending the state there. About 365,000 die
+- **year 295,774 of the people** 🥀 Famine in the First Cities: about 91,000 die. About 191,000 people leave for the Paddy Coast
+- **year 295,774 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 772,000 die
+- **year 295,775 of the people** 🏜️ A drought lasting generations strikes from the Cradle to the White Reach. Old kingdoms fall
+- **year 295,776 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.0 million die
+- **year 295,776 of the people** ⚔️ War: King Imka of the kingdom centred on the Steamfields takes the Hearth and the Bellows, ending the state there. About 458,000 die
+- **year 295,777 of the people** 🥀 Famine in the Firsthills: about 152,000 die. About 314,000 people leave for the Shell Isles
+- **year 295,777 of the people** 🥀 Famine in the Sunplains: about 399,000 die. About 340,000 people leave for the Barrens
+- **year 295,777 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 1.4 million die
+- **year 295,777 of the people** 🥀 Famine in the Pilgrim river: about 384,000 die. About 386,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the White Pans: about 126,000 die. About 157,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the Long Pines: about 113,000 die. About 198,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the White Shore: about 190,000 die. About 233,000 people leave for the Sunwall
+- **year 295,777 of the people** 🥀 Famine in the Sunwall: about 161,000 die. About 161,000 people leave for the Ice Edge
+- **year 295,777 of the people** 🥀 Famine in the Hearth and the Bellows: about 199,000 die. About 221,000 people leave for the Crystal Deeps
+- **year 295,777 of the people** 🎭 Emperor Doran of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 295,777 of the people** ✊ The Barrens breaks away from the empire centred on the Sunplains
+- **year 295,777 of the people** ✊ The Sunwall breaks away from the kingdom centred on the Sunplains
+- **year 295,777 of the people** ✊ The Hearth and the Bellows breaks away from the kingdom centred on the Steamfields
+- **year 295,778 of the people** 🥀 Famine in the Bellcliffs: about 29,000 die. About 46,000 people leave for the Round Lakes
+- **year 295,778 of the people** 🥀 Famine in the Gold Mouths: about 403,000 die. About 425,000 people leave for the Anvils
+- **year 295,778 of the people** 🥀 Famine in the Mistwood: about 94,000 die. About 166,000 people leave for the Blacksand Coast
+- **year 295,778 of the people** 🥀 Famine in the Blacksand Coast: about 173,000 die. About 156,000 people leave for the Anvils
+- **year 295,778 of the people** 🥀 Famine in the Wallow Plains: about 275,000 die. About 615,000 people leave for the Deadland ruins
+- **year 295,778 of the people** 🥀 Famine in the Anvils: about 172,000 die. About 232,000 people leave for the Steamfields
+- **year 295,778 of the people** ✊ The Anvils breaks away from the kingdom centred on the Steamfields
+- **year 295,779 of the people** 🥀 Famine in the Three Valleys: about 182,000 die. About 206,000 people leave for the Paddy Coast
+- **year 295,779 of the people** 🥀 Famine in the Steamfields: about 200,000 die. About 296,000 people leave for the Gold Mouths
+- **year 295,781 of the people** 🥀 Famine in the First Cities: about 189,000 die. About 236,000 people leave for the Paddy Coast
+- **year 295,781 of the people** ⚔️ War: King Elsa of the kingdom centred on the First Cities takes the Three Valleys, ending the state there. About 283,000 die
+- **year 295,782 of the people** 🥀 Famine in the Firsthills: about 250,000 die. About 405,000 people leave for the Deep Caves
+- **year 295,782 of the people** 🥀 Famine in the Mistwood: about 93,000 die. About 107,000 people leave for the Gravelwaste
+- **year 295,782 of the people** 🥀 Famine in the Wallow Plains: about 128,000 die. About 292,000 people leave for the Bone Plain
+- **year 295,782 of the people** ✊ The Gravelwaste breaks away from the kingdom centred on the Steamfields
+- **year 295,784 of the people** 🥀 Famine in the Bellcliffs: about 171,000 die. About 223,000 people leave for the Paddy Coast
+- **year 295,784 of the people** 🥀 Famine in the Gold Mouths: about 112,000 die. About 269,000 people leave for the Mistwood
+- **year 295,784 of the people** 🥀 Famine in the Blacksand Coast: about 45,000 die. About 61,000 people leave for the Steamfields
+- **year 295,784 of the people** 🥀 Famine in the Anvils: about 77,000 die. About 147,000 people leave for the Hearth and the Bellows
+- **year 295,784 of the people** ⚔️ War: Queen Molu of the kingdom centred on the Mother river takes the Bellcliffs, ending the state there. About 245,000 die
+- **year 295,785 of the people** 🥀 Famine in the Sunplains: about 474,000 die. About 599,000 people leave for the White Shore
+- **year 295,785 of the people** 🥀 Famine in the Pilgrim river: about 520,000 die. About 539,000 people leave for the White Shore
+- **year 295,785 of the people** 🥀 Famine in the White Shore: about 256,000 die. About 413,000 people leave for the Sunwall
+- **year 295,785 of the people** ✊ The Pilgrim river breaks away from the kingdom centred on the Sunplains
+- **year 295,785 of the people** ✊ The White Shore breaks away from the kingdom centred on the Sunplains
+- **year 295,785 of the people** 🏚️ The kingdom centred on the Sunplains collapses into 5 separate lands
+- **year 295,787 of the people** 🥀 Famine in the First Cities: about 106,000 die. About 106,000 people leave for the Deep Caves
+- **year 295,788 of the people** 🥀 Famine in the Three Valleys: about 54,000 die. About 118,000 people leave for the Deep Caves
+- **year 295,788 of the people** 🥀 Famine in the Long Pines: about 89,000 die. About 99,000 people leave for the Sunplains
+- **year 295,789 of the people** 🥀 Famine in the Anvils: about 46,000 die. About 84,000 people leave for the Gravelwaste
+- **year 295,789 of the people** ⚔️ War: Chief Doran of the state centred on the Sunplains takes the Burning Sands, ending the state there. About 360,000 die
+- **year 295,790 of the people** 🥀 Famine in the Steamfields: about 178,000 die. About 159,000 people leave for the Wallow Plains
+- **year 295,790 of the people** ✊ The Burning Sands breaks away from the state centred on the Sunplains
+- **year 295,791 of the people** 🥀 Famine in the Pilgrim river: about 133,000 die. About 132,000 people leave for the Long Pines
+- **year 295,792 of the people** 🥀 Famine in the Mistwood: about 98,000 die. About 84,000 people leave for the Crystal Deeps
+- **year 295,792 of the people** ⚔️ War: Chief Vesa of the state centred on the Pilgrim river takes the Long Pines, ending the state there. About 296,000 die
+- **year 295,793 of the people** 🥀 Famine in the Long Pines: about 113,000 die. About 140,000 people leave for the Sunplains
+- **year 295,793 of the people** 🥀 Famine in the Hearth and the Bellows: about 122,000 die. About 74,000 people leave for the Bone Plain
+- **year 295,793 of the people** 🥀 Famine in the Anvils: about 72,000 die. About 48,000 people leave for the Gravelwaste
+- **year 295,793 of the people** ✊ The Crystal Deeps breaks away from the state centred on the Steamfields
+- **year 295,793 of the people** ✊ The Long Pines breaks away from the state centred on the Pilgrim river
+- **year 295,795 of the people** 🥀 Famine in the Gold Mouths: about 207,000 die. About 227,000 people leave for the Blacksand Coast
+- **year 295,795 of the people** 🥀 Famine in the Blacksand Coast: about 68,000 die. About 68,000 people leave for the Mistwood
+- **year 295,795 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,795 of the people** ⚔️ War: Queen Koni of the kingdom centred on the Sunwall takes the White Pans, ending the state there. About 248,000 die
+- **year 295,796 of the people** 🥀 Famine in the First Cities: about 51,000 die. About 109,000 people leave for the Paddy Coast
+- **year 295,796 of the people** 🥀 Famine in the Three Valleys: about 78,000 die. About 51,000 people leave for the Paddy Coast
+- **year 295,796 of the people** ✊ The White Pans breaks away from the state centred on the Sunwall
+- **year 295,798 of the people** 🥀 Famine in the Firsthills: about 312,000 die. About 337,000 people leave for the Three Valleys
+- **year 295,798 of the people** 🥀 Famine in the Sunplains: about 115,000 die. About 144,000 people leave for the Pilgrim river
+- **year 295,798 of the people** 🥀 Famine in the Steamfields: about 230,000 die. About 314,000 people leave for the Anvils
+- **year 295,798 of the people** 🥀 Famine in the Hearth and the Bellows: about 55,000 die. About 135,000 people leave for the Anvils
+- **year 295,798 of the people** 🥀 Famine in the Mistwood: about 55,000 die. About 69,000 people leave for the Gravelwaste
+- **year 295,798 of the people** 🥀 Famine in the Wallow Plains: about 196,000 die. About 209,000 people leave for the Deadland ruins
+- **year 295,798 of the people** 🥀 Famine in the Anvils: about 224,000 die. About 183,000 people leave for the Gold Mouths
+- **year 295,798 of the people** ✊ The Mistwood breaks away from the state centred on the Steamfields
+- **year 295,798 of the people** ⚔️ War: Empress Kaim of the empire centred on the First Cities takes the Firsthills, ending the state there. About 575,000 die
+- **year 295,799 of the people** 🎭 Empress Kaim of the empire centred on the First Cities chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
+- **year 295,800 of the people** 🥀 Famine in the Three Valleys: about 71,000 die. About 75,000 people leave for the Deep Caves
+- **year 295,800 of the people** 🥀 Famine in the Blacksand Coast: about 49,000 die. About 71,000 people leave for the Steamfields
+- **year 295,800 of the people** ✊ The Three Valleys breaks away from the kingdom centred on the First Cities
+- **year 295,800 of the people** ✊ The Blacksand Coast breaks away from the state centred on the Gold Mouths
+- **year 295,801 of the people** 🥀 Famine in the First Cities: about 118,000 die. About 215,000 people leave for the Deep Caves
+- **year 295,802 of the people** 🥀 Famine in the Pilgrim river: about 141,000 die. About 163,000 people leave for the White Pans
+- **year 295,802 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 243,000 die
+- **year 295,802 of the people** ⚔️ War: Queen Dorye of the kingdom centred on the Bread Plain takes the Green Hills, ending the state there. About 251,000 die
+- **year 295,802 of the people** ☠️ Disease follows war in the Green Hills and spreads to its neighbours: about 443,000 die
+- **year 295,804 of the people** 🥀 Famine in the Anvils: about 44,000 die. About 53,000 people leave for the Gravelwaste
+- **year 295,805 of the people** 🥀 Famine in the Three Valleys: about 52,000 die. About 56,000 people leave for the Greenmarsh
+- **year 295,805 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 711,000 die
+- **year 295,805 of the people** 🥀 Famine in the Sunplains: about 357,000 die. About 195,000 people leave for the Long Pines
+- **year 295,806 of the people** 🥀 Famine in the Pilgrim river: about 121,000 die. About 130,000 people leave for the Long Pines
+- **year 295,807 of the people** 🥀 Famine in the Mistwood: about 60,000 die. About 66,000 people leave for the Wallow Plains
+- **year 295,807 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 1.1 million die
+- **year 295,807 of the people** 🥀 Famine in the Blacksand Coast: about 33,000 die. About 58,000 people leave for the Anvils
+- **year 295,808 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 843,000 die
+- **year 295,809 of the people** 🥀 Famine in the Three Valleys: about 61,000 die. About 87,000 people leave for the Deep Caves
+- **year 295,809 of the people** 🥀 Famine in the Anvils: about 63,000 die. About 60,000 people leave for the Steamfields
+- **year 295,811 of the people** 🥀 Famine in the Long Pines: about 88,000 die. About 107,000 people leave for the Burning Sands
+- **year 295,811 of the people** 🥀 Famine in the Sunwall: about 66,000 die. About 70,000 people leave for the Burning Sands
+- **year 295,812 of the people** 🥀 Famine in the White Shore: about 287,000 die. About 340,000 people leave for the White Pans
+- **year 295,815 of the people** 🥀 Famine in the White Pans: about 72,000 die. About 121,000 people leave for the Ice Edge
+- **year 295,815 of the people** ⚔️ War: King Luye of the kingdom centred on the Bread Plain takes the Heartland towns, ending the state there. About 304,000 die
+- **year 295,816 of the people** 🥀 Famine in the Sunwall: about 106,000 die. About 79,000 people leave for the Pilgrim river
+- **year 295,818 of the people** 🧟 In the Heartland towns some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 295,818 of the people** 🥀 Famine in the Heartland towns: about 59,000 die. About 63,000 people leave for the White Crowns
+- **year 295,818 of the people** 🥀 Famine in the Anvils: about 76,000 die. About 42,000 people leave for the Steamfields
+- **year 295,819 of the people** 🥀 Famine in the Three Valleys: about 67,000 die. About 105,000 people leave for the Shell Isles
+- **year 295,819 of the people** 🥀 Famine in the Pilgrim river: about 218,000 die. About 134,000 people leave for the White Shore
+- **year 295,819 of the people** 🥀 Famine in the Long Pines: about 94,000 die. About 162,000 people leave for the White Shore
+- **year 295,819 of the people** 🥀 Famine in the White Shore: about 108,000 die. About 144,000 people leave for the Sunplains
+- **year 295,819 of the people** ⚔️ War: Chief Satu of the state centred on the Sunplains takes the Barrens, ending the state there. About 111,000 die
+- **year 295,819 of the people** ⚔️ War: Queen Tumo of the kingdom centred on the Mother river takes the open plains, ending the state there. About 217,000 die
+- **year 295,820 of the people** 🥀 Famine in the Blacksand Coast: about 24,000 die. About 49,000 people leave for the Steamfields
+- **year 295,822 of the people** 🥀 Famine in the Sunwall: about 56,000 die. About 75,000 people leave for the Pilgrim river
+- **year 295,823 of the people** 🥀 Famine in the First Cities: about 309,000 die. About 453,000 people leave for the Firsthills
+- **year 295,824 of the people** 🥀 Famine in the Firsthills: about 135,000 die. About 241,000 people leave for the Paddy Coast
+- **year 295,824 of the people** 🥀 Famine in the Steamfields: about 219,000 die. About 359,000 people leave for the Gravelwaste
+- **year 295,824 of the people** ⚔️ War: Queen Satu of the kingdom centred on the Sunplains takes the Sunwall, ending the state there. About 312,000 die
+- **year 295,825 of the people** ✊ The Sunwall breaks away from the state centred on the Sunplains
+- **year 295,825 of the people** ⚔️ War: Chief Anel of the state centred on the Mistwood takes the Gravelwaste, ending the state there. About 198,000 die
+- **year 295,826 of the people** 🥀 Famine in the Three Valleys: about 176,000 die. About 98,000 people leave for the Round Lakes
+- **year 295,826 of the people** 🥀 Famine in the White Shore: about 127,000 die. About 140,000 people leave for the Long Pines
+- **year 295,826 of the people** ✊ The Gravelwaste breaks away from the state centred on the Mistwood
+- **year 295,827 of the people** 🥀 Famine in the Sunplains: about 318,000 die. About 432,000 people leave for the Long Pines
+- **year 295,827 of the people** ⚔️ War: King Luye of the kingdom centred on the Bread Plain takes the Windmoors, ending the state there. About 133,000 die
+- **year 295,828 of the people** 🥀 Famine in the Bellcliffs: about 78,000 die. About 48,000 people leave for the Paddy Coast
+- **year 295,828 of the people** 🥀 Famine in the Pilgrim river: about 130,000 die. About 170,000 people leave for the Burning Sands
+- **year 295,828 of the people** 🥀 Famine in the Long Pines: about 64,000 die. About 134,000 people leave for the Burning Sands
+- **year 295,830 of the people** 🥀 Famine in the Firsthills: about 48,000 die. About 94,000 people leave for the Three Valleys
+- **year 295,830 of the people** 🥀 Famine in the Three Valleys: about 69,000 die. About 63,000 people leave for the Deep Caves
+- **year 295,830 of the people** ⚔️ War: Chief Elra of the state centred on the Pilgrim river takes the Burning Sands, ending the state there. About 347,000 die
+- **year 295,831 of the people** 🥀 Famine in the First Cities: about 99,000 die. About 160,000 people leave for the Greenmarsh
+- **year 295,831 of the people** 🌫️ A thin spot opens in the Anvils, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
+- **year 295,832 of the people** 🥀 Famine in the White Shore: about 217,000 die. About 130,000 people leave for the Sunwall
+- **year 295,832 of the people** 🥀 Famine in the Sunwall: about 42,000 die. About 89,000 people leave for the Pilgrim river
+- **year 295,832 of the people** ✊ The Barrens breaks away from the state centred on the Sunplains
+- **year 295,835 of the people** 🥀 Famine in the Anvils: about 172,000 die. About 123,000 people leave for the Steamfields
+- **year 295,836 of the people** 🥀 Famine in the Pilgrim river: about 234,000 die. About 275,000 people leave for the White Shore
+- **year 295,836 of the people** 🥀 Famine in the White Shore: about 71,000 die. About 158,000 people leave for the Sunplains
+- **year 295,836 of the people** 🥀 Famine in the Sunwall: about 95,000 die. About 118,000 people leave for the Sunplains
+- **year 295,836 of the people** 🥀 Famine in the Hearth and the Bellows: about 134,000 die. About 125,000 people leave for the Bone Plain
+- **year 295,836 of the people** 🥀 Famine in the Mistwood: about 60,000 die. About 77,000 people leave for the Steamfields
+- **year 295,837 of the people** 🥀 Famine in the Firsthills: about 349,000 die. About 285,000 people leave for the Round Lakes
+- **year 295,837 of the people** ☠️ Disease follows famine and flight in the Firsthills and spreads to its neighbours: about 1.0 million die
+- **year 295,837 of the people** 🥀 Famine in the Three Valleys: about 104,000 die. About 83,000 people leave for the Round Lakes
+- **year 295,837 of the people** 🥀 Famine in the Wallow Plains: about 201,000 die. About 200,000 people leave for the Deadland ruins
+- **year 295,837 of the people** ☠️ Disease follows famine and flight in the Wallow Plains and spreads to its neighbours: about 849,000 die
+- **year 295,837 of the people** ✊ The Firsthills breaks away from the kingdom centred on the First Cities
+- **year 295,837 of the people** ⚔️ War: Chief Luba of the state centred on the Steamfields takes the Crystal Deeps, ending the state there. About 260,000 die
+- **year 295,838 of the people** 🥀 Famine in the Bellcliffs: about 61,000 die. About 62,000 people leave for the Round Lakes
+- **year 295,838 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 805,000 die
+- **year 295,840 of the people** ⚔️ War: Chief Dorsa of the state centred on the Sunplains takes the White Shore, ending the state there. About 362,000 die
+- **year 295,841 of the people** 🥀 Famine in the White Shore: about 167,000 die. About 126,000 people leave for the Sunplains
+- **year 295,841 of the people** ✊ The White Shore breaks away from the state centred on the Sunplains
+- **year 295,842 of the people** 🥀 Famine in the Long Pines: about 49,000 die. About 88,000 people leave for the Sunwall
+- **year 295,843 of the people** 🥀 Famine in the First Cities: about 186,000 die. About 314,000 people leave for the Shell Isles
+- **year 295,844 of the people** ⚔️ War: Queen Elra of the kingdom centred on the Pilgrim river takes the Long Pines, ending the state there. About 329,000 die
+- **year 295,845 of the people** ✊ The Long Pines breaks away from the state centred on the Pilgrim river
+- **year 295,849 of the people** 🥀 Famine in the Steamfields: about 399,000 die. About 300,000 people leave for the Hearth and the Bellows
+- **year 295,851 of the people** 🥀 Famine in the Long Pines: about 34,000 die. About 60,000 people leave for the Barrens
+- **year 295,852 of the people** 🥀 Famine in the Hearth and the Bellows: about 98,000 die. About 130,000 people leave for the Bone Plain
+- **year 295,854 of the people** 🥀 Famine in the Sunplains: about 569,000 die. About 389,000 people leave for the Sunwall
+- **year 295,854 of the people** 🥀 Famine in the Sunwall: about 78,000 die. About 144,000 people leave for the Long Pines
+- **year 295,854 of the people** 🥀 Famine in the Gold Mouths: about 295,000 die. About 274,000 people leave for the Gravelwaste
+- **year 295,854 of the people** 🥀 Famine in the Mistwood: about 115,000 die. About 135,000 people leave for the Gravelwaste
+- **year 295,854 of the people** 🥀 Famine in the Wallow Plains: about 412,000 die. About 575,000 people leave for the Deadland ruins
+- **year 295,854 of the people** ⚔️ War: Queen Luba of the kingdom centred on the Steamfields takes the Mistwood, ending the state there. About 259,000 die
+- **year 295,855 of the people** ✊ The Mistwood breaks away from the state centred on the Steamfields
+- **year 295,856 of the people** ⚔️ War: Queen Anan of the kingdom centred on the Pilgrim river takes the Sunplains, ending the state there. About 540,000 die
+- **year 295,857 of the people** ✊ The Sunplains breaks away from the state centred on the Pilgrim river
+- **year 295,858 of the people** 🥀 Famine in the Sunplains: about 294,000 die. About 542,000 people leave for the White Shore
+- **year 295,858 of the people** 🥀 Famine in the Long Pines: about 61,000 die. About 93,000 people leave for the White Shore
+- **year 295,858 of the people** 🥀 Famine in the White Shore: about 68,000 die. About 95,000 people leave for the Sunwall
+- **year 295,858 of the people** 🥀 Famine in the Sunwall: about 151,000 die. About 253,000 people leave for the Long Pines
+- **year 295,861 of the people** 🥀 Famine in the Bellcliffs: about 47,000 die. About 48,000 people leave for the Paddy Coast
+- **year 295,862 of the people** 🥀 Famine in the First Cities: about 174,000 die. About 228,000 people leave for the Shell Isles
+- **year 295,862 of the people** 🥀 Famine in the Pilgrim river: about 96,000 die. About 117,000 people leave for the White Pans
+- **year 295,863 of the people** 🥀 Famine in the Three Valleys: about 203,000 die. About 142,000 people leave for the Deep Caves
+- **year 295,864 of the people** 🥀 Famine in the White Shore: about 84,000 die. About 154,000 people leave for the Sunplains
+- **year 295,865 of the people** 🥀 Famine in the Long Pines: about 35,000 die. About 48,000 people leave for the Barrens
+- **year 295,866 of the people** ⚔️ War: Queen Sheve of the kingdom centred on the Steamfields takes the Gravelwaste, ending the state there. About 117,000 die
+- **year 295,867 of the people** 🥀 Famine in the Anvils: about 215,000 die. About 172,000 people leave for the Steamfields
+- **year 295,867 of the people** ☠️ Disease follows famine and flight in the Anvils and spreads to its neighbours: about 788,000 die
+- **year 295,867 of the people** ⚔️ War: Chief Bani of the state centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 200,000 die
+- **year 295,868 of the people** 🥀 Famine in the Firsthills: about 88,000 die. About 152,000 people leave for the Deep Caves
+- **year 295,868 of the people** ☠️ Disease follows famine and flight in the Firsthills and spreads to its neighbours: about 565,000 die
+- **year 295,868 of the people** 🥀 Famine in the Three Valleys: about 25,000 die. About 54,000 people leave for the Deep Caves
+- **year 295,868 of the people** 🥀 Famine in the Bellcliffs: about 32,000 die. About 44,000 people leave for the Round Lakes
+- **year 295,869 of the people** 🥀 Famine in the Sunwall: about 61,000 die. About 58,000 people leave for the White Pans
+- **year 295,869 of the people** ☠️ Disease follows famine and flight in the Sunwall and spreads to its neighbours: about 779,000 die
+- **year 295,869 of the people** ✊ The Gravelwaste breaks away from the state centred on the Steamfields
+- **year 295,869 of the people** ⚔️ War: King Saba of the kingdom centred on the First Cities takes the Three Valleys, ending the state there. About 208,000 die
+- **year 295,869 of the people** ⚔️ War: Queen Anan of the kingdom centred on the Pilgrim river takes the White Pans, ending the state there. About 230,000 die
+- **year 295,869 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the Sunwall, ending the state there. About 496,000 die
+- **year 295,870 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 405,000 die
+- **year 295,870 of the people** ✊ The White Pans breaks away from the state centred on the Pilgrim river
+- **year 295,871 of the people** 🥀 Famine in the Anvils: about 56,000 die. About 51,000 people leave for the Gold Mouths
+- **year 295,872 of the people** 🥀 Famine in the Firsthills: about 99,000 die. About 84,000 people leave for the Paddy Coast
+- **year 295,872 of the people** 🥀 Famine in the Bellcliffs: about 73,000 die. About 70,000 people leave for the Paddy Coast
+- **year 295,872 of the people** 🥀 Famine in the White Shore: about 69,000 die. About 62,000 people leave for the Sunplains
+- **year 295,872 of the people** 🥀 Famine in the Steamfields: about 114,000 die. About 150,000 people leave for the Wallow Plains
+- **year 295,872 of the people** 🥀 Famine in the Hearth and the Bellows: about 84,000 die. About 98,000 people leave for the Wallow Plains
+- **year 295,872 of the people** ⚔️ War: King Kaba of the kingdom centred on the Bread Plain takes the Barrens, ending the state there. About 84,000 die
+- **year 295,873 of the people** 🥀 Famine in the Long Pines: about 64,000 die. About 88,000 people leave for the Ice Edge
+- **year 295,873 of the people** ✊ The Barrens breaks away from the kingdom centred on the Bread Plain
+- **year 295,874 of the people** 🐋 Fishers off the Deadland ruins see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 295,874 of the people** 🥀 Famine in the First Cities: about 125,000 die. About 168,000 people leave for the Firsthills
+- **year 295,874 of the people** ⚔️ War: Queen Bani of the kingdom centred on the Gold Mouths takes the Anvils, ending the state there. About 340,000 die
+- **year 295,875 of the people** ✊ The Anvils breaks away from the state centred on the Gold Mouths
+- **year 295,877 of the people** ⚔️ War: Emperor Saba of the empire centred on the First Cities takes the Firsthills, ending the state there. About 194,000 die
+- **year 295,881 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the White Shore, ending the state there. About 444,000 die
+- **year 295,894 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 185,000 die
+- **year 295,907 of the people** 👑 Emperor Saba of the empire centred on the First Cities dies at 66, after 38 years. Empress Shehar succeeds: nerve 9; much ambition, much caution, much stubborn; war 4, rule 3, craft 2
+- **year 295,910 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the White Pans, ending the state there. About 191,000 die
+- **year 295,910 of the people** ☠️ Disease follows war in the White Pans and spreads to its neighbours: about 715,000 die
+- **year 295,912 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the Long Pines, ending the state there. About 175,000 die
+- **year 295,914 of the people** 📜 Within a few centuries, in separate lands, teachers arise whose words will be remembered for thousands of years
+- **year 295,919 of the people** ⚔️ War: King Luel of the kingdom centred on the Bread Plain takes the Barrens, ending the state there. About 175,000 die
+- **year 295,922 of the people** 🌊 A titan surfaces off the Pilgrim river and the sea comes in over the coast: about 52,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,929 of the people** ⚔️ War: Queen Yedor of the kingdom centred on the Steamfields takes the Gravelwaste, ending the state there. About 191,000 die
+- **year 295,930 of the people** 🌊 A titan surfaces off the Mistwood and the sea comes in over the coast: about 14,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,933 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.1 million die
+- **year 295,934 of the people** 🥀 Famine in the Heartland towns: about 54,000 die. About 77,000 people leave for the Barrens
+- **year 295,934 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 552,000 die
+- **year 295,934 of the people** 🥀 Famine in the Steamfields: about 161,000 die. About 308,000 people leave for the Crystal Deeps
+- **year 295,934 of the people** ⚔️ War: Queen Yedor of the kingdom centred on the Steamfields takes the Mistwood, ending the state there. About 319,000 die
+- **year 295,937 of the people** 🥀 Famine in the Mistwood: about 195,000 die. About 225,000 people leave for the Gravelwaste
+- **year 295,937 of the people** ✊ The Mistwood breaks away from the kingdom centred on the Steamfields
+- **year 295,939 of the people** 🧟 In the Mother river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 295,943 of the people** 👑 Empress Shehar of the empire centred on the First Cities dies at 61, after 36 years. Emperor Luten succeeds: nerve 8; much ambition; war 4, rule 1, craft 1
+- **year 295,947 of the people** 🌊 A titan surfaces off the Springring and the sea comes in over the coast: about 3,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,967 of the people** 👑 Emperor Luten of the empire centred on the First Cities dies at 45, after 24 years. Empress Tenshe succeeds: nerve 9; much ambition, much caution; war 3, rule 1, craft 3
+- **year 295,969 of the people** 🌟 For some weeks a light with no source hangs over the Mistwood: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 295,969 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 300,000 die
+- **year 295,971 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 574,000 die
+- **year 295,972 of the people** 🥀 Famine in the Paddy Coast: about 95,000 die. About 105,000 people leave for the Firsthills
+- **year 295,978 of the people** 🤝 The state centred on the Pilgrim river and the kingdom centred on the Bread Plain ally against the kingdom centred on the Sunplains
+- **year 295,986 of the people** 🌫️ A thin spot opens in the Hearth and the Bellows, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
+- **year 295,995 of the people** ⚔️ War: King Dorten of the kingdom centred on the Steamfields takes the Mistwood, ending the state there. About 375,000 die
+- **year 295,995 of the people** ☠️ Disease follows war in the Mistwood and spreads to its neighbours: about 1.2 million die
+- **year 295,997 of the people** 🥀 Famine in the Mistwood: about 143,000 die. About 250,000 people leave for the Gold Mouths
+- **year 296,000 of the people** 🌊 A titan surfaces off the Sunwall and the sea comes in over the coast: about 14,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 296,009 of the people** 🥀 Famine in the Heartland towns: about 80,000 die. About 64,000 people leave for the Barrens
+- **year 296,009 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 627,000 die
+- **year 296,010 of the people** 🥀 Famine in the Bread Plain: about 56,000 die. About 57,000 people leave for the White Crowns
+- **year 296,018 of the people** 🥀 Famine in the Long Pines: about 94,000 die. About 110,000 people leave for the White Shore
+- **year 296,018 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 992,000 die
+- **year 296,024 of the people** 🥀 Famine in the First Cities: about 183,000 die. About 207,000 people leave for the Greenmarsh
+- **year 296,024 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.0 million die
+- **year 296,025 of the people** 🎭 Empress Kodor of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 296,039 of the people** 🐋 Fishers off the oldest glades see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,043 of the people** 👑 Empress Kodor of the empire centred on the First Cities dies at 58, after 25 years. Emperor Imel succeeds: nerve 9; little mercy; war 3, rule 2, craft 2
+- **year 296,050 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 714,000 die
+- **year 296,059 of the people** 👑 Emperor Imel of the empire centred on the First Cities dies at 39, after 16 years. Emperor Nira succeeds: nerve 8; little mercy, little honour, little stubborn; war 4, rule 4, craft 2
+- **year 296,065 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 269,000 die
+- **year 296,074 of the people** ⚔️ War: King Katen of the kingdom centred on the Steamfields takes the Anvils, ending the state there. About 230,000 die
+- **year 296,074 of the people** ☠️ Disease follows war in the Anvils and spreads to its neighbours: about 793,000 die
+- **year 296,090 of the people** 👑 Emperor Nira of the empire centred on the First Cities dies at 63, after 31 years. Emperor Koim succeeds: nerve 10; little mercy, little stubborn; war 3, rule 3, craft 1
+- **year 296,113 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 695,000 die
+- **year 296,113 of the people** 🥀 Famine in the Heartland towns: about 126,000 die. About 105,000 people leave for the Barrens
+- **year 296,115 of the people** 🥀 Famine in the Bread Plain: about 85,000 die. About 106,000 people leave for the Heartland towns
+- **year 296,117 of the people** 🥀 Famine in the Heartland towns: about 124,000 die. About 155,000 people leave for the Green Hills
+- **year 296,124 of the people** 👑 Emperor Koim of the empire centred on the First Cities dies at 57, after 34 years. Empress Bamo succeeds: nerve 7; much ambition, little stubborn; war 4, rule 6, craft 5
+- **year 296,124 of the people** 🎭 Empress Bamo of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,128 of the people** 🥀 Famine in the Long Pines: about 105,000 die. About 106,000 people leave for the White Shore
+- **year 296,128 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 909,000 die
+- **year 296,129 of the people** 🌟 For some weeks a light with no source hangs over the Pilgrim river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,144 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 797,000 die
+- **year 296,145 of the people** 🤝 The kingdom centred on the Bread Plain and the state centred on the Pilgrim river ally against the kingdom centred on the Sunplains
+- **year 296,150 of the people** 🏯 The Emberlands are united under one ruler
+- **year 296,162 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.5 million die
+- **year 296,164 of the people** 🧟 In the Mistwood some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 296,165 of the people** 👑 Empress Bamo of the empire centred on the First Cities dies at 65, after 41 years. Emperor Kohar succeeds: nerve 9; an even temper; war 0, rule 4, craft 3
+- **year 296,173 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 572,000 die
+- **year 296,179 of the people** 🥀 Famine in the White Shore: about 146,000 die. About 125,000 people leave for the Sunwall
+- **year 296,179 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.3 million die
+- **year 296,186 of the people** 🥀 Famine in the Heartland towns: about 79,000 die. About 166,000 people leave for the Barrens
+- **year 296,186 of the people** 🥀 Famine in the First Cities: about 148,000 die. About 210,000 people leave for the Greenmarsh
+- **year 296,186 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.2 million die
+- **year 296,187 of the people** 🥀 Famine in the Three Valleys: about 70,000 die. About 136,000 people leave for the Greenmarsh
+- **year 296,195 of the people** 🥀 Famine in the Bread Plain: about 105,000 die. About 110,000 people leave for the White Crowns
+- **year 296,197 of the people** 👑 Emperor Kohar of the empire centred on the First Cities dies at 52, after 32 years. Emperor Katen succeeds: nerve 6; an even temper; war 4, rule 6, craft 6
+- **year 296,197 of the people** 🎭 Emperor Katen of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,216 of the people** 🐋 Fishers off the White Shore see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,233 of the people** 👑 Emperor Katen of the empire centred on the First Cities dies at 70, after 36 years. Empress Ludor succeeds: nerve 6; little caution, much honour; war 1, rule 3, craft 3
+- **year 296,233 of the people** 🎭 Empress Ludor of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,249 of the people** 👑 Empress Ludor of the empire centred on the First Cities dies at 45, after 16 years. Emperor Tenshe succeeds: nerve 7; much honour; war 2, rule 3, craft 5
+- **year 296,249 of the people** 🎭 Emperor Tenshe of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,258 of the people** 🌊 A titan surfaces off the Anvils and the sea comes in over the coast: about 12,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 296,258 of the people** 🥀 Famine in the Steamfields: about 271,000 die. About 171,000 people leave for the Gravelwaste
+- **year 296,258 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.7 million die
+- **year 296,259 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 667,000 die
+- **year 296,266 of the people** 👑 Emperor Tenshe of the empire centred on the First Cities dies at 49, after 17 years. Empress Harmo succeeds: nerve 9; much honour; war 3, rule 1, craft 4
+- **year 296,279 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 263,000 die
+- **year 296,281 of the people** 🌫️ A thin spot opens in the White Shore, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 65% of normal
+- **year 296,284 of the people** 🌟 For some weeks a light with no source hangs over the Three Valleys: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,290 of the people** 🥀 Famine in the Steamfields: about 206,000 die. About 184,000 people leave for the Gravelwaste
+- **year 296,290 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 2.2 million die
+- **year 296,290 of the people** ⚔️ War: Queen Mosa of the kingdom centred on the Steamfields takes the Hearth and the Bellows from the kingdom centred on the Springring. About 481,000 die
+- **year 296,293 of the people** 🥀 Famine in the Hearth and the Bellows: about 78,000 die. About 117,000 people leave for the Steamfields
+- **year 296,295 of the people** 👑 Empress Harmo of the empire centred on the First Cities dies at 51, after 29 years. Empress Imye succeeds: nerve 9; little caution, much honour; war 1, rule 4, craft 3
+- **year 296,296 of the people** 🤝 The state centred on the Pilgrim river and the kingdom centred on the Bread Plain ally against the kingdom centred on the Sunplains
+- **year 296,304 of the people** 🥀 Famine in the Bread Plain: about 66,000 die. About 139,000 people leave for the Heartland towns
+- **year 296,304 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 709,000 die
+- **year 296,306 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 982,000 die
+- **year 296,307 of the people** 🧟 In the Mother river some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 296,311 of the people** 🏛️ One empire rules all the coasts of the Gold Sea. It and the empire of the Emberlands each hold about 60 million people
+- **year 296,313 of the people** 🥀 Famine in the White Shore: about 167,000 die. About 124,000 people leave for the Long Pines
+- **year 296,313 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.7 million die
+- **year 296,325 of the people** 👑 Empress Imye of the empire centred on the First Cities dies at 62, after 30 years. Emperor Osshe succeeds: nerve 9; little mercy, much honour; war 2, rule 4, craft 4
+- **year 296,339 of the people** 🥀 Famine in the Heartland towns: about 135,000 die. About 122,000 people leave for the Windmoors
+- **year 296,339 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 810,000 die
+- **year 296,349 of the people** 🐋 Fishers off the Round Lakes see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,359 of the people** 👑 Emperor Osshe of the empire centred on the First Cities dies at 55, after 34 years. Emperor Rari succeeds: nerve 8; little caution, little mercy; war 4, rule 2, craft 1
+- **year 296,359 of the people** ✝️ A teacher in the Cradle is put to death. The faith of his followers spreads across the Gold Sea
+- **year 296,362 of the people** 🥀 Famine in the First Cities: about 287,000 die. About 416,000 people leave for the Greenmarsh
+- **year 296,362 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.4 million die
+- **year 296,362 of the people** 🎭 Emperor Rari of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,370 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 359,000 die
+- **year 296,393 of the people** 👑 Emperor Rari of the empire centred on the First Cities dies at 62, after 34 years. Empress Koan succeeds: nerve 7; much mercy; war 2, rule 3, craft 3
+- **year 296,393 of the people** 🎭 Empress Koan of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,396 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.4 million die
+- **year 296,397 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 595,000 die
+- **year 296,399 of the people** 🥀 Famine in the Bread Plain: about 157,000 die. About 247,000 people leave for Scarwall
+- **year 296,409 of the people** 👑 Empress Koan of the empire centred on the First Cities dies at 50, after 16 years. Empress Luel succeeds: nerve 7; an even temper; war 1, rule 4, craft 5
+- **year 296,409 of the people** 🎭 Empress Luel of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,422 of the people** 📄 Paper-making is recorded in the Emberlands
+- **year 296,422 of the people** 🥀 Famine in the Long Pines: about 48,000 die. About 107,000 people leave for the Pilgrim river
+- **year 296,422 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.0 million die
+- **year 296,428 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.5 million die
+- **year 296,432 of the people** 👑 Empress Luel of the empire centred on the First Cities dies at 54, after 23 years. Empress Koos succeeds: nerve 8; little caution, little stubborn; war 3, rule 3, craft 4
+- **year 296,435 of the people** 🌟 For some weeks a light with no source hangs over the Heartland towns: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,447 of the people** 🤝 The state centred on the Pilgrim river and the kingdom centred on the Bread Plain ally against the kingdom centred on the Sunplains
+- **year 296,450 of the people** 🌫️ A thin spot opens in the Pilgrim river, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 99% of normal
+- **year 296,453 of the people** 👑 Empress Koos of the empire centred on the First Cities dies at 48, after 21 years. Emperor Ossa succeeds: nerve 10; an even temper; war 2, rule 3, craft 2
+- **year 296,458 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.3 million die
+- **year 296,467 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 296,472 of the people** ☠️ A plague kills millions in the Gold Sea empire
+- **year 296,487 of the people** 👑 Emperor Ossa of the empire centred on the First Cities dies at 65, after 34 years. Empress Momo succeeds: nerve 8; little stubborn; war 2, rule 2, craft 3
+- **year 296,495 of the people** ⚔️ War: King Rael of the kingdom centred on the Steamfields takes the Wallow Plains from the state centred on the Bone Plain. About 1.1 million die
+- **year 296,495 of the people** ☠️ Disease follows war in the Wallow Plains and spreads to its neighbours: about 1.2 million die
+- **year 296,496 of the people** 🥀 Famine in the Wallow Plains: about 608,000 die. About 800,000 people leave for the Steamfields
+- **year 296,497 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 262,000 die
+- **year 296,508 of the people** 🐋 A ship out of the Barrens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 296,511 of the people** 👑 Empress Momo of the empire centred on the First Cities dies at 58, after 24 years. Emperor Koni succeeds: nerve 6; little caution, little stubborn; war 5, rule 4, craft 2
+- **year 296,511 of the people** 🎭 Emperor Koni of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,514 of the people** ☠️ Disease follows famine and flight in the Barrens and spreads to its neighbours: about 1.3 million die
+- **year 296,529 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.3 million die
+- **year 296,532 of the people** 👑 Emperor Koni of the empire centred on the First Cities dies at 51, after 21 years. Empress Riko succeeds: nerve 7; much ambition, little caution, much honour; war 1, rule 5, craft 0
+- **year 296,532 of the people** 🎭 Empress Riko of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,534 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 245,000 die
+- **year 296,552 of the people** 👑 Empress Riko of the empire centred on the First Cities dies at 53, after 20 years. Empress Move succeeds: nerve 10; much honour; war 2, rule 2, craft 3
+- **year 296,572 of the people** 🥀 Famine in the Long Pines: about 188,000 die. About 377,000 people leave for the Ice Edge
+- **year 296,572 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.5 million die
+- **year 296,572 of the people** ⚔️ War: King Dorra of the kingdom centred on the Sunplains takes the Pilgrim river from the state centred on the Burning Sands. About 1.4 million die
+- **year 296,573 of the people** 🥀 Famine in the Pilgrim river: about 300,000 die. About 712,000 people leave for the Sunplains
+- **year 296,575 of the people** 🥀 Famine in the White Shore: about 92,000 die. About 119,000 people leave for the Long Pines
+- **year 296,579 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.5 million die
+- **year 296,580 of the people** ⚔️ War: Emperor Dorra of the empire centred on the Sunplains takes the Burning Sands, ending the state there. About 249,000 die
+- **year 296,585 of the people** 🌟 For some weeks a light with no source hangs over the Mother river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,585 of the people** 👑 Emperor Dorra of the empire centred on the Sunplains dies at 71, after 42 years. Empress Tenra succeeds: nerve 8; much ambition, little honour; war 2, rule 3, craft 3
+- **year 296,590 of the people** 🧟 In the White Shore some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 296,596 of the people** 👑 Empress Move of the empire centred on the First Cities dies at 65, after 44 years. Empress Antu succeeds: nerve 8; an even temper; war 2, rule 1, craft 3
+- **year 296,602 of the people** 👑 Empress Tenra of the empire centred on the Sunplains dies at 41, after 17 years. Emperor Imko succeeds: nerve 9; much ambition, little caution, little honour; war 3, rule 4, craft 5
+- **year 296,609 of the people** 🥀 Famine in the Paddy Coast: about 58,000 die. About 88,000 people leave for the Firsthills
+- **year 296,609 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.2 million die
+- **year 296,609 of the people** 🎭 Empress Antu of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,610 of the people** 🥀 Famine in the First Cities: about 366,000 die. About 303,000 people leave for the Firsthills
+- **year 296,610 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.1 million die
+- **year 296,622 of the people** 🥀 Famine in the Heartland towns: about 102,000 die. About 118,000 people leave for the White Crowns
+- **year 296,622 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 1.1 million die
+- **year 296,623 of the people** 👑 Empress Antu of the empire centred on the First Cities dies at 50, after 27 years. Empress Hardor succeeds: nerve 9; little stubborn; war 3, rule 3, craft 3
+- **year 296,626 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 57, after 24 years. Empress Yeshe succeeds: nerve 9; much ambition, little caution; war 0, rule 4, craft 3
+- **year 296,628 of the people** 🐋 Fishers off the Pilgrim river see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,632 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 2.2 million die
+- **year 296,649 of the people** 👑 Empress Hardor of the empire centred on the First Cities dies at 56, after 26 years. Emperor Basa succeeds: nerve 10; little stubborn; war 2, rule 2, craft 2
+- **year 296,668 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.5 million die
+- **year 296,669 of the people** 🥀 Famine in the Mistwood: about 90,000 die. About 113,000 people leave for the Wallow Plains
+- **year 296,669 of the people** 👑 Empress Yeshe of the empire centred on the Sunplains dies at 73, after 43 years. Emperor Doran succeeds: nerve 10; much ambition; war 2, rule 5, craft 3
+- **year 296,669 of the people** ⚔️ War: Empress Harri of the empire centred on the Steamfields takes the Blacksand Coast from the state centred on the Gold Mouths. About 266,000 die
+- **year 296,676 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
+- **year 296,679 of the people** 👑 Emperor Basa of the empire centred on the First Cities dies at 56, after 30 years. Empress Nitu succeeds: nerve 7; much ambition, little caution, little stubborn; war 4, rule 4, craft 3
+- **year 296,679 of the people** 🎭 Empress Nitu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,681 of the people** ⚔️ War: Empress Harri of the empire centred on the Steamfields takes the Gold Mouths, ending the state there. About 620,000 die
+- **year 296,682 of the people** 🥀 Famine in the Gold Mouths: about 389,000 die. About 341,000 people leave for the Gravelwaste
+- **year 296,683 of the people** 👑 Empress Harri of the empire centred on the Steamfields dies at 51, after 18 years. Emperor Katen succeeds: nerve 9; much ambition; war 3, rule 3, craft 4, mana 2
+- **year 296,686 of the people** 🥀 Famine in the Bread Plain: about 180,000 die. About 191,000 people leave for the White Crowns
+- **year 296,686 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 945,000 die
+- **year 296,687 of the people** ⚔️ War: Emperor Doran of the empire centred on the Sunplains takes the Barrens from the kingdom centred on the Bread Plain. About 503,000 die
+- **year 296,691 of the people** ☠️ Disease follows famine and flight in the Barrens and spreads to its neighbours: about 1.8 million die
+- **year 296,691 of the people** ✊ The Barrens breaks away from the empire centred on the Sunplains
+- **year 296,692 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 420,000 die
+- **year 296,707 of the people** 🌊 A titan surfaces off the Deadland ruins and the sea comes in over the coast: about 1,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 296,707 of the people** 👑 Emperor Katen of the empire centred on the Steamfields dies at 53, after 24 years. Emperor Veos succeeds: nerve 8; much ambition; war 3, rule 4, craft 3, mana 2
+- **year 296,708 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 2.0 million die
+- **year 296,709 of the people** 🥀 Famine in the First Cities: about 295,000 die. About 367,000 people leave for the Deep Caves
+- **year 296,709 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.3 million die
+- **year 296,711 of the people** 🧟 In the Firsthills some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 296,715 of the people** 👑 Empress Nitu of the empire centred on the First Cities dies at 60, after 36 years. Empress Sael succeeds: nerve 8; much ambition, little stubborn; war 4, rule 2, craft 2
+- **year 296,715 of the people** 👑 Emperor Doran of the empire centred on the Sunplains dies at 66, after 46 years. Empress Imve succeeds: nerve 9; much ambition, little mercy; war 2, rule 2, craft 4
+- **year 296,731 of the people** ⚔️ War: Empress Imve of the empire centred on the Sunplains takes the Barrens, ending the state there. About 199,000 die
+- **year 296,731 of the people** ☠️ Disease follows war in the Barrens and spreads to its neighbours: about 1.4 million die
+- **year 296,734 of the people** 👑 Empress Sael of the empire centred on the First Cities dies at 45, after 19 years. Empress Anba succeeds: nerve 7; an even temper; war 1, rule 4, craft 1
+- **year 296,734 of the people** 🎭 Empress Anba of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,735 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 1.2 million die
+- **year 296,737 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,740 of the people** 👑 Emperor Veos of the empire centred on the Steamfields dies at 60, after 33 years. Emperor Tenra succeeds: nerve 8; much ambition; war 5, rule 4, craft 3, mana 2
+- **year 296,744 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 381,000 die
+- **year 296,757 of the people** 🐋 Fishers off the Hearth and the Bellows see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,758 of the people** 👑 Empress Imve of the empire centred on the Sunplains dies at 69, after 43 years. Emperor Veni succeeds: nerve 7; much ambition, little mercy, much honour; war 3, rule 4, craft 4
+- **year 296,758 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,761 of the people** 🎭 Emperor Tenra of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 296,771 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 532,000 die
+- **year 296,773 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 49, after 15 years. Emperor Saan succeeds: nerve 9; much ambition, little mercy, little stubborn; war 2, rule 3, craft 2
+- **year 296,775 of the people** 🏜️ The coasts of the Gold Sea turn drier for more than a century
+- **year 296,778 of the people** 🥀 Famine in the First Cities: about 695,000 die. About 1.2 million people leave for the Deep Caves
+- **year 296,778 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.8 million die
+- **year 296,778 of the people** 🥀 Famine in the Firsthills: about 1.4 million die. About 888,000 people leave for the Deep Caves
+- **year 296,778 of the people** 🥀 Famine in the Three Valleys: about 356,000 die. About 576,000 people leave for the Deep Caves
+- **year 296,779 of the people** 👑 Empress Anba of the empire centred on the First Cities dies after 45 years. The succession is fought over before Emperor Rihar holds the capital
+- **year 296,779 of the people** 🎭 Emperor Rihar of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 296,782 of the people** 👑 Emperor Tenra of the empire centred on the Steamfields dies at 70, after 42 years. Empress Antu succeeds: nerve 8; much ambition, little mercy; war 1, rule 6, craft 2, mana 2
+- **year 296,785 of the people** 🥀 Famine in the Firsthills: about 230,000 die. About 478,000 people leave for the Greenmarsh
+- **year 296,787 of the people** 🥀 Famine in the First Cities: about 444,000 die. About 289,000 people leave for the Shell Isles
+- **year 296,788 of the people** ☠️ Plague kills tens of millions around the Gold Sea
+- **year 296,788 of the people** 🥀 Famine in the Three Valleys: about 170,000 die. About 185,000 people leave for the Deep Caves
+- **year 296,795 of the people** 🥀 Famine in the White Shore: about 173,000 die. About 141,000 people leave for the Long Pines
+- **year 296,795 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.8 million die
+- **year 296,808 of the people** 🎭 Empress Antu of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,811 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 314,000 die
+- **year 296,811 of the people** 👑 Emperor Rihar of the empire centred on the First Cities dies at 61, after 32 years. Emperor Harmo succeeds: nerve 9; little stubborn; war 2, rule 2, craft 5
+- **year 296,812 of the people** 👑 Emperor Saan of the empire centred on the Sunplains dies at 62, after 39 years. Emperor Nira succeeds: nerve 10; little mercy, little stubborn; war 1, rule 2, craft 2
+- **year 296,822 of the people** 👑 Empress Antu of the empire centred on the Steamfields dies at 67, after 40 years. Emperor Koim succeeds: nerve 10; much ambition; war 3, rule 5, craft 5, mana 2
+- **year 296,827 of the people** 🌫️ A thin spot opens in the Gold Mouths, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 115% of normal
+- **year 296,831 of the people** 🥀 Famine in the Steamfields: about 79,000 die. About 160,000 people leave for the Hearth and the Bellows
+- **year 296,831 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.4 million die
+- **year 296,833 of the people** 🥀 Famine in the Wallow Plains: about 421,000 die. About 305,000 people leave for the Bone Plain
+- **year 296,848 of the people** 👑 Emperor Harmo of the empire centred on the First Cities dies at 65, after 37 years. Emperor Tudor succeeds: nerve 8; much ambition; war 4, rule 3, craft 5
+- **year 296,849 of the people** 👑 Emperor Nira of the empire centred on the Sunplains dies at 60, after 37 years. Empress Modor succeeds: nerve 8; little mercy, much honour, little stubborn; war 1, rule 5, craft 4
+- **year 296,850 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 455,000 die
+- **year 296,854 of the people** 👑 Emperor Koim of the empire centred on the Steamfields dies at 65, after 32 years. Empress Shera succeeds: nerve 9; much ambition, little mercy, much stubborn; war 1, rule 3, craft 1, mana 2
+- **year 296,859 of the people** ☪️ A prophet founds a new community of the faithful in the Cradle. Within a century it reaches from the Heartland to the White Reach
+- **year 296,876 of the people** 👑 Empress Modor of the empire centred on the Sunplains dies at 52, after 27 years. Emperor Ossa succeeds: nerve 7; little mercy; war 3, rule 6, craft 3
+- **year 296,876 of the people** 🎭 Emperor Ossa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,886 of the people** 🥀 Famine in the Paddy Coast: about 219,000 die. About 279,000 people leave for the Round Lakes
+- **year 296,886 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.2 million die
+- **year 296,886 of the people** 🎭 Emperor Tudor of the empire centred on the First Cities chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 296,887 of the people** 🥀 Famine in the First Cities: about 330,000 die. About 407,000 people leave for the Shell Isles
+- **year 296,887 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.5 million die
+- **year 296,890 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,897 of the people** 👑 Emperor Tudor of the empire centred on the First Cities dies at 75, after 49 years. Emperor Tenni succeeds: nerve 5; an even temper; war 1, rule 2, craft 3
+- **year 296,897 of the people** 🎭 Emperor Tenni of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,898 of the people** 👑 Empress Shera of the empire centred on the Steamfields dies at 70, after 44 years. Empress Dorko succeeds: nerve 10; much stubborn; war 3, rule 2, craft 5, mana 2
+- **year 296,902 of the people** 🥀 Famine in the First Cities: about 353,000 die. About 297,000 people leave for the Paddy Coast
+- **year 296,904 of the people** 👑 Emperor Ossa of the empire centred on the Sunplains dies at 49, after 28 years. Empress Yeye succeeds: nerve 9; much ambition; war 3, rule 6, craft 2
+- **year 296,911 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,924 of the people** 👑 Empress Dorko of the empire centred on the Steamfields dies at 52, after 26 years. Empress Move succeeds: nerve 8; much mercy, much stubborn; war 1, rule 1, craft 2, mana 2
+- **year 296,925 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 296,925 of the people** 🎭 Empress Move of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,933 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.6 million die
+- **year 296,937 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 360,000 die
+- **year 296,939 of the people** 👑 Emperor Tenni of the empire centred on the First Cities dies at 68, after 42 years. Empress Andor succeeds: nerve 8; little mercy; war 2, rule 2, craft 3
+- **year 296,949 of the people** 🥀 Famine in the Pilgrim river: about 418,000 die. About 418,000 people leave for the Ice Edge
+- **year 296,949 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 1.8 million die
+- **year 296,949 of the people** 👑 Empress Andor of the empire centred on the First Cities dies at 39, after 10 years. Emperor Tenra succeeds: nerve 8; little ambition, much honour, little stubborn; war 2, rule 4, craft 6
+- **year 296,949 of the people** 👑 Empress Move of the empire centred on the Steamfields dies at 53, after 25 years. Empress Mosa succeeds: nerve 10; little honour; war 1, rule 2, craft 2, mana 2
+- **year 296,949 of the people** 👑 Empress Yeye of the empire centred on the Sunplains dies at 70, after 45 years. Emperor Kodor succeeds: nerve 9; much ambition, little mercy, much honour; war 4, rule 5, craft 5
+- **year 296,955 of the people** 🥀 Famine in the Steamfields: about 279,000 die. About 255,000 people leave for the Crystal Deeps
+- **year 296,957 of the people** 🎭 Emperor Kodor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,958 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 500,000 die
+- **year 296,964 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.5 million die
+- **year 296,975 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 1.3 million die
+- **year 296,981 of the people** 🌫️ A thin spot opens in the Hearth and the Bellows, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 76% of normal
+- **year 296,984 of the people** 👑 Emperor Tenra of the empire centred on the First Cities dies at 58, after 35 years. Emperor Moka succeeds: nerve 8; little caution, little stubborn; war 0, rule 3, craft 3
+- **year 296,993 of the people** 🎭 Emperor Moka of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,995 of the people** 👑 Empress Mosa of the empire centred on the Steamfields dies at 77, after 46 years. Empress Bari succeeds: nerve 10; much ambition, much mercy, little honour, much stubborn; war 3, rule 3, craft 2, mana 2
+- **year 296,999 of the people** 👑 Emperor Kodor of the empire centred on the Sunplains dies at 71, after 50 years. Empress Imlu succeeds: nerve 10; much ambition, little stubborn; war 2, rule 4, craft 6
+- **year 297,011 of the people** 🥀 Famine in the White Shore: about 132,000 die. About 155,000 people leave for the Sunwall
+- **year 297,011 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.6 million die
+- **year 297,014 of the people** 👑 Emperor Moka of the empire centred on the First Cities dies at 64, after 30 years. Empress Salu succeeds: nerve 6; little caution, little stubborn; war 3, rule 3, craft 4
+- **year 297,014 of the people** 🎭 Empress Salu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,016 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 330,000 die
+- **year 297,022 of the people** 👑 Empress Imlu of the empire centred on the Sunplains dies at 55, after 23 years. Empress Mohar succeeds: nerve 8; much ambition, little stubborn; war 3, rule 3, craft 4
+- **year 297,023 of the people** 👑 Empress Bari of the empire centred on the Steamfields dies at 58, after 28 years. Emperor Elim succeeds: nerve 8; much ambition; war 4, rule 2, craft 2, mana 2
+- **year 297,033 of the people** 👑 Emperor Elim of the empire centred on the Steamfields dies at 41, after 10 years. Emperor Osel succeeds: nerve 9; much ambition, much mercy; war 2, rule 1, craft 2, mana 2
+- **year 297,047 of the people** 👑 Empress Mohar of the empire centred on the Sunplains dies at 54, after 25 years. Empress Koos succeeds: nerve 7; much ambition, much mercy, little stubborn; war 2, rule 5, craft 2
+- **year 297,047 of the people** 🎭 Empress Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,050 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 297,052 of the people** 👑 Emperor Osel of the empire centred on the Steamfields dies at 46, after 19 years. Emperor Imra succeeds: nerve 8; much ambition; war 2, rule 2, craft 4, mana 2
+- **year 297,053 of the people** 🧨 Black powder is discovered by alchemists in the Emberlands; printing from carved blocks is already in use
+- **year 297,057 of the people** 🌟 For some weeks a light with no source hangs over the Pilgrim river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,063 of the people** 👑 Empress Salu of the empire centred on the First Cities dies at 77, after 49 years. Empress Riel succeeds: nerve 7; little stubborn; war 2, rule 2, craft 5
+- **year 297,063 of the people** 🎭 Empress Riel of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,068 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 464,000 die
+- **year 297,079 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.6 million die
+- **year 297,083 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.0 million die
+- **year 297,083 of the people** 🎭 Emperor Imra of the empire centred on the Steamfields chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 297,084 of the people** 👑 Empress Koos of the empire centred on the Sunplains dies at 68, after 37 years. Empress Sheim succeeds: nerve 10; much ambition; war 3, rule 5, craft 5
+- **year 297,089 of the people** 👑 Emperor Imra of the empire centred on the Steamfields dies at 59, after 37 years. Empress Imshe succeeds: nerve 8; an even temper; war 4, rule 3, craft 4, mana 2
+- **year 297,090 of the people** 🐋 Fishers off the Long Pines see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 297,093 of the people** 🥀 Famine in the Paddy Coast: about 289,000 die. About 222,000 people leave for the First Cities
+- **year 297,093 of the people** 👑 Empress Riel of the empire centred on the First Cities dies at 59, after 30 years. Empress Vetu succeeds: nerve 7; little mercy; war 2, rule 2, craft 2
+- **year 297,093 of the people** 🎭 Empress Vetu of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 297,104 of the people** 🥀 Famine in the Steamfields: about 248,000 die. About 271,000 people leave for the Hearth and the Bellows
+- **year 297,106 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 1.6 million die
+- **year 297,110 of the people** 🥀 Famine in the Long Pines: about 98,000 die. About 130,000 people leave for the Ice Edge
+- **year 297,116 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.8 million die
+- **year 297,120 of the people** 👑 Empress Imshe of the empire centred on the Steamfields dies at 64, after 31 years. Empress Riye succeeds: nerve 7; much ambition, little caution, much mercy; war 1, rule 5, craft 1, mana 2
+- **year 297,120 of the people** 🎭 Empress Riye of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,128 of the people** 👑 Empress Sheim of the empire centred on the Sunplains dies at 71, after 44 years. Emperor Luri succeeds: nerve 10; much ambition, little caution; war 1, rule 3, craft 5
+- **year 297,131 of the people** 👑 Empress Vetu of the empire centred on the First Cities dies at 71, after 38 years. Emperor Oslu succeeds: nerve 5; little caution, little mercy, little honour; war 2, rule 4, craft 2
+- **year 297,131 of the people** 🎭 Emperor Oslu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,160 of the people** 👑 Empress Riye of the empire centred on the Steamfields dies at 60, after 40 years. Emperor Yeim succeeds: nerve 10; much ambition; war 3, rule 1, craft 2, mana 2
+- **year 297,162 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 415,000 die
+- **year 297,164 of the people** 👑 Emperor Oslu of the empire centred on the First Cities dies at 60, after 33 years. Empress Imye succeeds: nerve 6; much ambition, little caution, little honour, little stubborn; war 2, rule 0, craft 2
+- **year 297,164 of the people** 🎭 Empress Imye of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,164 of the people** 👑 Emperor Luri of the empire centred on the Sunplains dies at 58, after 36 years. Emperor Kalu succeeds: nerve 6; much ambition, little caution, little mercy; war 0, rule 2, craft 4
+- **year 297,164 of the people** 🎭 Emperor Kalu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,170 of the people** 🥀 Famine in the Long Pines: about 78,000 die. About 129,000 people leave for the White Shore
+- **year 297,170 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.8 million die
+- **year 297,170 of the people** 🌫️ A thin spot opens in the Sunwall, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 77% of normal
+- **year 297,172 of the people** 🧟 In the White Shore some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 297,174 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 301,000 die
+- **year 297,177 of the people** 🥀 Famine in the First Cities: about 992,000 die. About 1.1 million people leave for the Deep Caves
+- **year 297,177 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.5 million die
+- **year 297,183 of the people** 👑 Emperor Yeim of the empire centred on the Steamfields dies at 54, after 23 years. Emperor Moye succeeds: nerve 6; little honour, little stubborn; war 0, rule 2, craft 3, mana 2
+- **year 297,183 of the people** 🎭 Emperor Moye of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,184 of the people** 👑 Emperor Kalu of the empire centred on the Sunplains dies at 48, after 20 years. Empress Moye succeeds: nerve 9; much ambition, much honour; war 3, rule 3, craft 4
+- **year 297,188 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.4 million die
+- **year 297,189 of the people** 🥀 Famine in the Steamfields: about 223,000 die. About 278,000 people leave for the Blacksand Coast
+- **year 297,196 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 1.3 million die
+- **year 297,196 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 436,000 die
+- **year 297,206 of the people** 👑 Empress Imye of the empire centred on the First Cities dies at 73, after 42 years. Empress Anshe succeeds: nerve 9; much ambition, little honour, little stubborn; war 0, rule 2, craft 3
+- **year 297,212 of the people** 👑 Empress Moye of the empire centred on the Sunplains dies at 48, after 28 years. Emperor Tenka succeeds: nerve 10; much ambition, much caution; war 1, rule 4, craft 4
+- **year 297,218 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,223 of the people** 👑 Emperor Moye of the empire centred on the Steamfields dies at 63, after 40 years. Emperor Tenos succeeds: nerve 8; little stubborn; war 2, rule 1, craft 2, mana 2
+- **year 297,225 of the people** ⚔️ War: Empress Anshe of the empire centred on the First Cities takes the Bellcliffs from the kingdom centred on the Mother river. About 478,000 die
+- **year 297,225 of the people** ☠️ Disease follows war in the Bellcliffs and spreads to its neighbours: about 1.2 million die
+- **year 297,226 of the people** 🐋 Fishers off the Round Lakes see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 297,228 of the people** ✊ The Bellcliffs breaks away from the empire centred on the First Cities
+- **year 297,229 of the people** 🎭 Empress Anshe of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,234 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 360,000 die
+- **year 297,236 of the people** 👑 Empress Anshe of the empire centred on the First Cities dies at 51, after 30 years. Emperor Elko succeeds: nerve 10; much ambition; war 4, rule 3, craft 5
+- **year 297,244 of the people** 🥀 Famine in the Gold Mouths: about 338,000 die. About 430,000 people leave for the Anvils
+- **year 297,244 of the people** ☠️ Disease follows famine and flight in the Gold Mouths and spreads to its neighbours: about 1.9 million die
+- **year 297,244 of the people** 🎭 Emperor Tenos of the empire centred on the Steamfields chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 297,249 of the people** 👑 Emperor Elko of the empire centred on the First Cities dies at 46, after 13 years. Empress Kaba succeeds: nerve 10; an even temper; war 2, rule 3, craft 3
+- **year 297,252 of the people** 👑 Emperor Tenos of the empire centred on the Steamfields dies at 55, after 29 years. Emperor Luba succeeds: nerve 8; little stubborn; war 2, rule 2, craft 2, mana 2
+- **year 297,258 of the people** 👑 Emperor Tenka of the empire centred on the Sunplains dies at 68, after 46 years. Empress Koim succeeds: nerve 8; much ambition; war 3, rule 3, craft 3
+- **year 297,261 of the people** 👑 Emperor Luba of the empire centred on the Steamfields dies at 41, after 9 years. Empress Kahar succeeds: nerve 8; little caution, much mercy, much honour; war 3, rule 4, craft 3, mana 2
+- **year 297,262 of the people** 👑 Empress Kaba of the empire centred on the First Cities dies at 47, after 13 years. Emperor Yeye succeeds: nerve 9; little ambition, much caution, little mercy, little stubborn; war 4, rule 2, craft 3
+- **year 297,268 of the people** ⚔️ War: Emperor Yeye of the empire centred on the First Cities takes the Bellcliffs, ending the state there. About 233,000 die
+- **year 297,268 of the people** ☠️ Disease follows war in the Bellcliffs and spreads to its neighbours: about 1.2 million die
+- **year 297,271 of the people** 👑 Empress Koim of the empire centred on the Sunplains dies at 43, after 13 years. Emperor Kani succeeds: nerve 8; much ambition, little stubborn; war 1, rule 1, craft 2
+- **year 297,281 of the people** 🎭 Emperor Kani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,285 of the people** 👑 Emperor Yeye of the empire centred on the First Cities dies at 56, after 23 years. Empress Dorko succeeds: nerve 9; an even temper; war 3, rule 4, craft 4
+- **year 297,286 of the people** 🥀 Famine in the Steamfields: about 141,000 die. About 349,000 people leave for the Anvils
+- **year 297,286 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.9 million die
+- **year 297,286 of the people** 🎭 Empress Kahar of the empire centred on the Steamfields chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 297,294 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 702,000 die
+- **year 297,296 of the people** 👑 Emperor Kani of the empire centred on the Sunplains dies at 48, after 25 years. Empress Sheos succeeds: nerve 8; much honour, little stubborn; war 2, rule 3, craft 4
+- **year 297,299 of the people** 🧟 In the Firsthills some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 297,303 of the people** 👑 Empress Kahar of the empire centred on the Steamfields dies at 63, after 42 years. Empress Shetu succeeds: nerve 6; an even temper; war 2, rule 5, craft 1, mana 2
+- **year 297,303 of the people** 🎭 Empress Shetu of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,305 of the people** 👑 Empress Dorko of the empire centred on the First Cities dies at 42, after 20 years. Empress Balu succeeds: nerve 7; little caution, little stubborn; war 3, rule 4, craft 3
+- **year 297,305 of the people** 🎭 Empress Balu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,319 of the people** 🥀 Famine in the Heartland towns: about 101,000 die. About 116,000 people leave for the Mother river
+- **year 297,319 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 1.1 million die
+- **year 297,328 of the people** 👑 Empress Balu of the empire centred on the First Cities dies at 53, after 23 years. Empress Sheka succeeds: nerve 9; little honour, little stubborn; war 3, rule 1, craft 3
+- **year 297,329 of the people** 👑 Empress Shetu of the empire centred on the Steamfields dies at 54, after 26 years. Emperor Osel succeeds: nerve 8; much mercy; war 2, rule 5, craft 1, mana 2
+- **year 297,333 of the people** 👑 Empress Sheos of the empire centred on the Sunplains dies at 71, after 37 years. Empress Osos succeeds: nerve 8; much ambition, little stubborn; war 1, rule 4, craft 4
+- **year 297,338 of the people** 🌊 A titan surfaces off the oldest glades and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 297,342 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 430,000 die
+- **year 297,351 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.2 million die
+- **year 297,357 of the people** 👑 Empress Sheka of the empire centred on the First Cities dies at 54, after 29 years. Empress Tuko succeeds: nerve 7; little mercy; war 2, rule 2, craft 3
+- **year 297,357 of the people** 🎭 Empress Tuko of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,358 of the people** 👑 Emperor Osel of the empire centred on the Steamfields dies at 59, after 29 years. Empress Tenye succeeds: nerve 8; much ambition, much mercy; war 1, rule 3, craft 1, mana 2
+- **year 297,359 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 1.9 million die
+- **year 297,360 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 980,000 die
+- **year 297,371 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 647,000 die
+- **year 297,374 of the people** 👑 Empress Osos of the empire centred on the Sunplains dies at 71, after 41 years. Emperor Shehar succeeds: nerve 9; much ambition; war 3, rule 5, craft 3
+- **year 297,379 of the people** 🌟 For some weeks a light with no source hangs over the Hearth and the Bellows: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,390 of the people** 👑 Empress Tenye of the empire centred on the Steamfields dies at 65, after 32 years. Empress Raba succeeds: nerve 6; much ambition, little stubborn; war 2, rule 2, craft 4, mana 2
+- **year 297,390 of the people** 🎭 Empress Raba of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,391 of the people** 👑 Emperor Shehar of the empire centred on the Sunplains dies at 48, after 17 years. Empress Baten succeeds: nerve 6; much ambition; war 2, rule 4, craft 3
+- **year 297,391 of the people** 🎭 Empress Baten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,403 of the people** 🐋 A ship out of the White Shore does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 297,403 of the people** 👑 Empress Tuko of the empire centred on the First Cities dies at 75, after 46 years. Emperor Harsa succeeds: nerve 10; much ambition; war 3, rule 3, craft 3
+- **year 297,416 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.4 million die
+- **year 297,416 of the people** ⚔️ War: King Tenmo of the kingdom centred on the Rain Coast takes the Greatwood east, ending the state there. About 332,000 die
+- **year 297,416 of the people** ☠️ Disease follows war in the Greatwood east and spreads to its neighbours: about 825,000 die
+- **year 297,417 of the people** 👑 Emperor Harsa of the empire centred on the First Cities dies at 41, after 14 years. Empress Tushe succeeds: nerve 10; little honour; war 0, rule 2, craft 2
+- **year 297,421 of the people** ⚔️ War: Emperor Tenmo of the empire centred on the Rain Coast takes the wood edges, ending the state there. About 138,000 die
+- **year 297,423 of the people** 🧟 In the First Cities some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 297,423 of the people** 👑 Empress Baten of the empire centred on the Sunplains dies at 58, after 32 years. Emperor Sako succeeds: nerve 8; little honour, little stubborn; war 1, rule 3, craft 3
+- **year 297,424 of the people** 👑 Empress Raba of the empire centred on the Steamfields dies at 60, after 34 years. Emperor Kosa succeeds: nerve 6; little stubborn; war 3, rule 5, craft 2, mana 2
+- **year 297,424 of the people** 🎭 Emperor Kosa of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,432 of the people** 👑 Empress Tushe of the empire centred on the First Cities dies at 39, after 15 years. Emperor Moka succeeds: nerve 7; little honour; war 2, rule 0, craft 0
+- **year 297,432 of the people** 🎭 Emperor Moka of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,432 of the people** 🎭 Emperor Sako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,434 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 534,000 die
+- **year 297,434 of the people** ⚔️ War: Emperor Tenmo of the empire centred on the Rain Coast takes the Black Throat, ending the state there. About 193,000 die
+- **year 297,434 of the people** ☠️ Disease follows war in the Black Throat and spreads to its neighbours: about 564,000 die
+- **year 297,447 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 48, after 24 years. Emperor Vesa succeeds: nerve 8; much ambition, little honour; war 4, rule 3, craft 3
+- **year 297,451 of the people** 🥀 Famine in the Heartland towns: about 144,000 die. About 212,000 people leave for the open plains
+- **year 297,451 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 1.4 million die
+- **year 297,457 of the people** 🥀 Famine in the Round Lakes: about 224,000 die. About 173,000 people leave for the Shell Isles
+- **year 297,457 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.7 million die
+- **year 297,461 of the people** 👑 Emperor Moka of the empire centred on the First Cities dies at 51, after 29 years. Empress Saan succeeds: nerve 7; much mercy, little honour; war 4, rule 3, craft 1
+- **year 297,461 of the people** 🎭 Empress Saan of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,462 of the people** 👑 Emperor Tenmo of the empire centred on the Rain Coast dies at 77, after 48 years. Empress Komo succeeds: nerve 8; much ambition; war 2, rule 2, craft 5
+- **year 297,470 of the people** 👑 Emperor Vesa of the empire centred on the Sunplains dies at 50, after 23 years. Empress Koka succeeds: nerve 9; much ambition, little honour, little stubborn; war 5, rule 5, craft 4
+- **year 297,475 of the people** 👑 Emperor Kosa of the empire centred on the Steamfields dies at 73, after 51 years. Empress Rave succeeds: nerve 10; much ambition, little caution, little stubborn; war 0, rule 2, craft 3, mana 2
+- **year 297,476 of the people** 🌫️ A thin spot opens in the Bread Plain, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 122% of normal
+- **year 297,481 of the people** ⚔️ War: Empress Koka of the empire centred on the Sunplains takes the open plains from the state centred on the Mother river. About 699,000 die
+- **year 297,483 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 1.2 million die
+- **year 297,483 of the people** ✊ The open plains breaks away from the empire centred on the Sunplains
+- **year 297,484 of the people** 🎭 Empress Koka of the empire centred on the Sunplains chooses to open the stores to the hungry, though the wiser course was to keep the peace and put the realm in order
+- **year 297,498 of the people** 🥀 Famine in the Green Isle: about 169,000 die. About 191,000 people leave for the Snowfells
+- **year 297,498 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 486,000 die
+- **year 297,502 of the people** 👑 Empress Saan of the empire centred on the First Cities dies at 63, after 41 years. Emperor Koshe succeeds: nerve 8; little honour; war 1, rule 3, craft 3
+- **year 297,503 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 1.8 million die
+- **year 297,503 of the people** 🥀 Famine in the Long Pines: about 152,000 die. About 137,000 people leave for the Sunwall
+- **year 297,503 of the people** 👑 Empress Rave of the empire centred on the Steamfields dies at 58, after 28 years. Empress Elsa succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 1, craft 3, mana 2
+- **year 297,504 of the people** 🥀 Famine in the Mother river: about 231,000 die. About 390,000 people leave for the White Crowns
+- **year 297,504 of the people** 🥀 Famine in the Pilgrim river: about 649,000 die. About 694,000 people leave for the Barrens
+- **year 297,507 of the people** 👑 Empress Koka of the empire centred on the Sunplains dies at 59, after 37 years. Emperor Riye succeeds: nerve 9; much ambition, little honour, little stubborn; war 1, rule 5, craft 1
+- **year 297,508 of the people** ⚔️ War: Emperor Koshe of the empire centred on the First Cities takes the Mother river from the state centred on Scarwall. About 873,000 die
+- **year 297,509 of the people** 👑 Empress Komo of the empire centred on the Rain Coast dies at 69, after 47 years. Emperor Moshe succeeds: nerve 10; much ambition; war 1, rule 4, craft 4
+- **year 297,519 of the people** 🥀 Famine in the Steamfields: about 276,000 die. About 318,000 people leave for the Mistwood
+- **year 297,519 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 2.3 million die
+- **year 297,523 of the people** ⚔️ War: Emperor Riye of the empire centred on the Sunplains takes the open plains, ending the state there. About 316,000 die
+- **year 297,524 of the people** 🤝 The kingdom centred on the Bread Plain and the empire centred on the First Cities ally against the empire centred on the Sunplains
+- **year 297,537 of the people** 🥀 Famine in the First Cities: about 296,000 die. About 350,000 people leave for the Greenmarsh
+- **year 297,537 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.6 million die
+- **year 297,539 of the people** 🌟 For some weeks a light with no source hangs over the Heartland towns: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,540 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.1 million die
+- **year 297,540 of the people** 🖨️ Printing with movable metal type. Books become cheap and ideas travel fast
+- **year 297,542 of the people** 👑 Empress Elsa of the empire centred on the Steamfields dies at 60, after 39 years. Empress Komo succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 2, rule 2, craft 1, mana 2
+- **year 297,542 of the people** ⚔️ War: Emperor Koshe of the empire centred on the First Cities takes Scarwall, ending the state there. About 528,000 die
+- **year 297,542 of the people** ☠️ Disease follows war in Scarwall and spreads to its neighbours: about 2.3 million die
+- **year 297,543 of the people** 👑 Emperor Riye of the empire centred on the Sunplains dies at 69, after 36 years. Empress Niba succeeds: nerve 7; much ambition, little caution, little stubborn; war 1, rule 5, craft 4
+- **year 297,543 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,545 of the people** 🧟 In the Paddy Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 297,546 of the people** 👑 Emperor Koshe of the empire centred on the First Cities dies at 64, after 44 years. Empress Hartu succeeds: nerve 7; little caution; war 4, rule 2, craft 3
+- **year 297,546 of the people** 🎭 Empress Hartu of the empire centred on the First Cities chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 297,549 of the people** 👑 Emperor Moshe of the empire centred on the Rain Coast dies at 64, after 40 years. Empress Sheve succeeds: nerve 10; much ambition, much caution; war 4, rule 3, craft 4
+- **year 297,553 of the people** 🐋 A ship out of the Wallow Plains does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 297,556 of the people** 👑 Empress Sheve of the empire centred on the Rain Coast dies at 40, after 7 years. Emperor Imri succeeds: nerve 7; much caution; war 5, rule 5, craft 5
+- **year 297,556 of the people** 🎭 Emperor Imri of the empire centred on the Rain Coast chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,563 of the people** 👑 Empress Komo of the empire centred on the Steamfields dies at 52, after 21 years. Emperor Kora succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 4, rule 1, craft 5, mana 2
+- **year 297,564 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.5 million die
+- **year 297,573 of the people** ⛵ Ships from the Heartland cross the Deep and reach the Greatwood. Sickness and conquest kill most of its peoples; new crops go the other way and feed millions
+- **year 297,574 of the people** 👑 Empress Hartu of the empire centred on the First Cities dies at 60, after 28 years. Emperor Yedor succeeds: nerve 7; an even temper; war 2, rule 3, craft 5
+- **year 297,574 of the people** 🎭 Emperor Yedor of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,576 of the people** 👑 Empress Niba of the empire centred on the Sunplains dies at 57, after 33 years. Emperor Imos succeeds: nerve 7; little caution, little stubborn; war 4, rule 5, craft 2
+- **year 297,576 of the people** 🎭 Emperor Imos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,577 of the people** 🤝 The kingdom centred on the Bread Plain and the empire centred on the First Cities ally against the empire centred on the Steamfields
+- **year 297,583 of the people** 👑 Emperor Imri of the empire centred on the Rain Coast dies at 59, after 27 years. Emperor Tenhar succeeds: nerve 8; much caution, little stubborn; war 4, rule 6, craft 5
+- **year 297,586 of the people** 👑 Emperor Kora of the empire centred on the Steamfields dies at 49, after 23 years. Emperor Osos succeeds: nerve 9; much ambition, little caution, little stubborn; war 5, rule 2, craft 0, mana 2
+- **year 297,595 of the people** 👑 Emperor Yedor of the empire centred on the First Cities dies at 49, after 21 years. Empress Dorim succeeds: nerve 9; an even temper; war 1, rule 1, craft 1
+- **year 297,595 of the people** 👑 Emperor Imos of the empire centred on the Sunplains dies at 53, after 19 years. Emperor Tuve succeeds: nerve 6; little ambition; war 3, rule 3, craft 2
+- **year 297,595 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 297,613 of the people** 🔭 Nature begins to be tested by experiment: the sun is put at the centre of the sky, and the paths of the two moons are measured
+- **year 297,614 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 3.1 million die
+- **year 297,616 of the people** 👑 Emperor Tenhar of the empire centred on the Rain Coast dies at 57, after 33 years. Emperor Sheshe succeeds: nerve 9; much ambition, little stubborn; war 3, rule 2, craft 5
+- **year 297,617 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.4 million die
+- **year 297,618 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 1.4 million die
+- **year 297,628 of the people** 🥀 Famine in the First Cities: about 144,000 die. About 333,000 people leave for the Bellcliffs
+- **year 297,628 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.1 million die
+- **year 297,628 of the people** 👑 Emperor Osos of the empire centred on the Steamfields dies at 62, after 42 years. Emperor Harshe succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 4, rule 4, craft 2, mana 2
+- **year 297,629 of the people** 👑 Empress Dorim of the empire centred on the First Cities dies at 66, after 34 years. Empress Harmo succeeds: nerve 8; much ambition; war 2, rule 4, craft 5
+- **year 297,638 of the people** 🥀 Famine in the White Shore: about 315,000 die. About 337,000 people leave for the Sunwall
+- **year 297,638 of the people** 👑 Emperor Tuve of the empire centred on the Sunplains dies at 65, after 43 years. Emperor Anshe succeeds: nerve 10; an even temper; war 3, rule 5, craft 2
+- **year 297,641 of the people** 🎭 Empress Harmo of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,642 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 2.8 million die
+- **year 297,645 of the people** 👑 Emperor Sheshe of the empire centred on the Rain Coast dies at 52, after 29 years. Empress Osko succeeds: nerve 6; little mercy, little stubborn; war 2, rule 2, craft 3
+- **year 297,647 of the people** 🎭 Emperor Harshe of the empire centred on the Steamfields chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 297,649 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 3.5 million die
+- **year 297,652 of the people** 👑 Empress Harmo of the empire centred on the First Cities dies at 51, after 23 years. Empress Lushe succeeds: nerve 8; much ambition, little honour, little stubborn; war 2, rule 4, craft 2
+- **year 297,654 of the people** 🌫️ A thin spot opens in the Wallow Plains, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
+- **year 297,663 of the people** 👑 Emperor Anshe of the empire centred on the Sunplains dies at 59, after 25 years. Emperor Raim succeeds: nerve 8; an even temper; war 2, rule 4, craft 5
+- **year 297,667 of the people** 🥀 Famine in the Sunwall: about 163,000 die. About 314,000 people leave for the Pilgrim river
+- **year 297,667 of the people** ☠️ Disease follows famine and flight in the Sunwall and spreads to its neighbours: about 2.3 million die
+- **year 297,670 of the people** 🥀 Famine in the Paddy Coast: about 399,000 die. About 504,000 people leave for the Firsthills
+- **year 297,670 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.9 million die
+- **year 297,671 of the people** 🎭 Empress Lushe of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,671 of the people** 👑 Emperor Harshe of the empire centred on the Steamfields dies at 69, after 43 years. Empress Move succeeds: nerve 7; much ambition, little honour, little stubborn; war 3, rule 5, craft 2, mana 2
+- **year 297,671 of the people** 🎭 Empress Move of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,673 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 297,678 of the people** 🐋 Fishers off the Sunwall see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 297,682 of the people** 👑 Emperor Raim of the empire centred on the Sunplains dies at 45, after 19 years. Empress Rilu succeeds: nerve 9; an even temper; war 2, rule 3, craft 2
+- **year 297,684 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 3.6 million die
+- **year 297,689 of the people** 🌟 For some weeks a light with no source hangs over the Mistwood: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,696 of the people** 👑 Empress Osko of the empire centred on the Rain Coast dies at 80, after 51 years. Emperor Ellu succeeds: nerve 8; little caution, little mercy, little stubborn; war 3, rule 3, craft 2
+- **year 297,699 of the people** 👑 Empress Lushe of the empire centred on the First Cities dies at 77, after 47 years. Empress Koni succeeds: nerve 9; much ambition, little honour; war 1, rule 2, craft 3
+- **year 297,714 of the people** 👑 Empress Koni of the empire centred on the First Cities dies at 49, after 15 years. Emperor Move succeeds: nerve 9; much ambition; war 3, rule 1, craft 3
+- **year 297,715 of the people** 👑 Empress Rilu of the empire centred on the Sunplains dies at 62, after 33 years. Emperor Dormo succeeds: nerve 7; little stubborn; war 2, rule 4, craft 4
+- **year 297,715 of the people** 🎭 Emperor Dormo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,717 of the people** 👑 Empress Move of the empire centred on the Steamfields dies at 73, after 46 years. Empress Ralu succeeds: nerve 8; much ambition, little mercy; war 0, rule 5, craft 2, mana 2
+- **year 297,720 of the people** 🥀 Famine in the Green Hills: about 292,000 die. About 299,000 people leave for the Springring
+- **year 297,720 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 3.3 million die
+- **year 297,722 of the people** 👑 Emperor Ellu of the empire centred on the Rain Coast dies at 59, after 26 years. Empress Rimo succeeds: nerve 5; little mercy, little stubborn; war 0, rule 2, craft 4
+- **year 297,731 of the people** 👑 Emperor Move of the empire centred on the First Cities dies at 47, after 17 years. Emperor Veten succeeds: nerve 8; much ambition, little mercy, much honour; war 1, rule 2, craft 5
+- **year 297,734 of the people** 👑 Empress Ralu of the empire centred on the Steamfields dies at 50, after 17 years. Empress Sahar succeeds: nerve 9; little mercy, little honour, little stubborn; war 0, rule 4, craft 2, mana 2
+- **year 297,737 of the people** 🥀 Famine in the Round Lakes: about 220,000 die. About 241,000 people leave for the Greenmarsh
+- **year 297,737 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 2.5 million die
+- **year 297,737 of the people** 🤝 The empire centred on the First Cities and the kingdom centred on the Bread Plain ally against the empire centred on the Sunplains
+- **year 297,744 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 4.0 million die
+- **year 297,746 of the people** 👑 Emperor Dormo of the empire centred on the Sunplains dies at 53, after 31 years. Emperor Sako succeeds: nerve 10; much ambition; war 2, rule 4, craft 1
+- **year 297,754 of the people** 🥀 Famine in the Long Pines: about 267,000 die. About 284,000 people leave for the Pilgrim river
+- **year 297,754 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 4.2 million die
+- **year 297,760 of the people** 👑 Empress Rimo of the empire centred on the Rain Coast dies at 63, after 38 years. Empress Yeni succeeds: nerve 8; little stubborn; war 3, rule 3, craft 1
+- **year 297,761 of the people** 👑 Emperor Veten of the empire centred on the First Cities dies at 52, after 30 years. Emperor Anra succeeds: nerve 9; much ambition, little mercy, little stubborn; war 2, rule 3, craft 4
+- **year 297,764 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 778,000 die
+- **year 297,764 of the people** 👑 Empress Sahar of the empire centred on the Steamfields dies at 59, after 30 years. Emperor Doran succeeds: nerve 10; little caution, little stubborn; war 0, rule 2, craft 0, mana 2
+- **year 297,765 of the people** 🥀 Famine in the Bread Plain: about 279,000 die. About 379,000 people leave for the Mother river
+- **year 297,765 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 3.8 million die
+- **year 297,765 of the people** 🥀 Famine in the open plains: about 770,000 die. About 460,000 people leave for the Barrens
+- **year 297,767 of the people** 🥀 Famine in the First Cities: about 402,000 die. About 300,000 people leave for the Deep Caves
+- **year 297,767 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.7 million die
+- **year 297,773 of the people** 👑 Empress Yeni of the empire centred on the Rain Coast dies at 41, after 13 years. Empress Kori succeeds: nerve 8; little stubborn; war 3, rule 2, craft 6
+- **year 297,776 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 55, after 30 years. Emperor Kamo succeeds: nerve 8; an even temper; war 4, rule 4, craft 2
+- **year 297,785 of the people** 🏭 Engines that burn coal begin to drive machines, first in the Heartland. Incomes, flat for millennia, begin to climb, and carbon dioxide begins to build up in the air
+- **year 297,787 of the people** 👑 Emperor Anra of the empire centred on the First Cities dies at 49, after 26 years. Empress Sheten succeeds: nerve 9; little caution, little mercy, little stubborn; war 3, rule 4, craft 3
+- **year 297,792 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 6,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 297,801 of the people** 👑 Emperor Doran of the empire centred on the Steamfields dies at 60, after 37 years. Empress Molu succeeds: nerve 9; little honour; war 2, rule 3, craft 2, mana 2
+- **year 297,809 of the people** 🐋 Fishers off the Rain Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 297,809 of the people** ⚙️ Machines are built that run on mana crystal dug from the veins, with no trained hand to guide them. Lands on the veins have power; lands far from them go on burning coal. The digging is deadly: tunnels collapse, and too much mana in the body brings crystal sickness, where the veins glow under the skin, then fever, then the body hardens. And a seam, once dug out, is gone
+- **year 297,814 of the people** 👑 Empress Kori of the empire centred on the Rain Coast dies at 72, after 41 years. Emperor Luba succeeds: nerve 8; much ambition, little mercy; war 0, rule 1, craft 4
+- **year 297,814 of the people** 💉 The first protection against a plague, by a deliberate mild dose of it
+- **year 297,823 of the people** 👑 Emperor Kamo of the empire centred on the Sunplains dies at 69, after 47 years. Emperor Anra succeeds: nerve 10; little caution, little stubborn; war 3, rule 4, craft 0
+- **year 297,824 of the people** 👑 Empress Sheten of the empire centred on the First Cities dies at 63, after 37 years. Empress Lumo succeeds: nerve 7; much ambition, little mercy, little stubborn; war 2, rule 4, craft 1
+- **year 297,824 of the people** 🎭 Empress Lumo of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,835 of the people** 👑 Empress Lumo of the empire centred on the First Cities dies at 42, after 11 years. Emperor Anel succeeds: nerve 9; little mercy, little stubborn; war 4, rule 3, craft 2
+- **year 297,836 of the people** 👑 Empress Molu of the empire centred on the Steamfields dies at 60, after 35 years. Empress Elri succeeds: nerve 7; an even temper; war 3, rule 2, craft 2, mana 2
+- **year 297,836 of the people** 🎭 Empress Elri of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 297,837 of the people** 🚂 The first public steam railway
+- **year 297,840 of the people** 👥 There are 1 billion people
+- **year 297,841 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,843 of the people** 👑 Emperor Luba of the empire centred on the Rain Coast dies at 56, after 29 years. Emperor Vehar succeeds: nerve 9; little caution, little mercy, little stubborn; war 2, rule 2, craft 2
+- **year 297,847 of the people** 🌫️ A thin spot opens in the Anvils, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 76% of normal
+- **year 297,854 of the people** 👑 Emperor Anra of the empire centred on the Sunplains dies at 59, after 31 years. Emperor Elos succeeds: nerve 8; little mercy; war 1, rule 6, craft 3
+- **year 297,856 of the people** 👑 Emperor Anel of the empire centred on the First Cities dies at 50, after 21 years. Emperor Anve succeeds: nerve 10; little mercy, little stubborn; war 3, rule 2, craft 1
+- **year 297,866 of the people** 🔬 It is shown that diseases are caused by living things too small to see. Clean water and sewers follow, and death rates begin a long fall
+- **year 297,869 of the people** 👑 Emperor Vehar of the empire centred on the Rain Coast dies at 47, after 26 years. Emperor Sheko succeeds: nerve 8; little caution, little mercy; war 2, rule 4, craft 2
+- **year 297,881 of the people** 💡 Electric light and power; within a decade, engines small enough to drive a carriage
+- **year 297,888 of the people** 👑 Emperor Anve of the empire centred on the First Cities dies at 62, after 32 years. Empress Yeko succeeds: nerve 8; little caution, little mercy; war 2, rule 1, craft 4
+- **year 297,888 of the people** 👑 Empress Elri of the empire centred on the Steamfields dies at 78, after 52 years. Empress Anshe succeeds: nerve 7; little caution; war 3, rule 4, craft 3, mana 2
+- **year 297,888 of the people** 🎭 Empress Anshe of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,888 of the people** 🤝 The empire centred on the First Cities and the kingdom centred on the Bread Plain ally against the empire centred on the Sunplains
+- **year 297,892 of the people** 👑 Emperor Elos of the empire centred on the Sunplains dies at 69, after 38 years. Empress Veve succeeds: nerve 8; little caution; war 4, rule 3, craft 1
+- **year 297,894 of the people** 👑 Emperor Sheko of the empire centred on the Rain Coast dies at 48, after 25 years. Emperor Rira succeeds: nerve 10; little stubborn; war 2, rule 3, craft 3
+- **year 297,898 of the people** 🧟 In Scarwall some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
+- **year 297,898 of the people** ✊ Scarwall breaks away from the empire centred on the First Cities
+- **year 297,899 of the people** 🎭 Empress Yeko of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,900 of the people** ✈️ The first powered flight
+- **year 297,905 of the people** 🧪 Fertiliser is made from the air itself. It will grow the food of about half of all people
+- **year 297,912 of the people** 👑 Empress Yeko of the empire centred on the First Cities dies at 46, after 24 years. Emperor Harni succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 2, rule 3, craft 4
+- **year 297,920 of the people** 👥 There are 2 billion people
+- **year 297,921 of the people** 💊 Medicines that kill infection are discovered, and are in wide use within twenty years
+- **year 297,921 of the people** 👑 Emperor Rira of the empire centred on the Rain Coast dies at 61, after 27 years. Emperor Dorten succeeds: nerve 7; little stubborn; war 2, rule 2, craft 2
+- **year 297,921 of the people** 🎭 Emperor Dorten of the empire centred on the Rain Coast chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,923 of the people** 👑 Emperor Harni of the empire centred on the First Cities dies at 45, after 11 years. Empress Nidor succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 4, craft 4
+- **year 297,927 of the people** 👑 Empress Moshe of the empire centred on the Green Isle dies at 62, after 37 years. Emperor Immo succeeds: nerve 8; little caution; war 2, rule 3, craft 2
+- **year 297,931 of the people** 👑 Empress Veve of the empire centred on the Sunplains dies at 64, after 39 years. Emperor Kosa succeeds: nerve 7; much ambition, much stubborn; war 4, rule 2, craft 3
+- **year 297,931 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,934 of the people** ☢️ Weapons are built that could destroy every city there is
+- **year 297,935 of the people** 🖥️ The first general-purpose calculating engines
+- **year 297,940 of the people** 🐋 Fishers off the Green Hills see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 297,949 of the people** 👑 Empress Anshe of the empire centred on the Steamfields dies at 83, after 61 years. Emperor Vean succeeds: nerve 6; little caution; war 1, rule 4, craft 5, mana 2
+- **year 297,949 of the people** 🎭 Emperor Vean of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,950 of the people** 🌾 New high-yield grains, with fertiliser and irrigation, more than double harvests
+- **year 297,953 of the people** 🌊 A titan surfaces off the White Crowns and the sea comes in over the coast: about 114,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 297,954 of the people** 🌕 People walk on Maaren, the larger moon
+- **year 297,960 of the people** 🥀 The Crystal-eaten of the Crystal Deeps are gone: a mining people, they dug crystal for the engines until crystal sickness took every one of them. Their last tunnels are sealed
+- **year 297,961 of the people** 👑 Empress Nidor of the empire centred on the First Cities dies at 62, after 38 years. Emperor Kaim succeeds: nerve 8; little stubborn; war 2, rule 4, craft 5
+- **year 297,962 of the people** 👥 There are 4 billion people
+- **year 297,964 of the people** 🎉 The oldest plague of all is declared wiped out
+- **year 297,965 of the people** 👑 Emperor Kosa of the empire centred on the Sunplains dies at 65, after 34 years. Empress Bahar succeeds: nerve 9; much ambition; war 1, rule 3, craft 3
+- **year 297,972 of the people** 🌐 A net of talking engines joins every land
+- **year 297,988 of the people** 👑 Emperor Immo of the empire centred on the Green Isle dies at 82, after 61 years. Empress Raan succeeds: nerve 9; little caution; war 1, rule 6, craft 4
+- **year 297,992 of the people** 🌟 For some weeks a light with no source hangs over the Paddy Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 297,995 of the people** 👑 Emperor Dorten of the empire centred on the Rain Coast dies at 95, after 74 years. Emperor Anba succeeds: nerve 8; much ambition, little caution, little mercy; war 3, rule 3, craft 3
+- **year 297,995 of the people** 😷 A new sickness circles the world: about 20 to 27 million deaths. A protection is made within a year
+- **year 297,997 of the people** 🤖 Engines that write and reason in ordinary speech come into everyday use
+- **year 297,998 of the people** 🌫️ A thin spot opens in the Sunwall, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 88% of normal
+- **year 297,999 of the people** 👥 There are 8 billion people
+- **year 298,001 of the people** 👑 Emperor Vean of the empire centred on the Steamfields dies at 75, after 52 years. Empress Tudor succeeds: nerve 9; little caution; war 4, rule 3, craft 0, mana 2
+- **year 298,010 of the people** 🌡️ The world is 1.5 °C warmer than before industry
+- **year 298,015 of the people** 👑 Emperor Kaim of the empire centred on the First Cities dies at 87, after 54 years. Empress Ramo succeeds: nerve 8; little caution; war 5, rule 5, craft 5
+- **year 298,019 of the people** 👑 Empress Bahar of the empire centred on the Sunplains dies at 80, after 54 years. Emperor Yelu succeeds: nerve 9; much ambition, much mercy, much stubborn; war 2, rule 4, craft 3
+- **year 298,022 of the people** 🤝 The state centred on Scarwall and the empire centred on the Sunplains ally against the empire centred on the First Cities
+- **year 298,041 of the people** 🌡️ The world is 2 °C warmer than before industry
+- **year 298,045 of the people** 👑 Empress Raan of the empire centred on the Green Isle dies at 78, after 57 years. Emperor Osshe succeeds: nerve 8; much ambition, little mercy, little stubborn; war 2, rule 6, craft 2
+- **year 298,051 of the people** 🌊 A titan surfaces off the Storm Teeth and the sea comes in over the coast: about 121,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,054 of the people** 👑 Empress Tudor of the empire centred on the Steamfields dies at 81, after 53 years. Emperor Samo succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 3, mana 2
+- **year 298,055 of the people** 👑 Emperor Anba of the empire centred on the Rain Coast dies at 84, after 60 years. Empress Yesa succeeds: nerve 6; much ambition, little caution, much stubborn; war 2, rule 4, craft 3
+- **year 298,055 of the people** 🎭 Empress Yesa of the empire centred on the Rain Coast chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,058 of the people** 👥 There are 10 billion people
+- **year 298,061 of the people** 🐋 Fishers off the Ice Edge see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,073 of the people** 👑 Empress Ramo of the empire centred on the First Cities dies at 83, after 58 years. Empress Ansa succeeds: nerve 6; much ambition, little stubborn; war 1, rule 4, craft 3
+- **year 298,073 of the people** 🎭 Empress Ansa of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,075 of the people** 🤝 The kingdom centred on the Bread Plain and the empire centred on the Sunplains ally against the empire centred on the First Cities
+- **year 298,088 of the people** 👑 Emperor Yelu of the empire centred on the Sunplains dies at 89, after 69 years. Emperor Sador succeeds: nerve 7; little caution; war 1, rule 5, craft 4
+- **year 298,088 of the people** 🎭 Emperor Sador of the empire centred on the Sunplains chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,095 of the people** 👑 Emperor Osshe of the empire centred on the Green Isle dies at 79, after 50 years. Emperor Saan succeeds: nerve 5; little mercy; war 2, rule 6, craft 3
+- **year 298,116 of the people** 👑 Emperor Samo of the empire centred on the Steamfields dies at 90, after 62 years. Emperor Kaba succeeds: nerve 9; little caution; war 1, rule 5, craft 4, mana 2
+- **year 298,117 of the people** 👑 Empress Yesa of the empire centred on the Rain Coast dies at 87, after 62 years. Emperor Baten succeeds: nerve 8; much ambition, little caution; war 3, rule 2, craft 4
+- **year 298,156 of the people** 👑 Empress Ansa of the empire centred on the First Cities dies at 107, after 83 years. Emperor Kaim succeeds: nerve 10; much ambition, little mercy; war 1, rule 3, craft 3
+- **year 298,165 of the people** 👑 Emperor Kaba of the empire centred on the Steamfields dies at 81, after 49 years. Empress Yeim succeeds: nerve 10; much ambition, little caution, little mercy; war 2, rule 4, craft 4, mana 2
+- **year 298,170 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,170 of the people** 👑 Emperor Sador of the empire centred on the Sunplains dies at 108, after 82 years. Empress Momo succeeds: nerve 8; little caution; war 0, rule 5, craft 4
+- **year 298,171 of the people** 👑 Emperor Baten of the empire centred on the Rain Coast dies at 76, after 54 years. Empress Sheri succeeds: nerve 10; little caution, little stubborn; war 3, rule 2, craft 4
+- **year 298,171 of the people** 👑 Emperor Saan of the empire centred on the Green Isle dies at 102, after 76 years. Emperor Kara succeeds: nerve 8; little mercy; war 4, rule 4, craft 2
+- **year 298,184 of the people** 🐋 Fishers off the Bellcliffs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,192 of the people** 🌫️ A thin spot opens in the Pilgrim river, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
+- **year 298,197 of the people** ✊ The Bellcliffs breaks away from the empire centred on the First Cities
+- **year 298,201 of the people** 🎭 Empress Momo of the empire centred on the Sunplains chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,214 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 298,221 of the people** 👑 Empress Yeim of the empire centred on the Steamfields dies at 88, after 56 years. Empress Riten succeeds: nerve 8; much ambition, little caution, little mercy, much honour, little stubborn; war 2, rule 1, craft 0, mana 2
+- **year 298,222 of the people** 👑 Empress Momo of the empire centred on the Sunplains dies at 81, after 52 years. Empress Yedor succeeds: nerve 10; little mercy; war 2, rule 4, craft 3
+- **year 298,226 of the people** 👑 Emperor Kaim of the empire centred on the First Cities dies at 100, after 70 years. Emperor Niri succeeds: nerve 9; much ambition, little stubborn; war 2, rule 5, craft 4
+- **year 298,226 of the people** 👑 Empress Sheri of the empire centred on the Rain Coast dies at 87, after 55 years. Empress Riel succeeds: nerve 7; much ambition, little caution; war 4, rule 3, craft 3
+- **year 298,226 of the people** 🎭 Empress Riel of the empire centred on the Rain Coast chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,236 of the people** 👑 Emperor Kara of the empire centred on the Green Isle dies at 97, after 65 years. Empress Saan succeeds: nerve 7; little mercy; war 2, rule 4, craft 3
+- **year 298,242 of the people** 🎭 Empress Riten of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,262 of the people** 👑 Empress Riten of the empire centred on the Steamfields dies at 66, after 41 years. Empress Yelu succeeds: nerve 7; much ambition, little caution, little mercy, little stubborn; war 5, rule 3, craft 4, mana 2
+- **year 298,262 of the people** 🎭 Empress Yelu of the empire centred on the Steamfields chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,283 of the people** 👑 Emperor Niri of the empire centred on the First Cities dies at 82, after 57 years. Empress Dorsa succeeds: nerve 10; much ambition, little caution; war 4, rule 5, craft 2
+- **year 298,289 of the people** ✊ The Mother river breaks away from the empire centred on the First Cities
+- **year 298,293 of the people** 👑 Empress Yedor of the empire centred on the Sunplains dies at 99, after 71 years. Empress Osye succeeds: nerve 9; little mercy; war 1, rule 3, craft 4
+- **year 298,303 of the people** 👑 Empress Riel of the empire centred on the Rain Coast dies at 109, after 77 years. Emperor Samo succeeds: nerve 8; an even temper; war 5, rule 2, craft 5
+- **year 298,306 of the people** 👑 Empress Saan of the empire centred on the Green Isle dies at 97, after 70 years. Emperor Kave succeeds: nerve 7; little mercy; war 2, rule 3, craft 2
+- **year 298,326 of the people** 👑 Empress Yelu of the empire centred on the Steamfields dies at 89, after 64 years. Empress Katen succeeds: nerve 7; much ambition, little caution, little mercy; war 4, rule 3, craft 4, mana 2
+- **year 298,326 of the people** 🎭 Empress Katen of the empire centred on the Steamfields chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,331 of the people** 🌟 For some weeks a light with no source hangs over the Shell Isles: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,340 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,344 of the people** 👑 Emperor Samo of the empire centred on the Rain Coast dies at 69, after 41 years. Emperor Nilu succeeds: nerve 8; much ambition, little caution, much mercy, little stubborn; war 2, rule 4, craft 3
+- **year 298,349 of the people** 👑 Empress Dorsa of the empire centred on the First Cities dies at 96, after 66 years. Emperor Sheye succeeds: nerve 10; an even temper; war 1, rule 5, craft 2
+- **year 298,354 of the people** 🌫️ A thin spot opens in the Round Lakes, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
+- **year 298,357 of the people** 👑 Empress Osye of the empire centred on the Sunplains dies at 95, after 64 years. Emperor Sheshe succeeds: nerve 9; little caution, little mercy; war 2, rule 2, craft 2
+- **year 298,393 of the people** 👑 Emperor Nilu of the empire centred on the Rain Coast dies at 74, after 49 years. Emperor Imel succeeds: nerve 8; much ambition, little caution, much mercy, much honour; war 5, rule 3, craft 5
+- **year 298,396 of the people** 👑 Emperor Sheye of the empire centred on the First Cities dies at 76, after 47 years. Empress Nios succeeds: nerve 8; much ambition, much caution, much mercy; war 0, rule 5, craft 2
+- **year 298,398 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 298,400 of the people** 👑 Empress Katen of the empire centred on the Steamfields dies at 104, after 74 years. Emperor Rave succeeds: nerve 9; much ambition; war 2, rule 2, craft 4, mana 2
+- **year 298,421 of the people** 👑 Emperor Sheshe of the empire centred on the Sunplains dies at 90, after 64 years. Emperor Imko succeeds: nerve 9; an even temper; war 6, rule 3, craft 3
+- **year 298,450 of the people** 🌊 A titan surfaces off the Rain Coast and the sea comes in over the coast: about 679,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,455 of the people** 👑 Emperor Imel of the empire centred on the Rain Coast dies at 94, after 62 years. Empress Tuve succeeds: nerve 8; little caution, much mercy; war 3, rule 1, craft 3
+- **year 298,458 of the people** 👑 Emperor Rave of the empire centred on the Steamfields dies at 83, after 58 years. Empress Luel succeeds: nerve 9; much ambition; war 1, rule 3, craft 6, mana 2
+- **year 298,467 of the people** 👑 Empress Nios of the empire centred on the First Cities dies at 91, after 71 years. Empress Osan succeeds: nerve 10; much mercy; war 2, rule 3, craft 6
+- **year 298,476 of the people** 🐋 Fishers off the Hearth and the Bellows see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,479 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 86, after 58 years. Empress Salu succeeds: nerve 7; much ambition; war 5, rule 4, craft 2
+- **year 298,479 of the people** 🎭 Empress Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,485 of the people** 🌟 For some weeks a light with no source hangs over the Deep Caves: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,490 of the people** 👑 Empress Tuve of the empire centred on the Rain Coast dies at 66, after 35 years. Emperor Yetu succeeds: nerve 7; little caution; war 4, rule 3, craft 3
+- **year 298,490 of the people** 🎭 Emperor Yetu of the empire centred on the Rain Coast chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,500 of the people** 👑 Empress Luel of the empire centred on the Steamfields dies at 76, after 42 years. Empress Satu succeeds: nerve 9; much ambition, little mercy; war 3, rule 1, craft 5, mana 2
+- **year 298,503 of the people** ⛏️ The crystal seams of the southern Cradle are worked out, 694 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 298,511 of the people** 🌫️ A great eruption veils the sun for a year and a half; a second follows. The coldest decade in two thousand years, and harvests fail across the north
+- **year 298,522 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 298,525 of the people** 👑 Empress Osan of the empire centred on the First Cities dies at 83, after 58 years. Empress Imten succeeds: nerve 10; much ambition, little caution, much honour, little stubborn; war 2, rule 3, craft 1
+- **year 298,527 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 57% of normal
+- **year 298,545 of the people** 👑 Emperor Yetu of the empire centred on the Rain Coast dies at 86, after 55 years. Empress Vemo succeeds: nerve 9; much ambition, little caution; war 3, rule 1, craft 0
+- **year 298,546 of the people** 👑 Empress Salu of the empire centred on the Sunplains dies at 95, after 67 years. Empress Rasa succeeds: nerve 8; much ambition, much stubborn; war 1, rule 5, craft 1
+- **year 298,551 of the people** 👑 Empress Satu of the empire centred on the Steamfields dies at 77, after 51 years. Empress Sheten succeeds: nerve 9; little caution, little mercy; war 3, rule 3, craft 2, mana 2
+- **year 298,556 of the people** 🌊 A titan surfaces off the Firsthills and the sea comes in over the coast: about 1,744,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,578 of the people** 👑 Empress Imten of the empire centred on the First Cities dies at 79, after 53 years. Empress Elba succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 3, rule 5, craft 4
+- **year 298,585 of the people** 🌊 A titan surfaces off the First Cities and the sea comes in over the coast: about 1,040,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,611 of the people** 👑 Empress Vemo of the empire centred on the Rain Coast dies at 97, after 66 years. Empress Osve succeeds: nerve 9; much ambition; war 4, rule 4, craft 3
+- **year 298,616 of the people** 👑 Empress Sheten of the empire centred on the Steamfields dies at 87, after 65 years. Empress Ratu succeeds: nerve 9; much ambition, much caution, much stubborn; war 1, rule 0, craft 3, mana 2
+- **year 298,617 of the people** 👑 Empress Rasa of the empire centred on the Sunplains dies at 97, after 71 years. Emperor Veni succeeds: nerve 8; an even temper; war 2, rule 3, craft 3
+- **year 298,628 of the people** ✊ The Paddy Coast breaks away from the kingdom centred on the First Cities
+- **year 298,639 of the people** 🐋 Fishers off the Rain Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,654 of the people** ✊ The Black Throat breaks away from the empire centred on the Rain Coast
+- **year 298,658 of the people** 👑 Empress Ratu of the empire centred on the Steamfields dies at 70, after 42 years. Empress Niim succeeds: nerve 7; much caution; war 3, rule 3, craft 2, mana 2
+- **year 298,665 of the people** ⛏️ The crystal seams of the White Reach are worked out, 856 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 298,673 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 83, after 56 years. Empress Niye succeeds: nerve 10; much ambition, little mercy; war 2, rule 3, craft 1
+- **year 298,676 of the people** 👑 Empress Osve of the empire centred on the Rain Coast dies at 95, after 65 years. Emperor Saim succeeds: nerve 8; much ambition; war 2, rule 2, craft 2
+- **year 298,678 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,691 of the people** 🧟 In the Green Isle some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 298,692 of the people** 🌫️ A thin spot opens in the Gold Mouths, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
+- **year 298,707 of the people** 👑 Empress Niim of the empire centred on the Steamfields dies at 73, after 49 years. Emperor Saten succeeds: nerve 9; much ambition, little stubborn; war 3, rule 3, craft 2, mana 2
+- **year 298,713 of the people** 🎭 Emperor Saim of the empire centred on the Rain Coast chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,714 of the people** 👑 Empress Niye of the empire centred on the Sunplains dies at 69, after 41 years. Empress Raka succeeds: nerve 10; much ambition, little honour; war 2, rule 4, craft 3
+- **year 298,761 of the people** 👑 Emperor Saten of the empire centred on the Steamfields dies at 84, after 54 years. Emperor Eldor succeeds: nerve 7; much ambition; war 2, rule 2, craft 2, mana 2
+- **year 298,765 of the people** 👑 Empress Raka of the empire centred on the Sunplains dies at 83, after 51 years. Emperor Imten succeeds: nerve 10; much ambition; war 1, rule 4, craft 3
+- **year 298,798 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,817 of the people** 👑 Emperor Eldor of the empire centred on the Steamfields dies at 77, after 56 years. Empress Yeim succeeds: nerve 9; much ambition, much mercy; war 1, rule 3, craft 5, mana 2
+- **year 298,830 of the people** 🌟 For some weeks a light with no source hangs over the Greenmarsh: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,833 of the people** 👑 Emperor Imten of the empire centred on the Sunplains dies at 92, after 68 years. Emperor Tuye succeeds: nerve 9; much ambition, little caution, little mercy, little honour, little stubborn; war 4, rule 4, craft 3
+- **year 298,835 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 1,000 lives. Nobody there trusts a grave for a generation
+- **year 298,862 of the people** 👑 Empress Yeim of the empire centred on the Steamfields dies at 69, after 45 years. Empress Yeim succeeds: nerve 7; much honour; war 1, rule 3, craft 3, mana 2
+- **year 298,878 of the people** 👑 Emperor Tuye of the empire centred on the Sunplains dies at 75, after 45 years. Empress Yean succeeds: nerve 7; much ambition, little caution; war 1, rule 4, craft 5
+- **year 298,878 of the people** 🎭 Empress Yean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,883 of the people** 🌫️ A thin spot opens in the Sunplains, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 56% of normal
+- **year 298,912 of the people** 👑 Empress Yeim of the empire centred on the Steamfields dies at 79, after 50 years. Empress Tuye succeeds: nerve 7; much ambition, little caution, much mercy; war 2, rule 4, craft 2, mana 2
+- **year 298,914 of the people** 👑 Empress Yean of the empire centred on the Sunplains dies at 70, after 36 years. Empress Veri succeeds: nerve 9; little caution, little mercy; war 3, rule 3, craft 2
+- **year 298,938 of the people** 🌊 A titan surfaces off the Fallen Wall and the sea comes in over the coast: about 47,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,958 of the people** 🐋 Fishers off the Paddy Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 298,972 of the people** 👑 Empress Tuye of the empire centred on the Steamfields dies at 82, after 60 years. Empress Raka succeeds: nerve 10; much ambition, much mercy; war 2, rule 3, craft 3, mana 2
+- **year 298,979 of the people** ✊ The Wallow Plains breaks away from the empire centred on the Steamfields
+- **year 298,981 of the people** 🌟 For some weeks a light with no source hangs over the Green Isle: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,994 of the people** 👑 Empress Veri of the empire centred on the Sunplains dies at 101, after 80 years. Empress Imten succeeds: nerve 9; little caution; war 2, rule 4, craft 3
+- **year 299,022 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 299,050 of the people** 👑 Empress Raka of the empire centred on the Steamfields dies at 100, after 78 years. Emperor Saka succeeds: nerve 9; much ambition, much caution; war 2, rule 3, craft 3, mana 2
+- **year 299,056 of the people** 👑 Empress Imten of the empire centred on the Sunplains dies at 85, after 62 years. Emperor Luos succeeds: nerve 7; little caution, little stubborn; war 2, rule 5, craft 1
+- **year 299,056 of the people** 🎭 Emperor Luos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,110 of the people** 👑 Emperor Saka of the empire centred on the Steamfields dies at 90, after 60 years. Emperor Sheve succeeds: nerve 8; an even temper; war 4, rule 2, craft 4, mana 2
+- **year 299,111 of the people** 🐋 Fishers off the forest floor see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,118 of the people** 🌫️ A thin spot opens in the Deep Caves, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 81% of normal
+- **year 299,133 of the people** 👑 Emperor Luos of the empire centred on the Sunplains dies at 106, after 77 years. Empress Harra succeeds: nerve 7; little caution; war 3, rule 5, craft 4
+- **year 299,133 of the people** 🎭 Empress Harra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,140 of the people** 🌟 For some weeks a light with no source hangs over the Shell Isles: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,159 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 299,170 of the people** 👑 Emperor Sheve of the empire centred on the Steamfields dies at 89, after 60 years. Empress Nilu succeeds: nerve 9; much ambition; war 3, rule 2, craft 4, mana 2
+- **year 299,192 of the people** 👑 Empress Harra of the empire centred on the Sunplains dies at 83, after 59 years. Emperor Elhar succeeds: nerve 8; much ambition; war 1, rule 4, craft 2
+- **year 299,220 of the people** 👑 Empress Nilu of the empire centred on the Steamfields dies at 84, after 50 years. Empress Harra succeeds: nerve 8; much ambition, little caution, much mercy; war 2, rule 3, craft 3, mana 2
+- **year 299,232 of the people** 🌋 A volcano in the Smoking Isles erupts, among the largest eruptions people have seen. Cold summers follow everywhere
+- **year 299,242 of the people** 🐋 Fishers off the Ice Edge see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,258 of the people** 👑 Emperor Elhar of the empire centred on the Sunplains dies at 93, after 66 years. Empress Elmo succeeds: nerve 6; much honour; war 0, rule 3, craft 6
+- **year 299,258 of the people** 🎭 Empress Elmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,282 of the people** 🌫️ A thin spot opens in the Paddy Coast, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
+- **year 299,287 of the people** 👑 Empress Harra of the empire centred on the Steamfields dies at 92, after 67 years. Emperor Sani succeeds: nerve 8; little caution, much honour; war 1, rule 3, craft 6, mana 2
+- **year 299,288 of the people** 🌊 A titan surfaces off the Burning Sands and the sea comes in over the coast: about 359,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,290 of the people** 🌧️ Three years of rain rot the crops of the Heartland: a great famine, in which perhaps one person in ten dies
+- **year 299,291 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
+- **year 299,297 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,300 of the people** 👑 Empress Elmo of the empire centred on the Sunplains dies at 75, after 42 years. Empress Tenba succeeds: nerve 8; much ambition; war 2, rule 2, craft 3
+- **year 299,354 of the people** 👑 Emperor Sani of the empire centred on the Steamfields dies at 94, after 67 years. Emperor Osni succeeds: nerve 8; little caution, much honour, much stubborn; war 1, rule 4, craft 3, mana 2
+- **year 299,359 of the people** 👑 Empress Tenba of the empire centred on the Sunplains dies at 91, after 59 years. Empress Veel succeeds: nerve 8; much ambition, much honour, much stubborn; war 3, rule 3, craft 2
+- **year 299,383 of the people** 🐋 Fishers off the Deep Lochs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,411 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 83, after 52 years. Empress Raye succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 4
+- **year 299,417 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 299,422 of the people** 👑 Emperor Osni of the empire centred on the Steamfields dies at 92, after 68 years. Emperor Veos succeeds: nerve 8; little caution, much honour; war 3, rule 5, craft 2, mana 2
+- **year 299,426 of the people** 🌊 A titan surfaces off the Snowfells and the sea comes in over the coast: about 251,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,450 of the people** 🌟 For some weeks a light with no source hangs over the Round Lakes: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,470 of the people** 👑 Empress Raye of the empire centred on the Sunplains dies at 91, after 59 years. Empress Imhar succeeds: nerve 9; much ambition, much honour; war 2, rule 4, craft 2
+- **year 299,483 of the people** 👑 Emperor Veos of the empire centred on the Steamfields dies at 89, after 61 years. Emperor Anlu succeeds: nerve 10; much ambition, much honour; war 2, rule 3, craft 2, mana 2
+- **year 299,496 of the people** 🌊 A titan surfaces off Scarwall and the sea comes in over the coast: about 111,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,522 of the people** 🐋 A ship out of the Barrens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 299,529 of the people** 👑 Empress Imhar of the empire centred on the Sunplains dies at 85, after 59 years. Emperor Nini succeeds: nerve 10; much ambition, much honour; war 2, rule 5, craft 4
+- **year 299,548 of the people** 👑 Emperor Anlu of the empire centred on the Steamfields dies at 92, after 65 years. Empress Yehar succeeds: nerve 7; much ambition, little mercy; war 0, rule 4, craft 3, mana 2
+- **year 299,565 of the people** ❄️ A long cold: short summers, failed harvests and frozen rivers across the north for two generations
+- **year 299,596 of the people** 🧟 In the Round Lakes some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 7,000 lives. Nobody there trusts a grave for a generation
+- **year 299,597 of the people** 👑 Emperor Nini of the empire centred on the Sunplains dies at 92, after 68 years. Emperor Sheba succeeds: nerve 8; much ambition, little caution, little mercy; war 2, rule 7, craft 1
+- **year 299,598 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 89% of normal
+- **year 299,608 of the people** 🌟 For some weeks a light with no source hangs over the Deep Caves: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,608 of the people** 👑 Empress Yehar of the empire centred on the Steamfields dies at 89, after 60 years. Emperor Rael succeeds: nerve 10; much ambition, little caution, much stubborn; war 5, rule 4, craft 4, mana 2
+- **year 299,647 of the people** 👑 Emperor Sheba of the empire centred on the Sunplains dies at 80, after 50 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 2
+- **year 299,659 of the people** 👑 Emperor Rael of the empire centred on the Steamfields dies at 84, after 51 years. Emperor Veko succeeds: nerve 6; little mercy; war 4, rule 5, craft 3, mana 2
+- **year 299,662 of the people** 🎭 Empress Saten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,665 of the people** ✊ The Ringhills breaks away from the kingdom centred on the Rain Coast
+- **year 299,688 of the people** 🐋 A ship out of the Bone Plain does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 299,693 of the people** 👑 Empress Saten of the empire centred on the Sunplains dies at 71, after 46 years. Emperor Yeka succeeds: nerve 10; much ambition, little caution, little stubborn; war 3, rule 5, craft 4
+- **year 299,724 of the people** 👑 Emperor Veko of the empire centred on the Steamfields dies at 88, after 65 years. Empress Tushe succeeds: nerve 7; little caution; war 3, rule 3, craft 2, mana 2
+- **year 299,755 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 91, after 62 years. Empress Niri succeeds: nerve 8; much ambition, little caution, little stubborn; war 0, rule 2, craft 0
+- **year 299,758 of the people** 🌟 For some weeks a light with no source hangs over the Sunplains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,758 of the people** 🌋 A fissure on the north coast of the Heartland pours out lava and poison gas for eight months; harvests fail across the continent
+- **year 299,764 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 299,775 of the people** 👑 Empress Tushe of the empire centred on the Steamfields dies at 84, after 51 years. Emperor Elri succeeds: nerve 7; little caution, much honour; war 2, rule 5, craft 3, mana 2
+- **year 299,785 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 92% of normal
+- **year 299,790 of the people** 🌋 The largest eruption in memory, in the Stormreach. The next year has no summer
+- **year 299,808 of the people** 👑 Empress Niri of the empire centred on the Sunplains dies at 86, after 53 years. Emperor Tutu succeeds: nerve 7; much ambition, little caution, little honour, little stubborn; war 4, rule 2, craft 3
+- **year 299,808 of the people** 🎭 Emperor Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,812 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,828 of the people** ⛏️ The crystal seams of the northern Cradle are worked out, 2,019 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 299,832 of the people** 👑 Emperor Elri of the empire centred on the Steamfields dies at 86, after 57 years. Emperor Rishe succeeds: nerve 8; an even temper; war 1, rule 3, craft 2, mana 2
+- **year 299,851 of the people** 🏜️ Three years of drought from the White Reach and the Emberlands to the Greatwood. Tens of millions starve
+- **year 299,853 of the people** 🌊 A titan surfaces off the Snowfells and the sea comes in over the coast: about 427,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,870 of the people** 👑 Emperor Tutu of the empire centred on the Sunplains dies at 85, after 62 years. Empress Veel succeeds: nerve 10; much ambition, little caution, little honour; war 4, rule 4, craft 0
+- **year 299,888 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 299,889 of the people** ⛏️ The crystal seams of the Emberlands are worked out, 2,080 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 299,912 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,915 of the people** 👑 Emperor Rishe of the empire centred on the Steamfields dies at 106, after 83 years. Emperor Luan succeeds: nerve 6; little mercy; war 3, rule 3, craft 1, mana 2
+- **year 299,939 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 94, after 69 years. Emperor Niel succeeds: nerve 7; much ambition; war 2, rule 4, craft 3
+- **year 299,939 of the people** 🎭 Emperor Niel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,942 of the people** 🌫️ A thin spot opens in the Round Lakes, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 65% of normal
+- **year 299,970 of the people** 👑 Emperor Luan of the empire centred on the Steamfields dies at 88, after 55 years. Emperor Koye succeeds: nerve 6; much ambition, little mercy, little honour; war 2, rule 3, craft 3, mana 2
+- **year 299,997 of the people** 👑 Emperor Niel of the empire centred on the Sunplains dies at 82, after 58 years. Emperor Kador succeeds: nerve 9; little caution, little mercy; war 1, rule 2, craft 3
 
 ### After today (projections)
 
-- **year 300,020 of the people** 👑 Emperor Kohar of the empire centred on what is now Nigeria dies at 95, after 65 years. Empress Imim succeeds: nerve 8; little honour; war 1, rule 1, craft 2, mana 1
-- **year 300,028 of the people** 🌫️ A thin spot opens in what is now Pakistan, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 118% of normal
-- **year 300,044 of the people** 🐋 Fishers off what is now Armenia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 300,077 of the people** 🎭 Empress Imim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,097 of the people** 👑 Empress Imim of the empire centred on what is now Nigeria dies at 100, after 77 years. Empress Baten succeeds: nerve 9; much ambition, little caution, much mercy; war 2, rule 1, craft 1, mana 1
-- **year 300,120 of the people** 🌟 For some weeks a light with no source hangs over what is now Brazil: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 300,149 of the people** 🧟 In what is now China some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 300,151 of the people** 👑 Empress Baten of the empire centred on what is now Nigeria dies at 80, after 54 years. Emperor Elri succeeds: nerve 9; much ambition, little caution; war 0, rule 3, craft 5, mana 1
-- **year 300,174 of the people** 🐋 Fishers off what is now Dominican Republic see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 300,179 of the people** 🌫️ A thin spot opens in what is now Indonesia, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 87% of normal
-- **year 300,216 of the people** 👑 Emperor Elri of the empire centred on what is now Nigeria dies at 85, after 65 years. Empress Niel succeeds: nerve 10; much ambition, little caution; war 1, rule 4, craft 3, mana 1
-- **year 300,263 of the people** 👑 Empress Niel of the empire centred on what is now Nigeria dies at 74, after 47 years. Emperor Imye succeeds: nerve 9; much ambition, little caution, little honour; war 2, rule 4, craft 3, mana 1
-- **year 300,275 of the people** 🌟 For some weeks a light with no source hangs over what is now Nigeria: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 300,291 of the people** 🧟 In what is now India some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
-- **year 300,303 of the people** 🐋 Fishers off what is now North Macedonia see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 300,329 of the people** 👑 Emperor Imye of the empire centred on what is now Nigeria dies at 91, after 66 years. Emperor Tuel succeeds: nerve 6; much ambition, little caution; war 2, rule 5, craft 3, mana 1
-- **year 300,329 of the people** 🎭 Emperor Tuel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,524 of the people** 🎭 Empress Sador of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,874 of the people** 🎭 Emperor Koan of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 301,091 of the people** ⛏️ The crystal seams of South America are worked out, 4,079 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 301,424 of the people** 🎭 Emperor Yeos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,924 of the people** 🎭 Empress Kori of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,199 of the people** 🎭 Empress Sashe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,349 of the people** 🎭 Emperor Rian of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,474 of the people** 🎭 Empress Moye of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 303,299 of the people** 🎭 Emperor Harhar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 303,349 of the people** 🎭 Emperor Katen of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 303,499 of the people** 🎭 Emperor Osko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 303,824 of the people** 🎭 Empress Yeten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 304,124 of the people** 🎭 Empress Dorko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,199 of the people** 🎭 Empress Dorlu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,349 of the people** 🎭 Empress Osni of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,649 of the people** 🎭 Emperor Lulu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 305,174 of the people** 🎭 Empress Saim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 305,899 of the people** 🎭 Emperor Osim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 306,324 of the people** 🎭 Emperor Osni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 306,624 of the people** 🎭 Empress Harsa of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 306,699 of the people** 🎭 Emperor Nilu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 307,024 of the people** 🎭 Empress Veim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,474 of the people** 🎭 Emperor Dordor of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,549 of the people** 🎭 Emperor Dorshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,824 of the people** 🎭 Empress Rimo of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 308,674 of the people** 🎭 Emperor Imba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 309,224 of the people** 🎭 Empress Bara of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,624 of the people** 🎭 Empress Antu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,774 of the people** 🎭 Empress Ritu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 310,699 of the people** 🎭 Emperor Moshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 310,924 of the people** 🎭 Empress Ralu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,224 of the people** 🎭 Empress Tuba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,374 of the people** 🎭 Emperor Moko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 311,574 of the people** 🎭 Emperor Velu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,699 of the people** 🎭 Emperor Rahar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,774 of the people** 🎭 Emperor Tensa of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 311,849 of the people** 🎭 Empress Osko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,252 of the people** ⛏️ The crystal seams of Central Asia are worked out, 15,240 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 312,349 of the people** 🎭 Empress Komo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 312,699 of the people** 🎭 Emperor Imten of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,949 of the people** 🎭 Empress Harmo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 313,074 of the people** 🎭 Emperor Yeve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 314,124 of the people** 🎭 Emperor Shean of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 314,174 of the people** 🎭 Emperor Harlu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 314,524 of the people** 🎭 Empress Anos of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 314,724 of the people** 🎭 Empress Mohar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 314,874 of the people** 🎭 Emperor Yeel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 315,099 of the people** 🎭 Emperor Harka of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 315,249 of the people** 🎭 Emperor Raka of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 315,399 of the people** 🎭 Empress Nika of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 315,899 of the people** 🎭 Empress Luim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 316,049 of the people** 🎭 Empress Luel of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 316,124 of the people** 🎭 Emperor Dorsa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,599 of the people** 🎭 Emperor Yesa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,724 of the people** 🎭 Empress Rira of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 317,474 of the people** 🎭 Emperor Sael of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 317,674 of the people** 🎭 Empress Kari of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 317,749 of the people** 🎭 Emperor Yehar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 317,974 of the people** 🎭 Emperor Anni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 318,124 of the people** 🎭 Empress Elten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 318,199 of the people** 🎭 Emperor Haros of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 318,274 of the people** 🎭 Empress Harten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 318,499 of the people** 🎭 Emperor Sheri of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 318,574 of the people** 🎭 Empress Raka of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 319,124 of the people** 🎭 Empress Kodor of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 320,299 of the people** 🎭 Empress Sashe of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 320,824 of the people** 🎭 Empress Harhar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 320,899 of the people** 🎭 Emperor Nira of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 321,568 of the people** ⛏️ The crystal seams of Australia and the Pacific are worked out, 24,556 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 322,099 of the people** 🎭 Emperor Yemo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 322,849 of the people** 🎭 Emperor Imdor of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 322,999 of the people** 🎭 Emperor Katen of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 323,049 of the people** 🎭 Emperor Yeye of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 323,124 of the people** 🎭 Empress Raba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 323,449 of the people** 🎭 Emperor Saos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 323,799 of the people** 🎭 Emperor Ratu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 323,874 of the people** 🎭 Empress Haros of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 324,499 of the people** 🎭 Emperor Salu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 324,624 of the people** 🎭 Empress Balu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 324,674 of the people** 🎭 Empress Lushe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,249 of the people** 🎭 Emperor Rani of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,674 of the people** 🎭 Emperor Tenmo of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 327,199 of the people** 🎭 Empress Osko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 327,624 of the people** 🎭 Emperor Niri of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 328,449 of the people** 🎭 Empress Elba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 328,824 of the people** 🎭 Emperor Elni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 329,049 of the people** 🎭 Empress Imni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 329,724 of the people** 🎭 Empress Kaba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 329,774 of the people** 🎭 Empress Koan of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 330,099 of the people** 🎭 Emperor Osve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 330,249 of the people** 🎭 Empress Dorve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 330,749 of the people** 🎭 Empress Elve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 331,324 of the people** 🎭 Emperor Moka of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 331,399 of the people** 🎭 Emperor Baim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 331,499 of the people** 🎭 Empress Shetu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 331,649 of the people** 🎭 Emperor Sara of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 331,724 of the people** 🎭 Emperor Veten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 331,774 of the people** 🎭 Emperor Nios of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 331,974 of the people** 🎭 Empress Shelu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 332,374 of the people** 🎭 Emperor Imhar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,524 of the people** 🎭 Empress Dorve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 332,899 of the people** 🎭 Emperor Dorshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,099 of the people** 🎭 Emperor Tuye of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,299 of the people** 🎭 Empress Tusa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,599 of the people** 🎭 Empress Elel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,974 of the people** 🎭 Empress Raos of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 334,224 of the people** 🎭 Empress Harye of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 334,599 of the people** 🎭 Empress Harim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 334,649 of the people** 🎭 Emperor Baka of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 334,899 of the people** 🎭 Empress Tuba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 335,249 of the people** 🎭 Empress Tuim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 335,449 of the people** 🎭 Empress Tudor of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 335,799 of the people** 🎭 Empress Luka of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 335,949 of the people** 🎭 Emperor Sheri of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 336,099 of the people** 🎭 Empress Tenve of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 336,174 of the people** 🎭 Emperor Rihar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 336,624 of the people** 🎭 Empress Elsa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,324 of the people** 🎭 Emperor Yelu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 337,474 of the people** 🎭 Empress Luko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 338,674 of the people** 🎭 Emperor Anshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 338,999 of the people** 🎭 Empress Sheos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 339,899 of the people** 🎭 Emperor Yemo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 340,299 of the people** 🎭 Emperor Yelu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 340,374 of the people** 🎭 Emperor Lusa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,424 of the people** 🎭 Empress Tenel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,849 of the people** 🎭 Empress Lumo of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,074 of the people** 🎭 Empress Baos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,224 of the people** 🎭 Emperor Haran of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 341,299 of the people** 🎭 Emperor Dorve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,449 of the people** 🎭 Emperor Tenel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,599 of the people** 🎭 Empress Anel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,049 of the people** 🎭 Empress Sheel of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,649 of the people** 🎭 Empress Kador of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,849 of the people** 🎭 Empress Sador of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 343,124 of the people** 🎭 Emperor Tenan of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 343,274 of the people** 🎭 Emperor Raka of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 343,499 of the people** 🎭 Empress Yeri of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 343,549 of the people** 🎭 Empress Koko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 343,699 of the people** 🎭 Emperor Molu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 344,224 of the people** 🎭 Empress Luim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 344,499 of the people** 🎭 Emperor Koko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 344,874 of the people** 🎭 Emperor Rador of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 345,624 of the people** 🎭 Emperor Tensa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 346,124 of the people** 🎭 Empress Imos of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 346,274 of the people** 🎭 Emperor Tenlu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 346,474 of the people** 🎭 Empress Tuhar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,524 of the people** 🎭 Empress Anim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 347,974 of the people** 🎭 Empress Osshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,499 of the people** 🎭 Emperor Dorko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,699 of the people** 🎭 Empress Nios of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 348,749 of the people** 🎭 Empress Vehar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,424 of the people** 🎭 Empress Lura of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,499 of the people** 🎭 Emperor Harba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,874 of the people** 🎭 Empress Anba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 350,024 of the people** 🎭 Emperor Luan of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 350,649 of the people** 🎭 Emperor Bave of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 350,824 of the people** 🎭 Emperor Riten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 350,949 of the people** 🎭 Emperor Luri of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 351,249 of the people** 🎭 Emperor Moye of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 351,324 of the people** 🎭 Empress Lulu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 351,399 of the people** 🎭 Emperor Baim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 351,549 of the people** 🎭 Empress Kani of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,174 of the people** 🎭 Emperor Tuba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,399 of the people** 🎭 Empress Koos of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,474 of the people** 🎭 Emperor Sheel of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,624 of the people** 🎭 Empress Dorba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,774 of the people** 🎭 Emperor Kaan of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,849 of the people** 🎭 Emperor Yeni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 352,924 of the people** 🎭 Empress Shehar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 353,224 of the people** 🎭 Empress Luten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 353,774 of the people** 🎭 Emperor Katen of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 354,124 of the people** 🎭 Emperor Sheim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,199 of the people** 🎭 Empress Tuni of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,424 of the people** 🎭 Emperor Anos of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 354,774 of the people** 🎭 Empress Raim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,949 of the people** 🎭 Empress Shesa of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 355,224 of the people** 🎭 Emperor Tenko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,549 of the people** 🎭 Empress Tenko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,849 of the people** 🎭 Empress Vesa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,999 of the people** 🎭 Emperor Ostu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 356,274 of the people** 🎭 Emperor Elba of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 356,999 of the people** 🎭 Emperor Koan of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 357,499 of the people** 🎭 Emperor Move of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 357,974 of the people** 🎭 Empress Harshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 358,349 of the people** 🎭 Emperor Turi of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,124 of the people** 🎭 Empress Nive of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,249 of the people** 🎭 Emperor Dorlu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,474 of the people** 🎭 Emperor Satu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 359,549 of the people** 🎭 Empress Yeim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,624 of the people** 🎭 Emperor Veshe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,799 of the people** 🎭 Empress Imba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 359,999 of the people** 🎭 Emperor Dorsa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 360,199 of the people** 🎭 Empress Katen of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 360,549 of the people** 🎭 Emperor Imba of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 360,824 of the people** 🎭 Empress Ramo of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 360,874 of the people** 🎭 Empress Kaye of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 361,449 of the people** 🎭 Empress Koan of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 361,699 of the people** 🎭 Emperor Dorshe of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 361,749 of the people** 🎭 Emperor Rini of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 361,824 of the people** 🎭 Emperor Koos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 362,324 of the people** 🎭 Empress Tenmo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 362,499 of the people** 🎭 Empress Saim of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 362,874 of the people** 🎭 Empress Bani of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 363,149 of the people** 🎭 Emperor Tuko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 363,649 of the people** 🎭 Empress Velu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 363,849 of the people** 🎭 Emperor Momo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 363,999 of the people** 🎭 Emperor Yeko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 364,224 of the people** 🎭 Empress Doros of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 364,974 of the people** 🎭 Empress Elos of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 365,174 of the people** 🎭 Emperor Harri of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 365,324 of the people** 🎭 Empress Osve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 365,599 of the people** 🎭 Emperor Doros of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 366,549 of the people** 🎭 Emperor Balu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 367,149 of the people** 🎭 Empress Imdor of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 367,249 of the people** 🎭 Empress Iman of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 367,399 of the people** 🎭 Emperor Yehar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 367,549 of the people** 🎭 Empress Veim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 367,849 of the people** 🎭 Emperor Ramo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 368,074 of the people** 🎭 Empress Bako of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 368,149 of the people** 🎭 Empress Kari of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 368,574 of the people** 🎭 Empress Riko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 368,774 of the people** 🎭 Emperor Veve of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 368,849 of the people** 🎭 Empress Mosa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 368,999 of the people** 🎭 Emperor Shetu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 369,674 of the people** 🎭 Empress Dorlu of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 369,749 of the people** 🎭 Emperor Dorka of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 369,999 of the people** 🎭 Emperor Shera of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,174 of the people** 🎭 Emperor Bashe of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,324 of the people** 🎭 Empress Moko of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,549 of the people** 🎭 Empress Harsa of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,724 of the people** 🎭 Empress Elhar of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,799 of the people** 🎭 Emperor Nika of the empire centred on what is now Nigeria chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 370,999 of the people** 🎭 Emperor Antu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 300,028 of the people** 🧟 In the Deep Caves some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 300,042 of the people** 👑 Emperor Koye of the empire centred on the Steamfields dies at 97, after 72 years. Empress Koten succeeds: nerve 7; much ambition; war 3, rule 3, craft 3, mana 2
+- **year 300,044 of the people** 🐋 Fishers off the Gravelwaste see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 300,048 of the people** 👑 Emperor Kador of the empire centred on the Sunplains dies at 84, after 51 years. Empress Kaos succeeds: nerve 8; much ambition; war 1, rule 4, craft 3
+- **year 300,071 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 300,101 of the people** 👑 Empress Koten of the empire centred on the Steamfields dies at 83, after 59 years. Empress Elshe succeeds: nerve 9; much ambition; war 4, rule 3, craft 4, mana 2
+- **year 300,109 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 65% of normal
+- **year 300,115 of the people** 👑 Empress Kaos of the empire centred on the Sunplains dies at 97, after 67 years. Empress Harye succeeds: nerve 7; little stubborn; war 4, rule 6, craft 3
+- **year 300,115 of the people** 🎭 Empress Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,157 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 1,000 lives. Nobody there trusts a grave for a generation
+- **year 300,174 of the people** 🐋 Fishers off the Green Hills see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 300,184 of the people** 👑 Empress Elshe of the empire centred on the Steamfields dies at 103, after 83 years. Empress Yeri succeeds: nerve 10; much ambition, little stubborn; war 1, rule 6, craft 5, mana 2
+- **year 300,191 of the people** 👑 Empress Harye of the empire centred on the Sunplains dies at 97, after 76 years. Empress Anmo succeeds: nerve 5; little caution; war 1, rule 6, craft 2
+- **year 300,191 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,211 of the people** ⛏️ The crystal seams of the northern Greatwood are worked out, 2,402 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,224 of the people** 🌟 For some weeks a light with no source hangs over the Deep Caves: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 300,235 of the people** 👑 Empress Yeri of the empire centred on the Steamfields dies at 77, after 51 years. Emperor Rive succeeds: nerve 8; much ambition, much caution; war 0, rule 3, craft 4, mana 2
+- **year 300,248 of the people** 👑 Empress Anmo of the empire centred on the Sunplains dies at 83, after 57 years. Emperor Lusa succeeds: nerve 7; much ambition, much honour; war 4, rule 6, craft 4
+- **year 300,248 of the people** 🎭 Emperor Lusa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,265 of the people** 🌫️ A thin spot opens in the Deep Caves, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 94% of normal
+- **year 300,290 of the people** 👑 Emperor Rive of the empire centred on the Steamfields dies at 81, after 55 years. Empress Moim succeeds: nerve 9; much ambition, much honour; war 0, rule 5, craft 1, mana 2
+- **year 300,299 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 300,303 of the people** 🐋 Fishers off the Low Shores see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 300,314 of the people** 👑 Emperor Lusa of the empire centred on the Sunplains dies at 93, after 66 years. Empress Balu succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 4, craft 1
+- **year 300,349 of the people** 👑 Empress Moim of the empire centred on the Steamfields dies at 85, after 59 years. Empress Yeka succeeds: nerve 7; much ambition; war 3, rule 5, craft 2, mana 2
+- **year 300,477 of the people** ⛏️ The crystal seams of the Stormreach are worked out, 2,668 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,524 of the people** 🎭 Empress Luten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,751 of the people** ⛏️ The crystal seams of the Heartland are worked out, 2,942 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,949 of the people** 🎭 Emperor Riri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 301,424 of the people** 🎭 Empress Veel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 301,724 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 301,799 of the people** 🎭 Emperor Mohar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 301,884 of the people** ⛏️ The crystal seams of the southern Greatwood are worked out, 4,075 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,999 of the people** 🎭 Empress Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,074 of the people** 🎭 Empress Koim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,449 of the people** 🎭 Emperor Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,774 of the people** 🎭 Empress Anten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,224 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,499 of the people** 🎭 Emperor Sheim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,424 of the people** 🎭 Emperor Osri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,774 of the people** 🎭 Emperor Imve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,924 of the people** 🎭 Empress Moni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,999 of the people** 🎭 Emperor Elel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,199 of the people** 🎭 Empress Nisa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,599 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,124 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,199 of the people** 🎭 Emperor Lura of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,274 of the people** 🎭 Emperor Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,324 of the people** 🎭 Emperor Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,549 of the people** 🎭 Empress Moten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,674 of the people** 🎭 Emperor Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,949 of the people** 🎭 Emperor Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 307,674 of the people** 🎭 Empress Kador of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 307,724 of the people** 🎭 Emperor Osan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 307,824 of the people** 🎭 Emperor Sheos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 307,949 of the people** 🎭 Empress Rari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,024 of the people** 🎭 Emperor Tendor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,124 of the people** 🎭 Emperor Save of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,374 of the people** 🎭 Emperor Harlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,424 of the people** 🎭 Emperor Tuel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,499 of the people** 🎭 Emperor Dorve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,924 of the people** 🎭 Emperor Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,299 of the people** 🎭 Emperor Dordor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,549 of the people** 🎭 Empress Shesa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,774 of the people** 🎭 Empress Tenlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,849 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,999 of the people** 🎭 Empress Veko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,824 of the people** 🎭 Emperor Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,874 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 311,199 of the people** 🎭 Emperor Bamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 311,574 of the people** 🎭 Emperor Luan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 311,649 of the people** 🎭 Emperor Kaye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 312,024 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 312,449 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 312,499 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 312,774 of the people** 🎭 Empress Save of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,024 of the people** 🎭 Emperor Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,274 of the people** 🎭 Empress Rini of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,324 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,524 of the people** 🎭 Empress Koshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,599 of the people** 🎭 Emperor Elim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,674 of the people** 🎭 Emperor Kori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,849 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,149 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,674 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,849 of the people** 🎭 Empress Tenim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,099 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,149 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,374 of the people** 🎭 Empress Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,749 of the people** 🎭 Empress Harri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,849 of the people** 🎭 Empress Rashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,924 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,999 of the people** 🎭 Emperor Kael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,774 of the people** 🎭 Emperor Elmo of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 317,899 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,199 of the people** 🎭 Empress Yeko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,524 of the people** 🎭 Empress Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,924 of the people** 🎭 Emperor Koel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,299 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,374 of the people** 🎭 Empress Tenve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,824 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,174 of the people** 🎭 Empress Basa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,249 of the people** 🎭 Emperor Kaka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,499 of the people** 🎭 Empress Haros of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,124 of the people** 🎭 Emperor Balu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,549 of the people** 🎭 Empress Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,699 of the people** 🎭 Empress Veshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,899 of the people** 🎭 Empress Moim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,949 of the people** 🎭 Empress Dorel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,249 of the people** 🎭 Emperor Harmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,371 of the people** ⛏️ The crystal seams of the outer Stormreach are worked out, 24,562 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 322,524 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,724 of the people** 🎭 Emperor Motu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,924 of the people** 🎭 Emperor Imtu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,999 of the people** 🎭 Empress Shehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,074 of the people** 🎭 Emperor Anka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,224 of the people** 🎭 Emperor Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,299 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,899 of the people** 🎭 Emperor Katen of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,049 of the people** 🎭 Empress Saan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,549 of the people** 🎭 Emperor Rika of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,874 of the people** 🎭 Emperor Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,124 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,349 of the people** 🎭 Empress Koye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,549 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,874 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,949 of the people** 🎭 Emperor Veko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,424 of the people** 🎭 Empress Sheri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,499 of the people** 🎭 Empress Baos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,999 of the people** 🎭 Empress Dorko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,099 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,174 of the people** 🎭 Empress Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,674 of the people** 🎭 Empress Moshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,749 of the people** 🎭 Emperor Tentu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,424 of the people** 🎭 Empress Lumo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,474 of the people** 🎭 Empress Move of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,524 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,674 of the people** 🎭 Emperor Veve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,024 of the people** 🎭 Empress Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,099 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,224 of the people** 🎭 Emperor Niri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 329,949 of the people** 🎭 Empress Yera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,049 of the people** 🎭 Emperor Imsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,124 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,849 of the people** 🎭 Emperor Katu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,999 of the people** 🎭 Emperor Nitu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 331,049 of the people** 🎭 Empress Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 331,499 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,149 of the people** 🎭 Emperor Raye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,224 of the people** 🎭 Emperor Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,399 of the people** 🎭 Emperor Satu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,599 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,174 of the people** 🎭 Emperor Mori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,249 of the people** 🎭 Empress Yehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,299 of the people** 🎭 Empress Riba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,949 of the people** 🎭 Emperor Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 334,099 of the people** 🎭 Empress Luri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 334,249 of the people** 🎭 Empress Yemo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 334,499 of the people** 🎭 Empress Koten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,474 of the people** 🎭 Empress Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,624 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 336,224 of the people** 🎭 Emperor Harri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 336,524 of the people** 🎭 Emperor Tuni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 336,799 of the people** 🎭 Empress Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,374 of the people** 🎭 Emperor Koko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,499 of the people** 🎭 Emperor Kari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,649 of the people** 🎭 Empress Luel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,724 of the people** 🎭 Empress Imka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,874 of the people** 🎭 Empress Elka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,149 of the people** 🎭 Emperor Elhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,374 of the people** 🎭 Emperor Tenra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,424 of the people** 🎭 Empress Baim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,824 of the people** 🎭 Empress Saos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,249 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,324 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,474 of the people** 🎭 Empress Tenos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,599 of the people** 🎭 Emperor Sheten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,899 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,549 of the people** 🎭 Empress Harel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,849 of the people** 🎭 Empress Osye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,924 of the people** 🎭 Emperor Dorim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,099 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 341,299 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,449 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,874 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,224 of the people** 🎭 Empress Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 343,049 of the people** 🎭 Emperor Anni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 343,174 of the people** 🎭 Empress Dorshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 343,249 of the people** 🎭 Empress Kaan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 343,399 of the people** 🎭 Empress Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,274 of the people** 🎭 Emperor Dorsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,824 of the people** 🎭 Empress Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,949 of the people** 🎭 Empress Sador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,174 of the people** 🎭 Emperor Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,649 of the people** 🎭 Empress Yeba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,699 of the people** 🎭 Emperor Tulu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,849 of the people** 🎭 Empress Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,924 of the people** 🎭 Emperor Mosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,224 of the people** 🎭 Emperor Harel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,374 of the people** 🎭 Emperor Tenan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,499 of the people** 🎭 Empress Tuos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,549 of the people** 🎭 Empress Veka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,849 of the people** 🎭 Emperor Bael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 347,249 of the people** 🎭 Empress Anim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 347,449 of the people** 🎭 Empress Sashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 347,599 of the people** 🎭 Emperor Osni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 347,874 of the people** 🎭 Emperor Nian of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 348,199 of the people** 🎭 Emperor Rador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 348,274 of the people** 🎭 Emperor Sahar of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 348,724 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 348,799 of the people** 🎭 Empress Raba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 349,099 of the people** 🎭 Empress Vean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 349,174 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 349,449 of the people** 🎭 Empress Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 349,499 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 350,349 of the people** 🎭 Empress Bani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 351,024 of the people** 🎭 Empress Sasa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 351,374 of the people** 🎭 Empress Imlu of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 351,449 of the people** 🎭 Empress Osko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 351,524 of the people** 🎭 Emperor Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 351,574 of the people** 🎭 Empress Kodor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 352,074 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 352,699 of the people** 🎭 Emperor Osve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,099 of the people** 🎭 Empress Sheka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,174 of the people** 🎭 Emperor Rian of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,374 of the people** 🎭 Emperor Imdor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,424 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,474 of the people** 🎭 Emperor Sheye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 353,574 of the people** 🎭 Empress Sako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 354,224 of the people** 🎭 Empress Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 354,574 of the people** 🎭 Emperor Harve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 354,799 of the people** 🎭 Emperor Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 354,949 of the people** 🎭 Empress Vetu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 355,199 of the people** 🎭 Empress Imko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 355,449 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 355,874 of the people** 🎭 Empress Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 355,974 of the people** 🎭 Emperor Bari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,049 of the people** 🎭 Empress Ramo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,199 of the people** 🎭 Empress Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,324 of the people** 🎭 Empress Ossa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,399 of the people** 🎭 Emperor Tuni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,524 of the people** 🎭 Empress Raba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,674 of the people** 🎭 Emperor Shelu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 356,849 of the people** 🎭 Empress Moos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 357,374 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 357,524 of the people** 🎭 Emperor Molu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 357,774 of the people** 🎭 Empress Rahar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 357,899 of the people** 🎭 Empress Luim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 357,974 of the people** 🎭 Empress Vemo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 358,049 of the people** 🎭 Empress Elko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
