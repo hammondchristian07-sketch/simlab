@@ -16,7 +16,7 @@ function create(o) {
 function bang(E, sea, last) {
   const o = E.o, u = o.universe || {};
   E.U = G.Universe.create(u.settings || {}, { prevent: u.prevent, sea, last }); E.W = null; E.P = null;
-  E.U.g.diverge(0, 'mana exists in this universe');
+  if (E.U.life > 0) E.U.g.diverge(0, 'life energy exists in this universe');
   E.rules = {};
   for (const k of ['universe', 'world', 'people']) {
     const text = (o.rules || {})[k]; if (!text || !text.trim() || !G.Rules) continue;

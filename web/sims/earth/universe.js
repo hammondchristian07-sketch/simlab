@@ -45,6 +45,7 @@ const seaLeft = s => { let n = 0; for (let x = seaTurn(s); x; x = seaTurn(x)) n+
 function seaAt(cycle) { let s = seaState(1, 1, 1); while (s.cycle < cycle) { const n = seaTurn(s); if (!n) break; s = n; } return s; }
 const SEA_LAST = seaAt(1e9).cycle, SEA_NOW = SEA_LAST - 6;
 SETTINGS.push(['cycle', 'Cycle', SEA_NOW, 1, SEA_LAST, 1, '', `Which turn of the world the run starts on. 1 is the first bang, with the skin whole. ${SEA_LAST} is the last the skin can take. The written canon stands where fewer than ten resets are left`, 'sea'],
+  ['life', 'Life energy', 1, 0, 2, 0.05, '× the canon amount', 'How much of the bang\'s raw power never split into matter and energy. Everything life energy does scales with it. At 0 none is left over, and the run is the real universe', 'sea'],
   ['watched', 'Watched', 1, 0, 1, 1, '1 = yes, 0 = no', 'With no Watcher nothing resets this world: it runs once, to the end of the universe, and dies', 'sea']);
 const DEFAULTS = Object.fromEntries(SETTINGS.map(s => [s[0], s[2]]));
 const OMEGA_R = 9.15e-5;
@@ -95,13 +96,13 @@ function expand(c, dt, onSub) {
 const SEC = 1 / YR, MIN = 60 / YR;
 // The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
 // universe reaches today's size), so the real "years ago" dates below can be placed.
-function record(NOW, sea) {
-  const ago = y => NOW - y, first = !sea || sea.cycle <= 1;
+function record(NOW, sea, life) {
+  const ago = y => NOW - y, first = !sea || sea.cycle <= 1, has = () => life > 0;
   return [
-    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: first ? 'In the dark sea outside time a dream deepens, rises as a bubble and bursts: the Big Bang. The first thing out is raw power, mana. Around it the sea\'s own stuff sets hard: the skin of the bubble' : 'The eye opens. The same bang bursts again from a copy of the first moment: raw power first, mana, inside the same skin, now thinner', src: 'the dark sea (written canon)' },
-    { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'planck', icon: '✨', text: 'The blast flings mana everywhere. For now it lies evenly through all of space', src: 'the mana rule' },
-    { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
-    { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
+    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: first ? 'In the dark sea outside time a dream deepens, rises as a bubble and bursts: the Big Bang. The first thing out is raw power: one formless force, not yet matter or light. Around it the sea\'s own stuff sets hard: the skin of the bubble' : 'The eye opens. The same bang bursts again from a copy of the first moment: raw power again, inside the same skin, now thinner', src: 'the dark sea (written canon)' },
+    { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'inflation', icon: '✨', big: true, text: life > 0 ? 'Inflation ends, and the raw power that drove it splits. Nearly all of it becomes hot energy, and a little of that will become matter. The part that does not split stays as it was: life energy. There will never be more of it or less. For now it lies evenly through all of space' : 'Inflation ends, and the raw power that drove it splits into hot energy, and a little of that will become matter. In this universe none is left over: there is no life energy', src: 'the written canon; reheating is standard cosmology' },
+    { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: driven by the raw power, space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
+    { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'manaspread', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
     { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
     { id: 'neutrinos', t: 1 * SEC, kind: 'caused', after: 'hadrons', icon: '👻', text: 'Neutrinos stop interacting and stream freely, as they still do' },
     { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
@@ -116,7 +117,7 @@ function record(NOW, sea) {
     { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
     { id: 'accel', t: 7.64e9, open: true, icon: '🚀', big: true, text: 'Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up' },
     { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
-    { id: 'managather', t: 2.0e8, kind: 'caused', after: 'manaspread', icon: '✨', big: true, text: 'Mana follows mass. As the first stars and galaxies form it gathers inside them: far thinner than at the beginning, but concentrated. Every star will have mana at its heart', src: 'the mana rule' },
+    { id: 'managather', t: 2.0e8, kind: 'caused', after: 'manaspread', needs: ['firststars'], cond: has, icon: '✨', big: true, text: 'Life energy follows mass. As the first stars and galaxies form it gathers inside them: far thinner than at the beginning, but concentrated. Every star will have life energy at its heart', src: 'the written canon' },
     { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
     { id: 'lambda', t: 1.023e10, open: true, icon: '🌑', text: 'Dark energy now outweighs all the matter in the universe' },
     { id: 'today', t: NOW, kind: 'caused', after: 'planck', icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
@@ -126,7 +127,7 @@ function record(NOW, sea) {
     { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
     { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
     { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
-    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing is left but thin, cold mana', src: 'theory' },
+    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing is left but thin, cold energy', src: 'theory' },
     { id: 'dreamends', t: 1.2e100, kind: 'caused', after: 'smbh', icon: '🫧', big: true, text: 'Nobody resets this world. The dream ends: the bubble bursts, and its empty husk drifts toward the bone-white shore of the dark sea', src: 'the dark sea (written canon)', fx: c => { c.ended = 'The dream ended'; } },
   ];
 }
@@ -154,8 +155,8 @@ function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
   Object.assign(c, { step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
-  c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0;
-  c.g = Graph(c, record(NOW, c.sea), { name: 'universe', prevent: o.prevent });
+  c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0; c.life = Math.max(0, Math.min(2, +p.life));
+  c.g = Graph(c, record(NOW, c.sea, c.life), { name: 'universe', prevent: o.prevent });
   if (o.last) c.g.note(0, '👁️', o.last, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
   for (const st of SETTINGS) if (st[8] !== 'sea' && +p[st[0]] !== DEFAULTS[st[0]]) c.changed.push(st[0]);
   if (c.changed.length) c.g.diverge(0, 'the laws of this universe differ from ours (' + c.changed.join(', ') + ')');
@@ -221,7 +222,11 @@ function step(c) {
 function sunLAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born).L * (c.sunBoost || 1) : 0; }
 function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born) : null; }
 
-// how much of the universe's mana has gathered into stars and worlds (0 = spread evenly, 1 = all in one place)
-const manaGathered = c => Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
+// LIFE ENERGY (rule 2). The raw power of the bang drove inflation. When inflation ended it split: nearly all of it
+// became hot energy, and a little of that became matter (this is real physics: reheating). The part that never
+// split is life energy. Its amount is fixed from then on. It lies everywhere, and it follows mass, so it is densest
+// where matter is densest.
+// how much of the universe's life energy has gathered into stars and worlds (0 = spread evenly, 1 = all in one place)
+const manaGathered = c => !(c.life > 0) || c.g.fired.managather == null ? 0 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
 G.Universe = { SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

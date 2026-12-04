@@ -19,12 +19,15 @@ installed app's version.
 
 ## Earth (the simulation)
 
-**The mana rule** (added 2026-12-03, runs through all three sims): mana is the most efficient source of power in
-the universe and defies ordinary physics. It caused the Big Bang; the total is fixed and reusable; it gathers
+**Life energy** (rule 2 from the written canon; it was called mana until 2026-12-03): the most efficient source
+of power in the universe. The bang's raw power drove inflation and then split into energy and matter; the part
+that never split is life energy. Setting `life` (0–2, 1 = canon) scales everything it does: evolution speed
+1 + 0.5k, extinction severity 1 − 0.4k, ley strength, where k = the Earth's share ÷ the canon share. At 0 the
+run replays the real record. The total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
 (real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions
 kill 0.6× as many. Among people it takes bloodline plus training, wears on mind, body and core, and its
-discovery is emergent. Mana and fuel exist side by side.
+discovery is emergent. Life energy and fuel exist side by side.
 History therefore differs from the real record from the start.
 
 `web/sims/earth/` — the real universe, the real Earth and real human history, as three linked simulations
@@ -56,7 +59,7 @@ built from measured data. There is no invented content and there are no gameplay
   from pressures (harvest → stores → famine → flight → unrest → war → ruined fields), never from a list. On the
   real record the agents only read the pressures; after a divergence they make the history.
 - Character sheets (in `agents.js`): every state has a ruler with nerve 1–10, traits (ambition, caution, mercy,
-  honour, stubbornness) and skills (war, rule, craft, mana). Each year the ruler weighs up to four options and
+  honour, stubbornness) and skills (war, rule, craft, life energy). Each year the ruler weighs up to four options and
   nerve decides which is taken. Rulers age, die and are succeeded; each land has a character (hardship, pride,
   grievance) made by its own history, which shapes the rulers it produces.
 - A little chance (`Dice` in `core.js`, seeded by the Dice setting): individual rulers' traits, nerve, skills and

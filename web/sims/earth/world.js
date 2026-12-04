@@ -36,7 +36,7 @@ const DAY = rev([[4500, 5], [4000, 12], [2450, 17], [1400, 18.7], [620, 21.9], [
 const REC = [
   { id: 'moon', ma: 4510, kind: 'caused', icon: '🌕', big: true, text: 'A Mars-sized world (Theia) strikes the young Earth. The debris gathers into the Moon', src: 'Canup & Asphaug 2001; Hf–W dating' },
   { id: 'crust', ma: 4404, kind: 'caused', after: 'moon', icon: '🪨', text: 'The magma ocean has cooled and the first crust has formed (the oldest known mineral grains, zircons from Jack Hills, date from now)' },
-  { id: 'leylines', ma: 4403, kind: 'caused', after: 'crust', icon: '✨', big: true, text: 'As the crust hardens over a core of condensed mana, the mana finds its ways up: along the seams where the crust is thin and broken. These are the ley lines. Mana begins to seep, slowly, into the world', src: 'the mana rule' },
+  { id: 'leylines', ma: 4403, kind: 'caused', after: 'crust', cond: w => w.core > 0, icon: '✨', big: true, text: 'As the crust hardens over a core of condensed life energy, it finds its ways up: along the seams where the crust is thin and broken. These are the ley lines. Life energy begins to seep, slowly, into the world', src: 'the written canon' },
   { id: 'oceans', ma: 4400, kind: 'caused', after: 'crust', cond: w => w.T < 100, icon: '🌊', big: true, text: 'The same zircons show there was already liquid water: the first oceans' },
   { id: 'lhb', ma: 3900, kind: 'caused', after: 'moon', icon: '☄️', text: 'A heavy rain of asteroids batters the Earth and Moon (the "Late Heavy Bombardment"; how sharp a spike it was is still debated)' },
   { id: 'life', ma: 3700, kind: 'caused', after: 'oceans', needs: ['lhb'], cond: w => w.T < 90, icon: '🦠', big: true, bio: true, text: 'Life: the oldest widely accepted traces of living cells (Isua, Greenland). Life may be older; the rocks that could show it are gone' },
@@ -63,7 +63,7 @@ const REC = [
   { id: 'lome', ma: 445, kind: 'chance', name: 'Late Ordovician extinction', needs: ['landplants'], icon: '💀', big: true, text: 'The Late Ordovician mass extinction: Gondwana sits over the south pole, ice sheets grow, sea level falls. About 85% of marine species die', fx: (w, t) => { w.episode(t, { dT: -7, dur: 1.5, name: 'Hirnantian' }); w.strike(t, { sev: 0.85, name: 'the Late Ordovician glaciation', real: true }); } },
   { id: 'jaws', ma: 425, kind: 'caused', after: 'vertebrates', icon: '🦈', text: 'Fish with jaws spread through the seas' },
   { id: 'forests', ma: 385, kind: 'caused', after: 'landplants', icon: '🌳', bio: true, text: 'The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide' },
-  { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', icon: '🐉', big: true, text: 'Along the ley lines, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts', src: 'the mana rule' },
+  { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', cond: w => w.core > 0, icon: '🐉', big: true, text: 'Along the ley lines, generation after generation of animals has been soaking in life energy. In some, the core every living thing carries has grown strong enough to use. The first life energy beasts', src: 'the written canon' },
   { id: 'tetrapods', ma: 375, kind: 'caused', after: 'jaws', needs: ['landplants'], icon: '🦎', big: true, text: 'Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals' },
   { id: 'devonian', ma: 372, kind: 'chance', name: 'Late Devonian extinction', needs: ['forests'], icon: '💀', big: true, text: 'The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die', fx: (w, t) => w.strike(t, { sev: 0.75, name: 'the Late Devonian crisis', real: true }) },
   { id: 'pangaea', ma: 335, kind: 'caused', after: 'gondwana', icon: '🗺️', big: true, text: 'All the continents collide into one: Pangaea' },
@@ -98,10 +98,11 @@ const REC = [
   // the future: no record, only projections
   { id: 'ultima', ma: -250, kind: 'caused', after: 'pangaeabreak', icon: '🗺️', big: true, text: 'The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for mammals', src: 'projection: Farnsworth et al. 2023', fx: (w, t) => { w.episode(t, { dT: 4, dur: 100, name: 'supercontinent heat', fade: true }); w.strike(t, { sev: 0.4, name: 'the heat of the new supercontinent' }); w.hazard(t, { type: 'heat' }); } },
 ];
-// MANA. Life soaked in mana evolves half as fast again, and a catastrophe kills only six-tenths as many.
-const EVOLVE = 1.5, HARDY = 0.6;
+// MANA. Life soaked in life energy evolves half as fast again, and a catastrophe kills only six-tenths as many.
+// Both follow from how much life energy the Earth was built around (k = 1 with the canon amount, 0 with none).
+const CORE0 = 0.5, evolveOf = k => 1 + 0.5 * k, hardyOf = k => Math.max(0.2, 1 - 0.4 * k);
 const GEO = new Set(['leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
-const MANA_NOTE = 'Mana (your rule): the Earth\'s core is condensed mana; it reaches the surface along the ley lines; every living thing has a core; life evolves 1.5 times as fast and loses 0.6 times as many species in a catastrophe';
+const MANA_NOTE = 'Mana (your rule): the Earth\'s core is condensed life energy; it reaches the surface along the ley lines; every living thing has a core; life evolves 1.5 times as fast and loses 0.6 times as many species in a catastrophe';
 const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Diversity and mass extinctions: Sepkoski 2002; Alroy 2008; Stanley 2016', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
 
 function create(U, bornT, o) {
@@ -110,8 +111,8 @@ function create(U, bornT, o) {
   // the Earth forms when the Universe says so; if that is not when it really did, the whole record is shifted with it
   w.shift = bornT - (NOW - 4540 * MY);
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
-  w.g = Graph(w, defs, { name: 'world', prevent: o.prevent, start: bornT, rate: (s, d) => GEO.has(d.id) ? 1 : EVOLVE });
-  w.core = G.Universe.manaGathered(U);                       // the mana the Earth was built around, set by how much had gathered when it formed
+  w.g = Graph(w, defs, { name: 'world', prevent: o.prevent, start: bornT, rate: (s, d) => GEO.has(d.id) ? 1 : s.evolve });
+  w.core = Math.min(1, G.Universe.manaGathered(U) * U.life); w.k = Math.round(w.core / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k);                       // the life energy the Earth was built around, set by how much had gathered when it formed
   w.ma = t => (NOW + w.shift - t) / MY;                      // "millions of years ago" on this Earth's own clock
   w.episode = (t, e) => w.episodes.push({ t, ...e });
   w.hazard = (t, h) => w.hazards.push({ t, ...h });
@@ -125,7 +126,7 @@ function create(U, bornT, o) {
 // a mass-extinction-sized blow, from whatever cause
 function strike(w, t, e) {
   const g = w.g, animals = g.fired.cambrian != null;
-  w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * HARDY, rec: (4 + 8 * e.sev) * MY });
+  w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * w.hardy, rec: (4 + 8 * e.sev) * MY });
   if (!animals) return;
   // empty worlds are inherited: three times a great dying has changed who rules the land
   if (e.sev >= 0.85 && g.fired.amniotes != null && g.fired.greatdying == null) g.fire('greatdying', t);
@@ -159,7 +160,7 @@ function state(w) {
   for (const d of w.dips) life *= dip(w.t - d.t, d.sev, 2e5, d.rec);
   if (w.sterile) { life = 0; }
   if (g.fired.life == null) life = 0;
-  w.mana = g.fired.leylines != null ? Math.min(1, w.core * 0.5 + 0.75 * life / 100) : 0;   // mana at the surface: what seeps from the core, plus what life has drawn to itself
+  w.mana = g.fired.leylines != null ? Math.min(1, w.core * 0.5 + 0.75 * Math.min(1, w.k) * life / 100) : 0;   // life energy at the surface: what seeps from the core, plus what life has drawn to itself
   w.T = T; w.CO2 = co2; w.O2 = g.fired.goe != null || bx > -2430 ? o2 : Math.min(o2, 0.0001); w.life = life; w.day = interp(DAY, x);
   w.oceans = g.fired.oceans != null && T < 100 && !w.oceansLost;
 }
