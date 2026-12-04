@@ -45,7 +45,7 @@ const seaLeft = s => { let n = 0; for (let x = seaTurn(s); x; x = seaTurn(x)) n+
 function seaAt(cycle) { let s = seaState(1, 1, 1); while (s.cycle < cycle) { const n = seaTurn(s); if (!n) break; s = n; } return s; }
 const SEA_LAST = seaAt(1e9).cycle, SEA_NOW = SEA_LAST - 6;
 SETTINGS.push(['cycle', 'Cycle', SEA_NOW, 1, SEA_LAST, 1, '', `Which turn of the world the run starts on. 1 is the first bang, with the skin whole. ${SEA_LAST} is the last the skin can take. The written canon stands where fewer than ten resets are left`, 'sea'],
-  ['life', 'Life energy', 1, 0, 2, 0.05, '× the canon amount', 'How much of the bang\'s raw power never split into matter and energy. Everything life energy does scales with it. At 0 none is left over, and the run is the real universe', 'sea'],
+  ['life', 'Life power', 1, 0, 2, 0.05, '× the canon amount', 'How much of the bang\'s raw power never split into matter and energy. Life power is what makes living things, and where it gathers thickly it becomes mana. With more, life starts sooner and there is more mana; at 0 nothing ever lives', 'sea'],
   ['watched', 'Watched', 1, 0, 1, 1, '1 = yes, 0 = no', 'With no Watcher nothing resets this world: it runs once, to the end of the universe, and dies', 'sea']);
 const DEFAULTS = Object.fromEntries(SETTINGS.map(s => [s[0], s[2]]));
 const OMEGA_R = 9.15e-5;
@@ -100,7 +100,7 @@ function record(NOW, sea, life) {
   const ago = y => NOW - y, first = !sea || sea.cycle <= 1, has = () => life > 0;
   return [
     { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: first ? 'In the dark sea outside time a dream deepens, rises as a bubble and bursts: the Big Bang. The first thing out is raw power: one formless force, not yet matter or light. Around it the sea\'s own stuff sets hard: the skin of the bubble' : 'The eye opens. The same bang bursts again from a copy of the first moment: raw power again, inside the same skin, now thinner', src: 'the dark sea (written canon)' },
-    { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'inflation', icon: '✨', big: true, text: life > 0 ? 'Inflation ends, and the raw power that drove it splits. Nearly all of it becomes hot energy, and a little of that will become matter. The part that does not split stays as it was: life energy. There will never be more of it or less. For now it lies evenly through all of space' : 'Inflation ends, and the raw power that drove it splits into hot energy, and a little of that will become matter. In this universe none is left over: there is no life energy', src: 'the written canon; reheating is standard cosmology' },
+    { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'inflation', icon: '🌱', big: true, text: life > 0 ? 'Inflation ends, and the raw power that drove it splits. Nearly all of it becomes hot energy, and a little of that will become matter. The part that does not split stays as it was: life power, the stuff that will one day make things live. There will never be more of it or less. For now it lies thin and even through all of space' : 'Inflation ends, and the raw power that drove it splits into hot energy, and a little of that will become matter. In this universe none is left over: there is no life power, and nothing in it will ever live', src: 'the written canon; reheating is standard cosmology' },
     { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: driven by the raw power, space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
     { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'manaspread', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
     { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
@@ -117,7 +117,7 @@ function record(NOW, sea, life) {
     { id: 'thindisc', t: ago(8.8e9), kind: 'caused', after: 'thickdisc', icon: '🌀', text: 'The Milky Way\'s thin disc, where the Sun will form, settles' },
     { id: 'accel', t: 7.64e9, open: true, icon: '🚀', big: true, text: 'Dark energy begins to win: the expansion of the universe stops slowing and starts to speed up' },
     { id: 'sun', t: ago(4.567e9), kind: 'caused', after: 'thindisc', cond: c => c.rhoStar >= c.sunNeeds, icon: '☀️', big: true, text: 'A cloud of gas and dust, enriched by earlier generations of stars, collapses. The Sun ignites', fx: (c, t) => { c.sun = { born: t }; } },
-    { id: 'managather', t: 2.0e8, kind: 'caused', after: 'manaspread', needs: ['firststars'], cond: has, icon: '✨', big: true, text: 'Life energy follows mass. As the first stars and galaxies form it gathers inside them: far thinner than at the beginning, but concentrated. Every star will have life energy at its heart', src: 'the written canon' },
+    { id: 'managather', t: 2.0e8, kind: 'caused', after: 'manaspread', needs: ['firststars'], cond: has, icon: '✨', big: true, text: 'Life power follows mass. Inside the first stars and galaxies it gathers so thickly that it changes: thick life power is mana, a power that can be drawn on and used. Every star will have mana at its heart. Between the stars the life power stays thin', src: 'the written canon' },
     { id: 'earth', t: ago(4.54e9), kind: 'caused', after: 'sun', icon: '🌍', big: true, text: 'The Earth has gathered from the dust and rock around the young Sun', fx: (c, t) => { c.earthBorn = t; c.callWorld = t; } },
     { id: 'lambda', t: 1.023e10, open: true, icon: '🌑', text: 'Dark energy now outweighs all the matter in the universe' },
     { id: 'today', t: NOW, kind: 'caused', after: 'planck', icon: '📍', big: true, text: 'Today: 13.79 billion years after the Big Bang. The glow of the Big Bang has cooled to 2.725 K. Everything after this line is projection, not record' },
@@ -222,11 +222,12 @@ function step(c) {
 function sunLAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born).L * (c.sunBoost || 1) : 0; }
 function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born) : null; }
 
-// LIFE ENERGY (rule 2). The raw power of the bang drove inflation. When inflation ended it split: nearly all of it
-// became hot energy, and a little of that became matter (this is real physics: reheating). The part that never
-// split is life energy. Its amount is fixed from then on. It lies everywhere, and it follows mass, so it is densest
-// where matter is densest.
-// how much of the universe's life energy has gathered into stars and worlds (0 = spread evenly, 1 = all in one place)
+// LIFE POWER AND MANA (rule 2). The raw power of the bang drove inflation. When inflation ended it split: nearly all
+// of it became hot energy, and a little of that became matter (this is real physics: reheating). The part that never
+// split is LIFE POWER: it is what makes living things. Its amount is fixed from then on. It lies everywhere, thin.
+// It follows mass, and where it gathers thickly (stars, the cores of worlds) it becomes MANA: power that can be
+// drawn on. Life power creates living beings; mana enhances and powers them.
+// how much of the universe's life power has thickened into mana (0 = all still thin, 1 = all of it)
 const manaGathered = c => !(c.life > 0) || c.g.fired.managather == null ? 0 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
 G.Universe = { SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

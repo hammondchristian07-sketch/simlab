@@ -24,7 +24,7 @@ const REACH = [[-3500, 500], [-1500, 900], [-500, 2200], [1000, 2600], [1500, 40
 // how many lands one government can run, by the same clock
 const SPAN = [[-3500, 3], [-500, 9], [1500, 12], [1900, 20]];
 const NEW = { NAM: 1, SAM: 1 };
-// LEY LINES: where the Earth's crust is thin and broken, life energy from the core reaches the surface. These are real
+// LEY LINES: where the Earth's crust is thin and broken, mana from the core reaches the surface. These are real
 // plate boundaries, rifts and hot spots [lat, lon]; a land's ley strength falls off with distance from the nearest.
 const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
@@ -43,7 +43,7 @@ function create(p, lands, seed, sea) {
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
 const stName = (A, s) => (s.lands.length >= 8 ? 'the empire' : s.lands.length >= 3 ? 'the kingdom' : 'the state') + ' centred on ' + landName(A.L[s.cap]);
-// a state's strength: its people, its order, its craft, and the life energy its lands can put in trained hands
+// a state's strength: its people, its order, its craft, and the mana its lands can put in trained hands
 const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest) * (1 + 2 * (A.L[i].mana || 0) * (1 + (A.L[i].school || 0))), 0) * s.tech;
 
 function note(p, y, icon, text, why, big) {
@@ -101,7 +101,7 @@ function council(p, y, dt, s, reach) {
   else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
   else if (pick.k === 'train') { for (const i of s.lands) L[i].school = Math.min(1, (L[i].school || 0) + 0.02 * dt); useSkill(r, 'mana', 0.1 * dt, y); }
 }
-const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, life energy ${Math.round(r.skills.mana)}` : '');
+const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, mana ${Math.round(r.skills.mana)}` : '');
 function take(A, s, l) { const o = l.state >= 0 ? A.states[l.state] : null; if (o) { o.lands = o.lands.filter(i => i !== l.i); if (!o.lands.length) o.alive = false; else if (o.cap === l.i) o.cap = o.lands.reduce((b, i) => A.L[i].pop > A.L[b].pop ? i : b, o.lands[0]); } l.state = s.id; s.lands.push(l.i); }
 
 function tick(p, y, dt) {
