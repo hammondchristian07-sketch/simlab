@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-04 02:46 UTC from commit 0ef77fe._
+_Generated 2026-12-04 03:01 UTC from commit 613c568._
 
 ## Universe
 
@@ -13,6 +13,7 @@ One step is one million years. Cycle 97: from the Big Bang to the moment the sto
 - **10^-43 s after the Big Bang** 💥 The eye opens. The same bang bursts again from a copy of the first moment: raw power again, inside the same skin, now thinner
 - **10^-33 s after the Big Bang** 🎈 Inflation: driven by the raw power, space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies
 - **10^-32 s after the Big Bang** 🌱 Inflation ends, and the raw power that drove it splits. Nearly all of it becomes hot energy, and a little of that will become matter. The part that does not split stays as it was: life power, the stuff that will one day make things live. There will never be more of it or less. For now it lies thin and even through all of space
+- **10^-30 s after the Big Bang** 👁️‍🗨️ The nine primordial gods come through the blink. They are knots of power, and a reset does not unmake them: Light and sun; Fire and forge; Death and endings; Time and order; Sky and weather; Earth and stone; Sea and water; Growth and life; Souls and making. They know the world has begun again. They do not know why
 - **10^-12 s after the Big Bang** ⚡ The electromagnetic and weak forces separate; particles gain mass from the Higgs field
 - **10^-5 s after the Big Bang** 🔵 Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives
 - **1.0 s after the Big Bang** 👻 Neutrinos stop interacting and stream freely, as they still do
