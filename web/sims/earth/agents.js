@@ -28,6 +28,7 @@ const NEW = { NAM: 1, SAM: 1 };
 // are up to 8% better). These are real
 // plate boundaries, rifts and hot spots [lat, lon]; a land's vein strength falls off with distance from the nearest.
 const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
+const PIT = 2000;      // how far the Deadland reaches from the pit, in km (the simulation's own number)
 const THIN = 0.006;      // chance of a thin spot in one land in one year, at full pressure (the simulation's own number)
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
@@ -35,12 +36,21 @@ const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a
 function create(p, lands, seed, sea) {
   const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r).map(l => ({ ...l, ley: Math.min(1, leyOf(l) * Math.min(1.5, p.W.k ?? 1)) }))
     .map((l, i) => ({ ...l, i, pop: 0, x: 1, stores: 0.3, crowd: 1, harvest: 1, unrest: 0, famine: 0, ruin: 0, ruinUntil: -1e9, state: -1, nb: [], lastFamine: -1e9 }));
+  // THE SCARS of the war in heaven (rule 10). Scars come back in the same places every cycle, so the first cycle's dice
+  // place them. Within PIT km of the pit the land is the Deadland: its veins are dry and it feeds few. Three old
+  // battlefields are dry too, less badly. (On this borrowed map the places are today's countries.)
+  let scars = null;
+  if (p.W.pit && L.length) { const d0 = G.Core.Dice(String(seed ?? 1)), at = k => L[Math.floor(d0.u('scar', k) * L.length)]; scars = { pit: at(0), fields: [at(1), at(2), at(3)] };
+    for (const l of L) { l.scar = km(l, scars.pit) < PIT ? 1 : scars.fields.some(f => km(l, f) < 600) ? 0.6 : 0; l.ley = +(l.ley * (1 - l.scar)).toFixed(3); } }
   for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
   for (const a of L) for (const j of a.nb) if (!L[j].nb.includes(a.i)) L[j].nb.push(a.i);
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
-  for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
+  // scarred land feeds few: it holds a smaller share of its region's people (three-tenths, in the Deadland)
+  const thin = l => 1 - 0.7 * (l.scar || 0);
+  for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l), 0), P = byR[r].reduce((s, l) => s + l.pop25 * thin(l), 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l) / A; l.wP = l.pop25 * thin(l) / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
-  return { dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
+  if (scars) p.g.note(p.y, '🕳️', `People inherit a scarred world. The pit lies in ${landName(scars.pit)}; for ${PIT.toLocaleString('en-US')} km around it is the Deadland, ${L.filter(l => l.scar === 1).length} lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in ${[...new Set(scars.fields.map(landName))].join(', ')}`, { kind: 'caused', big: true, why2: 'the war in heaven, long before people; scars return in the same places every cycle' });
+  return { scars, dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
 }
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
@@ -137,7 +147,7 @@ function tick(p, y, dt) {
       // THIN SPOTS: in a year, in a land, a spot may open to the layer below (more often on strong veins) or to the one
       // above. Which land and which year is for the dice; how often follows how hard the layers press.
       if (dt <= 1 && (p.W.thinDown || p.W.thinUp)) { const u = A.dice.u('thin', y * 200 + l.i), big = l.pop > 2e4 && l.pop > p.pop * 0.02;
-        if (u < THIN * p.W.thinDown * (0.5 + l.ley)) { const sw = 0.15 * A.dice.n('thinw', y * 200 + l.i); l.harvest = Math.max(0.2, l.harvest * (1 + sw)); A.thin.down++; A.thin.all++;
+        if (u < THIN * p.W.thinDown * (0.5 + l.ley) * (1 + 4 * (l.scar === 1 ? 1 : 0))) { const sw = 0.15 * A.dice.n('thinw', y * 200 + l.i); l.harvest = Math.max(0.2, l.harvest * (1 + sw)); A.thin.down++; A.thin.all++;
           if (big && Math.abs(sw) > 0.1 && y - (A.thin.told || -1e9) >= 150) { A.thin.told = y; note(p, y, '🌫️', `A thin spot opens in ${landName(l)}, and for a season the weather there obeys nothing: ${sw < 0 ? 'frost in summer, rain that will not stop' : 'a warm winter and a harvest nobody can explain'}. Then it closes. The harvest is ${Math.round(l.harvest * 100)}% of normal`, `the below presses on the mortal world (${Math.round(p.W.thinDown * 100)}% of its first strength); vein strength here ${l.ley.toFixed(2)}`); } }
         else if (u > 1 - THIN * p.W.thinUp) { l.harvest *= 1.03; chr(l).pride += 0.2; A.thin.up++; A.thin.all++;
           if (big && y - (A.thin.toldUp || -1e9) >= 150) { A.thin.toldUp = y; note(p, y, '🌟', `For some weeks a light with no source hangs over ${landName(l)}: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation`, `Ammaruun presses on the mortal world (${Math.round(p.W.thinUp * 100)}%)`); } } }
@@ -220,7 +230,7 @@ function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
   return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
-    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
+    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley, l.scar || 0]), log: A.log.slice(-60) };
 }
 G.Agents = { create, tick, reading, summary, STATEHOOD };
 })(typeof window !== 'undefined' ? window : self);
