@@ -34,16 +34,20 @@ const THIN = 0.006;      // chance of a thin spot in one land in one year, at fu
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
 
-function create(p, lands, seed, sea) {
-  const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5 })).filter(l => l.r).map(l => ({ ...l, ley: Math.min(1, leyOf(l) * Math.min(1.5, p.W.k ?? 1)) }))
+// Iveskaal's lands are several times the size of the countries the distances were tuned for, so between their centres
+// a kilometre counts for half: neighbours are still neighbours, and an army still reaches the land next door.
+const far = (a, b) => km(a, b) * (a.continent ? 0.5 : 1);
+function create(p, lands, seed, sea, races) {
+  const L = lands.map(c => ({ id: c.id, name: c.name, r: G.People.regionOfCountry(c), lat: c.lat, lon: c.lon, area: c.area || 1e5, pop25: c.pop || 1e5, continent: c.continent || null, vein0: c.vein })).filter(l => l.r).map(l => ({ ...l, ley: Math.min(1, (l.vein0 != null ? l.vein0 : leyOf(l)) * Math.min(1.5, p.W.k ?? 1)) }))
     .map((l, i) => ({ ...l, i, pop: 0, x: 1, stores: 0.3, crowd: 1, harvest: 1, unrest: 0, famine: 0, ruin: 0, ruinUntil: -1e9, state: -1, nb: [], lastFamine: -1e9 }));
   // THE SCARS of the war in heaven (rule 10). Scars come back in the same places every cycle, so the first cycle's dice
   // place them. Within PIT km of the pit the land is the Deadland: its veins are dry and it feeds few. Three old
   // battlefields are dry too, less badly. (On this borrowed map the places are today's countries.)
   let scars = null;
   if (p.W.pit && L.length) { const d0 = G.Core.Dice(String(seed ?? 1)), at = k => L[Math.floor(d0.u('scar', k) * L.length)]; scars = { pit: at(0), fields: [at(1), at(2), at(3)] };
-    for (const l of L) { l.scar = km(l, scars.pit) < PIT ? 1 : scars.fields.some(f => km(l, f) < 600) ? 0.6 : 0; l.ley = +(l.ley * (1 - l.scar)).toFixed(3); } }
-  for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
+    if (L[0].continent) { const live = L.filter(l => l.continent !== 'Deadland'); scars = { pit: L.find(l => l.name === 'the Glassfield') || L.find(l => l.continent === 'Deadland'), fields: [0, 1, 2].map(k => live[Math.floor(d0.u('scar', k + 1) * live.length)]) }; }
+    for (const l of L) { l.scar = (L[0].continent ? l.continent === 'Deadland' : km(l, scars.pit) < PIT) ? 1 : (L[0].continent ? scars.fields.includes(l) : scars.fields.some(f => km(l, f) < 600)) ? 0.6 : 0; l.ley = +(l.ley * (1 - l.scar)).toFixed(3); } }
+  for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [far(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
   for (const a of L) for (const j of a.nb) if (!L[j].nb.includes(a.i)) L[j].nb.push(a.i);
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
   // FOLK SPIRITS (rule 12): the spirits that fled the below. About a quarter of lands have a kindly one bound to them
@@ -54,11 +58,57 @@ function create(p, lands, seed, sea) {
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l), 0), P = byR[r].reduce((s, l) => s + l.pop25 * thin(l), 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l) / A; l.wP = l.pop25 * thin(l) / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
   if (p.W.folk) p.g.note(p.y, '🫧', `The folk spirits were here first. Of ${L.length} lands, ${L.filter(l => l.spirit === 'kind').length} have a kindly spirit bound to them, ${L.filter(l => l.spirit === 'trick').length} a trickster, and ${L.filter(l => l.spirit === 'aloof').length} one that takes no notice of people. The rest have only wanderers`, { kind: 'caused', why2: 'they fled up from the below when the hunger rotted it' });
-  if (scars) p.g.note(p.y, '🕳️', `People inherit a scarred world. The pit lies in ${landName(scars.pit)}; for ${PIT.toLocaleString('en-US')} km around it is the Deadland, ${L.filter(l => l.scar === 1).length} lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in ${[...new Set(scars.fields.map(landName))].join(', ')}`, { kind: 'caused', big: true, why2: 'the war in heaven, long before people; scars return in the same places every cycle' });
-  return { scars, dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
+  if (scars) p.g.note(p.y, '🕳️', `People inherit a scarred world. The pit lies in ${landName(scars.pit)}; around it is the Deadland, ${L.filter(l => l.scar === 1).length} lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in ${[...new Set(scars.fields.map(landName))].join(', ')}`, { kind: 'caused', big: true, why2: 'the war in heaven, long before people; scars return in the same places every cycle' });
+  const R = makeRaces(p, L, races, G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0));
+  return { races: R, scars, dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
 }
-const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
-const landName = l => 'what is now ' + l.name;
+// RACES (rule 14). People began as one kind, humans, in the Cradle. A group that settles a homeland and stays there
+// becomes a people of its own: a first people after about BRANCH years, sooner on strong veins (mana's small push), and
+// the dice say exactly when. A beast-born race wakes when near-minded beasts have lived beside people on a vein for about
+// WAKE years: minds wake where there are minds already, and where there is mana. The elder races were made by the gods
+// before the war in heaven and are few. A race can die out: of its own canon cause where that is built, or when a
+// famine, war or plague takes an eighth or more of its homeland at once.
+const BRANCH = 30000, WAKE = 22000;
+const LIFE = { 'the Shellkeepers': 2.2, 'the Rootborn': 6, 'the Stoneheld': 5, 'the Hourkeepers': 10, 'the Firstmade': 6, 'the Gilded': 3, 'the Emberkin': 3, 'the Windborn': 3, 'the Tidekin': 4, 'the Mousekin': 0.5, 'the Mothkin': 0.5, 'the Beekin': 0.5, 'the Antkin': 0.6, 'the Harekin': 0.7 };
+function makeRaces(p, L, races, dice) {
+  if (!races || !L.length || !L[0].continent) return null;
+  const byId = Object.fromEntries(L.map(l => [l.id, l])), list = races.map((r, i) => ({ ...r, i, land: r.home ? byId[r.home] : null, woke: null, gone: null, life: LIFE[r.name] || (r.kind === 'elder' ? 4 : r.kind === 'beast-born' ? 0.9 : 1), u: dice.u('race', i) }));
+  const R = { list, human: list.find(r => r.name === 'Humans'), byLand: {}, woken: 0, lost: 0 }; for (const r of list) if (r.land) (R.byLand[r.land.i] = R.byLand[r.land.i] || []).push(r);
+  for (const r of list) {
+    if (r.name === 'Humans') r.woke = p.y;
+    else if (r.kind === 'elder' && !r.lost) r.woke = p.y;
+    else if (r.name === 'the Lastwardens') { r.gone = p.y; r.why = 'made to guide the dead; they died out when their god was chained and death went wild'; }
+    else if (r.name === 'the Struck') { r.gone = p.y; r.why = 'the people of the land the weapon destroyed; nothing is left of it but the Struck Sea'; } }
+  const elder = list.filter(r => r.kind === 'elder' && r.woke != null);
+  p.g.note(p.y, '🧬', `Humans are not the first minds on Iveskaal. Before the war in heaven each god made a people of its own, and ${elder.length} of those elder peoples are still here, few and long-lived: ${elder.map(r => r.name).join(', ')}. The Lastwardens, made to guide the dead, died out when their god was chained`, { kind: 'caused', big: true, why2: 'the draft race list: the elder line' });
+  return R;
+}
+// the race that holds a land: the first awake, living race whose home it is; otherwise humans, if anyone lives there
+function domOf(A, l) { const R = A.races; if (!R) return null; const here = (R.byLand[l.i] || []).filter(r => r.woke != null && r.gone == null); return here.find(r => r.kind === 'first people' && r.name !== 'Humans') || here.find(r => r.kind === 'beast-born') || (l.pop > 0 ? R.human : null) || here.find(r => r.kind === 'elder') || null; }
+const lifeOf = (A, l) => { const d = domOf(A, l); return d ? d.life : 1; };
+// old grudges and old friendships between races (the dice set them once), and the scorn the beast-born meet
+function relOf(A, a, b) { if (!a || !b || a === b) return 0; const k = Math.min(a.i, b.i) * 1000 + Math.max(a.i, b.i); return A.dice.n('rel', k) - ((a.kind === 'beast-born') !== (b.kind === 'beast-born') ? 0.4 : 0); }
+const warBar = (A, from, to) => { if (!A.races) return 1.4; const v = relOf(A, domOf(A, from), domOf(A, to)); return v < -0.8 ? 1.25 : v > 0.8 ? 1.7 : 1.4; };
+function goneRace(p, y, r, why, big) { const A = p.agents; r.gone = y; r.why = why; A.races.lost++; p.g.note(y, '🥀', `${r.name[0].toUpperCase() + r.name.slice(1)} of ${r.homeName} are gone: ${why}`, { kind: 'emergent', big: big !== false, why2: `a ${r.kind} race, ${r.woke != null ? Math.round(y - r.woke).toLocaleString('en-US') + ' years old' : ''}` }); }
+function raceTick(p, y) {
+  const A = p.agents, R = A.races, g = p.g; if (!R) return;
+  for (const r of R.list) { if (r.gone != null) continue; const l = r.land;
+    if (r.woke == null) {
+      if (!l) { if (r.name === 'the Roadfolk' && g.fired.cities != null && y >= g.fired.cities + 500) { r.woke = y; R.woken++; g.note(y, '🧬', 'Traders, tinkers and players who have lived on the road for twenty generations no longer belong to any land: the Roadfolk', { kind: 'emergent', why2: 'five hundred years after the first cities gave the roads something to carry' }); } continue; }
+      if (!(l.pop > 0)) continue; if (l.since == null) l.since = y;
+      const beast = r.kind === 'beast-born', T = (beast ? WAKE : BRANCH) * (1.3 - Math.min(1, 2 * l.ley)) * (0.6 + 0.8 * r.u);
+      if (y - l.since >= T) { r.woke = y; R.woken++; const first = !R['told' + r.kind]; R['told' + r.kind] = true;
+        if (first || R.woken % 12 === 0) g.note(y, '🧬', beast ? `In ${l.name} a kind of beast that has lived beside people for ${Math.round(T / 1000)},000 years, on ground where mana rises, has woken to a mind of its own: ${r.name}. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them` + (first ? '. People will call such races beast-born, and mean it as an insult' : '') : `The people of ${l.name} have lived apart there for ${Math.round(T / 1000)},000 years, and are no longer quite human: ${r.name}` + (first ? '. They are the first people to branch from the human root. There will be dozens' : ''), { kind: 'emergent', big: first, why2: `${beast ? 'minds wake where there are minds already and where there is mana' : 'a people that stays in one homeland becomes its own'}; vein strength there ${l.ley.toFixed(2)}; ${R.woken} races have arisen so far` }); }
+    } else if (r.lost) {
+      // the canon's own endings, where their cause is already in the simulation
+      if (r.name === 'the Founders' && g.fired.cities != null && y >= g.fired.cities + 300) goneRace(p, y, r, 'they raised the first city, and three hundred years later its streets stand empty. Nobody knows where they went');
+      if (r.name === 'the Crystal-eaten' && g.fired.engines != null && y >= g.fired.engines + 150) goneRace(p, y, r, 'a mining people, they dug crystal for the engines until crystal sickness took every one of them. Their last tunnels are sealed');
+    } }
+}
+// a great dying in a homeland can end a small race for good (never humans, who are everywhere)
+function raceLoss(p, y, l, depth) { const A = p.agents, R = A.races; if (!R) return; for (const r of R.byLand[l.i] || []) if (r.woke != null && r.gone == null && r.name !== 'Humans' && A.dice.u('raceloss', y * 200 + r.i) < depth * (r.kind === 'elder' ? 0.6 : 0.3)) goneRace(p, y, r, `the dying in ${l.name} took about ${Math.round(depth * 100)}% of everyone there, and they were too few to come back from it`); }
+const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = far(a, b));
+const landName = l => l.continent ? l.name : 'what is now ' + l.name;
 const stName = (A, s) => (s.lands.length >= 8 ? 'the empire' : s.lands.length >= 3 ? 'the kingdom' : 'the state') + ' centred on ' + landName(A.L[s.cap]);
 // a state's strength: its people, its order, its craft, and the mana its lands can put in trained hands
 const strength = (A, s) => s.lands.reduce((t, i) => t + A.L[i].pop * (1 - A.L[i].unrest) * (1 + 2 * (A.L[i].mana || 0) * (1 + (A.L[i].school || 0))), 0) * s.tech;
@@ -71,7 +121,7 @@ function note(p, y, icon, text, why, big) {
 // people lost in one land: counted only once history is the agents' to make
 // WILD DEATH (rule 11): with no god ruling it, the same famine, war or plague kills unevenly: from four-tenths to a
 // little over twice what it should, mostly near what it should. Which way is for the dice.
-function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; l.lastDeath = y;
+function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; l.lastDeath = y; if (depth >= 0.12) raceLoss(p, y, l, depth);
   if (p.W.wildDeath) depth = Math.min(0.9, depth * Math.max(0.4, Math.min(2.2, Math.exp(0.35 * A.dice.n('uneven', y * 200 + l.i))))); const share = Math.min(1, l.pop / R.pop); G.People.shock(p, y, { [l.r]: Math.min(0.9, depth * share) }, onset, rec); return depth * l.pop; }
 // ---- CHARACTER ------------------------------------------------------------------------------------------
 // A land has a character, made by what has happened to it: hardship (famines), pride (wars won), grievance (times
@@ -102,7 +152,7 @@ function council(p, y, dt, s, reach) {
   // a life: age, the slow drift back to one's usual nerve, skills fading when unused, and death
   r.age += dt; r.nerve += (r.nerve0 - r.nerve) * Math.min(1, 0.12 * dt); for (const k in r.skills) if (r.skills[k] > 1 && y - (r.used[k] ?? r.since) > 15) r.skills[k] = Math.max(1, r.skills[k] - 0.03 * dt);
   t.stubborn = cl(t.stubborn + 0.02 * dt); useSkill(r, 'rule', 0.03 * dt, y);
-  if (r.age >= 50 + r.span + r.skills.rule * 1.5 + Math.max(0, p.lifeExp - 30) * 0.5 + r.skills.mana) { const old = r, big = dt <= 1 && s.lands.length >= 8; s.ruler = newRuler(A, cap, old);
+  if (r.age >= (50 + r.span) * lifeOf(A, cap) + r.skills.rule * 1.5 + Math.max(0, p.lifeExp - 30) * 0.5 + r.skills.mana) { const old = r, big = dt <= 1 && s.lands.length >= 8; s.ruler = newRuler(A, cap, old);
     if (cap.unrest > 0.4) { cap.unrest = Math.min(1, cap.unrest + 0.25); if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies after ${Math.round(y - old.since)} years. The succession is fought over before ${title(s, s.ruler)} holds the capital`, `unrest in the capital ${Math.round(cap.unrest * 100)}% at the death`); }
     else if (big) note(p, y, '👑', `${title(s, old)} of ${stName(A, s)} dies at ${Math.round(old.age)}, after ${Math.round(y - old.since)} years. ${title(s, s.ruler)} succeeds: ${sheetLine(s.ruler)}`, 'made by the land\'s character and by the ruler before');
     return council(p, y, 0, s, reach); }
@@ -134,6 +184,7 @@ function tick(p, y, dt) {
   const peace = g.fired.nuclear != null;                                                     // conquest no longer pays between armed states
   const industrial = g.fired.industrial != null;
   A.thin.up = 0; A.thin.down = 0;
+  raceTick(p, y);
   // THE LAST TITANS sleep in the deep trenches. About once in a generation one comes up. Usually it is only seen.
   // Sometimes a ship does not come home, and now and then a coast is flooded. When and where is for the dice.
   if (dt <= 1 && p.W.titansLeft && A.dice.u('titan', y) < 1 / 30) { A.titanSeen = (A.titanSeen || 0) + 1;
@@ -210,7 +261,7 @@ function tick(p, y, dt) {
     let best = null;
     for (const i of a.lands) for (const j of L[i].nb) { const l = L[j]; if (l.state === a.id || l.state < 0 || l.pop <= 0 || D(A, c, l) > reach || y - (l.freeSince ?? -1e9) < 40 || y - (l.takenAt ?? -1e9) < 10) continue;
       // the attacker's strength fades with distance from its capital
-      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * (1 + a.ruler.skills.war * 0.04) * (1 + 0.1 * A.dice.n('battle', y * 200 + a.id)) * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= 1.4)) continue;
+      const b = A.states[l.state]; if (b.ally === a.id) continue; const def = b.S + (b.ally >= 0 ? A.states[b.ally].S : 0), ratio = a.S * (1 + a.ruler.skills.war * 0.04) * (1 + 0.1 * A.dice.n('battle', y * 200 + a.id)) * Math.exp(-1.5 * D(A, c, l) / reach) / Math.max(1, def); if (!(ratio >= warBar(A, c, l))) continue;
       if (peace && b.tech > 3) continue;
       const motive = 2 * hungry + l.unrest * 0.8 + (ratio > 3 ? 0.35 : 0) + (l.crowd < 0.85 ? 0.2 : 0); if (motive < 0.3) continue;
       const score = motive * Math.min(ratio, 5); if (!best || score > best.score) best = { l, b, ratio, motive, score, hungry }; }
@@ -242,9 +293,9 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, risen: A.risen || 0, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
-    top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
-    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley, l.scar || 0]), log: A.log.slice(-60) };
+  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, races: A.races ? { awake: A.races.list.filter(r => r.woke != null && r.gone == null).length, gone: A.races.list.filter(r => r.gone != null).length, asleep: A.races.list.filter(r => r.woke == null && r.gone == null).length, list: A.races.list.map(r => [r.name, r.kind, r.homeName, r.gone != null ? 'gone' : r.woke != null ? 'living' : 'not yet', r.why || '']) } : null, risen: A.risen || 0, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
+    top: alive.map(s => ({ race: A.races && domOf(A, A.L[s.cap]) ? domOf(A, A.L[s.cap]).name : '', ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
+    lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley, l.scar || 0, A.races ? ({ 'first people': 2, 'beast-born': 3, elder: 4 }[(domOf(A, l) || {}).kind] || 0) - (domOf(A, l) && domOf(A, l).name === 'Humans' ? 1 : 0) : 0]), log: A.log.slice(-60) };
 }
 G.Agents = { create, tick, reading, summary, STATEHOOD };
 })(typeof window !== 'undefined' ? window : self);

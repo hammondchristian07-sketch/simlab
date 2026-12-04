@@ -17,13 +17,97 @@
 const { Graph, interp, dip } = G.Core;
 const START = -297975, TODAY = 2025;                 // 300,000 years before 2025
 
+// PEOPLE ON IVESKAAL (rule 14). The ten regions keep the Earth's measured record as the data they run on, but they are
+// Iveskaal's continents now, and each event is told as Iveskaal's own.
+const IVP = {
+ "start": "A few tens of thousands of humans live in the Cradle, hunting and gathering, with fire, stone tools and speech",
+ "ooa": "A small group leaves the south of the Cradle for its northern shore. Most people outside the Cradle will descend from them",
+ "sas": "People follow the coasts of the Gold Sea into the White Reach",
+ "sea": "People reach the nearer isles of the Stormreach",
+ "sahul": "People cross open sea to the outer isles of the Stormreach: the first long voyages",
+ "art": "The oldest known pictures of beasts and people are painted in caves in the Stormreach",
+ "eas": "People settle the Emberlands",
+ "eur": "People enter the Heartland",
+ "cas": "People are living on the rim of the Deadland, the only part of it that feeds anyone",
+ "nam": "With the seas low, a bridge of land and ice joins the far north to the Greatwood. People cross the Deep on foot",
+ "sam": "People have reached the far south of the Greatwood",
+ "holocene": "The ice age ends. The climate becomes warm and, unusually, steady",
+ "farm-mea": "Farming: in the river country of the First Cities people begin to grow grain and to herd. Villages become permanent",
+ "farm-eas": "Farming begins independently in the Emberlands, on the Wallow Plains and the Gold Mouths",
+ "farm-sas": "Farming villages along the Pilgrim river in the White Reach",
+ "farm-eur": "Farmers from the Cradle spread into the Heartland, bringing their crops and animals",
+ "farm-sam": "Farming begins independently in the clearings of the Greatwood",
+ "farm-nam": "Farming begins independently on the northern edges of the Greatwood",
+ "farm-oce": "Farming begins independently on the outer isles of the Stormreach",
+ "farm-cas": "Herding reaches the Springring, on the living rim of the Deadland",
+ "farm-afr": "Farming begins independently in the south of the Cradle, and spreads across it",
+ "farm-sea": "Farming spreads through the Stormreach, by boat from isle to isle",
+ "c42": "A drought lasting generations strikes from the Cradle to the White Reach. Old kingdoms fall",
+ "c12": "The coasts of the Gold Sea turn drier for more than a century",
+ "c536": "A great eruption veils the sun for a year and a half; a second follows. The coldest decade in two thousand years, and harvests fail across the north",
+ "c1257": "A volcano in the Smoking Isles erupts, among the largest eruptions people have seen. Cold summers follow everywhere",
+ "c1315": "Three years of rain rot the crops of the Heartland: a great famine, in which perhaps one person in ten dies",
+ "c1600": "A long cold: short summers, failed harvests and frozen rivers across the north for two generations",
+ "c1783": "A fissure on the north coast of the Heartland pours out lava and poison gas for eight months; harvests fail across the continent",
+ "c1815": "The largest eruption in memory, in the Stormreach. The next year has no summer",
+ "c1876": "Three years of drought from the White Reach and the Emberlands to the Greatwood. Tens of millions starve",
+ "cities": "The first cities rise in the Cradle: tens of thousands of people in one place, with temples, rulers, taxes and crafts",
+ "writing": "Writing is invented in the First Cities, to keep accounts. History begins",
+ "indus": "Planned cities with drains and standard weights rise along the Pilgrim river",
+ "pyramid": "The greatest tomb in the Cradle is completed",
+ "shang": "Bronze-working kingdoms on the Wallow Plains, and the first writing of the Emberlands",
+ "iron": "Iron-working spreads from the Cradle. Tools and weapons become cheap",
+ "bronzecollapse": "Within a few decades the bronze kingdoms of the Gold Sea fall: drought, earthquakes, raids and broken trade",
+ "olmec": "The first cities of the Greatwood",
+ "alphabet": "A script of two dozen letters that anyone can learn spreads along the Gold Sea",
+ "axial": "Within a few centuries, in separate lands, teachers arise whose words will be remembered for thousands of years",
+ "qin": "The Emberlands are united under one ruler",
+ "rome": "One empire rules all the coasts of the Gold Sea. It and the empire of the Emberlands each hold about 60 million people",
+ "jesus": "A teacher in the Cradle is put to death. The faith of his followers spreads across the Gold Sea",
+ "paper": "Paper-making is recorded in the Emberlands",
+ "antonine": "A plague kills millions in the Gold Sea empire",
+ "romefall": "The western half of the Gold Sea empire ends",
+ "justinian": "Plague kills tens of millions around the Gold Sea",
+ "muhammad": "A prophet founds a new community of the faithful in the Cradle. Within a century it reaches from the Heartland to the White Reach",
+ "anlushan": "A rebellion tears the empire of the Emberlands apart; millions die of war and famine",
+ "gunpowder": "Black powder is discovered by alchemists in the Emberlands; printing from carved blocks is already in use",
+ "mongols": "Riders from the rim of the Deadland conquer from the Emberlands to the Heartland. Perhaps 40 million die",
+ "blackdeath": "A plague kills between a third and a half of the Heartland and the north of the Cradle within six years",
+ "press": "Printing with movable metal type. Books become cheap and ideas travel fast",
+ "columbus": "Ships from the Heartland cross the Deep and reach the Greatwood. Sickness and conquest kill most of its peoples; new crops go the other way and feed millions",
+ "science": "Nature begins to be tested by experiment: the sun is put at the centre of the sky, and the paths of the two moons are measured",
+ "thirty": "Thirty years of war: about 8 million die in the middle of the Heartland",
+ "mingqing": "Famine, rebellion and conquest end a dynasty in the Emberlands; perhaps 25 million die",
+ "industrial": "Engines that burn coal begin to drive machines, first in the Heartland. Incomes, flat for millennia, begin to climb, and carbon dioxide begins to build up in the air",
+ "vaccine": "The first protection against a plague, by a deliberate mild dose of it",
+ "rail": "The first public steam railway",
+ "taiping": "A rebellion in the Emberlands: 20 to 30 million dead, the bloodiest civil war known",
+ "germ": "It is shown that diseases are caused by living things too small to see. Clean water and sewers follow, and death rates begin a long fall",
+ "electric": "Electric light and power; within a decade, engines small enough to drive a carriage",
+ "flight": "The first powered flight",
+ "haber": "Fertiliser is made from the air itself. It will grow the food of about half of all people",
+ "ww1": "A war across the Heartland and beyond: about 20 million dead",
+ "flu": "A sickness kills about 50 million people, some 2.5% of everyone alive, in two years",
+ "antibiotics": "Medicines that kill infection are discovered, and are in wide use within twenty years",
+ "ww2": "A second great war: 70 to 85 million dead, the deadliest ever fought",
+ "nuclear": "Weapons are built that could destroy every city there is",
+ "computer": "The first general-purpose calculating engines",
+ "chinafamine": "A great famine in the Emberlands: 15 to 45 million deaths",
+ "green": "New high-yield grains, with fertiliser and irrigation, more than double harvests",
+ "moon": "People walk on Maaren, the larger moon",
+ "smallpox": "The oldest plague of all is declared wiped out",
+ "web": "A net of talking engines joins every land",
+ "covid": "A new sickness circles the world: about 20 to 27 million deaths. A protection is made within a year",
+ "ai": "Engines that write and reason in ordinary speech come into everyday use"
+};
 const REGIONS = [
-  { id: 'AFR', name: 'Africa south of the Sahara', color: '#e0a23a' }, { id: 'MEA', name: 'Middle East and North Africa', color: '#d9d06a' },
-  { id: 'EUR', name: 'Europe', color: '#6f9be8' }, { id: 'CAS', name: 'Central Asia', color: '#b08ad6' }, { id: 'SAS', name: 'South Asia', color: '#e8845c' },
-  { id: 'EAS', name: 'East Asia', color: '#e25c6a' }, { id: 'SEA', name: 'South-East Asia', color: '#4fc0a8' }, { id: 'OCE', name: 'Australia and the Pacific', color: '#58b6dd' },
-  { id: 'NAM', name: 'North and Central America', color: '#8fc45a' }, { id: 'SAM', name: 'South America', color: '#3f9f5f' }];
+  { id: 'AFR', name: 'the southern Cradle', earth: 'Africa south of the Sahara', color: '#e0a23a' }, { id: 'MEA', name: 'the northern Cradle', earth: 'Middle East and North Africa', color: '#d9d06a' },
+  { id: 'EUR', name: 'the Heartland', earth: 'Europe', color: '#6f9be8' }, { id: 'CAS', name: 'the Deadland', earth: 'Central Asia', color: '#b08ad6' }, { id: 'SAS', name: 'the White Reach', earth: 'South Asia', color: '#e8845c' },
+  { id: 'EAS', name: 'the Emberlands', earth: 'East Asia', color: '#e25c6a' }, { id: 'SEA', name: 'the Stormreach', earth: 'South-East Asia', color: '#4fc0a8' }, { id: 'OCE', name: 'the outer Stormreach', earth: 'Australia and the Pacific', color: '#58b6dd' },
+  { id: 'NAM', name: 'the northern Greatwood', earth: 'North and Central America', color: '#8fc45a' }, { id: 'SAM', name: 'the southern Greatwood', earth: 'South America', color: '#3f9f5f' }];
 const RID = REGIONS.map(r => r.id), OLD = ['AFR', 'MEA', 'EUR', 'CAS', 'SAS', 'EAS', 'SEA'];
 function regionOfCountry(c) {
+  if (c.r) return c.r;      // Iveskaal's lands say which region's record they follow
   const s = c.sub || '', r = c.region || '';
   if (s === 'Northern Africa' || s === 'Western Asia') return 'MEA'; if (r === 'Africa') return 'AFR'; if (r === 'Europe') return 'EUR';
   if (s === 'Central Asia') return 'CAS'; if (s === 'Southern Asia') return 'SAS'; if (s === 'Eastern Asia') return 'EAS'; if (s === 'South-Eastern Asia') return 'SEA';
@@ -168,6 +252,8 @@ function create(W, o) {
   p.label = y => fmtYear(p, y);
   for (const r of REGIONS) p.regions[r.id] = { id: r.id, name: r.name, pop: 0, settled: r.id === 'AFR', farming: false, clock: START, anchors: [[START, START]] };
   const defs = REC.map(d => ({ ...d, t: d.y }));
+  // on Iveskaal the record is told as Iveskaal's own (the measured figures underneath are still the Earth's)
+  if (W.chosen) for (const d of defs) if (IVP[d.id]) d.text = IVP[d.id];
   p.g = Graph(p, defs, { name: 'people', prevent: o.prevent, start: START, rate: s => s.rate });
   for (const r of RID) Object.assign(p.regions[r], { ley: 0.3, blood: 0, mana: null, mages: 0 });
   p.manaShare = 0; p.manaPower = 0;
@@ -186,7 +272,7 @@ function create(W, o) {
   p.nextClock = r => { const l = clockDefs[r]; while (l.length && g.fired[l[0].id] != null) l.shift(); return l[0]; };
   if (o.parentDiv) g.diverge(Math.max(START, p.yearOf(o.parentDiv.at)), 'the World differs: ' + o.parentDiv.cause);
   if (Math.abs(p.shift) > 0.5) g.diverge(START, 'people appeared at a different time');
-  if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands, o.seed, o.sea);
+  if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands, o.seed, o.sea, o.races);
   g.fire('start', START);
   if (W.soulsMade) { const old = o.souls || (o.sea && o.sea.cycle > 1 ? { hist: soulSettled(SOUL.POOL, 0.3, SOUL.LOST), total: SOUL.POOL } : null);
     p.souls = { hist: old ? old.hist.slice() : new Array(SOUL.NB).fill(0), total: old ? old.total : 0, made: 0, lostAll: 0, lostYear: 0, mean: 0 };
@@ -300,12 +386,12 @@ function step(p) {
     const h = W.hazards[p.seenHaz++], hy = p.yearOf(h.t); if (hy < START) continue;
     if (h.type === 'supervolcano') { shock(p, hy, ALL(Math.min(0.5, 0.025 * h.size * h.size)), 5, 300); if (h.name) g.note(hy, '🌋', 'The Toba super-eruption darkens the skies for years. How hard it hit people is debated; they came through it', { kind: 'chance', id: 'toba' }); else g.note(hy, '🌋', 'A super-eruption: ash covers a subcontinent, and summers fail around the world for several years', { kind: 'chance', big: true }); }
     else if (h.type === 'heat') { shock(p, hy, ALL(0.9), 1e6, 1e8); g.note(hy, '🏜️', 'On the new supercontinent most of the land is too hot for mammals, people among them. The survivors keep to the coasts and the poles', { kind: 'caused', big: true }); }
-    else if (h.type === 'impact') { if (h.size >= 10) end(p, hy, `An asteroid ${Math.round(h.size)} km across strikes the Earth. No harvest grows for years, and people do not survive it`); else { shock(p, hy, ALL(0.75), 3, 1000); g.note(hy, '☄️', `An asteroid ${Math.round(h.size)} km across strikes the Earth. Harvests fail worldwide for years and most people starve`, { kind: 'chance', big: true }); } }
+    else if (h.type === 'impact') { if (h.size >= 10) end(p, hy, `An asteroid ${Math.round(h.size)} km across strikes the world. No harvest grows for years, and people do not survive it`); else { shock(p, hy, ALL(0.75), 3, 1000); g.note(hy, '☄️', `An asteroid ${Math.round(h.size)} km across strikes the world. Harvests fail worldwide for years and most people starve`, { kind: 'chance', big: true }); } }
     else if (h.type === 'eruptions' && h.size >= 0.3) { shock(p, hy, ALL(Math.min(0.9, h.size)), 20000, 100000); g.note(hy, '🌋', 'Vast, long-lasting eruptions begin to poison the air and the seas', { kind: 'chance', big: true }); }
   }
   if (!p.alive) return;
-  if (W.g.fired.c3 != null && p.tOf(y1) >= W.g.fired.c3) return end(p, y1, 'With too little carbon dioxide left for crops or forests, the Earth can no longer feed people');
-  if (W.sterile || W.ended || (W.t > W.NOW && W.O2 < 10)) return end(p, y1, 'The Earth can no longer support people');
+  if (W.g.fired.c3 != null && p.tOf(y1) >= W.g.fired.c3) return end(p, y1, 'With too little carbon dioxide left for crops or forests, the world can no longer feed people');
+  if (W.sterile || W.ended || (W.t > W.NOW && W.O2 < 10)) return end(p, y1, 'The world can no longer support people');
   state(p);
   if (g.fired.holocene == null && p.natural >= -1 && y1 > -20000 + 0 && p.sawIce) g.fire('holocene', y1);
   if (p.natural < -3) p.sawIce = true;

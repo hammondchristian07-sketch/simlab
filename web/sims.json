@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "shell": {
     "latest": 2,
     "download": "https://github.com/hammondchristian07-sketch/simlab/releases/latest/download/SimLab.apk",
@@ -8,8 +8,8 @@
   "sims": [
     {
       "id": "earth",
-      "title": "Earth",
-      "description": "The real universe, the real Earth and real human history, as three linked simulations built from measured data. Left alone it replays what happened; change one thing and history branches.",
+      "title": "Iveskaal",
+      "description": "A universe that is a bubble in a dark sea, the world its gods chose and shaped, and the peoples who live on it: three linked simulations, built rule by rule from the written canon on top of real physics. Every event has a cause.",
       "icon": "🌍",
       "color": "#16324a",
       "added": "2026-12-02"

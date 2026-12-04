@@ -49,7 +49,13 @@ skin at the reset. World events `hunger` (dice-dated, sooner through a thin skin
 bad harvests. **Souls** (rule 13): World event `soulsmade`; in `people.js`
 `p.souls` holds a histogram of soul ages (bands of 25 lives): each death advances a soul by 1 life (+ up to 1 for a
 hard life) and loses `SOUL.LOST` of them to the sea, replaced by new souls. The engine carries the pool across
-resets (`E.souls`); a run starting after cycle 1 begins from the settled distribution. **Wild death** (rule 11): after `castdown`, `w.wildDeath` makes every death toll
+resets (`E.souls`); a run starting after cycle 1 begins from the settled distribution. **Lands and races** (rule 14): `data/iveskaal.json`
+(built by `tools/iveskaal/make_map.py`) replaces the real map: 60 homelands on seven continents and 101 races from
+the draft race list (approved for use 2026-12-04). Each land names the template region (`r`) whose Earth record it
+follows; `people.js` retells every event (`IVP`). In `agents.js` first peoples branch `BRANCH` years after a
+homeland is settled, beast-born wake after `WAKE` years, elder races exist from the start; `relOf` sets grudges
+and friendships (war bar 1.25 / 1.4 / 1.7), `LIFE` sets lifespans, `raceLoss` ends small races in a great dying.
+**Wild death** (rule 11): after `castdown`, `w.wildDeath` makes every death toll
 uneven (`loss()` × e^(0.35·n), 0.4–2.2), widens rulers' lifespans, and rolls risings of the dead per land per year
 (`RISE`, ×5 in the Deadland, ×12 for three years after mass death). Trace note, and `agents.js` rolls a sighting about once in 30 years, one in
 twelve a flooded coast. Recovery after a die-off is 20% quicker once Growth and Life tends life. Vein strength scales too, where k = the
@@ -64,8 +70,9 @@ events `below` (forms by itself over the pooled mana), `spirits`, `ammaruun` (bu
 discovery is emergent. Mana and fuel exist side by side.
 History therefore differs from the real record from the start.
 
-`web/sims/earth/` — the real universe, the real Earth and real human history, as three linked simulations
-built from measured data. There is no invented content and there are no gameplay rules.
+`web/sims/earth/` (titled **Iveskaal** in the app) — three linked simulations that started as the real universe,
+Earth and human history and are being rebuilt, rule by rule, toward the world of the vault's written canon
+(*Reborn King*). Rules 1–14 are in; see the rule notes below.
 
 - **Universe** (`universe.js`): one step is 1 million years. Big Bang onward (Planck 2018 cosmology,
   Madau–Dickinson star formation, the Sun's life). When the Earth forms it starts the World.
