@@ -140,7 +140,10 @@ const REC = [
   { id: 'visitor', ma: 300, kind: 'caused', after: 'beasts', cond: w => G.Universe.others(w.U, w.t).farers >= 1 && G.Universe.godsAt(w.U, w.t) > 0, name: 'The Visitor', icon: '🛸', big: true, text: 'A lone traveller from another world lands on the Earth. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods', src: 'the written canon' },
   { id: 'strange1', ma: 536, open: true, after: 'cambrian', icon: '🧬', big: true, text: w => `Near the veins, where mana seeps into water and soil, one line of animals has changed faster than its kin and become something the rest of the world has no match for: ${ODD[Math.floor(w.dice.u('odd', 0) * ODD.length)]}. Away from the veins, life goes on at its own slow pace`, src: 'the written canon; the creature is the simulation\'s own' },
   { id: 'strange100', ma: 525, open: true, after: 'strange1', icon: '🧬', text: w => `A hundred strange lines now live along the veins, among them ${ODD[(Math.floor(w.dice.u('odd', 0) * ODD.length) + 1 + Math.floor(w.dice.u('odd', 1) * (ODD.length - 1))) % ODD.length]}. Everywhere else the beasts are the familiar kinds`, src: 'the written canon; the creature is the simulation\'s own' },
-  { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', cond: w => w.core > 0, icon: '🐉', big: true, text: 'Along the veins, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts', src: 'the written canon' },
+  { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', cond: w => w.core > 0, icon: '🐉', big: true, text: 'Some animals live on the veins: they drink at the glowing springs and swallow crystal with their food. Over the generations the core that every living thing carries grows strong in them, strong enough to use. These are the first cored beasts. Some become cunning; some only become stronger', src: 'the written canon', fx: w => { w.titans = TITAN.SEED; } },
+  { id: 'titans', ma: 380, open: true, after: 'beasts', icon: '🦣', big: true, text: w => `One line of cored beasts has fed on the richest veins for ${Math.round((w.t - w.g.fired.beasts) / MY)} million years and grown past any natural size: the titans. Nothing hunts them. Every other beast gives way. The age of titans begins`, src: 'the written canon' },
+  { id: 'titansfall', ma: 120, open: true, after: 'titans', icon: '🦴', big: true, text: w => `The veins carry ${Math.round(w.vein / w.core * 100)}% of their first flow, and the titans have eaten much of the difference themselves. A giant needs more mana than the land now gives. No one strikes them down: they starve, each generation smaller and fewer than the last. The age of titans is over, ${Math.round((w.t - w.g.fired.titans) / MY)} million years after it began`, src: 'the written canon' },
+  { id: 'titansdeep', ma: 60, open: true, after: 'titansfall', icon: '🌊', big: true, text: 'The last titans have gone down into the deepest trenches of the sea, where the crust is thinnest and the veins still run rich. A few will outlast everything else of their kind: old, wary, and cunning without being people', src: 'the written canon', fx: w => { w.titansLeft = true; } },
   { id: 'tetrapods', ma: 375, kind: 'caused', after: 'jaws', needs: ['landplants'], icon: '🦎', big: true, text: 'Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals' },
   { id: 'devonian', ma: 372, kind: 'chance', name: 'Late Devonian extinction', needs: ['forests'], icon: '💀', big: true, text: 'The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die', fx: (w, t) => w.strike(t, { sev: 0.75, name: 'the Late Devonian crisis', real: true }) },
   { id: 'pangaea', ma: 335, kind: 'caused', after: 'gondwana', icon: '🗺️', big: true, text: 'All the continents collide into one: Pangaea' },
@@ -190,6 +193,14 @@ const CORE0 = 0.5, NEAR = 0.1, evolveOf = k => 1 + NEAR * 0.5 * k, hardyOf = k =
 // the canon amount of mana and life at its richest there are about STRANGE of them; the number follows the veins and
 // the richness of life, about 20 million years behind (a line takes that long to arise or die out).
 const STRANGE = 400, STRANGE_LAG = 20e6;
+// THE BEAST AGES (rule 9). Titans are cored giants. Their numbers (0 to about 1, where 1 is the land full of them)
+// grow as any animal's do, up to what the veins can feed: nothing below FLOOR of the canon flow feeds a giant at all,
+// and a full land needs FLOOR + SPAN. But they feed on the veins, and what they eat is locked away in bone and
+// crystal (EAT, share of canon flow per million years with the land full). So they thin the veins they live on,
+// the land can feed fewer, and in the end it can feed none. A great dying kills half as large a share of them as of
+// other animals. A few always hold on in the deep trenches (DEEP).
+// Once they have been many and are few (under FEW), giants are too thinly spread to find each other, and the rest go quickly.
+const TITAN = { SEED: 0.01, GROW: 1 / 5e6, FLOOR: 0.35, SPAN: 0.25, EAT: 0.0012, DEEP: 0.01, FEW: 0.2 };
 const ODD = ['fish that carry their own light through the vein-warmed trenches', 'a grazer with six legs, the middle pair for digging at crystal', 'reef-builders whose shells are half stone and half glass', 'a flier that never lands, feeding on the glow over the springs', 'ferns that grow toward a vein instead of toward the sun', 'a hunter with no eyes that finds its prey by the mana in it', 'worms as long as rivers, threading the warm rock'];
 const GEO = new Set(['below', 'spirits', 'ammaruun', 'thin', 'chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
 const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it rises through veins in the rock, hardening slowly into crystal as it goes, so the veins thin with time; every living thing has a core; near the veins life changes faster and stranger and is hardier, a small push on life as a whole';
@@ -197,7 +208,7 @@ const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on 
 
 function create(U, bornT, o) {
   o = o || {};
-  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, strange: 0, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
+  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, strange: 0, titans: 0, titanPeak: 0, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
   // the Earth forms when the Universe says so; if that is not when it really did, the whole record is shifted with it
   w.shift = bornT - (NOW - 4540 * MY);
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
@@ -219,6 +230,7 @@ function create(U, bornT, o) {
 // a mass-extinction-sized blow, from whatever cause
 function strike(w, t, e) {
   const g = w.g, animals = g.fired.cambrian != null;
+  if (w.titans > TITAN.DEEP) w.titans = Math.max(TITAN.DEEP, w.titans * (1 - 0.5 * e.sev));
   // Growth and Life tends what lives: where that god has taken up the work, life recovers a fifth sooner
   w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * w.hardy, rec: (4 + 8 * e.sev) * MY * (g.fired.shape_growth != null ? 0.8 : 1) });
   if (!animals) return;
@@ -270,6 +282,14 @@ function step(w) {
   for (const d of g.defs) if (d.bio && g.fired[d.id] != null && -d.ma > w.lifeClock) w.lifeClock = -d.ma;
   w.t = t1; w.step++;
   if (g.fired.leylines != null && w.vein > 0) { const h = w.vein * (1 - Math.exp(-STEP / VEIN_TAU)); w.vein -= h; w.crystal += h; w.k = Math.round(w.vein / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k); if (w.crystal >= 0.01 && g.fired.crystal == null) g.fire('crystal', t1); }
+  if (w.titans > 0 && !w.sterile) { const x = w.vein / CORE0, K = Math.max(0, (x - TITAN.FLOOR) / TITAN.SPAN), T = w.titans;
+    w.titans = Math.max(TITAN.DEEP, K > 0 && !(w.titanPeak >= 0.5 && T < TITAN.FEW) ? T + TITAN.GROW * STEP * T * (1 - T / K) : T * Math.exp(-TITAN.GROW * STEP));
+    const ate = Math.min(w.vein, TITAN.EAT * CORE0 * w.titans * STEP / MY); w.vein -= ate; w.crystal += ate;
+    w.titanPeak = Math.max(w.titanPeak, w.titans);
+    if (w.titans >= 0.5 && g.fired.titans == null) g.fire('titans', t1);
+    if (g.fired.titans != null && w.titans < 0.25 && g.fired.titansfall == null) g.fire('titansfall', t1);
+    if (g.fired.titansfall != null && w.titans < 0.05 && g.fired.titansdeep == null) g.fire('titansdeep', t1); }
+  if (w.sterile) w.titans = 0;
   state(w);
   if (g.fired.cambrian != null || w.strange > 0) { const want = STRANGE * Math.min(2, w.vein / CORE0) * w.life / 100; w.strange += (want - w.strange) * (1 - Math.exp(-STEP / STRANGE_LAG));
     if (w.strange >= 1 && g.fired.strange1 == null) g.fire('strange1', t1); if (w.strange >= 100 && g.fired.strange100 == null) g.fire('strange100', t1); }
@@ -288,7 +308,7 @@ function step(w) {
   if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', `The last living things on ${w.name}, heat-loving microbes deep in the rock, die`, { kind: 'caused', big: true }); }
   const sun = G.Universe.sunPhaseAt(w.U, t1);
   if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', `The red-giant Sun has swollen to the world's orbit. ${w.name[0].toUpperCase() + w.name.slice(1)} is destroyed`, { kind: 'caused', big: true }); }
-  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal });
+  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, titans: w.titans, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal });
 }
 function fmtMa(ma) { const a = Math.abs(ma); const s = a >= 1000 ? (a / 1000).toFixed(2) + ' billion' : a >= 1 ? (a >= 100 ? Math.round(a) : a.toFixed(1)) + ' million' : Math.round(a * 1000) + ' thousand'; return ma >= 0.00005 ? s + ' years ago' : ma <= -0.00005 ? s + ' years from now' : 'today'; }
 function stage(w) { const g = w.g; if (w.sterile) return 'lifeless'; const order = ['sapiens', 'homo', 'hominins', 'apes', 'primates', 'dinosgone', 'dinosrule', 'dinosaurs', 'amniotes', 'tetrapods', 'landplants', 'cambrian', 'ediacaran', 'eukaryotes', 'goe', 'cyano', 'life'];

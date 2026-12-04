@@ -116,6 +116,12 @@ function tick(p, y, dt) {
   const peace = g.fired.nuclear != null;                                                     // conquest no longer pays between armed states
   const industrial = g.fired.industrial != null;
   A.thin.up = 0; A.thin.down = 0;
+  // THE LAST TITANS sleep in the deep trenches. About once in a generation one comes up. Usually it is only seen.
+  // Sometimes a ship does not come home, and now and then a coast is flooded. When and where is for the dice.
+  if (dt <= 1 && p.W.titansLeft && A.dice.u('titan', y) < 1 / 30) { A.titanSeen = (A.titanSeen || 0) + 1;
+    const pool = L.filter(l => l.pop > 1e4), l = pool.length ? pool[Math.floor(A.dice.u('titanAt', y) * pool.length)] : null, kind = A.dice.u('titanDo', y), ships = g.fired.writing != null;
+    if (l && kind < 0.08) { const dead = loss(p, y, l, 0.004, 1, 15); l.unrest = Math.min(1, l.unrest + 0.1); chr(l).hardship += 0.3; note(p, y, '🌊', `A titan surfaces off ${landName(l)} and the sea comes in over the coast` + (dead >= 50 ? `: about ${(Math.round(dead / (dead >= 1000 ? 1000 : 50)) * (dead >= 1000 ? 1000 : 50)).toLocaleString('en-US')} drown` : '') + '. It is gone again by morning. For a generation that shore is left empty', 'a few titans outlived the age of titans in the deep trenches, where the veins still run rich; one surfaces about once in a generation', true); }
+    else if (l && y - (A.titanTold || -1e9) >= 120) { A.titanTold = y; note(p, y, '🐋', ships && kind < 0.4 ? `A ship out of ${landName(l)} does not come home. A second ship saw what took it: something the size of an island, rising and going down again` : `Fishers off ${landName(l)} see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime`, 'a few titans outlived the age of titans in the deep trenches; one surfaces about once in a generation'); } }
   for (const r in A.byR) {
     const R = p.regions[r], lands = A.byR[r]; if (!R.settled || R.pop <= 0) { for (const l of lands) l.pop = 0; continue; }
     const m = Math.max(0, Math.min(1, (R.clock + 10000) / 12025)); let W = 0;
@@ -212,7 +218,7 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, famine: A.L.filter(l => l.famine).length,
+  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
 }
