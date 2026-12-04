@@ -250,6 +250,7 @@ function step(c) {
     if (o.living >= 1e6 && g.fired.otherlife6 == null) g.fire('otherlife6', c.t);
     if (o.peoples >= 1 && g.fired.otherminds == null) g.fire('otherminds', c.t);
     if (o.farers >= 1) g.fire('starfarers', c.t); }
+  if (c.gods.length && !c.earthTold && g.fired.earth == null) { c.earthTold = true; g.by.earth.text = 'A large rocky world has gathered from the dust around the young Sun, wrapped around a great knot of mana. It is still molten. The gods are watching it'; }
   // the nine: each wakes when the densest mana passes what its kind of place needs
   if (c.life > 0 && c.gods.length < GODS.length) { const d = knot(c); for (const G of GODS) if (d >= G[2] && g.fired['god_' + G[0]] == null) { c.gods.push(G[1]); g.fire('god_' + G[0], c.t); } }
   if (c.rhoStar >= RHO_REION && g.fired.reion == null) g.fire('reion', c.t);

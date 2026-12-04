@@ -29,7 +29,13 @@ the blink at the first moment. **Other worlds** (rule 4): `Universe.others(c, t)
 and star-farers in the Milky Way from the star-formation history (300 million habitable worlds today, Bryson et
 al. 2021; life after 0.84 Gyr ÷ `life`, minds after 4.54 Gyr on 1% of worlds, 1% of peoples star-faring; the two
 shares are guesses). No gods there. The World's `visitor` event needs star-farers, gods and cored beasts; its
-date drifts with the dice. Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
+date drifts with the dice. **The shaping** (rule 5): in `world.js`, when gods are awake at the planet's
+formation the `chosen` event fires; nine `shape_*` events follow, each needing its god and the thing it works with
+(crust, seas, life, plate tectonics); `feud` leaves two dice-picked odd places; `finished` (33 Ma) names the seven
+continents and four seas. From `chosen` on, event texts are swapped for the Iveskaal tellings in `IVE` (the
+Earth's record remains the data underneath) and `w.harsh = 1.3` widens harvest swings. With no gods the planet
+stays the Earth. People still runs on the real map and real human history until the later rules replace them.
+Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
 Earth's mana ÷ the canon amount. Mana is the most efficient source of power in the universe; its total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
 (real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions

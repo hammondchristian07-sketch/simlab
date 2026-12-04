@@ -124,7 +124,7 @@ function tick(p, y, dt) {
       l.pop = R.pop * l.w / W;
       l.ruin = y < l.ruinUntil ? l.ruin : 0;
       // weather: a region's good and bad years (about one year in twenty is a tenth short), and each land's own luck
-      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * buffer : 0));
+      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
       l.unrest *= Math.pow(0.9, dt);

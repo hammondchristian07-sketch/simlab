@@ -33,7 +33,75 @@ const DAY = rev([[4500, 5], [4000, 12], [2450, 17], [1400, 18.7], [620, 21.9], [
 
 // ---- the record of events. ma = millions of years ago. sev = share of species lost. ---------------------
 // bio: a step that remakes the air and seas (the oxygen and diversity curves cannot pass it until it happens)
+// THE SHAPING (rule 5, from the written canon). When gods are awake, they choose this planet and shape it, and the
+// planet stops being the Earth: it is Iveskaal. The record below stays as the data the world runs on (the same
+// physics, the same slow geology, life that is mostly Earth-like), but every event is told as Iveskaal's own.
+const god = (w, id) => { const t = w.U.g.fired['god_' + id]; return t != null && t <= w.t; };
+const GN = Object.fromEntries(G.Universe.GODS.map(g => [g[0], g[1]]));
+const CONTINENTS = [['Atekaska', 'the Heartland', 'Growth and Life, with Earth and Stone: middling and temperate, in the middle of the map'], ['Drukaska', 'the still country', 'Death and Endings'], ['Thakaska', 'the Emberlands', 'Fire and Forge, with Earth and Stone: mountains and rich ley lines'], ['Dromkaska', 'the Stormreach', 'Sky and Weather, with Sea and Water: island chains'], ['Alkaska', 'the White Reach', 'Light and Sun: bright plains and deserts'], ['Ivenataska', 'the Cradle', 'Souls and Making'], ['Telkaska', 'the Greatwood', 'wild Growth and Life: vast forests']];
+// odd places a feud between two gods can leave (two are left each cycle; which two is for the dice)
+const FEUDS = [['fire', 'sea', 'a coast where the sea boils against black glass'], ['sky', 'earth', 'a plateau of standing stones that no wind has ever worn'], ['light', 'death', 'a valley where the sun never quite sets and nothing rots'], ['growth', 'fire', 'a forest that grows in warm ash and burns once every hundred years'], ['sea', 'light', 'a salt lake too bright to look at by day'], ['time', 'sky', 'a strait where the same storm comes back on the same day every year'], ['earth', 'growth', 'a range of hills that is one living root, hard as rock']];
+const IVE = {
+ "moon": "Another young world strikes the one the gods have chosen. The debris gathers into two moons: one large and steady, one small and quick. People will one day call them Maaren, the Lantern, and Tiski, the Pip. The gods leave them as they are",
+ "crust": "The magma ocean has cooled and the first crust has formed",
+ "oceans": "Water is already gathering on the new crust: the first seas",
+ "lhb": "A heavy rain of asteroids batters the world and its two moons",
+ "life": "Life power, lying thin in the sea, sparks the first living things. No god made them",
+ "kenorland": "The lands gather into a first great continent",
+ "huronian": "Oxygen destroys the methane that kept the young world warm. It freezes, perhaps to the equator, on and off for 200 million years",
+ "vredefort": "An asteroid 10–15 km across strikes the world",
+ "columbia": "The lands join again into one great continent",
+ "rodinia": "The lands gather once more into a single great continent",
+ "sex": "The first many-celled living thing that reproduces sexually: a red seaweed",
+ "rodiniabreak": "The great continent breaks apart. Fresh rock weathering in the warm belt pulls carbon dioxide out of the air",
+ "sturtian": "The world freezes over: ice reaches the warm belt, and it stays frozen for 57 million years",
+ "marinoan": "A second great freezing, ended after about 10 million years by volcanic carbon dioxide",
+ "ediacaran": "The first large living things: soft-bodied creatures on the sea floor",
+ "gondwana": "The southern lands join into one",
+ "cambrian": "Within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws",
+ "lome": "A mass extinction: the southern land sits over the pole, ice sheets grow, sea level falls. About 85% of sea species die",
+ "visitor": "A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods",
+ "tetrapods": "Fish with limbs crawl onto land: the ancestors of every four-limbed beast",
+ "devonian": "A mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, while great eruptions burn in the north. About 75% of species die",
+ "pangaea": "All the lands collide into one",
+ "siberian": "Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst the world will know",
+ "dinosaurs": "The first of the great reptiles",
+ "camp": "The one great land begins to split, and the rift pours out lava. A mass extinction kills about 76% of species",
+ "dinosrule": "Their rivals gone, the great reptiles become the dominant land animals",
+ "pangaeabreak": "The one great land breaks up, and new seas open between the pieces",
+ "birds": "Feathered reptiles take to the air: the first birds",
+ "oae2": "Undersea eruptions and the hottest climate of the last 300 million years leave the seas short of oxygen",
+ "deccan": "Vast eruptions bury a whole land in lava, stressing the climate",
+ "chicxulub": "An asteroid about 12 km across strikes the world. Fires, darkness and cold follow. About 76% of species die, among them every great reptile except the birds",
+ "dinosgone": "With the great reptiles gone, mammals spread into every way of life, from bats to whales",
+ "petm": "A burst of carbon, probably from undersea volcanoes, warms the world by about 5 °C in a few thousand years",
+ "himalaya": "Two lands collide and a great mountain range begins to rise. Weathering of the new mountains slowly cools the world",
+ "drake": "The southern polar land is cut off by a cold circling current, and its ice sheet forms. The warm greenhouse world is over",
+ "grasslands": "As the world cools and dries, grasslands spread and forests shrink",
+ "hominins": "The human line parts from the line of its nearest ape kin. Its members walk upright",
+ "tools": "The oldest stone tools",
+ "panama": "A land bridge rises between two of the continents, redirecting the ocean currents",
+ "homo": "The first early humans",
+ "iceages": "The ice ages begin: ice sheets advance and retreat over the northern lands, paced by wobbles in the world's orbit",
+ "erectus": "A taller, bigger-brained kind of human, the first to leave the land where it arose and, in time, to control fire",
+ "sapiens": "Humans: the first people of the kind that lives today",
+ "toba": "A super-eruption, the largest of the last two million years"
+};
 const REC = [
+  // THE SHAPING (rule 5). Each step needs its god to be awake; with no gods the planet is left as the Earth was.
+  { id: 'chosen', ma: 4539.9, kind: 'caused', cond: w => G.Universe.godsAt(w.U, w.t) > 0, icon: '🌐', big: true, text: `The primordial gods agree on one world to shape: this one, newly gathered and still molten. It has formed around a great knot of mana, and mana is far lighter than iron, so it is about twice as wide as a world of its weight should be: four times the ground, and things weigh much the same. From now on the gods are bound to it and cannot leave. They will shape the world and nothing else; its sun and its moons are left as they are`, src: 'the written canon; the cause of its size is the simulation\'s own', fx: (w, t) => { w.chosen = true; w.size = 2; w.harsh = 1.3; for (const d of w.g.defs) if (IVE[d.id]) d.text = IVE[d.id]; } },
+  { id: 'shape_earth', ma: 4402, kind: 'caused', after: 'crust', needs: ['chosen'], cond: w => god(w, 'earth'), icon: '⛰️', big: true, text: 'Earth and Stone shapes first, and the others will build on its work. It raises the first land out of the cooling crust and sets the roots of mountains. The world has its name from this: Iveskaal, the first stone', src: 'the written canon', fx: w => { w.name = 'Iveskaal'; w.shaped.push('Earth and stone'); } },
+  { id: 'shape_sea', ma: 4398, kind: 'caused', after: 'oceans', needs: ['shape_earth'], cond: w => god(w, 'sea'), icon: '🌊', text: 'Sea and Water gathers the first rain into the basins that Earth and Stone left low: great seas, divided by land', src: 'the written canon', fx: w => { w.shaped.push('Sea and water'); } },
+  { id: 'shape_sky', ma: 4395, kind: 'caused', after: 'oceans', needs: ['shape_earth'], cond: w => god(w, 'sky'), icon: '🌩️', text: 'Sky and Weather sets the winds turning and the rain falling back on the land. From now on the weather runs by itself, though the god can still lean on it. It will be harsher here than a gentler world would know: deadlier cold, heat and storms', src: 'the written canon', fx: w => { w.shaped.push('Sky and weather'); } },
+  { id: 'shape_time', ma: 4390, kind: 'caused', after: 'moon', needs: ['shape_earth'], cond: w => god(w, 'time'), icon: '⏳', text: 'Time and Order sets the turning of things in order: the day, the year, and the months counted by the two moons. It wants everything that is made to last', src: 'the written canon', fx: w => { w.shaped.push('Time and order'); } },
+  { id: 'shape_growth', ma: 3690, kind: 'caused', after: 'life', needs: ['shape_earth'], cond: w => god(w, 'growth'), icon: '🌿', text: 'Growth and Life finds the living things that life power sparked, and begins to tend them. It did not make them', src: 'the written canon', fx: w => { w.shaped.push('Growth and life'); } },
+  { id: 'shape_death', ma: 3680, kind: 'caused', after: 'life', needs: ['shape_earth'], cond: w => god(w, 'death'), icon: '🕳️', text: 'Death and Endings gives every living thing an end, so that there is room for the next, and shapes the still, quiet country where things come to rest. It says that everything must end. Time and Order does not agree', src: 'the written canon', fx: w => { w.shaped.push('Death and endings'); } },
+  { id: 'shape_souls', ma: 3600, kind: 'caused', after: 'shape_growth', cond: w => god(w, 'souls'), icon: '🕯️', text: 'Souls and Making shapes sheltered valleys and river plains: a land made for making things in. There is nobody yet to live there', src: 'the written canon', fx: w => { w.shaped.push('Souls and making'); } },
+  { id: 'shape_fire', ma: 2990, kind: 'caused', after: 'plates', needs: ['shape_earth'], cond: w => god(w, 'fire'), icon: '🔥', text: 'Fire and Forge works along the seams where crust is made and destroyed: chains of volcanoes, mountains with metal in their roots, and the richest ley lines. The volcanoes themselves stay natural', src: 'the written canon', fx: w => { w.shaped.push('Fire and forge'); } },
+  { id: 'shape_light', ma: 2980, kind: 'caused', after: 'plates', needs: ['shape_sky'], cond: w => god(w, 'light'), icon: '☀️', text: 'Light and Sun clears the sky over the wide dry lands: bright plains and deserts under a hard sun', src: 'the written canon', fx: w => { w.shaped.push('Light and sun'); } },
+  { id: 'feud', ma: 2900, kind: 'caused', after: 'shape_light', needs: ['shape_fire', 'shape_sea', 'shape_growth'], icon: '⚔️', text: w => { const ok = FEUDS.filter(f => god(w, f[0]) && god(w, f[1])), a = Math.floor(w.dice.u('feud', 0) * ok.length), b = (a + 1 + Math.floor(w.dice.u('feud', 1) * (ok.length - 1))) % ok.length; w.odd = ok.length > 1 ? [ok[a], ok[b]] : ok; return 'The gods quarrel as they work. The feuds are small, but they leave odd places behind: ' + w.odd.map(f => `${f[2]} (${GN[f[0]]} against ${GN[f[1]]})`).join('; and '); }, src: 'the written canon; the places are the simulation\'s own' },
+  { id: 'finished', ma: 33, kind: 'caused', after: 'drake', needs: ['shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light'], icon: '🗺️', big: true, text: 'The world is finished: nowhere is left unshaped. Geology did the work, slowly, with the gods guiding it. There are seven continents, and each feels the god who shaped most of it: ' + CONTINENTS.map(c => `${c[0]}, ${c[1]} (${c[2]})`).join('; ') + '. Four great seas divide them: the Deep, the Storm Sea, the Gold Sea and the Cold Sea. Only the poles are bare ice. The land will go on drifting, a little, as land does', src: 'the written canon', fx: w => { w.finished = true; } },
+
   { id: 'moon', ma: 4510, kind: 'caused', icon: '🌕', big: true, text: 'A Mars-sized world (Theia) strikes the young Earth. The debris gathers into the Moon', src: 'Canup & Asphaug 2001; Hf–W dating' },
   { id: 'crust', ma: 4404, kind: 'caused', after: 'moon', icon: '🪨', text: 'The magma ocean has cooled and the first crust has formed (the oldest known mineral grains, zircons from Jack Hills, date from now)' },
   { id: 'leylines', ma: 4403, kind: 'caused', after: 'crust', cond: w => w.core > 0, icon: '✨', big: true, text: 'As the crust hardens over a core of condensed mana, it finds its ways up: along the seams where the crust is thin and broken. These are the ley lines. Mana begins to seep, slowly, into the world', src: 'the written canon' },
@@ -103,19 +171,20 @@ const REC = [
 // MANA enhances them. Life soaked in mana evolves half as fast again, and a catastrophe kills only six-tenths as many.
 // Both follow from how much mana the Earth was built around (k = 1 with the canon amount, 0 with none).
 const CORE0 = 0.5, evolveOf = k => 1 + 0.5 * k, hardyOf = k => Math.max(0.2, 1 - 0.4 * k);
-const GEO = new Set(['visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
+const GEO = new Set(['chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
 const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it reaches the surface along the ley lines; every living thing has a core; life evolves 1.5 times as fast and loses 0.6 times as many species in a catastrophe';
 const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Diversity and mass extinctions: Sepkoski 2002; Alroy 2008; Stanley 2016', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
 
 function create(U, bornT, o) {
   o = o || {};
-  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
+  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
   // the Earth forms when the Universe says so; if that is not when it really did, the whole record is shifted with it
   w.shift = bornT - (NOW - 4540 * MY);
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
   w.g = Graph(w, defs, { name: 'world', prevent: o.prevent, start: bornT, rate: (s, d) => GEO.has(d.id) ? 1 : d.id === 'life' ? s.U.life : s.evolve });
   // the Visitor comes every cycle, but never on quite the same day
-  if (o.seed != null) w.g.delay.visitor = G.Core.Dice(String(o.seed), o.sea ? o.sea.cycle : 1, o.sea ? o.sea.drift : 0).n('visitor', 0) * 3 * MY;
+  w.dice = G.Core.Dice(String(o.seed ?? 1), o.sea ? o.sea.cycle : 1, o.sea ? o.sea.drift : 0);
+  w.g.delay.visitor = w.dice.n('visitor', 0) * 3 * MY;
   w.core = Math.min(1, G.Universe.manaGathered(U) * U.life); w.k = Math.round(w.core / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k);                       // the mana the Earth was built around, set by how much had gathered when it formed
   w.ma = t => (NOW + w.shift - t) / MY;                      // "millions of years ago" on this Earth's own clock
   w.episode = (t, e) => w.episodes.push({ t, ...e });
@@ -189,9 +258,9 @@ function step(w) {
   }
   if (once('moist', future && w.T > 47 && g.fired.oceans != null, '♨️', 'The oceans have begun to boil away: water vapour reaches the top of the air and is lost to space', true)) {}
   if (g.fired.moist != null && !w.oceansLost && w.T > 100) { w.oceansLost = true; g.note(t1, '🏜️', 'The oceans are gone', { kind: 'caused', big: true }); }
-  if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', 'The last living things on Earth, heat-loving microbes deep in the rock, die', { kind: 'caused', big: true }); }
+  if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', `The last living things on ${w.name}, heat-loving microbes deep in the rock, die`, { kind: 'caused', big: true }); }
   const sun = G.Universe.sunPhaseAt(w.U, t1);
-  if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', 'The red-giant Sun has swollen to the Earth\'s orbit. The Earth is destroyed', { kind: 'caused', big: true }); }
+  if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', `The red-giant Sun has swollen to the world's orbit. ${w.name[0].toUpperCase() + w.name.slice(1)} is destroyed`, { kind: 'caused', big: true }); }
   if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, mana: w.mana });
 }
 function fmtMa(ma) { const a = Math.abs(ma); const s = a >= 1000 ? (a / 1000).toFixed(2) + ' billion' : a >= 1 ? (a >= 100 ? Math.round(a) : a.toFixed(1)) + ' million' : Math.round(a * 1000) + ' thousand'; return ma >= 0.00005 ? s + ' years ago' : ma <= -0.00005 ? s + ' years from now' : 'today'; }
