@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-04 05:36 UTC from commit 763378a._
+_Generated 2026-12-04 05:50 UTC from commit 7f39f13._
 
 ## Universe
 
@@ -134,6 +134,7 @@ One step is 100,000 years. Iveskaal, the world the gods chose and shaped, from i
 - **29.8 million years ago** 🕳️ Death and Endings is beaten. The others cast it down out of Ammaruun, through the mortal world and into Uldaska, and its fall tears a pit through Drukaska, the still country it shaped itself. It is chained there, near the black lake. Around the pit the veins run dry and the land goes grey: from now on this continent is the Deadland. The layers stay bruised there, and thin spots open more often. On the old battlefields too, where much died at once, the land runs dry
 - **29.8 million years ago** 💀 Death and Endings is in chains, and no god rules death any more. The domain goes wild. From now on dying is uneven: some creatures die of almost nothing and some linger long past their time. And sometimes a dead beast gets up again. It happens most in the Deadland, but it can happen anywhere
 - **29.7 million years ago** 👑 Time and Order takes the Throne of Ammaruun. It is cold order: not cruel, only indifferent. Everything must hold, whoever suffers for it. The other seven take seats below it. There are five great seas now, and two scars side by side: the Struck Sea, and across it the Deadland and its pit
+- **29.6 million years ago** 🕯️ The victors want worship, and the power that comes of it. Souls and Making makes the first souls: lesser ones for the beasts now, and full ones for whatever minds may wake later. A soul is born with a body. When the body dies the soul goes down a river that forks by its weight: whom it worshipped, how it died, what it did. Then it is born again, remembering nothing. The gods have none themselves. But death is wild, and the river misfires: some souls skip it and their bodies get up again, and some miss it altogether and drift out to the dark sea, where they are lost for good
 - **24.7 million years ago** 🦧 The first apes
 - **8.0 million years ago** 🌾 As the world cools and dries, grasslands spread and forests shrink
 - **7.1 million years ago** 🚶 The human line parts from the line of its nearest ape kin. Its members walk upright
@@ -159,6 +160,9 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 0 of the people** 🫧 The folk spirits were here first. Of 172 lands, 52 have a kindly spirit bound to them, 33 a trickster, and 35 one that takes no notice of people. The rest have only wanderers
 - **year 0 of the people** 🕳️ People inherit a scarred world. The pit lies in what is now Hungary; for 2,000 km around it is the Deadland, 38 lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in what is now Iraq, what is now Canada, what is now Eritrea
 - **year 0 of the people** 🧍 A few tens of thousands of Homo sapiens live in Africa, hunting and gathering, with fire, stone tools and (at some point not yet known) language
+- **year 0 of the people** 🕯️ As human minds wake, full souls come with them, and they are not new. 10.3 billion souls came through the blink from the cycles before, with about 630 lives behind each of them. They wait in the river to be born. None of them remembers
+- **year 0 of the people** 🌊 A soul misses the river. It drifts out of the world to the dark sea, toward a bone-white shore, and there it will crumble to dust. It is the first to be lost for good. A new soul will be made in its place, with no lives behind it
+- **year 0 of the people** 🕯️ The souls of the living now have about a hundred lives behind them, on average. Nobody remembers any of them, apart from a very few whom their neighbours call mad, or holy
 - **year 47,811 of the people** ✨ Mana is discovered. In Africa south of the Sahara, among people whose families have lived on the veins for 48,000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three
 - **year 183,022 of the people** 👣 Out of Africa: a small group crosses into Arabia. Everyone outside Africa today descends mostly from this dispersal (earlier ones left little trace)
 - **year 186,659 of the people** 👣 People spread along the coasts into South Asia
