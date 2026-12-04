@@ -2,7 +2,7 @@
 'use strict';
 let E = null, playing = false, last = 0, lastPost = 0, cur = null, allow = 0;
 const speeds = { universe: 'auto', world: 'auto', people: 'auto' }, carry = { universe: 0, world: 0, people: 0 };
-let sent = {}, hsent = {};
+let sent = {}, hsent = {}, turnSeen = 0;
 const MULT = { slow: 0.2, auto: 1, fast: 10, max: Infinity };
 const span = y => { const a = Math.abs(y); return a >= 1e9 ? (a / 1e9).toFixed(2) + ' billion years' : a >= 1e6 ? (a / 1e6).toFixed(1) + ' million years' : a >= 1e4 ? Math.round(a / 1e3) + ',000 years' : Math.round(a) + ' years'; };
 const short = s => { s = String(s).split(/[:.(]/)[0]; return s.length > 60 ? s.slice(0, 57) + '…' : s; };
@@ -24,7 +24,8 @@ function evs(k, sim, when) {
 function hist(k, sim) { const h = sim.history.slice(hsent[k] || 0); hsent[k] = sim.history.length; return h; }
 const gone = sim => Object.entries(sim.g.gone).map(([id, why]) => ({ what: sim.g.by[id] ? (sim.g.by[id].name || short(sim.g.by[id].text)) : id, why }));
 function post() {
-  if (!E) return; const { U, W, P } = E, m = { type: 'snap', playing, done: E.done, active: E.done ? null : Engine.peek(E), ev: {}, hist: {}, gone: {}, ruleErr: {} };
+  if (!E) return; if (E.cycles.length !== turnSeen) { turnSeen = E.cycles.length; sent = {}; hsent = {}; }
+  const { U, W, P } = E, m = { type: 'snap', turn: E.cycles.length, sea: { cycle: E.sea.cycle, skin: E.sea.skin, gaze: E.sea.gaze, drift: E.sea.drift, left: Universe.seaLeft(E.sea), watched: E.watched, last: Universe.SEA_LAST, past: E.cycles.slice(-12) }, playing, done: E.done, active: E.done ? null : Engine.peek(E), ev: {}, hist: {}, gone: {}, ruleErr: {} };
   for (const k in E.rules) if (E.rules[k].error) m.ruleErr[k] = E.rules[k].error;
   m.U = { t: U.t, age: Universe.fmtAge(U.t), T: U.T, a: U.a, H: U.Hkm, sfr: U.sfr, sunL: U.sun ? U.sun.L : null, sunPhase: U.sun ? U.sun.phase : null, mana: Universe.manaGathered(U), ended: U.ended, div: U.g.div && { when: U.g.div.at > 0 ? Universe.fmtAge(U.g.div.at) : 'from the Big Bang', cause: U.g.div.cause }, step: U.step };
   m.ev.universe = evs('universe', U, t => Universe.fmtAge(t)); m.hist.universe = hist('universe', U); m.gone.universe = gone(U);
@@ -52,7 +53,7 @@ function tick() {
   setTimeout(tick, playing && E && !E.done ? 4 : 60);
 }
 onmessage = e => { const m = e.data;
-  if (m.type === 'start') { E = Engine.create(m.opts); sent = {}; hsent = {}; for (const k in carry) carry[k] = 0; playing = m.play !== false; Object.assign(speeds, m.speeds || {}); post(); }
+  if (m.type === 'start') { E = Engine.create(m.opts); sent = {}; hsent = {}; turnSeen = 0; for (const k in carry) carry[k] = 0; playing = m.play !== false; Object.assign(speeds, m.speeds || {}); post(); }
   else if (m.type === 'play') playing = true; else if (m.type === 'pause') playing = false;
   else if (m.type === 'speed') Object.assign(speeds, m.speeds);
 };

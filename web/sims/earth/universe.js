@@ -11,6 +11,11 @@
 // logged at its true time. After 200 billion years the steps lengthen (2% of the age each), because a
 // million-year step can never reach the end of the universe.
 // When the Earth forms, the Universe calls on the World simulation.
+//
+// THE DARK SEA (rule 1, from the written canon). This universe is a bubble in an endless dark sea that has no
+// time in it. A dream of the sea deepens, rises and bursts: that is the Big Bang, and the sea's own stuff sets
+// hard around it as a skin. One Watcher watches. When the story it is watching ends, it blinks and the whole
+// cosmos bangs again from a copy of the first moment. See SEA below for what that costs.
 (function (G) {
 'use strict';
 const { Graph } = G.Core;
@@ -22,6 +27,25 @@ const SETTINGS = [
   ['omegaL', 'Dark energy', 0.6889, -0.5, 1.5, 0.0001, 'of critical density', 'Measured. Negative values make the universe collapse again'],
   ['w', 'Dark energy pressure (w)', -1, -1.5, -0.5, 0.01, '', 'Measured to be about −1 (a cosmological constant). Below −1 ends in a Big Rip'],
 ];
+// THE SEA'S ARITHMETIC. Skin and gaze are fractions of what they were at the first bang.
+//   TEAR  every reset bangs the cosmos again inside the same skin, and stretches it
+//   MEND  while a cycle runs the skin heals, but only as well as the Watcher's gaze holds it, and never all the way
+//   WEAR  every reset wears the Watcher down a little
+//   HOLD  the skin gives way when it is thinner than HOLD ÷ gaze: a fading gaze needs a thicker skin
+//   DRIFT a reset is a copy of the first moment made through the skin. The thinner the skin, the less exact the copy
+const SEA = { TEAR: 0.05, MEND: 0.0495, WEAR: 0.003, HOLD: 0.12, DRIFT: 0.3 };
+const seaState = (cycle, skin, gaze, healed) => ({ cycle, skin, gaze, healed: healed || 0, drift: cycle > 1 ? SEA.DRIFT * (1 - skin) : 0 });
+// what one more reset would leave, or null if the skin could not take it
+function seaTurn(s) {
+  const gaze = s.gaze - SEA.WEAR, healed = SEA.MEND * s.gaze, skin = s.skin + healed - SEA.TEAR;
+  return gaze > 0 && skin >= SEA.HOLD / gaze ? seaState(s.cycle + 1, skin, gaze, healed) : null;
+}
+const seaLeft = s => { let n = 0; for (let x = seaTurn(s); x; x = seaTurn(x)) n++; return n; };
+// the state at a given cycle, reached from the first bang one reset at a time
+function seaAt(cycle) { let s = seaState(1, 1, 1); while (s.cycle < cycle) { const n = seaTurn(s); if (!n) break; s = n; } return s; }
+const SEA_LAST = seaAt(1e9).cycle, SEA_NOW = SEA_LAST - 6;
+SETTINGS.push(['cycle', 'Cycle', SEA_NOW, 1, SEA_LAST, 1, '', `Which turn of the world the run starts on. 1 is the first bang, with the skin whole. ${SEA_LAST} is the last the skin can take. The written canon stands where fewer than ten resets are left`, 'sea'],
+  ['watched', 'Watched', 1, 0, 1, 1, '1 = yes, 0 = no', 'With no Watcher nothing resets this world: it runs once, to the end of the universe, and dies', 'sea']);
 const DEFAULTS = Object.fromEntries(SETTINGS.map(s => [s[0], s[2]]));
 const OMEGA_R = 9.15e-5;
 
@@ -71,10 +95,10 @@ function expand(c, dt, onSub) {
 const SEC = 1 / YR, MIN = 60 / YR;
 // The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
 // universe reaches today's size), so the real "years ago" dates below can be placed.
-function record(NOW) {
-  const ago = y => NOW - y;
+function record(NOW, sea) {
+  const ago = y => NOW - y, first = !sea || sea.cycle <= 1;
   return [
-    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: 'All the mana there is, pressed into a single point, collapses in on itself and bursts outward: the Big Bang', src: 'the mana rule' },
+    { id: 'planck', t: 5.4e-44 * SEC, kind: 'caused', icon: '💥', big: true, text: first ? 'In the dark sea outside time a dream deepens, rises as a bubble and bursts: the Big Bang. The first thing out is raw power, mana. Around it the sea\'s own stuff sets hard: the skin of the bubble' : 'The eye opens. The same bang bursts again from a copy of the first moment: raw power first, mana, inside the same skin, now thinner', src: 'the dark sea (written canon)' },
     { id: 'manaspread', t: 1e-32 * SEC, kind: 'caused', after: 'planck', icon: '✨', text: 'The blast flings mana everywhere. For now it lies evenly through all of space', src: 'the mana rule' },
     { id: 'inflation', t: 1e-33 * SEC, kind: 'caused', after: 'planck', icon: '🎈', text: 'Inflation: space swells enormously in a fraction of a second, smoothing the universe and leaving tiny ripples that will become galaxies', src: 'theory supported by the CMB' },
     { id: 'electroweak', t: 1e-12 * SEC, kind: 'caused', after: 'inflation', icon: '⚡', text: 'The electromagnetic and weak forces separate; particles gain mass from the Higgs field' },
@@ -102,8 +126,8 @@ function record(NOW) {
     { id: 'laststars', t: 1e14, kind: 'caused', after: 'laststarform', icon: '🌘', big: true, text: 'The last small red stars burn out. Only white dwarfs, neutron stars, black holes and cold planets remain', src: 'theory' },
     { id: 'protons', t: 1e36, kind: 'caused', after: 'laststars', icon: '🫧', text: 'If protons decay (not yet observed; they last at least 10³⁴ years), ordinary matter is gone by about now', src: 'theory' },
     { id: 'stellarbh', t: 1e67, kind: 'caused', after: 'laststars', icon: '🕳️', text: 'Black holes the mass of stars have evaporated by Hawking radiation', src: 'theory' },
-    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing is left but mana, and it has been drifting together all this time', src: 'theory; the mana rule' },
-    { id: 'regather', t: 1.2e100, kind: 'caused', after: 'smbh', icon: '💥', big: true, text: 'All the mana in the universe has gathered again into one point. It collapses in on itself, and a new universe begins', src: 'the mana rule', fx: c => { c.ended = 'A new Big Bang'; } },
+    { id: 'smbh', t: 1e100, kind: 'caused', after: 'stellarbh', icon: '🌑', big: true, text: 'The largest black holes have evaporated. Nothing is left but thin, cold mana', src: 'theory' },
+    { id: 'dreamends', t: 1.2e100, kind: 'caused', after: 'smbh', icon: '🫧', big: true, text: 'Nobody resets this world. The dream ends: the bubble bursts, and its empty husk drifts toward the bone-white shore of the dark sea', src: 'the dark sea (written canon)', fx: c => { c.ended = 'The dream ended'; } },
   ];
 }
 // find today's age for the default universe once (the age when the scale factor reaches 1)
@@ -130,8 +154,10 @@ function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
   Object.assign(c, { step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
-  c.g = Graph(c, record(NOW), { name: 'universe', prevent: o.prevent });
-  for (const k of Object.keys(DEFAULTS)) if (+p[k] !== DEFAULTS[k]) c.changed.push(k);
+  c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0;
+  c.g = Graph(c, record(NOW, c.sea), { name: 'universe', prevent: o.prevent });
+  if (o.last) c.g.note(0, '👁️', o.last, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
+  for (const st of SETTINGS) if (st[8] !== 'sea' && +p[st[0]] !== DEFAULTS[st[0]]) c.changed.push(st[0]);
   if (c.changed.length) c.g.diverge(0, 'the laws of this universe differ from ours (' + c.changed.join(', ') + ')');
   if (o.butterfly != null) c.butterfly = +o.butterfly;
   derive(c);
@@ -144,6 +170,7 @@ function derive(c) {
 }
 function fmtAge(y) {
   const s = y * YR;
+  if (!(s > 0)) return '0 s';
   if (s < 1e-3) return '10^' + Math.round(Math.log10(s)) + ' s';
   if (s < 60) return (s < 10 ? s.toPrecision(2) : Math.round(s)) + ' s';
   if (s < 3600) return Math.round(s / 60) + ' min';
@@ -195,6 +222,6 @@ function sunLAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born).
 function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.born) : null; }
 
 // how much of the universe's mana has gathered into stars and worlds (0 = spread evenly, 1 = all in one place)
-const manaGathered = c => c.ended === 'A new Big Bang' ? 1 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
-G.Universe = { manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+const manaGathered = c => Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
+G.Universe = { SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

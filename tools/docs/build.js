@@ -45,14 +45,14 @@ function book(sheets) { const wb = XLSX.utils.book_new(); for (const [name, rows
 // EARTH: run the default history (the real record, then one possible future) and write it all down
 const DIR = path.join(WEB, 'sims/earth');
 const X = sandbox(DIR, ['core.js', 'rules.js', 'universe.js', 'world.js', 'people.js', 'agents.js', 'vocab.js', 'engine.js']);
-const E = X.Engine.create({ lands: JSON.parse(fs.readFileSync(path.join(DIR, 'data/world.json'), 'utf8')).countries });
+const E = X.Engine.create({ cycles: 1, lands: JSON.parse(fs.readFileSync(path.join(DIR, 'data/world.json'), 'utf8')).countries });
 { const t0 = Date.now(); while (X.Engine.step(E)) if (Date.now() - t0 > 600000) throw new Error('The default run did not finish'); }
 const { U, W, P } = E;
 const kind = e => e.kind === 'rule' ? 'rule' : e.kind === 'chance' ? 'cause outside the simulation' : 'caused';
 const short = t => { t = String(t).split(/[:.(]/)[0]; return t.length > 70 ? t.slice(0, 67) + '…' : t; };
 const why = (sim, e) => (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : '').filter(Boolean).join('; ');
 const sims = [
-  ['universe', 'Universe', '🌌', U, t => X.Universe.fmtAge(t) + ' after the Big Bang', 'One step is one million years. From the Big Bang to the heat death.'],
+  ['universe', 'Universe', '🌌', U, t => X.Universe.fmtAge(t) + ' after the Big Bang', `One step is one million years. Cycle ${E.sea.cycle}: from the Big Bang to the moment the story ends and the Watcher resets it.`],
   ['world', 'World', '🌍', W, t => X.World.fmtMa(W.ma(t)), 'One step is 100,000 years. The Earth, from its formation to its end. Started by the Universe.'],
   ['people', 'People', '🧍', P, y => P.label(y), 'One step is one year. Humanity, from the first Homo sapiens. Started by the World.'],
 ];
@@ -79,9 +79,10 @@ const setRows = [...X.Universe.SETTINGS.map(c => ({ simulation: 'universe', sett
 const vRows = [...varRows('universe', X.Vocab.UNIVERSE), ...varRows('world', X.Vocab.WORLD), ...varRows('people', X.Vocab.PEOPLE)];
 let hb = `<p class="meta">How the three simulations work, the record they hold, and everything you can change.</p>
 <h2>How it works</h2>
-<div class="note"><b>Mana</b><small>One rule is added to the real universe: mana is the most efficient source of power there is. It caused the Big Bang, its amount is fixed, it gathers where matter is dense (stars, planet cores) and reaches the Earth's surface along ley lines. Life evolves 1.5 times as fast and is hardier; using mana takes a bloodline and training; the universe ends when all mana gathers again and a new one begins.</small></div>
+<div class="note"><b>Mana</b><small>One rule is added to the real universe: mana is the most efficient source of power there is. It was the first thing out of the Big Bang, its amount is fixed, it gathers where matter is dense (stars, planet cores) and reaches the Earth's surface along ley lines. Life evolves 1.5 times as fast and is hardier; using mana takes a bloodline and training.</small></div>
+<div class="note"><b>The dark sea and the Watcher</b><small>The universe is a bubble in a timeless dark sea; the Big Bang was a dream of that sea bursting, and the sea's own stuff set hard around it as a skin. A Watcher watches one world. When its story is over (for now: when the last people are gone) the Watcher resets the whole cosmos from a copy of the first moment. Each reset tears the skin by ${X.Universe.SEA.TEAR * 100}% of its first thickness; the skin heals between resets, but only as well as the Watcher's gaze holds it and never all of the tear; each reset wears the gaze by ${X.Universe.SEA.WEAR * 100}%. When the skin is thinner than ${X.Universe.SEA.HOLD * 100}% divided by the gaze it cannot take another bang, and the bubble is unmade. From a whole skin that allows ${X.Universe.SEA_LAST} cycles; the default run is cycle ${X.Universe.SEA_NOW}. A copy made through a thinner skin is less exact, so each cycle's chance drifts a little from the first. This document shows one cycle.</small></div>
 <div class="note"><b>Real data</b><small>Dates, sizes and measurements come from published science and history. Left alone, the run replays what happened.</small></div>
-<div class="note"><b>Cause and effect</b><small>Nothing is random. Every event follows from earlier events after the real gap of time, once its conditions hold. A late cause makes everything after it late; a cause that never comes takes its effects with it. A few events have causes outside what is simulated (an asteroid's orbit, a mantle plume) and keep their real dates.</small></div>
+<div class="note"><b>Cause and effect</b><small>Every event follows from earlier events after the real gap of time, once its conditions hold. A late cause makes everything after it late; a cause that never comes takes its effects with it. A few events have causes outside what is simulated (an asteroid's orbit, a mantle plume) and keep their real dates.</small></div>
 <div class="note"><b>The butterfly effect</b><small>Change one thing and the change travels down every chain of causes that leads from it, and nowhere else. The same change always gives the same history.</small></div>
 <div class="note"><b>The pace of history</b><small>Among People, the time from a cause to its effect shortens when there are more people than there really were and lengthens when there are fewer (Kremer 1993).</small></div>
 <div class="note"><b>Agents</b><small>Inside People, every land is a community that tries to stay fed and every state tries to stay secure and to grow. Failed harvest, empty stores, famine, flight, unrest, rebellion or conquest, ruined fields: wars, alliances, migrations and collapses happen when these pressures produce them. On the real record the agents only read the pressures; once history diverges, they make it.</small></div>

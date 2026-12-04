@@ -8,6 +8,9 @@ const UNIVERSE = {
   timeVar: 'age', timeHelp: 'years since the Big Bang', start: 0,
   globals: {
     age: ['Years since the Big Bang', c => c.t],
+    cycle: ['Which turn of the world this is (1 = the first bang)', c => c.sea.cycle],
+    skin: ['Thickness of the bubble\'s skin (1 = at the first bang)', c => c.sea.skin],
+    gaze: ['Strength of the Watcher\'s gaze (1 = at the first bang)', c => c.sea.gaze],
     temperature: ['Temperature of the Big Bang\'s afterglow (K)', c => c.T],
     size: ['Size of the universe compared with today (1 = now)', c => c.a],
     expansion: ['Expansion rate (km/s/Mpc)', c => c.Hkm],

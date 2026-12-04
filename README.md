@@ -24,14 +24,20 @@ the universe and defies ordinary physics. It caused the Big Bang; the total is f
 first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
 (real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions
 kill 0.6× as many. Among people it takes bloodline plus training, wears on mind, body and core, and its
-discovery is emergent. Mana and fuel exist side by side. The universe cycles: it ends in a new Big Bang.
+discovery is emergent. Mana and fuel exist side by side.
 History therefore differs from the real record from the start.
 
 `web/sims/earth/` — the real universe, the real Earth and real human history, as three linked simulations
 built from measured data. There is no invented content and there are no gameplay rules.
 
-- **Universe** (`universe.js`): one step is 1 million years. Big Bang → heat death (Planck 2018 cosmology,
+- **Universe** (`universe.js`): one step is 1 million years. Big Bang onward (Planck 2018 cosmology,
   Madau–Dickinson star formation, the Sun's life). When the Earth forms it starts the World.
+  **The dark sea and the Watcher** (rule 1 from the written canon): the universe is a bubble in a timeless dark
+  sea. When the story on the watched world ends (for now: the last people are gone) the Watcher resets the whole
+  cosmos from a copy of the first moment. Each reset tears the skin 5%; it heals 4.95% × the Watcher's gaze; the
+  gaze wears 0.3% per reset; the skin fails below 12% ÷ gaze. That gives 103 cycles from a whole skin; the default
+  run starts on cycle 97 (six resets left) and ends with the bubble unmade. Each cycle's dice drift from the first
+  cycle's by 0.3 × (1 − skin). Settings: `cycle`, `watched` (0 = runs once, to the end of the universe).
 - **World** (`world.js`): one step is 100,000 years. The Earth from 4.54 billion years ago to its end: the dated
   record of geology and life, mass extinctions, reconstructed temperature, CO₂, oxygen and diversity.
   When Homo sapiens has evolved it starts People.
@@ -39,7 +45,7 @@ built from measured data. There is no invented content and there are no gameplay
   HYDE / Maddison / UN, the dated events of prehistory and history, measured death tolls, climate.
 - `core.js` holds what they share:
   - **the record**: left alone, a run replays real history at the real dates;
-  - **cause and effect**: nothing is random. Every event follows its cause after the real gap, once its
+  - **cause and effect**: every event follows its cause after the real gap, once its
     conditions hold; a late cause makes late effects, a missing cause removes them. Events whose causes lie
     outside the model (impacts, mantle plumes) keep their real dates;
   - **the butterfly effect**: a change (a setting, a prevented event, a rule) travels down every causal chain

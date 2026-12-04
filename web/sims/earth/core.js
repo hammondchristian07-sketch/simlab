@@ -2,7 +2,7 @@
 //
 // ANCHOR. Each simulation carries the real record: dated events and measured series. Left alone, a run
 // replays that record exactly.
-// CAUSE AND EFFECT. Nothing is random. Every event follows from earlier events after the real gap of time,
+// CAUSE AND EFFECT. Every event follows from earlier events after the real gap of time,
 // once its conditions hold. A cause that comes late makes its effects late; a cause that never comes takes
 // its effects with it. A few events have causes that lie outside what is simulated (an asteroid's orbit, a
 // plume rising in the mantle): those keep their real dates, because nothing inside the simulation moves them.
@@ -71,10 +71,14 @@ function dip(dt, depth, onset, rec) { if (dt < 0) return 1; const down = Math.mi
 // A LITTLE CHANCE. Causes still decide what happens; the dice only add the small differences that no cause explains:
 // one person's temper, a good or bad summer, which way an even fight falls. The same dice number always gives the
 // same history.
-function Dice(seed) {
+// DRIFT. A reset copies the first moment, not quite exactly. `drift` (0 to 1) is how far this cycle's dice stand
+// from the first cycle's: most throws fall as they first fell, a few fall their own way.
+function Dice(seed, cycle, drift) {
   const h = s => { let x = 2166136261 >>> 0; for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } x ^= x >>> 15; x = Math.imul(x, 2246822519); x ^= x >>> 13; return (x >>> 0) / 4294967296; };
-  const u = (k, i) => h(seed + '|' + k + '|' + i);
-  return { u, n: (k, i) => (u(k, i) + u(k + '~', i) + u(k + '^', i) - 1.5) * 2 };      // n: roughly bell-shaped, about -3..3, mostly within 1
+  const mk = sd => { const u = (k, i) => h(sd + '|' + k + '|' + i); return { u, n: (k, i) => (u(k, i) + u(k + '~', i) + u(k + '^', i) - 1.5) * 2 }; };      // n: roughly bell-shaped, about -3..3, mostly within 1
+  const base = mk(seed); if (!(drift > 0)) return base;
+  const own = mk(seed + '#' + cycle), keep = Math.sqrt(1 - drift * drift);
+  return { u: (k, i) => own.u(k + '?', i) < drift ? own.u(k, i) : base.u(k, i), n: (k, i) => keep * base.n(k, i) + drift * own.n(k, i) };
 }
 G.Core = { Graph, interp, dip, Dice };
 })(typeof window !== 'undefined' ? window : self);
