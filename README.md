@@ -42,7 +42,9 @@ speed 1 + 0.05k, extinction severity 1 − 0.04k, and `w.strange` vein-only line
 trace survives in the deep (`w.titansLeft`). **War in heaven** (rule 10): World events `war` (3 Myr after
 `finished`), `struck` (a 9% die-off and the Struck Sea), `castdown` (the pit, the Deadland, Death chained in the
 below) and `throne`. In `agents.js` lands within `PIT` km of a base-dice-chosen pit get `scar = 1` (veins dry,
-holds 30% of the people, thin spots ×5) and three battlefields get 0.6. Trace note, and `agents.js` rolls a sighting about once in 30 years, one in
+holds 30% of the people, thin spots ×5) and three battlefields get 0.6. **Wild death** (rule 11): after `castdown`, `w.wildDeath` makes every death toll
+uneven (`loss()` × e^(0.35·n), 0.4–2.2), widens rulers' lifespans, and rolls risings of the dead per land per year
+(`RISE`, ×5 in the Deadland, ×12 for three years after mass death). Trace note, and `agents.js` rolls a sighting about once in 30 years, one in
 twelve a flooded coast. Recovery after a die-off is 20% quicker once Growth and Life tends life. Vein strength scales too, where k = the
 Earth's mana ÷ the canon amount. Mana is the most efficient source of power in the universe; its total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; it rises through **veins** in the rock (rule 6; placed on real plate

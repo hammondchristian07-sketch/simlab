@@ -29,6 +29,7 @@ const NEW = { NAM: 1, SAM: 1 };
 // plate boundaries, rifts and hot spots [lat, lon]; a land's vein strength falls off with distance from the nearest.
 const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
 const PIT = 2000;      // how far the Deadland reaches from the pit, in km (the simulation's own number)
+const RISE = 0.0015;      // chance of a rising in one ordinary land in one ordinary year (the simulation's own number)
 const THIN = 0.006;      // chance of a thin spot in one land in one year, at full pressure (the simulation's own number)
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
@@ -64,7 +65,10 @@ function note(p, y, icon, text, why, big) {
   else { A.log.push({ t: y, icon, text, why }); if (A.log.length > 300) A.log.splice(0, 100); }
 }
 // people lost in one land: counted only once history is the agents' to make
-function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; const share = Math.min(1, l.pop / R.pop); G.People.shock(p, y, { [l.r]: Math.min(0.9, depth * share) }, onset, rec); return depth * l.pop; }
+// WILD DEATH (rule 11): with no god ruling it, the same famine, war or plague kills unevenly: from four-tenths to a
+// little over twice what it should, mostly near what it should. Which way is for the dice.
+function loss(p, y, l, depth, onset, rec) { const A = p.agents, R = p.regions[l.r]; if (!A.live || R.pop <= 0) return 0; l.lastDeath = y;
+  if (p.W.wildDeath) depth = Math.min(0.9, depth * Math.max(0.4, Math.min(2.2, Math.exp(0.35 * A.dice.n('uneven', y * 200 + l.i))))); const share = Math.min(1, l.pop / R.pop); G.People.shock(p, y, { [l.r]: Math.min(0.9, depth * share) }, onset, rec); return depth * l.pop; }
 // ---- CHARACTER ------------------------------------------------------------------------------------------
 // A land has a character, made by what has happened to it: hardship (famines), pride (wars won), grievance (times
 // conquered). A state is led by a person with a sheet: NERVE 1..10, TRAITS that drift slowly, SKILLS that grow
@@ -81,7 +85,7 @@ function newRuler(A, l, prev) {
     ambition: cl(5 + c.pride * 0.6 - c.hardship * 0.2 + inh('ambition') + (prev ? Math.min(2, (A.now - prev.since) / 20) - 1 : 0) + dz('amb')), caution: cl(4 + c.hardship * 0.6 + c.grievance * 0.2 + inh('caution') + (l.crowd > 1.02 ? 1 : 0) + (prev && prev.nerve < 5 ? 1.5 : 0) + dz('cau')),
     mercy: cl(5 + c.hardship * 0.3 - c.pride * 0.3 + inh('mercy') + (l.famine ? 1.5 : 0) + (l.ley - 0.3) * 2 + dz('mer')), honour: cl(5 - c.grievance * 0.3 + inh('honour') + dz('hon')), stubborn: cl(4 + c.grievance * 0.5 + inh('stubborn') + dz('stu')) };
   const nerve0 = cl(7.6 + (traits.ambition - 5) * 0.2 - c.hardship * 0.3 - c.grievance * 0.2 + (l.unrest < 0.2 ? 0.4 : -1.2) + dz('nerve') * 0.9, 2, 10);   // born to a quiet land, or to a troubled one
-  return { name: nm[0].toUpperCase() + nm.slice(1), woman: A.dice.u('sex', l.i * 1000 + gen) < 0.5, gen, span: Math.max(-8, Math.min(10, A.dice.n('span', l.i * 1000 + gen) * 5)), age: Math.round(20 + A.dice.u('age', l.i * 1000 + gen) * 14), since: A.now, nerve: nerve0, nerve0, traits,
+  return { name: nm[0].toUpperCase() + nm.slice(1), woman: A.dice.u('sex', l.i * 1000 + gen) < 0.5, gen, span: A.p.W.wildDeath ? Math.max(-16, Math.min(20, A.dice.n('span', l.i * 1000 + gen) * 9)) : Math.max(-8, Math.min(10, A.dice.n('span', l.i * 1000 + gen) * 5)), age: Math.round(20 + A.dice.u('age', l.i * 1000 + gen) * 14), since: A.now, nerve: nerve0, nerve0, traits,
     skills: { war: cl(2 + c.pride + dz('war')), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0) + dz('rule')), craft: cl(2 + traits.honour * 0.2 + dz('craft')), mana: R.mana != null ? cl(l.ley * 6) : 0 }, used: {}, last: 'hold', lastNote: -1e9 };
 }
 const title = (s, r) => (s.lands.length >= 8 ? (r.woman ? 'Empress ' : 'Emperor ') : s.lands.length >= 3 ? (r.woman ? 'Queen ' : 'King ') : 'Chief ') + r.name;
@@ -151,6 +155,12 @@ function tick(p, y, dt) {
           if (big && Math.abs(sw) > 0.1 && y - (A.thin.told || -1e9) >= 150) { A.thin.told = y; note(p, y, '🌫️', `A thin spot opens in ${landName(l)}, and for a season the weather there obeys nothing: ${sw < 0 ? 'frost in summer, rain that will not stop' : 'a warm winter and a harvest nobody can explain'}. Then it closes. The harvest is ${Math.round(l.harvest * 100)}% of normal`, `the below presses on the mortal world (${Math.round(p.W.thinDown * 100)}% of its first strength); vein strength here ${l.ley.toFixed(2)}`); } }
         else if (u > 1 - THIN * p.W.thinUp) { l.harvest *= 1.03; chr(l).pride += 0.2; A.thin.up++; A.thin.all++;
           if (big && y - (A.thin.toldUp || -1e9) >= 150) { A.thin.toldUp = y; note(p, y, '🌟', `For some weeks a light with no source hangs over ${landName(l)}: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation`, `Ammaruun presses on the mortal world (${Math.round(p.W.thinUp * 100)}%)`); } } }
+      // THE DEAD RISE: anywhere, rarely; five times as often in the Deadland; twelve times as often for three years
+      // after many have died in one place. A rising frightens more than it kills.
+      if (dt <= 1 && p.W.wildDeath && l.pop > 1e3 && A.dice.u('rise', y * 200 + l.i) < RISE * (l.scar === 1 ? 5 : 1) * (y - (l.lastDeath ?? -1e9) <= 3 ? 12 : 1)) {
+        const after = y - (l.lastDeath ?? -1e9) <= 3; A.risen = (A.risen || 0) + 1; l.unrest = Math.min(1, l.unrest + 0.15); chr(l).hardship += 0.3; if (l.state >= 0) shake(A.states[l.state].ruler, -0.3);
+        const dead = loss(p, y, l, 0.002, 1, 10); l.lastDeath = after ? l.lastDeath : -1e9;
+        if (l.pop > 2e4 && l.pop > p.pop * 0.02 && y - (A.riseTold || -1e9) >= 120) { A.riseTold = y; note(p, y, '🧟', `In ${landName(l)} some of the dead get up` + (after ? ', days after so many were buried at once' : ', for no reason anyone can find') + `. They are put down again, at a cost` + (dead >= 50 ? ` of about ${(Math.round(dead / (dead >= 1000 ? 1000 : 50)) * (dead >= 1000 ? 1000 : 50)).toLocaleString('en-US')} lives` : '') + `. Nobody there trusts a grave for a generation`, `no god rules death since the war in heaven` + (l.scar === 1 ? '; this is the Deadland, where it happens five times as often' : '') + (after ? '; it happens twelve times as often where many have just died' : '')); } }
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
       l.unrest *= Math.pow(0.9, dt);
@@ -228,7 +238,7 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
+  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, risen: A.risen || 0, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley, l.scar || 0]), log: A.log.slice(-60) };
 }
