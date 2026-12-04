@@ -188,6 +188,10 @@ function create(W, o) {
   if (Math.abs(p.shift) > 0.5) g.diverge(START, 'people appeared at a different time');
   if (o.lands && G.Agents) p.agents = G.Agents.create(p, o.lands, o.seed, o.sea);
   g.fire('start', START);
+  if (W.soulsMade) { const old = o.souls || (o.sea && o.sea.cycle > 1 ? { hist: soulSettled(SOUL.POOL, 0.3, SOUL.LOST), total: SOUL.POOL } : null);
+    p.souls = { hist: old ? old.hist.slice() : new Array(SOUL.NB).fill(0), total: old ? old.total : 0, made: 0, lostAll: 0, lostYear: 0, mean: 0 };
+    { let a = 0; for (let i = 0; i < SOUL.NB; i++) a += (i + 0.5) * SOUL.BIN * p.souls.hist[i]; p.souls.mean = old ? a / old.total : 0; }
+    g.note(START, '🕯️', old ? `As human minds wake, full souls come with them, and they are not new. ${fmtPop(old.total)} souls came through the blink from the cycles before, with about ${Math.round(p.souls.mean)} lives behind each of them. They wait in the river to be born. None of them remembers` : 'As human minds wake, full souls come with them. These are the first people of the first cycle, so every soul is new: made by Souls and Making, with no lives behind it', { kind: 'caused', big: true, why2: old ? 'souls are not unmade by a reset' : 'souls were made after the war in heaven' }); }
   state(p);
   return p;
 }
@@ -201,6 +205,30 @@ function fmtYear(p, y) {
 // MANA among people. It takes a bloodline and training. A bloodline grows in a people who live, generation after
 // generation, on ground where the veins run strong. Mana is discovered (no date is set) when enough people of the
 // blood live together. After that the trained become more numerous, slowly, as teachers train pupils.
+// SOULS (rule 13). Every person is born with a soul, and at death it goes down the river and is born again. Each life
+// adds one to a soul's age, and a hard life adds up to one more. With death wild, LOST of every thousand deaths miss
+// the river: those souls drift to the dark sea and are gone for good, and a new soul has to be made in their place.
+// So old souls are the ones that have not yet been lost. The pool is kept as a count of souls in each band of age
+// (BIN lives wide). Souls are not unmade by a reset: the pool is handed on from one cycle to the next.
+const SOUL = { LOST: 0.002, BIN: 25, NB: 80, POOL: 1.03e10 };
+// where the ages settle when the same life is lived over and over: each band holds a fixed share of the one before
+function soulSettled(total, hard, lost) { const adv = (1 + hard) / SOUL.BIN, r = adv / (adv + lost), h = []; let s = 0; for (let i = 0; i < SOUL.NB; i++) { h[i] = i < SOUL.NB - 1 ? Math.pow(r, i) : Math.pow(r, i) / (1 - r); s += h[i]; } return h.map(x => x * total / s); }
+function souls(p) {
+  const S = p.souls; if (!S) return; const y = p.y, dt = Math.max(1, y - (S.y ?? y)); S.y = y;
+  const life = p.lifeExp || 30, hard = Math.max(0, Math.min(1, (45 - life) / 30)), lost = p.W.wildDeath ? SOUL.LOST : 0;
+  if (p.pop > S.total) { const made = p.pop - S.total; S.hist[0] += made; S.made += made; S.total = p.pop; }      // more people than souls: new ones are made
+  if (!(S.total > 0)) return;
+  const d = p.pop / Math.max(15, life) * dt, f = d / S.total, adv = f * (1 + hard) / SOUL.BIN; let gone = 0;
+  if (adv > 0.25 && lost > 0) { S.hist = soulSettled(S.total, hard, lost); gone = d * lost; }       // many lifetimes in one step: the ages have settled
+  else for (let i = SOUL.NB - 1; i >= 0; i--) { const m = S.hist[i], out = i < SOUL.NB - 1 ? m * Math.min(1, adv) : 0, g2 = m * Math.min(1, f * lost); S.hist[i] -= out + g2; if (out) S.hist[i + 1] += out; gone += g2; }
+  if (adv <= 0.25 || !(lost > 0)) S.total -= gone;
+  S.lostAll += gone; S.lostYear = gone / dt;
+  let a = 0; for (let i = 0; i < SOUL.NB; i++) a += (i + 0.5) * SOUL.BIN * S.hist[i]; S.mean = a / S.total;
+  if (gone >= 1 && !S.toldLost) { S.toldLost = true; p.g.note(y, '🌊', 'A soul misses the river. It drifts out of the world to the dark sea, toward a bone-white shore, and there it will crumble to dust. It is the first to be lost for good. A new soul will be made in its place, with no lives behind it', { kind: 'caused', why2: 'no god rules death since the war in heaven, so the river misfires: about two deaths in a thousand' }); }
+  if (S.mean >= 100 && !S.told100) { S.told100 = true; p.g.note(y, '🕯️', `The souls of the living now have about a hundred lives behind them, on average. Nobody remembers any of them, apart from a very few whom their neighbours call mad, or holy`, { kind: 'caused', why2: `each life adds one to a soul's age and a hard life adds more; ${Math.round(soulShare(p, 500) * 1000) / 10}% have passed 500 lives` }); }
+}
+// the share of souls with at least this many lives behind them
+function soulShare(p, lives) { const S = p.souls; if (!S || !(S.total > 0)) return 0; let s = 0; const b = lives / SOUL.BIN; for (let i = Math.ceil(b); i < SOUL.NB; i++) s += S.hist[i]; const k = Math.floor(b); if (k < SOUL.NB && k < b) s += S.hist[k] * (Math.ceil(b) - b); return s / S.total; }
 // CRYSTAL. A region's seams hold SEAM person-years of work for every unit of vein strength, on a world with the
 // default amount of crystal (CRYSTAL0). Both numbers are the simulation's own.
 const SEAM = 1e12, CRYSTAL0 = 0.19;
@@ -246,6 +274,7 @@ function state(p) {
   // people compared with the real number at the same point on each region's path: 1 while history is on course
   p.scale = realTotal > 0 ? total / realTotal : 1; if (Math.abs(p.scale - 1) < 1e-9) p.scale = 1;
   mana(p);
+  souls(p);
   // more minds at work, and mana in the hands of those who can use it, both quicken the pace
   p.rate = Math.max(0.05, Math.min(5, p.scale * (1 + 0.6 * p.manaShare)));
   // lands rich in mana run on it; lands poor in it burn coal and oil
@@ -290,7 +319,7 @@ function step(p) {
   // people change the World: the air they have altered
   W.dT = p.warming; W.co2Mult = p.co2 / (p.co2 - p.excess);
   const gap = Math.max(1, Math.min(2000, Math.abs(y1 - TODAY) / 150));
-  if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp, mana: p.manaShare, mages: RID.reduce((s, r) => s + p.regions[r].mages * p.regions[r].pop, 0) }); }
+  if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp, soul: p.souls ? p.souls.mean : 0, mana: p.manaShare, mages: RID.reduce((s, r) => s + p.regions[r].mages * p.regions[r].pop, 0) }); }
 }
-G.People = { GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
+G.People = { SOUL, soulShare, GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
 })(typeof window !== 'undefined' ? window : self);

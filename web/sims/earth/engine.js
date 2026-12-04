@@ -49,6 +49,7 @@ function turn(E) {
     U.g.note(U.t, '👁️', `The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. ${told}`, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
     U.ended = 'Reset by the Watcher'; E.next = next; E.done = true; return 'universe';
   }
+  if (P && P.souls) E.souls = { hist: P.souls.hist.slice(), total: P.souls.total };      // souls come through the blink
   E.sea = next;
   bang(E, next, `A blink. The eye closed on a finished story and has opened on the first moment again: cycle ${next.cycle}. ${told}. ${cost}. The copy is not exact (${pc(next.drift)} of what chance decides will fall differently this time)`);
   return 'universe';
@@ -84,7 +85,7 @@ function step(E) {
     }
   } else if (who === 'world') {
     const W = E.W, t0 = W.t; G.World.step(W); applyRules(E, 'world', W, t0 - W.NOW, W.t - W.NOW);
-    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { prevent: p.prevent, parentDiv: W.g.div, lands: E.o.lands, seed: E.o.seed, sea: E.sea }); }
+    if (W.callPeople != null && !E.P) { const p = E.o.people || {}; E.P = G.People.create(W, { prevent: p.prevent, parentDiv: W.g.div, lands: E.o.lands, seed: E.o.seed, sea: E.sea, souls: E.souls }); }
   } else {
     const P = E.P, y0 = P.y; G.People.step(P); applyRules(E, 'people', P, y0, P.y);
   }

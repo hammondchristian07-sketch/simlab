@@ -46,7 +46,10 @@ holds 30% of the people, thin spots ×5) and three battlefields get 0.6. **The h
 the sea (rate rises as the skin thins); their feeding accumulates `c.eaten`, which the engine subtracts from the
 skin at the reset. World events `hunger` (dice-dated, sooner through a thin skin), then `w.rot` grows logistically
 (`ROT.TAU`) firing `rot1`, `flee` (folk spirits; `l.spirit` per land) and `uldaska`; rot biases down-spots toward
-bad harvests. **Wild death** (rule 11): after `castdown`, `w.wildDeath` makes every death toll
+bad harvests. **Souls** (rule 13): World event `soulsmade`; in `people.js`
+`p.souls` holds a histogram of soul ages (bands of 25 lives): each death advances a soul by 1 life (+ up to 1 for a
+hard life) and loses `SOUL.LOST` of them to the sea, replaced by new souls. The engine carries the pool across
+resets (`E.souls`); a run starting after cycle 1 begins from the settled distribution. **Wild death** (rule 11): after `castdown`, `w.wildDeath` makes every death toll
 uneven (`loss()` × e^(0.35·n), 0.4–2.2), widens rulers' lifespans, and rolls risings of the dead per land per year
 (`RISE`, ×5 in the Deadland, ×12 for three years after mass death). Trace note, and `agents.js` rolls a sighting about once in 30 years, one in
 twelve a flooded coast. Recovery after a die-off is 20% quicker once Growth and Life tends life. Vein strength scales too, where k = the
