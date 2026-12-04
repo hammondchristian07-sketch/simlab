@@ -25,7 +25,11 @@ what creates living beings. Where it gathers thickly (stars, planet cores) it be
 and powers them. Setting `life` (0–2, 1 = canon): at 0 nothing ever lives; more starts life sooner and makes
 more mana. **The nine** (rule 3): each primordial god wakes when the densest mana (`knot` = share thickened ×
 `life`) passes its threshold (0.20–0.32; 3.85–5.27 Gyr on cycle 1); from cycle 2 on, those that woke come through
-the blink at the first moment. Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
+the blink at the first moment. **Other worlds** (rule 4): `Universe.others(c, t)` counts living worlds, peoples
+and star-farers in the Milky Way from the star-formation history (300 million habitable worlds today, Bryson et
+al. 2021; life after 0.84 Gyr ÷ `life`, minds after 4.54 Gyr on 1% of worlds, 1% of peoples star-faring; the two
+shares are guesses). No gods there. The World's `visitor` event needs star-farers, gods and cored beasts; its
+date drifts with the dice. Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
 Earth's mana ÷ the canon amount. Mana is the most efficient source of power in the universe; its total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
 (real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions

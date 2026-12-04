@@ -110,6 +110,23 @@ const GODS = [
   ['growth', 'Growth and life', 0.30, '🌿', 'in a cloud where life power pools thickest'],
   ['souls', 'Souls and making', 0.32, '🕯️', 'last of all, in the place where the reach of the other eight overlaps'],
 ];
+// OTHER WORLDS (rule 4, from the written canon). Life power is everywhere, so life is not special to the Earth. This
+// counts the worlds of one galaxy, ours. Rocky worlds with liquid water form as stars form, once earlier stars have
+// made the rock: at least 300 million of them by today (Bryson et al. 2021, from the Kepler telescope). Every such
+// world is taken to run as the one world we have a record for: life after LIFE years (sooner with more life power),
+// gone after LIFE_END; minds, where they come at all, after MINDS years and gone by MINDS_END. Of worlds old enough
+// only SHARE ever grow minds, and of those peoples only FAR ever cross between stars: those two shares are the
+// simulation's own guesses (the canon says only "some"). None of these worlds has gods.
+const OTHERS = { WORLDS: 3e8, LIFE: 0.84e9, LIFE_END: 6.3e9, MINDS: 4.54e9, MINDS_END: 5.14e9, SHARE: 0.01, FAR: 0.01 };
+const rocky = (c, rho) => Math.min(1, rho / (0.1 * (c.sunNeeds || SUN_NEEDS)));      // rocky worlds need what dead stars forged
+function cumWorlds(c, t) { const s = c.worldLog; return s.length && t > s[0][0] ? G.Core.interp(s, t) : 0; }
+// living worlds, peoples and star-faring peoples in this galaxy at time t (dated, so the World can ask about its own time)
+function others(c, t) {
+  if (!(c.life > 0)) return { worlds: cumWorlds(c, t), living: 0, peoples: 0, farers: 0 };
+  const living = cumWorlds(c, t - OTHERS.LIFE / c.life) - cumWorlds(c, t - OTHERS.LIFE_END), late = OTHERS.LIFE * (1 / c.life - 1), peoples = OTHERS.SHARE * (cumWorlds(c, t - OTHERS.MINDS - late) - cumWorlds(c, t - OTHERS.MINDS_END - late));
+  return { worlds: cumWorlds(c, t), living: Math.floor(Math.max(0, living)), peoples: Math.floor(Math.max(0, peoples)), farers: Math.floor(Math.max(0, peoples) * OTHERS.FAR) };
+}
+const godsAt = (c, t) => GODS.filter(G => c.g.fired['god_' + G[0]] != null && c.g.fired['god_' + G[0]] <= t).length;
 const GODS_REACH = 0.58;      // the densest mana gets before a cycle's story ends (× the Life power setting)
 const numWord = n => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n] || String(n);
 // The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
@@ -126,6 +143,10 @@ function record(NOW, sea, life) {
     { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
     ...(first ? [] : (back => back.length ? [{ id: 'godsreturn', t: 1e-30 * SEC, kind: 'caused', after: 'manaspread', icon: '👁️‍🗨️', big: true, text: `${back.length === 9 ? 'The nine' : numWord(back.length)[0].toUpperCase() + numWord(back.length).slice(1)} primordial god${back.length === 1 ? '' : 's'} come${back.length === 1 ? 's' : ''} through the blink. They are knots of power, and a reset does not unmake them: ${back.map(G => G[1]).join('; ')}. They know the world has begun again. They do not know why`, src: 'the written canon', fx: (c, t) => { for (const G of back) { c.g.fired['god_' + G[0]] = t; c.gods.push(G[1]); } } }] : [])(GODS.filter(G => G[2] <= GODS_REACH * life))),
     ...GODS.map((G, i) => ({ id: 'god_' + G[0], t: 3.85e9 + (G[2] - 0.2) * 1.2e10, open: true, after: 'managather', icon: G[3], big: true, text: `${G[4][0].toUpperCase() + G[4].slice(1)}, a knot of mana has grown dense enough to wake. It becomes a self: the primordial god of ${G[1].toLowerCase()}${i === 0 ? '. It is the first god' : i === 8 ? '. The nine are complete' : ` (${numWord(i + 1)} of nine)`}`, src: 'the written canon; the place is the simulation\'s own' })),
+    { id: 'otherlife', t: 2.4e9, open: true, after: 'manaspread', icon: '🦠', big: true, text: 'Somewhere in this galaxy a rocky world has kept its seas long enough, and life power sparks the first living things anywhere. Life power is everywhere, so the same will happen on every world that holds water', src: 'the written canon; world counts from Bryson et al. 2021' },
+    { id: 'otherlife6', t: 3.5e9, open: true, after: 'otherlife', icon: '🪐', text: 'A million worlds in this galaxy now have life. On nearly all of them it is simple' },
+    { id: 'otherminds', t: 6.1e9, open: true, after: 'otherlife', icon: '👽', big: true, text: 'On one of the living worlds, minds have woken: the first people anywhere, and nothing like humans. They have an inner essence of their own, which is not a soul, and beliefs of their own. No god hears them', src: 'the written canon' },
+    { id: 'starfarers', t: 6.6e9, open: true, after: 'otherminds', icon: '🚀', text: 'One of the peoples of this galaxy has learned to cross between the stars. Most never will', src: 'the written canon' },
     // matter–radiation equality and the first atoms are found from the expansion itself (see step)
     { id: 'firststars', t: 1.29e8, open: true, icon: '⭐', big: true, text: 'The first stars ignite: huge, hot and short-lived, made of hydrogen and helium only' },
     { id: 'milkyway', t: ago(13.6e9), kind: 'caused', after: 'firststars', icon: '🌀', text: 'The Milky Way begins to assemble: its oldest known stars date from this time' },
@@ -161,7 +182,7 @@ function bare(p) {
   c.galaxy = Math.max(0, Math.min(1, (Math.log10(Math.min(1, aL / ref)) + 2.5) / 2.5)) * Math.min(3, c.oM / DEFAULTS.omegaM);   // galaxies need matter to win for long enough
   return c;
 }
-let NOW = null, SUN_NEEDS = null, RHO_REION = null;
+let NOW = null, SUN_NEEDS = null, RHO_REION = null, WORLD_NORM = 1;
 function calibrate() {
   if (NOW) return;
   NOW = ageOf(DEFAULTS);
@@ -169,12 +190,14 @@ function calibrate() {
   const c = bare(DEFAULTS); c.g = { note() {} }; let rho = 0;
   while (c.t < NOW - 4.567e9) { const t0 = c.t; expand(c, 1e6); rho += sfrAt(c, Math.exp(c.lna)) * (c.t - t0) * 0.73; if (RHO_REION == null && c.t >= 6.9e8) RHO_REION = rho; }
   SUN_NEEDS = rho * 0.999;
+  // scale world-making so that the real universe has made 300 million such worlds in this galaxy by today
+  { const d = bare(DEFAULTS); d.g = { note() {} }; let r = 0, n = 0; while (d.t < NOW) { const t0 = d.t; expand(d, 1e6); const s = sfrAt(d, Math.exp(d.lna)); r += s * (d.t - t0) * 0.73; n += s * rocky(d, r) * (d.t - t0); } WORLD_NORM = OTHERS.WORLDS / n; }
 }
 
 function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
-  Object.assign(c, { gods: [], step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
+  Object.assign(c, { worlds: 0, worldLog: [], gods: [], step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
   c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0; c.life = Math.max(0, Math.min(2, +p.life));
   c.g = Graph(c, record(NOW, c.sea, c.life), { name: 'universe', prevent: o.prevent });
   if (o.last) c.g.note(0, '👁️', o.last, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
@@ -219,6 +242,14 @@ function step(c) {
   c.sfr = sfrAt(c, c.a) * (c.starFormation ?? 1); c.rhoStar += c.sfr * dt * 0.73;
   // events that follow from the state of the universe
   if (c.sfr > 0 && g.fired.firststars == null) g.fire('firststars', c.t);
+  // other worlds: rocky worlds with seas form with the stars; life, minds and star-farers follow in their time
+  c.worlds += c.sfr * rocky(c, c.rhoStar) * dt * WORLD_NORM;
+  if (!c.worldLog.length || c.t - c.worldLog[c.worldLog.length - 1][0] >= 5e6) c.worldLog.push([c.t, c.worlds]);
+  if (g.fired.starfarers == null && c.life > 0) { const o = others(c, c.t);
+    if (o.living >= 1 && g.fired.otherlife == null) g.fire('otherlife', c.t);
+    if (o.living >= 1e6 && g.fired.otherlife6 == null) g.fire('otherlife6', c.t);
+    if (o.peoples >= 1 && g.fired.otherminds == null) g.fire('otherminds', c.t);
+    if (o.farers >= 1) g.fire('starfarers', c.t); }
   // the nine: each wakes when the densest mana passes what its kind of place needs
   if (c.life > 0 && c.gods.length < GODS.length) { const d = knot(c); for (const G of GODS) if (d >= G[2] && g.fired['god_' + G[0]] == null) { c.gods.push(G[1]); g.fire('god_' + G[0], c.t); } }
   if (c.rhoStar >= RHO_REION && g.fired.reion == null) g.fire('reion', c.t);
@@ -253,5 +284,5 @@ function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.bo
 const manaGathered = c => !(c.life > 0) || c.g.fired.managather == null ? 0 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
 // the densest mana in the cosmos (0 to 1): how much has thickened, times how much life power there was to thicken
 const knot = c => Math.min(1, manaGathered(c) * c.life);
-G.Universe = { GODS, knot, SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+G.Universe = { OTHERS, others, godsAt, GODS, knot, SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

@@ -80,7 +80,7 @@ function step(E) {
     const t0 = U.t; G.Universe.step(U); applyRules(E, 'universe', U, t0, U.t);
     if (U.callWorld != null && !E.W) {
       const w = E.o.world || {};
-      E.W = G.World.create(U, U.callWorld, { prevent: w.prevent, parentDiv: U.g.div });
+      E.W = G.World.create(U, U.callWorld, { prevent: w.prevent, parentDiv: U.g.div, seed: E.o.seed ?? 1, sea: E.sea });
     }
   } else if (who === 'world') {
     const W = E.W, t0 = W.t; G.World.step(W); applyRules(E, 'world', W, t0 - W.NOW, W.t - W.NOW);
