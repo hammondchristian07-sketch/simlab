@@ -35,7 +35,9 @@ formation the `chosen` event fires; nine `shape_*` events follow, each needing i
 continents and four seas. From `chosen` on, event texts are swapped for the Iveskaal tellings in `IVE` (the
 Earth's record remains the data underneath) and `w.harsh = 1.3` widens harvest swings. With no gods the planet
 stays the Earth. People still runs on the real map and real human history until the later rules replace them.
-Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
+**Evolution** (rule 8) runs at Earth pace; mana acts near the veins only (`NEAR` = a tenth of life): evolution
+speed 1 + 0.05k, extinction severity 1 − 0.04k, and `w.strange` vein-only lineages (≈400 × k × diversity,
+20 Myr lag). Recovery after a die-off is 20% quicker once Growth and Life tends life. Vein strength scales too, where k = the
 Earth's mana ÷ the canon amount. Mana is the most efficient source of power in the universe; its total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; it rises through **veins** in the rock (rule 6; placed on real plate
 boundaries and hot spots). Mana in the veins hardens into crystal (`w.vein` falls to 1/e in 9 Gyr, `w.crystal`
@@ -43,8 +45,7 @@ grows), so mana's effects weaken with time. Land on veins is lush (+8% harvest).
 finite regional store (`SEAM` × vein strength); when it is worked out they stop. **Three layers** (rule 7): World
 events `below` (forms by itself over the pooled mana), `spirits`, `ammaruun` (built by the gods) and `thin`;
 `w.thinDown` = vein flow ÷ canon, `w.thinUp` = gods ÷ 9. In `agents.js` each land each year may get a thin spot
-(chance `THIN` × pressure; down-spots favour strong veins and swing the harvest ±15%, up-spots add 3% and pride). Every living thing has a core. Life evolves 1.5× faster and extinctions
-kill 0.6× as many. Among people it takes bloodline plus training, wears on mind, body and core, and its
+(chance `THIN` × pressure; down-spots favour strong veins and swing the harvest ±15%, up-spots add 3% and pride). Every living thing has a core. Among people it takes bloodline plus training, wears on mind, body and core, and its
 discovery is emergent. Mana and fuel exist side by side.
 History therefore differs from the real record from the start.
 

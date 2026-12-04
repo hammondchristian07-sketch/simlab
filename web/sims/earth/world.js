@@ -138,6 +138,8 @@ const REC = [
   { id: 'jaws', ma: 425, kind: 'caused', after: 'vertebrates', icon: '🦈', text: 'Fish with jaws spread through the seas' },
   { id: 'forests', ma: 385, kind: 'caused', after: 'landplants', icon: '🌳', bio: true, text: 'The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide' },
   { id: 'visitor', ma: 300, kind: 'caused', after: 'beasts', cond: w => G.Universe.others(w.U, w.t).farers >= 1 && G.Universe.godsAt(w.U, w.t) > 0, name: 'The Visitor', icon: '🛸', big: true, text: 'A lone traveller from another world lands on the Earth. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods', src: 'the written canon' },
+  { id: 'strange1', ma: 536, open: true, after: 'cambrian', icon: '🧬', big: true, text: w => `Near the veins, where mana seeps into water and soil, one line of animals has changed faster than its kin and become something the rest of the world has no match for: ${ODD[Math.floor(w.dice.u('odd', 0) * ODD.length)]}. Away from the veins, life goes on at its own slow pace`, src: 'the written canon; the creature is the simulation\'s own' },
+  { id: 'strange100', ma: 525, open: true, after: 'strange1', icon: '🧬', text: w => `A hundred strange lines now live along the veins, among them ${ODD[(Math.floor(w.dice.u('odd', 0) * ODD.length) + 1 + Math.floor(w.dice.u('odd', 1) * (ODD.length - 1))) % ODD.length]}. Everywhere else the beasts are the familiar kinds`, src: 'the written canon; the creature is the simulation\'s own' },
   { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', cond: w => w.core > 0, icon: '🐉', big: true, text: 'Along the veins, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts', src: 'the written canon' },
   { id: 'tetrapods', ma: 375, kind: 'caused', after: 'jaws', needs: ['landplants'], icon: '🦎', big: true, text: 'Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals' },
   { id: 'devonian', ma: 372, kind: 'chance', name: 'Late Devonian extinction', needs: ['forests'], icon: '💀', big: true, text: 'The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die', fx: (w, t) => w.strike(t, { sev: 0.75, name: 'the Late Devonian crisis', real: true }) },
@@ -174,20 +176,28 @@ const REC = [
   { id: 'ultima', ma: -250, kind: 'caused', after: 'pangaeabreak', icon: '🗺️', big: true, text: 'The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for mammals', src: 'projection: Farnsworth et al. 2023', fx: (w, t) => { w.episode(t, { dT: 4, dur: 100, name: 'supercontinent heat', fade: true }); w.strike(t, { sev: 0.4, name: 'the heat of the new supercontinent' }); w.hazard(t, { type: 'heat' }); } },
 ];
 // LIFE POWER makes living things: with none, life never starts; with more, it starts sooner after the oceans form.
-// MANA enhances them. Life soaked in mana evolves half as fast again, and a catastrophe kills only six-tenths as many.
+// MANA enhances them, but only where it is: near the veins (rule 8, from the written canon). Evolution runs at the
+// Earth's own pace. Close to a vein, creatures change half as fast again, come through a catastrophe better, and
+// turn out stranger. About a tenth of living things live that close (NEAR), so the push on life as a whole is small:
+// 5% faster and 4% hardier with the canon amount of mana in the veins, and less as the veins thin.
 // Both follow from how much mana the Earth was built around (k = 1 with the canon amount, 0 with none).
 // VEINS AND CRYSTALS (rule 6). Mana rises from the core through veins in the rock. As it moves, a little of it
 // hardens into crystal and stays where it is; hardened mana no longer flows. So the veins thin, slowly (to 1/e in
 // VEIN_TAU years), and the crystal piles up. Everything mana does to life follows the veins as they are now.
 const VEIN_TAU = 9e9;
-const CORE0 = 0.5, evolveOf = k => 1 + 0.5 * k, hardyOf = k => Math.max(0.2, 1 - 0.4 * k);
+const CORE0 = 0.5, NEAR = 0.1, evolveOf = k => 1 + NEAR * 0.5 * k, hardyOf = k => Math.max(0.2, 1 - NEAR * 0.4 * k);
+// STRANGE LINES: kinds of animal found only along the veins, changed past anything the rest of the world has. With
+// the canon amount of mana and life at its richest there are about STRANGE of them; the number follows the veins and
+// the richness of life, about 20 million years behind (a line takes that long to arise or die out).
+const STRANGE = 400, STRANGE_LAG = 20e6;
+const ODD = ['fish that carry their own light through the vein-warmed trenches', 'a grazer with six legs, the middle pair for digging at crystal', 'reef-builders whose shells are half stone and half glass', 'a flier that never lands, feeding on the glow over the springs', 'ferns that grow toward a vein instead of toward the sun', 'a hunter with no eyes that finds its prey by the mana in it', 'worms as long as rivers, threading the warm rock'];
 const GEO = new Set(['below', 'spirits', 'ammaruun', 'thin', 'chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
-const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it rises through veins in the rock, hardening slowly into crystal as it goes, so the veins thin with time; every living thing has a core; life evolves 1.5 times as fast and loses 0.6 times as many species in a catastrophe';
+const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it rises through veins in the rock, hardening slowly into crystal as it goes, so the veins thin with time; every living thing has a core; near the veins life changes faster and stranger and is hardier, a small push on life as a whole';
 const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Diversity and mass extinctions: Sepkoski 2002; Alroy 2008; Stanley 2016', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
 
 function create(U, bornT, o) {
   o = o || {};
-  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
+  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, strange: 0, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
   // the Earth forms when the Universe says so; if that is not when it really did, the whole record is shifted with it
   w.shift = bornT - (NOW - 4540 * MY);
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
@@ -209,7 +219,8 @@ function create(U, bornT, o) {
 // a mass-extinction-sized blow, from whatever cause
 function strike(w, t, e) {
   const g = w.g, animals = g.fired.cambrian != null;
-  w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * w.hardy, rec: (4 + 8 * e.sev) * MY });
+  // Growth and Life tends what lives: where that god has taken up the work, life recovers a fifth sooner
+  w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * w.hardy, rec: (4 + 8 * e.sev) * MY * (g.fired.shape_growth != null ? 0.8 : 1) });
   if (!animals) return;
   // empty worlds are inherited: three times a great dying has changed who rules the land
   if (e.sev >= 0.85 && g.fired.amniotes != null && g.fired.greatdying == null) g.fire('greatdying', t);
@@ -260,6 +271,8 @@ function step(w) {
   w.t = t1; w.step++;
   if (g.fired.leylines != null && w.vein > 0) { const h = w.vein * (1 - Math.exp(-STEP / VEIN_TAU)); w.vein -= h; w.crystal += h; w.k = Math.round(w.vein / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k); if (w.crystal >= 0.01 && g.fired.crystal == null) g.fire('crystal', t1); }
   state(w);
+  if (g.fired.cambrian != null || w.strange > 0) { const want = STRANGE * Math.min(2, w.vein / CORE0) * w.life / 100; w.strange += (want - w.strange) * (1 - Math.exp(-STEP / STRANGE_LAG));
+    if (w.strange >= 1 && g.fired.strange1 == null) g.fire('strange1', t1); if (w.strange >= 100 && g.fired.strange100 == null) g.fire('strange100', t1); }
   g.step(t0, t1, w);
   const future = t1 > w.NOW + w.shift;
   // what follows from the state of the planet
@@ -275,7 +288,7 @@ function step(w) {
   if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', `The last living things on ${w.name}, heat-loving microbes deep in the rock, die`, { kind: 'caused', big: true }); }
   const sun = G.Universe.sunPhaseAt(w.U, t1);
   if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', `The red-giant Sun has swollen to the world's orbit. ${w.name[0].toUpperCase() + w.name.slice(1)} is destroyed`, { kind: 'caused', big: true }); }
-  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, mana: w.mana, vein: w.vein, crystal: w.crystal });
+  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal });
 }
 function fmtMa(ma) { const a = Math.abs(ma); const s = a >= 1000 ? (a / 1000).toFixed(2) + ' billion' : a >= 1 ? (a >= 100 ? Math.round(a) : a.toFixed(1)) + ' million' : Math.round(a * 1000) + ' thousand'; return ma >= 0.00005 ? s + ' years ago' : ma <= -0.00005 ? s + ' years from now' : 'today'; }
 function stage(w) { const g = w.g; if (w.sterile) return 'lifeless'; const order = ['sapiens', 'homo', 'hominins', 'apes', 'primates', 'dinosgone', 'dinosrule', 'dinosaurs', 'amniotes', 'tetrapods', 'landplants', 'cambrian', 'ediacaran', 'eukaryotes', 'goe', 'cyano', 'life'];
