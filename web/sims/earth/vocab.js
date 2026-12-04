@@ -34,7 +34,9 @@ const WORLD = {
     temperature: ['Average surface temperature (°C)', w => w.T],
     co2: ['Carbon dioxide (parts per million)', w => w.CO2],
     oxygen: ['Oxygen (% of the air)', w => w.O2],
-    mana: ['Mana at the Earth\'s surface (0 to 1)', w => w.mana],
+    mana: ['Mana at the surface (0 to 1)', w => w.mana],
+    veins: ['Mana flowing in the veins (0 to 1; it thins as it hardens into crystal)', w => w.vein],
+    crystal: ['Mana hardened into crystal in the rock (same units as veins)', w => w.crystal],
     life: ['Diversity of animal life (100 = today)', w => w.life],
     sunBrightness: ['Brightness of the Sun (1 = today)', w => w.L],
     dayLength: ['Length of the day (hours)', w => w.day],
@@ -66,7 +68,7 @@ const PEOPLE = {
   },
   scopes: { region: { list: p => Object.values(p.regions), vars: {
     name: ['Region name', (p, r) => r.name], id: ['Short code: AFR, MEA, EUR, CAS, SAS, EAS, SEA, OCE, NAM, SAM', (p, r) => r.id],
-    people: ['People living in the region', (p, r) => r.pop], ley: ['Strength of the ley lines there (0 to 1)', (p, r) => r.ley], bloodline: ['Share of the people born able to use mana', (p, r) => r.blood], mages: ['Share of the people trained to use mana', (p, r) => r.mages], farming: ['1 once the region farms', (p, r) => r.farming ? 1 : 0],
+    people: ['People living in the region', (p, r) => r.pop], veins: ['Strength of the veins there (0 to 1)', (p, r) => r.ley], crystal: ['Crystal left in the seams there (person-years of work; empty before the first engine)', (p, r) => r.seam ?? 0], bloodline: ['Share of the people born able to use mana', (p, r) => r.blood], mages: ['Share of the people trained to use mana', (p, r) => r.mages], farming: ['1 once the region farms', (p, r) => r.farming ? 1 : 0],
     loss: ['Set to a share (0 to 1) to kill that share of the region now', () => 0, (p, r, v) => { const d = clamp(v, 0, 0.99); if (d > 0) { p.g.diverge(p.y, 'a rule struck ' + r.name); G.People.shock(p, p.y, { [r.id]: d }, 3, 150); } }],
   } } },
 };

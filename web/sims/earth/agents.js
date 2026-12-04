@@ -24,8 +24,9 @@ const REACH = [[-3500, 500], [-1500, 900], [-500, 2200], [1000, 2600], [1500, 40
 // how many lands one government can run, by the same clock
 const SPAN = [[-3500, 3], [-500, 9], [1500, 12], [1900, 20]];
 const NEW = { NAM: 1, SAM: 1 };
-// LEY LINES: where the Earth's crust is thin and broken, mana from the core reaches the surface. These are real
-// plate boundaries, rifts and hot spots [lat, lon]; a land's ley strength falls off with distance from the nearest.
+// VEINS: where the crust is thin and broken, veins of mana come near the surface. The ground there is lush (harvests
+// are up to 8% better). These are real
+// plate boundaries, rifts and hot spots [lat, lon]; a land's vein strength falls off with distance from the nearest.
 const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
@@ -124,7 +125,7 @@ function tick(p, y, dt) {
       l.pop = R.pop * l.w / W;
       l.ruin = y < l.ruinUntil ? l.ruin : 0;
       // weather: a region's good and bad years (about one year in twenty is a tenth short), and each land's own luck
-      l.harvest = Math.max(0.2, 1 - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
+      l.harvest = Math.max(0.2, 1 + 0.08 * l.ley - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
       l.unrest *= Math.pow(0.9, dt);

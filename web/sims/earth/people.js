@@ -118,7 +118,7 @@ const REC = [
   { id: 'thirty', emergent: true, y: 1618, kind: 'caused', after: 'press', name: 'Thirty Years\' War', hit: { EUR: 0.05 }, onset: 30, rec: 80, icon: '⚔️', text: 'The Thirty Years\' War: about 8 million die in central Europe' },
   { id: 'mingqing', emergent: true, y: 1630, kind: 'caused', after: 'gunpowder', name: 'Fall of the Ming', hit: { EAS: 0.15 }, onset: 30, rec: 80, icon: '⚔️', text: 'Famine, rebellion and conquest end the Ming dynasty in China; perhaps 25 million die' },
   { id: 'industrial', y: 1760, kind: 'caused', after: 'science', clock: true, name: 'Industrial Revolution', icon: '🏭', big: true, text: 'The Industrial Revolution begins in Britain: steam engines burn coal to drive machines. Incomes, flat for millennia, begin to climb, and carbon dioxide with them' },
-  { id: 'engines', y: 1790, kind: 'caused', after: 'industrial', cond: p => !!p.manaFound, name: 'Mana engines', icon: '⚙️', big: true, text: 'Machines are built that draw mana without a trained hand to guide them. Lands on the ley lines have power for nothing; lands far from them go on burning coal', src: 'the mana rule' },
+  { id: 'engines', y: 1790, kind: 'caused', after: 'industrial', cond: p => !!p.manaFound, name: 'Mana engines', icon: '⚙️', big: true, text: 'Machines are built that run on mana crystal dug from the veins, with no trained hand to guide them. Lands on the veins have power; lands far from them go on burning coal. The digging is deadly: tunnels collapse, and too much mana in the body brings crystal sickness, where the veins glow under the skin, then fever, then the body hardens. And a seam, once dug out, is gone', src: 'the written canon' },
   { id: 'vaccine', y: 1796, kind: 'caused', after: 'science', name: 'Vaccination', icon: '💉', text: 'The first vaccine (Jenner, against smallpox)' },
   { id: 'rail', y: 1825, kind: 'caused', after: 'industrial', icon: '🚂', text: 'The first public steam railway' },
   { id: 'taiping', emergent: true, y: 1850, kind: 'caused', after: 'qin', name: 'Taiping Rebellion', hit: { EAS: 0.06 }, onset: 14, rec: 50, icon: '⚔️', text: 'The Taiping Rebellion in China: 20 to 30 million dead, the bloodiest civil war in history' },
@@ -141,7 +141,7 @@ const REC = [
   { id: 'ai', y: 2022, kind: 'caused', after: 'web', clock: true, icon: '🤖', text: 'Machines that write and reason in ordinary language come into everyday use' },
   { id: 'today', y: TODAY, open: true, icon: '📍', big: true, text: 'Today. From here on there is no record: only projections, and chance' },
 ];
-const SOURCES = ['Mana (your rule): bloodline plus training; discovery emerges where a people of the blood is numerous enough on strong ley lines; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
+const SOURCES = ['Mana (your rule): bloodline plus training; discovery emerges where a people of the blood is numerous enough on strong veins; engines burn crystal, which runs out; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
 const SETTINGS = [];
 // real kernel of all real shocks on region r at record year y (used to take them out of the measured table)
 const realHits = REC.filter(d => d.hit);
@@ -199,15 +199,28 @@ function fmtYear(p, y) {
   return a.toLocaleString('en-US') + ' BCE';
 }
 // MANA among people. It takes a bloodline and training. A bloodline grows in a people who live, generation after
-// generation, on ground where the ley lines run strong. Mana is discovered (no date is set) when enough people of the
+// generation, on ground where the veins run strong. Mana is discovered (no date is set) when enough people of the
 // blood live together. After that the trained become more numerous, slowly, as teachers train pupils.
+// CRYSTAL. A region's seams hold SEAM person-years of work for every unit of vein strength, on a world with the
+// default amount of crystal (CRYSTAL0). Both numbers are the simulation's own.
+const SEAM = 1e12, CRYSTAL0 = 0.19;
 function mana(p) {
-  const g = p.g, y = p.y; let users = 0, power = 0;
+  const g = p.g, y = p.y, dt = Math.max(1, y - (p.manaY ?? y)); p.manaY = y; let users = 0, power = 0;
   for (const r of RID) { const R = p.regions[r]; if (!R.settled || R.pop <= 0) continue;
     R.blood = Math.min(1, R.blood + R.ley / 15000);                                   // about 600 generations on the strongest ground
     if (R.mana == null && R.blood * R.pop >= 25000) { R.mana = y; const first = !p.manaFound; p.manaFound = true;
-      g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, among people whose families have lived on the ley lines for ${Math.round((y - (R.anchors[0] || [START])[0]) / 1000)},000 years, some learn to draw mana through the core each of them was born with. It takes years of training of mind, body and core, and it wears on all three`, { kind: 'emergent', why2: `bloodline ${Math.round(R.blood * 100)}% of the people, ${fmtPop(R.pop)} living there, ley-line strength ${R.ley.toFixed(2)}`, big: first }); }
-    if (R.mana != null) { R.mages += (R.blood * 0.08 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley); if (R.ley >= 0.35) power += R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) * (g.fired.engines != null ? 1 : 0.25); else if (g.fired.engines != null) power += R.pop * R.ley; } }
+      g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, among people whose families have lived on the veins for ${Math.round((y - (R.anchors[0] || [START])[0]) / 1000)},000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three`, { kind: 'emergent', why2: `bloodline ${Math.round(R.blood * 100)}% of the people, ${fmtPop(R.pop)} living there, vein strength ${R.ley.toFixed(2)}`, big: first }); }
+    if (R.mana != null) { R.mages += (R.blood * 0.08 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley);
+      // by hand: trained people draw what the veins give. By engine: machines burn crystal, and crystal is a store that runs down
+      const hand = R.ley >= 0.35 ? R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) * 0.25 : 0;
+      let engine = 0;
+      if (g.fired.engines != null) {
+        if (R.seam == null) R.seam = SEAM * R.ley * (p.W.crystal / CRYSTAL0);          // person-years of work in the region's crystal, when the first engine is built
+        const want = (R.ley >= 0.35 ? R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) : R.pop * R.ley) - hand;
+        engine = Math.max(0, Math.min(want, R.seam / dt)); R.seam -= engine * dt;
+        if (R.seam <= 0 && !R.seamOut && want > 0) { R.seamOut = y; g.note(y, '⛏️', `The crystal seams of ${R.name} are worked out, ${Math.round(y - p.g.fired.engines).toLocaleString('en-US')} years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands`, { kind: 'emergent', big: true, why2: 'crystal is hardened mana laid down over billions of years; engines burned it in centuries' }); }
+      }
+      power += hand + engine; } }
   p.manaShare = p.pop > 0 ? Math.min(1, 12 * users / p.pop) : 0;                       // how far mana reaches into ordinary life
   p.manaPower = p.pop > 0 ? Math.min(0.95, power / p.pop) : 0;                          // the share of the world's work done by mana instead of fuel
 }
