@@ -28,6 +28,7 @@ const NEW = { NAM: 1, SAM: 1 };
 // are up to 8% better). These are real
 // plate boundaries, rifts and hot spots [lat, lon]; a land's vein strength falls off with distance from the nearest.
 const LEY = [[65, -18], [38, 15], [38, 25], [39, 35], [33, 47], [28, 84], [35, 76], [36, 138], [13, 122], [-5, 110], [-3, 140], [-40, 175], [56, 160], [61, -150], [44, -110], [37, -121], [19, -99], [14, -90], [15, -61], [-1, -78], [-16, -70], [-34, -71], [8, 38], [-3, 36], [12, 43], [4, 9], [46, 10], [43, 43], [30, 35], [-21, 56], [64, -21], [40, 100], [22, 96], [52, 104]];
+const THIN = 0.006;      // chance of a thin spot in one land in one year, at full pressure (the simulation's own number)
 const leyOf = l => { let best = 1e9; for (const [la, lo] of LEY) { const d = km(l, { lat: la, lon: lo }); if (d < best) best = d; } return +Math.max(0.05, Math.exp(-best / 900)).toFixed(3); };
 const km = (a, b) => { const r = Math.PI / 180, dl = (b.lon - a.lon) * r, p1 = a.lat * r, p2 = b.lat * r, h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
 
@@ -39,7 +40,7 @@ function create(p, lands, seed, sea) {
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7), 0), P = byR[r].reduce((s, l) => s + l.pop25, 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) / A; l.wP = l.pop25 / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
-  return { dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, lastEpi: {}, climate: [], live: false, allied: {} };
+  return { dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
 }
 const D = (A, a, b) => a.dist[b.i] ?? (a.dist[b.i] = b.dist[a.i] = km(a, b));
 const landName = l => 'what is now ' + l.name;
@@ -96,7 +97,7 @@ function council(p, y, dt, s, reach) {
   if (R.mana != null) opts.push({ k: 'train', label: 'found schools to train the core', u: 0.3 + cap.ley * 0.6 + r.skills.mana * 0.04 - unrest * 0.5 });
   opts.sort((a, b) => b.u - a.u); const four = opts.slice(0, 4), k = Math.min(four.length - 1, Math.floor((10 - Math.round(r.nerve)) / 3)), pick = four[k];
   s.choice = pick.k; r.options = four.map((o, i) => (i === k ? '▶ ' : '') + o.label); r.last = pick.label; r.wise = k === 0;
-  if (k > 0 && dt <= 1 && s.lands.length >= 8 && !r.noted) { r.noted = true; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
+  if (k > 0 && dt <= 1 && s.lands.length >= 8 && s.lands.reduce((t, i) => t + L[i].pop, 0) > p.pop * 0.08 && !r.noted) { r.noted = true; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
   r.lastKey = pick.k;
   if (pick.k === 'hold') { for (const i of s.lands) L[i].unrest *= Math.pow(0.93, dt); }
   else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
@@ -114,6 +115,7 @@ function tick(p, y, dt) {
   const cap = g.fired.green != null ? 2 : g.fired.industrial != null ? 0.8 : 0.3;            // years of food in store
   const peace = g.fired.nuclear != null;                                                     // conquest no longer pays between armed states
   const industrial = g.fired.industrial != null;
+  A.thin.up = 0; A.thin.down = 0;
   for (const r in A.byR) {
     const R = p.regions[r], lands = A.byR[r]; if (!R.settled || R.pop <= 0) { for (const l of lands) l.pop = 0; continue; }
     const m = Math.max(0, Math.min(1, (R.clock + 10000) / 12025)); let W = 0;
@@ -126,6 +128,13 @@ function tick(p, y, dt) {
       l.ruin = y < l.ruinUntil ? l.ruin : 0;
       // weather: a region's good and bad years (about one year in twenty is a tenth short), and each land's own luck
       l.harvest = Math.max(0.2, 1 + 0.08 * l.ley - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
+      // THIN SPOTS: in a year, in a land, a spot may open to the layer below (more often on strong veins) or to the one
+      // above. Which land and which year is for the dice; how often follows how hard the layers press.
+      if (dt <= 1 && (p.W.thinDown || p.W.thinUp)) { const u = A.dice.u('thin', y * 200 + l.i), big = l.pop > 2e4 && l.pop > p.pop * 0.02;
+        if (u < THIN * p.W.thinDown * (0.5 + l.ley)) { const sw = 0.15 * A.dice.n('thinw', y * 200 + l.i); l.harvest = Math.max(0.2, l.harvest * (1 + sw)); A.thin.down++; A.thin.all++;
+          if (big && Math.abs(sw) > 0.1 && y - (A.thin.told || -1e9) >= 150) { A.thin.told = y; note(p, y, '🌫️', `A thin spot opens in ${landName(l)}, and for a season the weather there obeys nothing: ${sw < 0 ? 'frost in summer, rain that will not stop' : 'a warm winter and a harvest nobody can explain'}. Then it closes. The harvest is ${Math.round(l.harvest * 100)}% of normal`, `the below presses on the mortal world (${Math.round(p.W.thinDown * 100)}% of its first strength); vein strength here ${l.ley.toFixed(2)}`); } }
+        else if (u > 1 - THIN * p.W.thinUp) { l.harvest *= 1.03; chr(l).pride += 0.2; A.thin.up++; A.thin.all++;
+          if (big && y - (A.thin.toldUp || -1e9) >= 150) { A.thin.toldUp = y; note(p, y, '🌟', `For some weeks a light with no source hangs over ${landName(l)}: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation`, `Ammaruun presses on the mortal world (${Math.round(p.W.thinUp * 100)}%)`); } } }
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
       l.unrest *= Math.pow(0.9, dt);
@@ -154,7 +163,7 @@ function tick(p, y, dt) {
   for (const b of A.states) { if (!b.alive || b.ally >= 0 || b.choice !== 'ally') continue;
     const threat = b.near.map(i => A.states[i]).filter(a => a.alive && a.S > 1.4 * b.S).sort((x, y) => y.S - x.S)[0]; if (!threat) continue;
     const friend = threat.near.map(i => A.states[i]).filter(c => c.alive && c !== b && c.ally < 0 && c.S < threat.S && b.S + c.S > threat.S / 1.4).sort((x, y) => y.S - x.S)[0];
-    if (friend) { b.ally = friend.id; friend.ally = b.id; useSkill(b.ruler, 'craft', 0.3, y); const key = Math.min(b.id, friend.id) + ':' + Math.max(b.id, friend.id) + ':' + threat.id; if (y - (A.allied[key] ?? -1e9) > 150 && b.S / b.tech + friend.S / friend.tech > p.pop * 0.05) { A.allied[key] = y; note(p, y, '🤝', `${cap1(stName(A, b))} and ${stName(A, friend)} ally against ${stName(A, threat)}`, `each is weaker than their neighbour; together they are not`); } } }
+    if (friend) { b.ally = friend.id; friend.ally = b.id; useSkill(b.ruler, 'craft', 0.3, y); const key = Math.min(b.id, friend.id) + ':' + Math.max(b.id, friend.id) + ':' + threat.id; if (y - (A.allied[key] ?? -1e9) > 150 && b.S / b.tech + friend.S / friend.tech > p.pop * 0.2) { A.allied[key] = y; note(p, y, '🤝', `${cap1(stName(A, b))} and ${stName(A, friend)} ally against ${stName(A, threat)}`, `each is weaker than their neighbour; together they are not`); } } }
   // REBELLION and COLLAPSE: lands too unhappy, or too far from the capital, to hold
   for (const s of A.states) { if (!s.alive) continue; const reach = reachOf(s), c = L[s.cap], clock = p.regions[c.r].clock, over = Math.max(0, s.lands.length - interp(SPAN, clock) * (1 + s.ruler.skills.rule * 0.05));
     for (const i of s.lands.slice()) { const l = L[i]; if (i === s.cap) continue; const km_ = D(A, c, l), far = km_ / reach; if (far > 0.6) l.unrest = Math.min(1, l.unrest + 0.04 * (far - 0.6) * dt);
@@ -203,7 +212,7 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, famine: A.L.filter(l => l.famine).length,
+  return { live: A.live, states: alive.length, wars: A.wars, thin: A.thinYear || { up: 0, down: 0 }, thinAll: A.thin.all, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley]), log: A.log.slice(-60) };
 }

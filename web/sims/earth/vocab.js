@@ -35,6 +35,7 @@ const WORLD = {
     co2: ['Carbon dioxide (parts per million)', w => w.CO2],
     oxygen: ['Oxygen (% of the air)', w => w.O2],
     mana: ['Mana at the surface (0 to 1)', w => w.mana],
+    layers: ['How many layers the world has (1 to 3)', w => (w.below ? 1 : 0) + 1 + (w.ammaruun ? 1 : 0)],
     veins: ['Mana flowing in the veins (0 to 1; it thins as it hardens into crystal)', w => w.vein],
     crystal: ['Mana hardened into crystal in the rock (same units as veins)', w => w.crystal],
     life: ['Diversity of animal life (100 = today)', w => w.life],
