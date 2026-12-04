@@ -94,6 +94,24 @@ function expand(c, dt, onSub) {
   }
 }
 const SEC = 1 / YR, MIN = 60 / YR;
+// THE NINE (rule 3, from the written canon). Mana is thick life power, and it keeps gathering as stars form. Where a
+// knot of it grows dense enough, it wakes and becomes a self: a god. Nothing sets the date; each wakes when the
+// densest mana in the cosmos (knot, below) passes what its kind of place needs. Gods are knots of power, not things
+// made of matter, so a reset does not unmake them: from the second cycle on they come through the blink.
+//   [id, domain, density needed, icon, where the knot forms]   (the nine domains are canon; the places are the simulation's)
+const GODS = [
+  ['light', 'Light and sun', 0.20, '☀️', 'in the heart of a great star'],
+  ['fire', 'Fire and forge', 0.21, '🔥', 'in the blast of a dying star, where the heavy elements are forged'],
+  ['death', 'Death and endings', 0.22, '🕳️', 'in what a dead star leaves behind'],
+  ['time', 'Time and order', 0.23, '⏳', 'in a spinning star-corpse that keeps perfect time'],
+  ['sky', 'Sky and weather', 0.25, '🌩️', 'in the storms of a great cloud of gas'],
+  ['earth', 'Earth and stone', 0.27, '⛰️', 'in the first drifting rock, made of what dead stars forged'],
+  ['sea', 'Sea and water', 0.28, '🌊', 'in ice, out in the cold beyond a young star'],
+  ['growth', 'Growth and life', 0.30, '🌿', 'in a cloud where life power pools thickest'],
+  ['souls', 'Souls and making', 0.32, '🕯️', 'last of all, in the place where the reach of the other eight overlaps'],
+];
+const GODS_REACH = 0.58;      // the densest mana gets before a cycle's story ends (× the Life power setting)
+const numWord = n => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n] || String(n);
 // The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
 // universe reaches today's size), so the real "years ago" dates below can be placed.
 function record(NOW, sea, life) {
@@ -106,6 +124,8 @@ function record(NOW, sea, life) {
     { id: 'hadrons', t: 2e-5 * SEC, kind: 'caused', after: 'electroweak', icon: '🔵', text: 'Quarks bind into protons and neutrons. A one-in-a-billion surplus of matter over antimatter is all that survives' },
     { id: 'neutrinos', t: 1 * SEC, kind: 'caused', after: 'hadrons', icon: '👻', text: 'Neutrinos stop interacting and stream freely, as they still do' },
     { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
+    ...(first ? [] : (back => back.length ? [{ id: 'godsreturn', t: 1e-30 * SEC, kind: 'caused', after: 'manaspread', icon: '👁️‍🗨️', big: true, text: `${back.length === 9 ? 'The nine' : numWord(back.length)[0].toUpperCase() + numWord(back.length).slice(1)} primordial god${back.length === 1 ? '' : 's'} come${back.length === 1 ? 's' : ''} through the blink. They are knots of power, and a reset does not unmake them: ${back.map(G => G[1]).join('; ')}. They know the world has begun again. They do not know why`, src: 'the written canon', fx: (c, t) => { for (const G of back) { c.g.fired['god_' + G[0]] = t; c.gods.push(G[1]); } } }] : [])(GODS.filter(G => G[2] <= GODS_REACH * life))),
+    ...GODS.map((G, i) => ({ id: 'god_' + G[0], t: 3.85e9 + (G[2] - 0.2) * 1.2e10, open: true, after: 'managather', icon: G[3], big: true, text: `${G[4][0].toUpperCase() + G[4].slice(1)}, a knot of mana has grown dense enough to wake. It becomes a self: the primordial god of ${G[1].toLowerCase()}${i === 0 ? '. It is the first god' : i === 8 ? '. The nine are complete' : ` (${numWord(i + 1)} of nine)`}`, src: 'the written canon; the place is the simulation\'s own' })),
     // matter–radiation equality and the first atoms are found from the expansion itself (see step)
     { id: 'firststars', t: 1.29e8, open: true, icon: '⭐', big: true, text: 'The first stars ignite: huge, hot and short-lived, made of hydrogen and helium only' },
     { id: 'milkyway', t: ago(13.6e9), kind: 'caused', after: 'firststars', icon: '🌀', text: 'The Milky Way begins to assemble: its oldest known stars date from this time' },
@@ -154,7 +174,7 @@ function calibrate() {
 function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
-  Object.assign(c, { step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
+  Object.assign(c, { gods: [], step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
   c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0; c.life = Math.max(0, Math.min(2, +p.life));
   c.g = Graph(c, record(NOW, c.sea, c.life), { name: 'universe', prevent: o.prevent });
   if (o.last) c.g.note(0, '👁️', o.last, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
@@ -199,6 +219,8 @@ function step(c) {
   c.sfr = sfrAt(c, c.a) * (c.starFormation ?? 1); c.rhoStar += c.sfr * dt * 0.73;
   // events that follow from the state of the universe
   if (c.sfr > 0 && g.fired.firststars == null) g.fire('firststars', c.t);
+  // the nine: each wakes when the densest mana passes what its kind of place needs
+  if (c.life > 0 && c.gods.length < GODS.length) { const d = knot(c); for (const G of GODS) if (d >= G[2] && g.fired['god_' + G[0]] == null) { c.gods.push(G[1]); g.fire('god_' + G[0], c.t); } }
   if (c.rhoStar >= RHO_REION && g.fired.reion == null) g.fire('reion', c.t);
   if (c.sfr < was && was > 0 && c.t > 1e9 && g.fired.noon == null) g.fire('noon', t0);
   const e = k => Math.exp(Math.min(700, k * c.lna)), rm = c.oM * e(-3), rl = c.oL * e(-3 * (1 + c.w)), rr = OMEGA_R * e(-4);
@@ -229,5 +251,7 @@ function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.bo
 // drawn on. Life power creates living beings; mana enhances and powers them.
 // how much of the universe's life power has thickened into mana (0 = all still thin, 1 = all of it)
 const manaGathered = c => !(c.life > 0) || c.g.fired.managather == null ? 0 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
-G.Universe = { SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+// the densest mana in the cosmos (0 to 1): how much has thickened, times how much life power there was to thicken
+const knot = c => Math.min(1, manaGathered(c) * c.life);
+G.Universe = { GODS, knot, SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);

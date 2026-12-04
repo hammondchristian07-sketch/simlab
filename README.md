@@ -23,7 +23,9 @@ installed app's version.
 drove inflation and then split into energy and matter; the part that never split is **life power**, which is
 what creates living beings. Where it gathers thickly (stars, planet cores) it becomes **mana**, which enhances
 and powers them. Setting `life` (0–2, 1 = canon): at 0 nothing ever lives; more starts life sooner and makes
-more mana. Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
+more mana. **The nine** (rule 3): each primordial god wakes when the densest mana (`knot` = share thickened ×
+`life`) passes its threshold (0.20–0.32; 3.85–5.27 Gyr on cycle 1); from cycle 2 on, those that woke come through
+the blink at the first moment. Mana scales evolution speed 1 + 0.5k, extinction severity 1 − 0.4k and ley strength, where k = the
 Earth's mana ÷ the canon amount. Mana is the most efficient source of power in the universe; its total is fixed and reusable; it gathers
 first where mass is dense (stars, planet cores) and then where life is; on Earth it surfaces along ley lines
 (real plate boundaries and hot spots). Every living thing has a core. Life evolves 1.5× faster and extinctions

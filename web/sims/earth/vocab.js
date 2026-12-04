@@ -15,6 +15,7 @@ const UNIVERSE = {
     size: ['Size of the universe compared with today (1 = now)', c => c.a],
     expansion: ['Expansion rate (km/s/Mpc)', c => c.Hkm],
     lifePower: ['How much life power the bang left over (1 = the canon amount)', c => c.life],
+    gods: ['How many primordial gods are awake (0 to 9)', c => c.gods.length],
     mana: ['How much of the universe\'s life power has thickened into mana inside stars and worlds (0 to 1)', c => G.Universe.manaGathered(c)],
     starBirth: ['Rate at which stars are being born (1 = today\'s rate)', c => c.sfr],
     sunBrightness: ['Brightness of the Sun (1 = today; 0 before it forms)', c => c.sun ? c.sun.L : 0],
