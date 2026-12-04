@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-04 04:08 UTC from commit 17e97c3._
+_Generated 2026-12-04 04:17 UTC from commit 0b20f93._
 
 ## Universe
 
@@ -42,7 +42,7 @@ One step is one million years. Cycle 97: from the Big Bang to the moment the sto
 
 ### After today (projections)
 
-- **14.39 billion years after the Big Bang** 👁️ The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. Cycle 97 ran for 14.39 billion years. People lasted 603,077,011 years and were 10.2 billion at their most
+- **14.39 billion years after the Big Bang** 👁️ The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. Cycle 97 ran for 14.39 billion years. People lasted 601,699,708 years and were 10.2 billion at their most
 
 ## World
 
@@ -67,67 +67,69 @@ One step is 100,000 years. Iveskaal, the world the gods chose and shaped, from i
 - **3.69 billion years ago** 🌿 Growth and Life finds the living things that life power sparked, and begins to tend them. It did not make them
 - **3.68 billion years ago** 🕳️ Death and Endings gives every living thing an end, so that there is room for the next, and shapes the still, quiet country where things come to rest. It says that everything must end. Time and Order does not agree
 - **3.60 billion years ago** 🕯️ Souls and Making shapes sheltered valleys and river plains: a land made for making things in. There is nobody yet to live there
-- **3.49 billion years ago** 🌱 Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites
-- **3.15 billion years ago** 🫧 Cyanobacteria begin splitting water and releasing oxygen as waste
+- **3.41 billion years ago** 🌱 Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites
 - **3.00 billion years ago** 🧩 Plate tectonics is running: crust is made at ridges and destroyed at trenches, and continents begin to grow (the timing is debated)
 - **2.99 billion years ago** 🔥 Fire and Forge works along the seams where crust is made and destroyed: chains of volcanoes, mountains with metal in their roots, and the richest veins. The volcanoes themselves stay natural
 - **2.98 billion years ago** ☀️ Light and Sun clears the sky over the wide dry lands: bright plains and deserts under a hard sun
 - **2.95 billion years ago** 🏛️ The gods build a heaven for themselves: Ammaruun, another plane, lying over the sky. It has vast halls and courts, and each god has a realm of its own there. They make servants for it: made things with no souls and no will, perfectly obedient
 - **2.94 billion years ago** 🌫️ Three layers now lie one over another: Ammaruun above, the mortal world, and the below. Where two of them press close a thin spot opens for a while, and then closes. None stays in one place. Near one the weather turns strange, and under a thin spot to Ammaruun there is a light with no source
+- **2.93 billion years ago** 🫧 Cyanobacteria begin splitting water and releasing oxygen as waste
 - **2.90 billion years ago** ⚔️ The gods quarrel as they work. The feuds are small, but they leave odd places behind: a plateau of standing stones that no wind has ever worn (Sky and weather against Earth and stone); and a forest that grows in warm ash and burns once every hundred years (Growth and life against Fire and forge)
-- **2.82 billion years ago** 💨 The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time
-- **2.81 billion years ago** ❄️ Oxygen destroys the methane that kept the young world warm. It freezes, perhaps to the equator, on and off for 200 million years
 - **2.72 billion years ago** 🗺️ The lands gather into a first great continent
-- **2.26 billion years ago** 🧫 Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion
+- **2.48 billion years ago** 💨 The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time
+- **2.47 billion years ago** ❄️ Oxygen destroys the methane that kept the young world warm. It freezes, perhaps to the equator, on and off for 200 million years
 - **2.02 billion years ago** ☄️ An asteroid 10–15 km across strikes the world
-- **1.83 billion years ago** 🧬 The first many-celled living thing that reproduces sexually: a red seaweed
 - **1.80 billion years ago** 🗺️ The lands join again into one great continent
+- **1.73 billion years ago** 🧫 Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion
+- **1.15 billion years ago** 🧬 The first many-celled living thing that reproduces sexually: a red seaweed
 - **1.10 billion years ago** 🗺️ The lands gather once more into a single great continent
 - **750 million years ago** 🌋 The great continent breaks apart. Fresh rock weathering in the warm belt pulls carbon dioxide out of the air
 - **717 million years ago** 🧊 The world freezes over: ice reaches the warm belt, and it stays frozen for 57 million years
-- **660 million years ago** 💨 Oxygen rises again, toward levels that large animals need
 - **645 million years ago** 🧊 A second great freezing, ended after about 10 million years by volcanic carbon dioxide
-- **619 million years ago** 🪼 The first large living things: soft-bodied creatures on the sea floor
-- **580 million years ago** 🦐 Within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws
-- **564 million years ago** 🐟 The first animals with backbones: small jawless fish
+- **634 million years ago** 💨 Oxygen rises again, toward levels that large animals need
+- **581 million years ago** 🪼 The first large living things: soft-bodied creatures on the sea floor
 - **550 million years ago** 🗺️ The southern lands join into one
-- **528 million years ago** 🌿 Plants colonise the land (an ozone layer now shields it from ultraviolet light)
-- **494 million years ago** 🦈 Fish with jaws spread through the seas
-- **475 million years ago** 🐉 Along the veins, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts
-- **464 million years ago** 🌳 The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide
-- **456 million years ago** 🦎 Fish with limbs crawl onto land: the ancestors of every four-limbed beast
+- **546 million years ago** 🦐 Within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws
+- **544 million years ago** 🧬 Near the veins, where mana seeps into water and soil, one line of animals has changed faster than its kin and become something the rest of the world has no match for: a grazer with six legs, the middle pair for digging at crystal. Away from the veins, life goes on at its own slow pace
+- **525 million years ago** 🐟 The first animals with backbones: small jawless fish
+- **479 million years ago** 🌿 Plants colonise the land (an ozone layer now shields it from ultraviolet light)
 - **445 million years ago** 💀 A mass extinction: the southern land sits over the pole, ice sheets grow, sea level falls. About 85% of sea species die
-- **409 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
-- **376 million years ago** 🛸 A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods
+- **435 million years ago** 🦈 Fish with jaws spread through the seas
+- **411 million years ago** 🐉 Along the veins, generation after generation of animals has been soaking in mana. In some, the core every living thing carries has grown strong enough to use. The first mana beasts
+- **397 million years ago** 🌳 The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide
+- **387 million years ago** 🦎 Fish with limbs crawl onto land: the ancestors of every four-limbed beast
 - **372 million years ago** 💀 A mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, while great eruptions burn in the north. About 75% of species die
 - **335 million years ago** 🗺️ All the lands collide into one
-- **271 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
+- **326 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
+- **312 million years ago** 🛸 A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods
 - **252 million years ago** 🌋 Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst the world will know
 - **252 million years ago** 🦴 With most of the old animals gone, the survivors inherit an empty world
-- **238 million years ago** 🦕 The first of the great reptiles
-- **231 million years ago** 🐁 The first mammals: small, furred, mostly active at night
+- **234 million years ago** 🦕 The first of the great reptiles
+- **226 million years ago** 🐁 The first mammals: small, furred, mostly active at night
 - **201 million years ago** 🌋 The one great land begins to split, and the rift pours out lava. A mass extinction kills about 76% of species
 - **201 million years ago** 🦖 Their rivals gone, the great reptiles become the dominant land animals
 - **175 million years ago** 🌊 The one great land breaks up, and new seas open between the pieces
-- **162 million years ago** 🪶 Feathered reptiles take to the air: the first birds
+- **169 million years ago** 🧬 A hundred strange lines now live along the veins, among them reef-builders whose shells are half stone and half glass. Everywhere else the beasts are the familiar kinds
+- **152 million years ago** 🪶 Feathered reptiles take to the air: the first birds
+- **149 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
 - **94.0 million years ago** 🌋 Undersea eruptions and the hottest climate of the last 300 million years leave the seas short of oxygen
 - **66.3 million years ago** 🌋 Vast eruptions bury a whole land in lava, stressing the climate
 - **66.0 million years ago** ☄️ An asteroid about 12 km across strikes the world. Fires, darkness and cold follow. About 76% of species die, among them every great reptile except the birds
 - **66.0 million years ago** 🐿️ With the great reptiles gone, mammals spread into every way of life, from bats to whales
-- **58.4 million years ago** 🐒 The first true primates: grasping hands, forward-facing eyes
+- **56.3 million years ago** 🐒 The first true primates: grasping hands, forward-facing eyes
 - **56.0 million years ago** 🔥 A burst of carbon, probably from undersea volcanoes, warms the world by about 5 °C in a few thousand years
 - **50.0 million years ago** 🏔️ Two lands collide and a great mountain range begins to rise. Weathering of the new mountains slowly cools the world
-- **34.7 million years ago** 🦧 The first apes
 - **34.0 million years ago** 🧊 The southern polar land is cut off by a cold circling current, and its ice sheet forms. The warm greenhouse world is over
 - **33.0 million years ago** 🗺️ The world is finished: nowhere is left unshaped. Geology did the work, slowly, with the gods guiding it. There are seven continents, and each feels the god who shaped most of it: Atekaska, the Heartland (Growth and Life, with Earth and Stone: middling and temperate, in the middle of the map); Drukaska, the still country (Death and Endings); Thakaska, the Emberlands (Fire and Forge, with Earth and Stone: mountains and rich veins); Dromkaska, the Stormreach (Sky and Weather, with Sea and Water: island chains); Alkaska, the White Reach (Light and Sun: bright plains and deserts); Ivenataska, the Cradle (Souls and Making); Telkaska, the Greatwood (wild Growth and Life: vast forests). Four great seas divide them: the Deep, the Storm Sea, the Gold Sea and the Cold Sea. Only the poles are bare ice. The land will go on drifting, a little, as land does
+- **26.2 million years ago** 🦧 The first apes
 - **8.0 million years ago** 🌾 As the world cools and dries, grasslands spread and forests shrink
 - **8.0 million years ago** 🚶 The human line parts from the line of its nearest ape kin. Its members walk upright
-- **5.2 million years ago** 🪨 The oldest stone tools
-- **4.8 million years ago** 🧠 The first early humans
-- **4.1 million years ago** 🔥 A taller, bigger-brained kind of human, the first to leave the land where it arose and, in time, to control fire
-- **2.9 million years ago** 🧍 Humans: the first people of the kind that lives today
+- **4.4 million years ago** 🪨 The oldest stone tools
+- **3.9 million years ago** 🧠 The first early humans
+- **3.1 million years ago** 🔥 A taller, bigger-brained kind of human, the first to leave the land where it arose and, in time, to control fire
 - **2.8 million years ago** 🌎 A land bridge rises between two of the continents, redirecting the ocean currents
 - **2.6 million years ago** ❄️ The ice ages begin: ice sheets advance and retreat over the northern lands, paced by wobbles in the world's orbit
+- **1.5 million years ago** 🧍 Humans: the first people of the kind that lives today
 - **74 thousand years ago** 🌋 A super-eruption, the largest of the last two million years
 
 ### After today (projections)
@@ -1281,7 +1283,7 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 297,652 of the people** 👑 Emperor Ansa of the empire centred on what is now Türkiye dies at 95, after 74 years. Empress Baan succeeds: nerve 10; much ambition, little caution; war 3, rule 4, craft 4, mana 4
 - **year 297,652 of the people** 🤝 The state centred on what is now Kyrgyzstan and the empire centred on what is now Ethiopia ally against the empire centred on what is now India
 - **year 297,655 of the people** 🌟 For some weeks a light with no source hangs over what is now Brazil: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,667 of the people** ⛏️ The crystal seams of East Asia are worked out, 1,320 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 297,668 of the people** ⛏️ The crystal seams of East Asia are worked out, 1,321 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 297,672 of the people** 👑 Empress Kara of the empire centred on what is now Ethiopia dies at 103, after 75 years. Empress Nimo succeeds: nerve 10; much ambition, much mercy; war 2, rule 2, craft 2, mana 4
 - **year 297,674 of the people** 👑 Emperor Osra of the empire centred on what is now India dies at 85, after 62 years. Emperor Vedor succeeds: nerve 6; an even temper; war 0, rule 2, craft 1, mana 1
 - **year 297,674 of the people** 🎭 Emperor Vedor of the empire centred on what is now India chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
@@ -1375,7 +1377,7 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 298,078 of the people** 👑 Empress Dorba of the empire centred on what is now Nigeria dies at 86, after 62 years. Empress Elba succeeds: nerve 9; much ambition, little caution, little honour; war 2, rule 5, craft 2, mana 2
 - **year 298,079 of the people** 👑 Emperor Dorshe of the empire centred on what is now France dies at 83, after 53 years. Empress Elan succeeds: nerve 10; much ambition, little caution, much honour; war 0, rule 3, craft 0, mana 2
 - **year 298,083 of the people** 👑 Emperor Elba of the empire centred on what is now Türkiye dies at 82, after 55 years. Empress Kador succeeds: nerve 10; much mercy; war 1, rule 5, craft 4, mana 4
-- **year 298,084 of the people** ⛏️ The crystal seams of South-East Asia are worked out, 1,737 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 298,085 of the people** ⛏️ The crystal seams of South-East Asia are worked out, 1,738 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 298,085 of the people** 👑 Emperor Tuhar of the empire centred on what is now Colombia dies at 85, after 64 years. Emperor Yera succeeds: nerve 7; much ambition, little caution; war 1, rule 3, craft 5, mana 1
 - **year 298,094 of the people** 👑 Emperor Moos of the empire centred on what is now Germany dies at 90, after 67 years. Emperor Saka succeeds: nerve 7; much ambition, little caution, much honour; war 4, rule 4, craft 3, mana 2
 - **year 298,095 of the people** 👑 Empress Yeba of the empire centred on what is now India dies at 92, after 64 years. Empress Mosa succeeds: nerve 9; much ambition, little caution, much honour; war 4, rule 3, craft 3, mana 1
@@ -1576,7 +1578,7 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 299,034 of the people** 👑 Empress Sheim of the empire centred on what is now Italy dies at 93, after 66 years. Empress Imshe succeeds: nerve 8; little ambition, little caution, much mercy, little honour; war 5, rule 6, craft 1, mana 2
 - **year 299,036 of the people** 👑 Empress Sheel of the empire centred on what is now China dies at 92, after 64 years. Empress Ossa succeeds: nerve 6; little caution; war 2, rule 5, craft 5, mana 2
 - **year 299,036 of the people** 🎭 Empress Ossa of the empire centred on what is now China chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,040 of the people** ⛏️ The crystal seams of South America are worked out, 2,693 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 299,041 of the people** ⛏️ The crystal seams of South America are worked out, 2,694 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 299,050 of the people** 👑 Emperor Dorhar of the empire centred on what is now India dies at 81, after 51 years. Empress Koan succeeds: nerve 8; much ambition, little caution, little stubborn; war 2, rule 4, craft 3, mana 1
 - **year 299,054 of the people** 🌫️ A thin spot opens in what is now DR Congo, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 121% of normal
 - **year 299,054 of the people** 👑 Empress Osve of the empire centred on what is now France dies at 93, after 60 years. Emperor Rako succeeds: nerve 10; much ambition, little caution; war 0, rule 3, craft 2, mana 2
@@ -1890,7 +1892,7 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 304,999 of the people** 🎭 Empress Saim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 305,749 of the people** 🎭 Emperor Osim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 306,174 of the people** 🎭 Emperor Osni of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 306,186 of the people** ⛏️ The crystal seams of Central Asia are worked out, 9,839 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 306,188 of the people** ⛏️ The crystal seams of Central Asia are worked out, 9,841 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 306,474 of the people** 🎭 Empress Harsa of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 306,549 of the people** 🎭 Emperor Nilu of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 306,899 of the people** 🎭 Empress Veim of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
@@ -1909,7 +1911,7 @@ One step is one year. Humanity, from the first Homo sapiens. Started by the Worl
 - **year 311,774 of the people** 🎭 Emperor Rahar of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 311,849 of the people** 🎭 Emperor Tensa of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 311,924 of the people** 🎭 Empress Osko of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 312,179 of the people** ⛏️ The crystal seams of Australia and the Pacific are worked out, 15,832 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 312,183 of the people** ⛏️ The crystal seams of Australia and the Pacific are worked out, 15,836 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 312,449 of the people** 🎭 Empress Komo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 312,799 of the people** 🎭 Emperor Imten of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 313,074 of the people** 🎭 Empress Harmo of the empire centred on what is now Nigeria chooses to found schools to train the core, though the wiser course was to take a neighbour's land
