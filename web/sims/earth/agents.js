@@ -46,10 +46,14 @@ function create(p, lands, seed, sea) {
   for (const a of L) { const d = L.filter(b => b !== a && !!NEW[a.r] === !!NEW[b.r]).map(b => [km(a, b), b.i]).sort((x, y) => x[0] - y[0]); a.nb = d.filter((e, k) => k < 1 || (k < 3 && e[0] < 3000) || e[0] < 1800).slice(0, 8).map(e => e[1]); a.dist = {}; }
   for (const a of L) for (const j of a.nb) if (!L[j].nb.includes(a.i)) L[j].nb.push(a.i);
   const byR = {}; for (const l of L) (byR[l.r] = byR[l.r] || []).push(l);
+  // FOLK SPIRITS (rule 12): the spirits that fled the below. About a quarter of lands have a kindly one bound to them
+  // (harvests a little better), a fifth a trickster (its own weather twice as fickle), a quarter one that ignores people.
+  if (p.W.folk) { const d0 = G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0); for (const l of L) { const u = d0.u('spirit', l.i); l.spirit = u < 0.25 ? 'kind' : u < 0.45 ? 'trick' : u < 0.7 ? 'aloof' : null; } }
   // scarred land feeds few: it holds a smaller share of its region's people (three-tenths, in the Deadland)
   const thin = l => 1 - 0.7 * (l.scar || 0);
   for (const r in byR) { const A = byR[r].reduce((s, l) => s + Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l), 0), P = byR[r].reduce((s, l) => s + l.pop25 * thin(l), 0); for (const l of byR[r]) { l.wA = Math.pow(Math.min(l.area, 3e6), 0.7) * thin(l) / A; l.wP = l.pop25 * thin(l) / P; } }
   for (const r in byR) p.regions[r].ley = +byR[r].reduce((s, l) => s + l.ley * l.wP, 0).toFixed(3);
+  if (p.W.folk) p.g.note(p.y, '🫧', `The folk spirits were here first. Of ${L.length} lands, ${L.filter(l => l.spirit === 'kind').length} have a kindly spirit bound to them, ${L.filter(l => l.spirit === 'trick').length} a trickster, and ${L.filter(l => l.spirit === 'aloof').length} one that takes no notice of people. The rest have only wanderers`, { kind: 'caused', why2: 'they fled up from the below when the hunger rotted it' });
   if (scars) p.g.note(p.y, '🕳️', `People inherit a scarred world. The pit lies in ${landName(scars.pit)}; for ${PIT.toLocaleString('en-US')} km around it is the Deadland, ${L.filter(l => l.scar === 1).length} lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in ${[...new Set(scars.fields.map(landName))].join(', ')}`, { kind: 'caused', big: true, why2: 'the war in heaven, long before people; scars return in the same places every cycle' });
   return { scars, dice: G.Core.Dice(String(seed ?? 1), sea ? sea.cycle : 1, sea ? sea.drift : 0), p, L, byR, states: [], log: [], lastTick: null, wars: 0, thin: { up: 0, down: 0, all: 0 }, lastEpi: {}, climate: [], live: false, allied: {} };
 }
@@ -147,12 +151,12 @@ function tick(p, y, dt) {
       l.pop = R.pop * l.w / W;
       l.ruin = y < l.ruinUntil ? l.ruin : 0;
       // weather: a region's good and bad years (about one year in twenty is a tenth short), and each land's own luck
-      l.harvest = Math.max(0.2, 1 + 0.08 * l.ley - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
+      l.harvest = Math.max(0.2, 1 + 0.08 * l.ley + (l.spirit === 'kind' ? 0.02 : 0) - cut * buffer - l.ruin + (dt <= 1 ? (0.05 * A.dice.n('wx' + r, y) + 0.025 * (l.spirit === 'trick' ? 2 : 1) * A.dice.n('wl', y * 200 + l.i)) * (p.W.harsh || 1) * buffer : 0));
       // THIN SPOTS: in a year, in a land, a spot may open to the layer below (more often on strong veins) or to the one
       // above. Which land and which year is for the dice; how often follows how hard the layers press.
       if (dt <= 1 && (p.W.thinDown || p.W.thinUp)) { const u = A.dice.u('thin', y * 200 + l.i), big = l.pop > 2e4 && l.pop > p.pop * 0.02;
-        if (u < THIN * p.W.thinDown * (0.5 + l.ley) * (1 + 4 * (l.scar === 1 ? 1 : 0))) { const sw = 0.15 * A.dice.n('thinw', y * 200 + l.i); l.harvest = Math.max(0.2, l.harvest * (1 + sw)); A.thin.down++; A.thin.all++;
-          if (big && Math.abs(sw) > 0.1 && y - (A.thin.told || -1e9) >= 150) { A.thin.told = y; note(p, y, '🌫️', `A thin spot opens in ${landName(l)}, and for a season the weather there obeys nothing: ${sw < 0 ? 'frost in summer, rain that will not stop' : 'a warm winter and a harvest nobody can explain'}. Then it closes. The harvest is ${Math.round(l.harvest * 100)}% of normal`, `the below presses on the mortal world (${Math.round(p.W.thinDown * 100)}% of its first strength); vein strength here ${l.ley.toFixed(2)}`); } }
+        if (u < THIN * p.W.thinDown * (0.5 + l.ley) * (1 + 4 * (l.scar === 1 ? 1 : 0))) { const rot = p.W.rot || 0, sw = 0.15 * A.dice.n('thinw', y * 200 + l.i) - 0.12 * rot; if (rot > 0.5) chr(l).hardship += 0.2; l.harvest = Math.max(0.2, l.harvest * (1 + sw)); A.thin.down++; A.thin.all++;
+          if (big && Math.abs(sw) > 0.1 && y - (A.thin.told || -1e9) >= 150) { A.thin.told = y; note(p, y, '🌫️', `A thin spot opens in ${landName(l)}, and for a season the weather there obeys nothing: ${sw < 0 ? (rot > 0.5 ? 'and something comes up with it from Uldaska: blight on the grain, black water in the wells' : 'frost in summer, rain that will not stop') : 'a warm winter and a harvest nobody can explain'}. Then it closes. The harvest is ${Math.round(l.harvest * 100)}% of normal`, `${p.W.uldaska ? 'Uldaska' : 'the below'} presses on the mortal world (${Math.round(p.W.thinDown * 100)}%); vein strength here ${l.ley.toFixed(2)}`); } }
         else if (u > 1 - THIN * p.W.thinUp) { l.harvest *= 1.03; chr(l).pride += 0.2; A.thin.up++; A.thin.all++;
           if (big && y - (A.thin.toldUp || -1e9) >= 150) { A.thin.toldUp = y; note(p, y, '🌟', `For some weeks a light with no source hangs over ${landName(l)}: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation`, `Ammaruun presses on the mortal world (${Math.round(p.W.thinUp * 100)}%)`); } } }
       // THE DEAD RISE: anywhere, rarely; five times as often in the Deadland; twelve times as often for three years

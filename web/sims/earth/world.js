@@ -111,6 +111,11 @@ const REC = [
   { id: 'castdown', ma: 29.8, kind: 'caused', after: 'struck', icon: '🕳️', big: true, text: 'Death and Endings is beaten. The others cast it down out of Ammaruun, through the mortal world and into the below, and its fall tears a pit through Drukaska, the still country it shaped itself. It is chained in the below. Around the pit the veins run dry and the land goes grey: from now on this continent is the Deadland. The layers stay bruised there, and thin spots open more often. On the old battlefields too, where much died at once, the land runs dry', src: 'the written canon', fx: w => { w.pit = true; w.deathChained = true; } },
   { id: 'wilddeath', ma: 29.75, kind: 'caused', after: 'castdown', icon: '💀', big: true, text: 'Death and Endings is in chains, and no god rules death any more. The domain goes wild. From now on dying is uneven: some creatures die of almost nothing and some linger long past their time. And sometimes a dead beast gets up again. It happens most in the Deadland, but it can happen anywhere', src: 'the written canon', fx: w => { w.wildDeath = true; } },
   { id: 'throne', ma: 29.7, kind: 'caused', after: 'castdown', icon: '👑', big: true, text: w => `Time and Order takes the Throne of Ammaruun. It is cold order: not cruel, only indifferent. Everything must hold, whoever suffers for it. The other ${numWord((w.sides || 8) - 1)} take seats below it. There are five great seas now, and two scars side by side: the Struck Sea, and across it the Deadland and its pit`, src: 'the written canon', fx: w => { w.throne = 'Time and Order'; } },
+  // THE HUNGER (rule 12). One drop of the dark sea finds this world. It sinks to the lowest place there is and rots it by contact.
+  { id: 'hunger', ma: 2500, kind: 'caused', after: 'spirits', cond: w => G.Universe.drops(w.U, w.t) >= 1, icon: '⚫', big: true, text: 'A drop of the dark sea, come in through a thin place in the skin of the cosmos, falls on this world. It is hunger and nothing else. It passes through the mortal layer without a mark and comes to rest in the lowest place there is: the bottom of the below, where it lies like a still black lake. The gods do not notice. What it touches, rots', src: 'the written canon', fx: w => { w.rot = ROT.SEED; } },
+  { id: 'rot1', ma: 1950, open: true, after: 'hunger', icon: '🥀', text: 'Around the black lake a hundredth of the below is dead: grey trees, black water. The rot spreads only by touch, from each dead thing to the living thing beside it', src: 'the written canon' },
+  { id: 'flee', ma: 1400, open: true, after: 'rot1', icon: '🫧', big: true, text: 'Half the below has rotted, and the formless spirits who lived there will not stay. They flee upward through the thin spots into the mortal world. Some bind themselves to a place: a spring, a wood, a hill. Others wander. They will be here when people come, and people will call them the folk spirits', src: 'the written canon', fx: w => { w.folk = true; } },
+  { id: 'uldaska', ma: 850, open: true, after: 'flee', icon: '🌑', big: true, text: 'Nothing is left of the beautiful below. It is dead forest and black rivers from end to end, with the lake at its deepest point. This is Uldaska. It presses on the world above it, and what comes through a thin spot from below now is rot', src: 'the written canon', fx: w => { w.uldaska = true; const d = w.g.by.castdown; d.text = d.text.replace('and into the below', 'and into Uldaska').replace('It is chained in the below.', 'It is chained there, near the black lake.'); } },
   { id: 'feud', ma: 2900, kind: 'caused', after: 'shape_light', needs: ['shape_fire', 'shape_sea', 'shape_growth'], icon: '⚔️', text: w => { const ok = FEUDS.filter(f => god(w, f[0]) && god(w, f[1])), a = Math.floor(w.dice.u('feud', 0) * ok.length), b = (a + 1 + Math.floor(w.dice.u('feud', 1) * (ok.length - 1))) % ok.length; w.odd = ok.length > 1 ? [ok[a], ok[b]] : ok; return 'The gods quarrel as they work. The feuds are small, but they leave odd places behind: ' + w.odd.map(f => `${f[2]} (${GN[f[0]]} against ${GN[f[1]]})`).join('; and '); }, src: 'the written canon; the places are the simulation\'s own' },
   { id: 'finished', ma: 33, kind: 'caused', after: 'drake', needs: ['shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light'], icon: '🗺️', big: true, text: 'The world is finished: nowhere is left unshaped. Geology did the work, slowly, with the gods guiding it. There are seven continents, and each feels the god who shaped most of it: ' + CONTINENTS.map(c => `${c[0]}, ${c[1]} (${c[2]})`).join('; ') + '. Four great seas divide them: the Deep, the Storm Sea, the Gold Sea and the Cold Sea. Only the poles are bare ice. The land will go on drifting, a little, as land does', src: 'the written canon', fx: w => { w.finished = true; } },
 
@@ -207,9 +212,11 @@ const STRANGE = 400, STRANGE_LAG = 20e6;
 // the land can feed fewer, and in the end it can feed none. A great dying kills half as large a share of them as of
 // other animals. A few always hold on in the deep trenches (DEEP).
 // Once they have been many and are few (under FEW), giants are too thinly spread to find each other, and the rest go quickly.
+// THE ROT spreads through the below by touch: slowly while little is dead, fastest when half is (ROT.TAU sets the pace).
+const ROT = { SEED: 1e-4, TAU: 120e6 };
 const TITAN = { SEED: 0.01, GROW: 1 / 5e6, FLOOR: 0.35, SPAN: 0.25, EAT: 0.0012, DEEP: 0.01, FEW: 0.2 };
 const ODD = ['fish that carry their own light through the vein-warmed trenches', 'a grazer with six legs, the middle pair for digging at crystal', 'reef-builders whose shells are half stone and half glass', 'a flier that never lands, feeding on the glow over the springs', 'ferns that grow toward a vein instead of toward the sun', 'a hunter with no eyes that finds its prey by the mana in it', 'worms as long as rivers, threading the warm rock'];
-const GEO = new Set(['wilddeath', 'war', 'struck', 'castdown', 'throne', 'below', 'spirits', 'ammaruun', 'thin', 'chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
+const GEO = new Set(['hunger', 'rot1', 'flee', 'uldaska', 'wilddeath', 'war', 'struck', 'castdown', 'throne', 'below', 'spirits', 'ammaruun', 'thin', 'chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
 const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it rises through veins in the rock, hardening slowly into crystal as it goes, so the veins thin with time; every living thing has a core; near the veins life changes faster and stranger and is hardier, a small push on life as a whole';
 const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Diversity and mass extinctions: Sepkoski 2002; Alroy 2008; Stanley 2016', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
 
@@ -221,8 +228,11 @@ function create(U, bornT, o) {
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
   w.g = Graph(w, defs, { name: 'world', prevent: o.prevent, start: bornT, rate: (s, d) => GEO.has(d.id) ? 1 : d.id === 'life' ? s.U.life : s.evolve });
   // the Visitor comes every cycle, but never on quite the same day
+  w.rot = 0;
   w.dice = G.Core.Dice(String(o.seed ?? 1), o.sea ? o.sea.cycle : 1, o.sea ? o.sea.drift : 0);
   w.g.delay.visitor = w.dice.n('visitor', 0) * 3 * MY;
+  // when the drop finds this world is for the dice, and comes sooner through a thinner skin
+  w.g.delay.hunger = (w.dice.n('hunger', 0) * 150 + (U.sea.skin - 0.27) * 600) * MY;
   w.core = Math.min(1, G.Universe.manaGathered(U) * U.life); w.vein = w.core; w.crystal = 0; w.k = Math.round(w.vein / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k);                       // the mana the Earth was built around, set by how much had gathered when it formed
   w.ma = t => (NOW + w.shift - t) / MY;                      // "millions of years ago" on this Earth's own clock
   w.episode = (t, e) => w.episodes.push({ t, ...e });
@@ -277,8 +287,8 @@ function state(w) {
   if (g.fired.life == null) life = 0;
   w.mana = g.fired.leylines != null ? Math.min(1, w.vein * 0.5 + 0.75 * Math.min(1, w.vein / CORE0) * life / 100) : 0;   // mana at the surface: what seeps from the core, plus what life has drawn to itself
   // how hard each neighbouring layer presses on the mortal world (0 to 1): the below with the mana still moving in the
-  // veins, Ammaruun with the number of gods who live there
-  w.thinDown = w.below ? Math.min(1, w.vein / CORE0) : 0; w.thinUp = w.ammaruun ? (G.Universe.godsAt(w.U, w.t) - (w.deathChained ? 1 : 0)) / 9 : 0;
+  // veins, Ammaruun with the number of gods who live there. Once the below rots, Uldaska presses up as well
+  w.thinDown = w.below ? Math.min(1, w.vein / CORE0 + 0.3 * w.rot) : 0; w.thinUp = w.ammaruun ? (G.Universe.godsAt(w.U, w.t) - (w.deathChained ? 1 : 0)) / 9 : 0;
   w.T = T; w.CO2 = co2; w.O2 = g.fired.goe != null || bx > -2430 ? o2 : Math.min(o2, 0.0001); w.life = life; w.day = interp(DAY, x);
   w.oceans = g.fired.oceans != null && T < 100 && !w.oceansLost;
 }
@@ -299,6 +309,8 @@ function step(w) {
     if (g.fired.titans != null && w.titans < 0.25 && g.fired.titansfall == null) g.fire('titansfall', t1);
     if (g.fired.titansfall != null && w.titans < 0.05 && g.fired.titansdeep == null) g.fire('titansdeep', t1); }
   if (w.sterile) w.titans = 0;
+  if (w.rot > 0 && w.rot < 1) { w.rot = Math.min(1, w.rot + w.rot * (1 - w.rot) * STEP / ROT.TAU); if (w.rot > 0.9999) w.rot = 1;
+    if (w.rot >= 0.01 && g.fired.rot1 == null) g.fire('rot1', t1); if (w.rot >= 0.5 && g.fired.flee == null) g.fire('flee', t1); if (w.rot >= 0.99 && g.fired.uldaska == null) g.fire('uldaska', t1); }
   state(w);
   if (g.fired.cambrian != null || w.strange > 0) { const want = STRANGE * Math.min(2, w.vein / CORE0) * w.life / 100; w.strange += (want - w.strange) * (1 - Math.exp(-STEP / STRANGE_LAG));
     if (w.strange >= 1 && g.fired.strange1 == null) g.fire('strange1', t1); if (w.strange >= 100 && g.fired.strange100 == null) g.fire('strange100', t1); }
@@ -317,7 +329,7 @@ function step(w) {
   if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', `The last living things on ${w.name}, heat-loving microbes deep in the rock, die`, { kind: 'caused', big: true }); }
   const sun = G.Universe.sunPhaseAt(w.U, t1);
   if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', `The red-giant Sun has swollen to the world's orbit. ${w.name[0].toUpperCase() + w.name.slice(1)} is destroyed`, { kind: 'caused', big: true }); }
-  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, titans: w.titans, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal });
+  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, titans: w.titans, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal, rot: w.rot });
 }
 function fmtMa(ma) { const a = Math.abs(ma); const s = a >= 1000 ? (a / 1000).toFixed(2) + ' billion' : a >= 1 ? (a >= 100 ? Math.round(a) : a.toFixed(1)) + ' million' : Math.round(a * 1000) + ' thousand'; return ma >= 0.00005 ? s + ' years ago' : ma <= -0.00005 ? s + ' years from now' : 'today'; }
 function stage(w) { const g = w.g; if (w.sterile) return 'lifeless'; const order = ['sapiens', 'homo', 'hominins', 'apes', 'primates', 'dinosgone', 'dinosrule', 'dinosaurs', 'amniotes', 'tetrapods', 'landplants', 'cambrian', 'ediacaran', 'eukaryotes', 'goe', 'cyano', 'life'];

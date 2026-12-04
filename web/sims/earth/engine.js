@@ -34,7 +34,7 @@ function storyOver(E) {
 const pc = x => (x * 100).toFixed(1) + '%';
 // the story is over: the Watcher resets the world if the skin can take it, and lets it go if not
 function turn(E) {
-  const { U, W, P } = E, S = G.Universe, sea = E.sea, next = S.seaTurn(sea);
+  const { U, W, P } = E, S = G.Universe, sea = { ...E.sea, skin: E.sea.skin - U.eaten }, next = S.seaTurn(sea);
   const lasted = P ? Math.round(P.y - G.People.START) : 0;
   const told = `Cycle ${sea.cycle} ran for ${S.fmtAge(U.t)}. ` + (P ? `People lasted ${lasted.toLocaleString('en-US')} years and were ${G.People.fmtPop(P.peak)} at their most` : 'No people ever lived in it');
   E.cycles.push({ cycle: sea.cycle, age: U.t, ageText: S.fmtAge(U.t), people: lasted, peak: P ? P.peak : 0, how: P ? P.ended : (W.ended || 'its last life died'), skin: sea.skin, gaze: sea.gaze });
@@ -44,7 +44,7 @@ function turn(E) {
     U.ended = 'Unmade'; E.done = true; return 'universe';
   }
   const left = S.seaLeft(next);
-  const cost = `While it ran the skin healed ${pc(next.healed)}; the new bang tore ${pc(S.SEA.TEAR)}. The skin is now at ${pc(next.skin)} of its first thickness and the Watcher's gaze at ${pc(next.gaze)}. ${left ? `It can do this ${left} more time${left === 1 ? '' : 's'}` : 'It cannot do this again'}`;
+  const cost = `While it ran the skin healed ${pc(next.healed)} and the drops of the sea wore away ${(U.eaten * 100).toFixed(2)}%; the new bang tore ${pc(S.SEA.TEAR)}. The skin is now at ${pc(next.skin)} of its first thickness and the Watcher's gaze at ${pc(next.gaze)}. ${left ? `It can do this ${left} more time${left === 1 ? '' : 's'}` : 'It cannot do this again'}`;
   if (E.o.cycles && E.cycles.length >= E.o.cycles) {
     U.g.note(U.t, '👁️', `The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. ${told}`, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
     U.ended = 'Reset by the Watcher'; E.next = next; E.done = true; return 'universe';

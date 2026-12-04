@@ -127,6 +127,14 @@ function others(c, t) {
   return { worlds: cumWorlds(c, t), living: Math.floor(Math.max(0, living)), peoples: Math.floor(Math.max(0, peoples)), farers: Math.floor(Math.max(0, peoples) * OTHERS.FAR) };
 }
 const godsAt = (c, t) => GODS.filter(G => c.g.fired['god_' + G[0]] != null && c.g.fired['god_' + G[0]] <= t).length;
+// DROPS OF THE SEA (rule 12, from the written canon). The skin has thin spots of its own, and now and then a drop of
+// the dark sea gets in through one: mindless hunger. A thinner skin lets in more (DROPS per billion years with a
+// whole skin, rising as it thins). Each drop settles somewhere and eats what is dead: burnt-out stars, cold planets.
+// What it eats goes back out to the sea through the skin, which wears the skin a little more (EAT, share of the
+// first thickness per drop per billion years). A reset clears them all, and then they leak in again.
+const HUNGER = { DROPS: 3, EAT: 2e-6 };
+const dropRate = c => HUNGER.DROPS * (1 + 3 * (1 - c.sea.skin));
+const drops = (c, t) => Math.floor(dropRate(c) * Math.max(0, t) / 1e9);
 const GODS_REACH = 0.58;      // the densest mana gets before a cycle's story ends (× the Life power setting)
 const numWord = n => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n] || String(n);
 // The record. t = years after the Big Bang. NOW is filled in at start-up (the age at which the default
@@ -143,6 +151,7 @@ function record(NOW, sea, life) {
     { id: 'bbn', t: 3 * MIN, kind: 'caused', after: 'neutrinos', icon: '⚛️', big: true, text: 'The first nuclei form in about twenty minutes: 75% hydrogen, 25% helium and a trace of lithium by mass' },
     ...(first ? [] : (back => back.length ? [{ id: 'godsreturn', t: 1e-30 * SEC, kind: 'caused', after: 'manaspread', icon: '👁️‍🗨️', big: true, text: `${back.length === 9 ? 'The nine' : numWord(back.length)[0].toUpperCase() + numWord(back.length).slice(1)} primordial god${back.length === 1 ? '' : 's'} come${back.length === 1 ? 's' : ''} through the blink. They are knots of power, and a reset does not unmake them: ${back.map(G => G[1]).join('; ')}. They know the world has begun again. They do not know why`, src: 'the written canon', fx: (c, t) => { for (const G of back) { c.g.fired['god_' + G[0]] = t; c.gods.push(G[1]); } } }] : [])(GODS.filter(G => G[2] <= GODS_REACH * life))),
     ...GODS.map((G, i) => ({ id: 'god_' + G[0], t: 3.85e9 + (G[2] - 0.2) * 1.2e10, open: true, after: 'managather', icon: G[3], big: true, text: `${G[4][0].toUpperCase() + G[4].slice(1)}, a knot of mana has grown dense enough to wake. It becomes a self: the primordial god of ${G[1].toLowerCase()}${i === 0 ? '. It is the first god' : i === 8 ? '. The nine are complete' : ` (${numWord(i + 1)} of nine)`}`, src: 'the written canon; the place is the simulation\'s own' })),
+    { id: 'firstdrop', t: 1e8, open: true, after: 'planck', icon: '⚫', big: true, text: 'Somewhere the skin of the bubble is thin, and a drop of the dark sea comes through it. It has no mind, only want. It settles among dead stars and begins to eat. From far off it will look like a patch of sky where the stars go out one by one. Nothing inside the cosmos knows what it is. More will follow', src: 'the written canon' },
     { id: 'otherlife', t: 2.4e9, open: true, after: 'manaspread', icon: '🦠', big: true, text: 'Somewhere in this galaxy a rocky world has kept its seas long enough, and life power sparks the first living things anywhere. Life power is everywhere, so the same will happen on every world that holds water', src: 'the written canon; world counts from Bryson et al. 2021' },
     { id: 'otherlife6', t: 3.5e9, open: true, after: 'otherlife', icon: '🪐', text: 'A million worlds in this galaxy now have life. On nearly all of them it is simple' },
     { id: 'otherminds', t: 6.1e9, open: true, after: 'otherlife', icon: '👽', big: true, text: 'On one of the living worlds, minds have woken: the first people anywhere, and nothing like humans. They have an inner essence of their own, which is not a soul, and beliefs of their own. No god hears them', src: 'the written canon' },
@@ -197,7 +206,7 @@ function calibrate() {
 function create(settings, o) {
   calibrate(); o = o || {};
   const p = { ...DEFAULTS, ...settings }, c = bare(p);
-  Object.assign(c, { worlds: 0, worldLog: [], gods: [], step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
+  Object.assign(c, { eaten: 0, worlds: 0, worldLog: [], gods: [], step: 0, rhoStar: 0, sfr: 0, sfrPeak: 0, sun: null, earthBorn: null, callWorld: null, history: [], sunNeeds: SUN_NEEDS, NOW, changed: [] });
   c.sea = o.sea || seaAt(Math.round(+p.cycle) || 1); c.watched = +p.watched !== 0; c.life = Math.max(0, Math.min(2, +p.life));
   c.g = Graph(c, record(NOW, c.sea, c.life), { name: 'universe', prevent: o.prevent });
   if (o.last) c.g.note(0, '👁️', o.last, { kind: 'caused', big: true, src: 'the dark sea (written canon)' });
@@ -242,6 +251,8 @@ function step(c) {
   c.sfr = sfrAt(c, c.a) * (c.starFormation ?? 1); c.rhoStar += c.sfr * dt * 0.73;
   // events that follow from the state of the universe
   if (c.sfr > 0 && g.fired.firststars == null) g.fire('firststars', c.t);
+  // drops of the sea: they keep coming in, and what they eat wears the skin
+  { const n = drops(c, c.t); c.eaten += n * HUNGER.EAT * dt / 1e9; if (n >= 1 && g.fired.firstdrop == null) g.fire('firstdrop', c.t); }
   // other worlds: rocky worlds with seas form with the stars; life, minds and star-farers follow in their time
   c.worlds += c.sfr * rocky(c, c.rhoStar) * dt * WORLD_NORM;
   if (!c.worldLog.length || c.t - c.worldLog[c.worldLog.length - 1][0] >= 5e6) c.worldLog.push([c.t, c.worlds]);
@@ -285,5 +296,5 @@ function sunPhaseAt(c, t) { return c.sun && t >= c.sun.born ? sunAt(t - c.sun.bo
 const manaGathered = c => !(c.life > 0) || c.g.fired.managather == null ? 0 : Math.min(0.95, 0.5 * Math.min(1.9, (c.rhoStar || 0) / (c.sunNeeds || 1)));
 // the densest mana in the cosmos (0 to 1): how much has thickened, times how much life power there was to thicken
 const knot = c => Math.min(1, manaGathered(c) * c.life);
-G.Universe = { OTHERS, others, godsAt, GODS, knot, SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
+G.Universe = { HUNGER, drops, OTHERS, others, godsAt, GODS, knot, SEA, seaAt, seaTurn, seaLeft, SEA_LAST, SEA_NOW, manaGathered, create, step, SETTINGS, DEFAULTS, fmtAge, sunLAt, sunPhaseAt, sunAt, STEP, get NOW() { calibrate(); return NOW; }, YR };
 })(typeof window !== 'undefined' ? window : self);
