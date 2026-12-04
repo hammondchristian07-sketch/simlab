@@ -159,7 +159,7 @@ function tick(p, y, dt) {
       // after many have died in one place. A rising frightens more than it kills.
       if (dt <= 1 && p.W.wildDeath && l.pop > 1e3 && A.dice.u('rise', y * 200 + l.i) < RISE * (l.scar === 1 ? 5 : 1) * (y - (l.lastDeath ?? -1e9) <= 3 ? 12 : 1)) {
         const after = y - (l.lastDeath ?? -1e9) <= 3; A.risen = (A.risen || 0) + 1; l.unrest = Math.min(1, l.unrest + 0.15); chr(l).hardship += 0.3; if (l.state >= 0) shake(A.states[l.state].ruler, -0.3);
-        const dead = loss(p, y, l, 0.002, 1, 10); l.lastDeath = after ? l.lastDeath : -1e9;
+        const dead = loss(p, y, l, Math.min(0.002, 3000 / l.pop), 1, 10); l.lastDeath = after ? l.lastDeath : -1e9;      // a rising kills hundreds or a few thousand, however large the land
         if (l.pop > 2e4 && l.pop > p.pop * 0.02 && y - (A.riseTold || -1e9) >= 120) { A.riseTold = y; note(p, y, '🧟', `In ${landName(l)} some of the dead get up` + (after ? ', days after so many were buried at once' : ', for no reason anyone can find') + `. They are put down again, at a cost` + (dead >= 50 ? ` of about ${(Math.round(dead / (dead >= 1000 ? 1000 : 50)) * (dead >= 1000 ? 1000 : 50)).toLocaleString('en-US')} lives` : '') + `. Nobody there trusts a grave for a generation`, `no god rules death since the war in heaven` + (l.scar === 1 ? '; this is the Deadland, where it happens five times as often' : '') + (after ? '; it happens twelve times as often where many have just died' : '')); } }
       l.crowd = ratio * l.x / l.harvest;
       l.stores += (1 / l.crowd - 1) * dt; let short = 0; if (l.stores < 0) { short = -l.stores / dt; l.stores = 0; } if (l.stores > cap) l.stores = cap;
