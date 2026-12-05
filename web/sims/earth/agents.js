@@ -140,7 +140,7 @@ function newRuler(A, l, prev) {
     mercy: cl(5 + c.hardship * 0.3 - c.pride * 0.3 + inh('mercy') + (l.famine ? 1.5 : 0) + (l.ley - 0.3) * 2 + dz('mer')), honour: cl(5 - c.grievance * 0.3 + inh('honour') + dz('hon')), stubborn: cl(4 + c.grievance * 0.5 + inh('stubborn') + dz('stu')) };
   const nerve0 = cl(7.6 + (traits.ambition - 5) * 0.2 - c.hardship * 0.3 - c.grievance * 0.2 + (l.unrest < 0.2 ? 0.4 : -1.2) + dz('nerve') * 0.9, 2, 10);   // born to a quiet land, or to a troubled one
   return { name: nm[0].toUpperCase() + nm.slice(1), woman: A.dice.u('sex', l.i * 1000 + gen) < 0.5, gen, span: A.p.W.wildDeath ? Math.max(-16, Math.min(20, A.dice.n('span', l.i * 1000 + gen) * 9)) : Math.max(-8, Math.min(10, A.dice.n('span', l.i * 1000 + gen) * 5)), age: Math.round(20 + A.dice.u('age', l.i * 1000 + gen) * 14), since: A.now, nerve: nerve0, nerve0, traits,
-    skills: { war: cl(2 + c.pride + dz('war')), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0) + dz('rule')), craft: cl(2 + traits.honour * 0.2 + dz('craft')), mana: R.mana != null ? cl(l.ley * 6) : 0 }, used: {}, last: 'hold', lastNote: -1e9 };
+    skills: { war: cl(2 + c.pride + dz('war')), rule: cl(2 + (prev ? prev.skills.rule * 0.3 : 0) + dz('rule')), craft: cl(2 + traits.honour * 0.2 + dz('craft')), mana: R.mana != null && A.dice.u('core', l.i * 1000 + gen) < (A.p.cored || 0) ? cl(1 + l.ley * 6) : 0 }, cored: A.dice.u('core', l.i * 1000 + gen) < (A.p.cored || 0), used: {}, last: 'hold', lastNote: -1e9 };
 }
 const title = (s, r) => (s.lands.length >= 8 ? (r.woman ? 'Empress ' : 'Emperor ') : s.lands.length >= 3 ? (r.woman ? 'Queen ' : 'King ') : 'Chief ') + r.name;
 const useSkill = (r, k, amt, y) => { r.skills[k] = cl(r.skills[k] + amt); r.used[k] = y; };
@@ -169,7 +169,7 @@ function council(p, y, dt, s, reach) {
   r.lastKey = pick.k;
   if (pick.k === 'hold') { for (const i of s.lands) L[i].unrest *= Math.pow(0.93, dt); }
   else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
-  else if (pick.k === 'train') { for (const i of s.lands) L[i].school = Math.min(1, (L[i].school || 0) + 0.02 * dt); useSkill(r, 'mana', 0.1 * dt, y); }
+  else if (pick.k === 'train') { for (const i of s.lands) L[i].school = Math.min(1, (L[i].school || 0) + 0.02 * dt); if (r.cored) useSkill(r, 'mana', 0.1 * dt, y); }
 }
 const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, mana ${Math.round(r.skills.mana)}` : '');
 function take(A, s, l) { const o = l.state >= 0 ? A.states[l.state] : null; if (o) { o.lands = o.lands.filter(i => i !== l.i); if (!o.lands.length) o.alive = false; else if (o.cap === l.i) o.cap = o.lands.reduce((b, i) => A.L[i].pop > A.L[b].pop ? i : b, o.lands[0]); } l.state = s.id; s.lands.push(l.i); }

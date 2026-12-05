@@ -77,7 +77,7 @@ const PEOPLE = {
   },
   scopes: { region: { list: p => Object.values(p.regions), vars: {
     name: ['Region name', (p, r) => r.name], id: ['Short code: AFR, MEA, EUR, CAS, SAS, EAS, SEA, OCE, NAM, SAM', (p, r) => r.id],
-    people: ['People living in the region', (p, r) => r.pop], veins: ['Strength of the veins there (0 to 1)', (p, r) => r.ley], crystal: ['Crystal left in the seams there (person-years of work; empty before the first engine)', (p, r) => r.seam ?? 0], bloodline: ['Share of the people born able to use mana', (p, r) => r.blood], mages: ['Share of the people trained to use mana', (p, r) => r.mages], farming: ['1 once the region farms', (p, r) => r.farming ? 1 : 0],
+    people: ['People living in the region', (p, r) => r.pop], veins: ['Strength of the veins there (0 to 1)', (p, r) => r.ley], crystal: ['Crystal left in the seams there (person-years of work; empty before the first engine)', (p, r) => r.seam ?? 0], cored: ['Share of the people there who have a core', (p, r) => r.cored], mages: ['Share of the people trained to use mana', (p, r) => r.mages], farming: ['1 once the region farms', (p, r) => r.farming ? 1 : 0],
     loss: ['Set to a share (0 to 1) to kill that share of the region now', () => 0, (p, r, v) => { const d = clamp(v, 0, 0.99); if (d > 0) { p.g.diverge(p.y, 'a rule struck ' + r.name); G.People.shock(p, p.y, { [r.id]: d }, 3, 150); } }],
   } } },
 };

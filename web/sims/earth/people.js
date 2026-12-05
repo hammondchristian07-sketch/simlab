@@ -225,7 +225,7 @@ const REC = [
   { id: 'ai', y: 2022, kind: 'caused', after: 'web', clock: true, icon: '🤖', text: 'Machines that write and reason in ordinary language come into everyday use' },
   { id: 'today', y: TODAY, open: true, icon: '📍', big: true, text: 'Today. From here on there is no record: only projections, and chance' },
 ];
-const SOURCES = ['Mana (your rule): bloodline plus training; discovery emerges where a people of the blood is numerous enough on strong veins; engines burn crystal, which runs out; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
+const SOURCES = ['Mana among people: a core forms in a soul about five hundred lives old, so about four people in ten have one, of any race; discovery emerges where enough cored people live together on a vein; a fifth of the cored are trained; engines burn crystal, which runs out; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
 const SETTINGS = [];
 // real kernel of all real shocks on region r at record year y (used to take them out of the measured table)
 const realHits = REC.filter(d => d.hit);
@@ -255,7 +255,7 @@ function create(W, o) {
   // on Iveskaal the record is told as Iveskaal's own (the measured figures underneath are still the Earth's)
   if (W.chosen) for (const d of defs) if (IVP[d.id]) d.text = IVP[d.id];
   p.g = Graph(p, defs, { name: 'people', prevent: o.prevent, start: START, rate: s => s.rate });
-  for (const r of RID) Object.assign(p.regions[r], { ley: 0.3, blood: 0, mana: null, mages: 0 });
+  for (const r of RID) Object.assign(p.regions[r], { ley: 0.3, cored: 0, mana: null, mages: 0 });
   p.manaShare = 0; p.manaPower = 0;
   const g = p.g;
   // every step is a cause: record when it happened, for the clocks
@@ -288,9 +288,13 @@ function fmtYear(p, y) {
   if (a >= 12000) return (a + TODAY >= 1e6 ? ((a + TODAY) / 1e6).toFixed(2) + ' million' : Math.round((a + TODAY) / 1000).toLocaleString('en-US') + ',000') + ' years ago';
   return a.toLocaleString('en-US') + ' BCE';
 }
-// MANA among people. It takes a bloodline and training. A bloodline grows in a people who live, generation after
-// generation, on ground where the veins run strong. Mana is discovered (no date is set) when enough people of the
-// blood live together. After that the trained become more numerous, slowly, as teachers train pupils.
+// MANA among people (rule 15, from the written canon). Using mana takes a core, and a core does not come from blood. It
+// is a knot that forms in a soul once the soul is old enough (CORE.LIVES lives), with a mark on the body to show it.
+// Souls are reborn anywhere, so cores fall on every race and every land alike. How many people have one is simply the
+// share of souls that old: about four in ten once the ages have settled, far fewer while the world's souls are young.
+// Mana is discovered (no date is set) where enough cored people live together on a vein to find out what they can do.
+// After that it takes training: a fifth of the cored, in time, as teachers train pupils.
+const CORE = { LIVES: 500, NOTICE: 5000, TRAINED: 0.2 };
 // SOULS (rule 13). Every person is born with a soul, and at death it goes down the river and is born again. Each life
 // adds one to a soul's age, and a hard life adds up to one more. With death wild, LOST of every thousand deaths miss
 // the river: those souls drift to the dark sea and are gone for good, and a new soul has to be made in their place.
@@ -320,11 +324,13 @@ function soulShare(p, lives) { const S = p.souls; if (!S || !(S.total > 0)) retu
 const SEAM = 1e12, CRYSTAL0 = 0.19;
 function mana(p) {
   const g = p.g, y = p.y, dt = Math.max(1, y - (p.manaY ?? y)); p.manaY = y; let users = 0, power = 0;
+  const cored = p.souls ? soulShare(p, CORE.LIVES) : 0; p.cored = cored;
+
   for (const r of RID) { const R = p.regions[r]; if (!R.settled || R.pop <= 0) continue;
-    R.blood = Math.min(1, R.blood + R.ley / 15000);                                   // about 600 generations on the strongest ground
-    if (R.mana == null && R.blood * R.pop >= 25000) { R.mana = y; const first = !p.manaFound; p.manaFound = true;
-      g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, among people whose families have lived on the veins for ${Math.round((y - (R.anchors[0] || [START])[0]) / 1000)},000 years, some learn to draw mana through the core each of them was born with. They feel a vein as a warmth, or a hum. It takes years of training of mind, body and core, and it wears on all three`, { kind: 'emergent', why2: `bloodline ${Math.round(R.blood * 100)}% of the people, ${fmtPop(R.pop)} living there, vein strength ${R.ley.toFixed(2)}`, big: first }); }
-    if (R.mana != null) { R.mages += (R.blood * 0.08 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley);
+    R.cored = cored;
+    if (R.mana == null && cored * R.pop * R.ley >= CORE.NOTICE) { R.mana = y; const first = !p.manaFound; p.manaFound = true;
+      g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about ${CORE.LIVES} lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum` + (first ? '. It has nothing to do with blood. A cored child can be born to anyone, of any race, and most are born to parents who have no core at all. It takes years of training of mind, body and core, and it wears on all three' : ''), { kind: 'emergent', why2: `${Math.round(cored * 100)}% of souls are old enough to have a core, ${fmtPop(R.pop)} people live there, vein strength ${R.ley.toFixed(2)}`, big: first }); }
+    if (R.mana != null) { R.mages += (cored * CORE.TRAINED * 0.4 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley);
       // by hand: trained people draw what the veins give. By engine: machines burn crystal, and crystal is a store that runs down
       const hand = R.ley >= 0.35 ? R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) * 0.25 : 0;
       let engine = 0;
@@ -407,5 +413,5 @@ function step(p) {
   const gap = Math.max(1, Math.min(2000, Math.abs(y1 - TODAY) / 150));
   if (!p.lastRec || y1 - p.lastRec >= gap) { p.lastRec = y1; p.history.push({ y: y1, pop: p.pop, r: RID.map(r => p.regions[r].pop), co2: p.co2, temp: p.temp, gdp: p.gdp, life: p.lifeExp, soul: p.souls ? p.souls.mean : 0, mana: p.manaShare, mages: RID.reduce((s, r) => s + p.regions[r].mages * p.regions[r].pop, 0) }); }
 }
-G.People = { SOUL, soulShare, GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
+G.People = { CORE, SOUL, soulShare, GDPT: GDP, shock, end, create, step, REC, REGIONS, RID, SOURCES, SETTINGS, regionOfCountry, fmtPop, START, TODAY, POP, YEARS };
 })(typeof window !== 'undefined' ? window : self);

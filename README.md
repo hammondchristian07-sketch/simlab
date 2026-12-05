@@ -66,7 +66,9 @@ grows), so mana's effects weaken with time. Land on veins is lush (+8% harvest).
 finite regional store (`SEAM` × vein strength); when it is worked out they stop. **Three layers** (rule 7): World
 events `below` (forms by itself over the pooled mana), `spirits`, `ammaruun` (built by the gods) and `thin`;
 `w.thinDown` = vein flow ÷ canon, `w.thinUp` = gods ÷ 9. In `agents.js` each land each year may get a thin spot
-(chance `THIN` × pressure; down-spots favour strong veins and swing the harvest ±15%, up-spots add 3% and pride). Every living thing has a core. Among people it takes bloodline plus training, wears on mind, body and core, and its
+(chance `THIN` × pressure; down-spots favour strong veins and swing the harvest ±15%, up-spots add 3% and pride). Every living thing has a core. Among people (rule 15) a core forms in a soul `CORE.LIVES` (500) lives old, so the cored share is
+`soulShare(p, 500)`, equal across races and lands; mana is discovered where cored × people × vein ≥ `CORE.NOTICE`;
+a fifth of the cored train. Using it wears on mind, body and core, and its
 discovery is emergent. Mana and fuel exist side by side.
 History therefore differs from the real record from the start.
 
