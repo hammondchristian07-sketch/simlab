@@ -167,11 +167,17 @@ function council(p, y, dt, s, reach) {
   s.choice = pick.k; r.options = four.map((o, i) => (i === k ? '▶ ' : '') + o.label); r.last = pick.label; r.wise = k === 0;
   if (k > 0 && dt <= 1 && s.lands.length >= 8 && s.lands.reduce((t, i) => t + L[i].pop, 0) > p.pop * 0.08 && !r.noted) { r.noted = true; note(p, y, '🎭', `${title(s, r)} of ${stName(A, s)} chooses to ${pick.label}, though the wiser course was to ${four[0].label}`, `nerve ${Math.round(r.nerve)} of 10 (${sheetLine(r)})`); }
   r.lastKey = pick.k;
+  // a ruler with a trained core can throw mana into a war or a relief. The pool (training, and the veins of the capital)
+  // goes first; past it the ruler pays in years; and the mind strains whenever it is used
+  if (r.cored && r.skills.mana >= 1 && (pick.k === 'war' || pick.k === 'relief')) { const pool = 0.4 + r.skills.mana / 5 + cap.ley * 2, ask = pick.k === 'war' ? 1.5 : 1, over = Math.max(0, ask - pool);
+    r.drew = y; r.age += over * 2 * dt; r.spent = (r.spent || 0) + over * 2 * dt; r.strain = (r.strain || 0) + 0.04 * ask * ask * dt; useSkill(r, 'mana', 0.05 * dt, y);
+    if (pick.k === 'relief') for (const i of s.lands) L[i].unrest = Math.max(0, L[i].unrest - 0.03 * r.skills.mana / 5);
+    if (r.strain >= 1) { r.strain = 0; r.nerve0 = Math.max(1, r.nerve0 - 0.7); r.broke = (r.broke || 0) + 1; if (dt <= 1 && s.lands.length >= 8) note(p, y, '🌀', `${title(s, r)} of ${stName(A, s)} has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made`, `the mind strains whenever mana is used; this is the ${r.broke === 1 ? 'first' : 'next'} time it has given way; ${Math.round(r.spent || 0)} years of life force spent past the pool so far`); } }
   if (pick.k === 'hold') { for (const i of s.lands) L[i].unrest *= Math.pow(0.93, dt); }
   else if (pick.k === 'relief') { for (const i of s.lands) if (L[i].famine) { L[i].unrest = Math.max(0, L[i].unrest - 0.2); L[i].stores += 0.1; } t.mercy = cl(t.mercy + 0.05); useSkill(r, 'rule', 0.1, y); }
   else if (pick.k === 'train') { for (const i of s.lands) L[i].school = Math.min(1, (L[i].school || 0) + 0.02 * dt); if (r.cored) useSkill(r, 'mana', 0.1 * dt, y); }
 }
-const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, mana ${Math.round(r.skills.mana)}` : '');
+const sheetLine = r => `nerve ${Math.round(r.nerve)}; ` + (Object.entries(r.traits).filter(([, v]) => v >= 6.5 || v <= 3).map(([k, v]) => (v >= 6.5 ? 'much ' : 'little ') + k).join(', ') || 'an even temper') + `; war ${Math.round(r.skills.war)}, rule ${Math.round(r.skills.rule)}, craft ${Math.round(r.skills.craft)}` + (r.skills.mana >= 1 ? `, mana ${Math.round(r.skills.mana)}` : '') + (r.spent >= 1 ? `; has spent ${Math.round(r.spent)} years of life on magic` : '') + (r.broke ? `; mind has given way ${r.broke} time${r.broke > 1 ? 's' : ''}` : '');
 function take(A, s, l) { const o = l.state >= 0 ? A.states[l.state] : null; if (o) { o.lands = o.lands.filter(i => i !== l.i); if (!o.lands.length) o.alive = false; else if (o.cap === l.i) o.cap = o.lands.reduce((b, i) => A.L[i].pop > A.L[b].pop ? i : b, o.lands[0]); } l.state = s.id; s.lands.push(l.i); }
 
 function tick(p, y, dt) {

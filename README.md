@@ -68,7 +68,10 @@ events `below` (forms by itself over the pooled mana), `spirits`, `ammaruun` (bu
 `w.thinDown` = vein flow ÷ canon, `w.thinUp` = gods ÷ 9. In `agents.js` each land each year may get a thin spot
 (chance `THIN` × pressure; down-spots favour strong veins and swing the harvest ±15%, up-spots add 3% and pride). Every living thing has a core. Among people (rule 15) a core forms in a soul `CORE.LIVES` (500) lives old, so the cored share is
 `soulShare(p, 500)`, equal across races and lands; mana is discovered where cored × people × vein ≥ `CORE.NOTICE`;
-a fifth of the cored train. Using it wears on mind, body and core, and its
+a fifth of the cored train. **Costs** (rule 16, `COST`): each region's trained have a pool (training + veins); what
+is asked (1, up to 2 in famine and war) comes from the pool first, the excess burns life force (early deaths) and
+the mind strains with ask²; both cut the trained share. Rulers who use mana past their pool lose years (`r.spent`)
+and nerve (`r.broke`). Using it wears on mind, body and core, and its
 discovery is emergent. Mana and fuel exist side by side.
 History therefore differs from the real record from the start.
 

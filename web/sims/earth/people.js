@@ -225,7 +225,7 @@ const REC = [
   { id: 'ai', y: 2022, kind: 'caused', after: 'web', clock: true, icon: '🤖', text: 'Machines that write and reason in ordinary language come into everyday use' },
   { id: 'today', y: TODAY, open: true, icon: '📍', big: true, text: 'Today. From here on there is no record: only projections, and chance' },
 ];
-const SOURCES = ['Mana among people: a core forms in a soul about five hundred lives old, so about four people in ten have one, of any race; discovery emerges where enough cored people live together on a vein; a fifth of the cored are trained; engines burn crystal, which runs out; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
+const SOURCES = ['Mana among people: a core forms in a soul about five hundred lives old, so about four people in ten have one, of any race; discovery emerges where enough cored people live together on a vein; a fifth of the cored are trained; magic costs the pool, then life force, then the mind; engines burn crystal, which runs out; mana-rich lands run on mana and mana-poor lands on fuel', 'Population: HYDE 3.3 (Klein Goldewijk et al. 2023); McEvedy & Jones 1978; Maddison Project 2023; UN World Population Prospects 2024 (medium variant, to 2100)', 'Prehistory dates: Hublin et al. 2017 (Jebel Irhoud); Clarkson et al. 2017; Oktaviana et al. 2024; Dillehay 2015; Larson et al. 2014 (origins of farming)', 'Death tolls: Our World in Data; Johnson & Mueller 2002 (1918 influenza); Benedictow 2004 (Black Death); Koch et al. 2019 (the Americas after 1492); WHO 2022 and The Economist (COVID-19 excess deaths)', 'Ice-age climate: EPICA 2004; Osman et al. 2021; sea level: Lambeck et al. 2014', 'Carbon dioxide and warming: ice cores and NOAA Mauna Loa; IPCC AR6 (2021), SSP2-4.5 for the future', 'Income: Maddison Project 2023. Life expectancy: Riley 2005; UN WPP 2024', 'Population and the pace of invention: Kremer 1993', 'Climate shocks: Büntgen et al. 2016; Sigl et al. 2015 (eruptions of 536, 1257, 1815); Davis 2001 (the droughts of 1876-78); Weiss 2016 (4.2 ka)'];
 const SETTINGS = [];
 // real kernel of all real shocks on region r at record year y (used to take them out of the measured table)
 const realHits = REC.filter(d => d.hit);
@@ -294,6 +294,11 @@ function fmtYear(p, y) {
 // share of souls that old: about four in ten once the ages have settled, far fewer while the world's souls are young.
 // Mana is discovered (no date is set) where enough cored people live together on a vein to find out what they can do.
 // After that it takes training: a fifth of the cored, in time, as teachers train pupils.
+// POOL0: the pool of a newly trained person, in units of an ordinary year's asking. VEIN: what living on a vein adds.
+// TRAIN: what two thousand years of teaching adds. BURN: share of the trained who die early each year, per unit
+// overdrawn. MIND: share whose minds break each year at ordinary asking (it rises with the square of what is asked).
+// LEVER: one trained person does the work of this many. All are the simulation's own numbers.
+const COST = { POOL0: 0.3, VEIN: 3, TRAIN: 0.5, BURN: 0.03, MIND: 0.002, LEVER: 12 };
 const CORE = { LIVES: 500, NOTICE: 5000, TRAINED: 0.2 };
 // SOULS (rule 13). Every person is born with a soul, and at death it goes down the river and is born again. Each life
 // adds one to a soul's age, and a hard life adds up to one more. With death wild, LOST of every thousand deaths miss
@@ -323,24 +328,34 @@ function soulShare(p, lives) { const S = p.souls; if (!S || !(S.total > 0)) retu
 // default amount of crystal (CRYSTAL0). Both numbers are the simulation's own.
 const SEAM = 1e12, CRYSTAL0 = 0.19;
 function mana(p) {
-  const g = p.g, y = p.y, dt = Math.max(1, y - (p.manaY ?? y)); p.manaY = y; let users = 0, power = 0;
+  const g = p.g, y = p.y, dt = Math.max(1, y - (p.manaY ?? y)); p.manaY = y; let users = 0, power = 0, poolW = 0, overW = 0, popW = 0;
   const cored = p.souls ? soulShare(p, CORE.LIVES) : 0; p.cored = cored;
 
   for (const r of RID) { const R = p.regions[r]; if (!R.settled || R.pop <= 0) continue;
     R.cored = cored;
     if (R.mana == null && cored * R.pop * R.ley >= CORE.NOTICE) { R.mana = y; const first = !p.manaFound; p.manaFound = true;
       g.note(y, '✨', (first ? 'Mana is discovered. ' : '') + `In ${R.name}, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about ${CORE.LIVES} lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum` + (first ? '. It has nothing to do with blood. A cored child can be born to anyone, of any race, and most are born to parents who have no core at all. It takes years of training of mind, body and core, and it wears on all three' : ''), { kind: 'emergent', why2: `${Math.round(cored * 100)}% of souls are old enough to have a core, ${fmtPop(R.pop)} people live there, vein strength ${R.ley.toFixed(2)}`, big: first }); }
-    if (R.mana != null) { R.mages += (cored * CORE.TRAINED * 0.4 - R.mages) * 0.0008; users += R.mages * R.pop * (0.5 + R.ley);
-      // by hand: trained people draw what the veins give. By engine: machines burn crystal, and crystal is a store that runs down
-      const hand = R.ley >= 0.35 ? R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) * 0.25 : 0;
+    if (R.mana != null) {
+      // THE THREE COSTS (rule 16). The pool goes first; past the pool a spell eats the caster's own life force, which is
+      // their years; and the mind strains the whole time. The pool grows with training and with time near veins.
+      const want = COST.POOL0 + COST.VEIN * R.ley + COST.TRAIN * Math.min(1, (y - R.mana) / 2000); R.pool = R.pool == null ? COST.POOL0 + COST.VEIN * R.ley : R.pool + (want - R.pool) * Math.min(1, 0.01 * dt);
+      const lands = p.agents ? p.agents.byR[r] || [] : [], hard = lands.length ? lands.filter(l => l.famine > 0 || l.ruin > 0.05).length / lands.length : 0;
+      const ask = 1 + hard, drawn = Math.min(ask, R.pool), over = ask - drawn, burn = COST.BURN * over, mind = COST.MIND * ask * ask;      // in famine and war more is asked of the trained
+      const lastT = cored * CORE.TRAINED * 0.4 * Math.exp(-(burn + mind) * 30);                                                      // those still whole after a working life of thirty years
+      R.mages += (lastT - R.mages) * Math.min(1, (lastT < R.mages ? 0.03 : 0.0008) * dt); R.over = over; R.ask = ask;
+      users += R.mages * R.pop * (0.5 + R.ley); poolW += R.pop * Math.min(1, R.pool / ask); overW += R.pop * over; popW += R.pop;
+      if (over > 0.3 && y - (R.overTold ?? -1e9) >= 3000 && dt <= 5) { R.overTold = y; g.note(y, '⏳', `In ${R.name} more is asked of the trained than their pools hold` + (hard > 0.2 ? ', because of famine and war' : ', because the veins there are thin and their pools are small') + `. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About ${Math.round((1 - Math.exp(-(burn + mind) * 30)) * 100)} in a hundred of the trained are dead or broken before a working life is done`, { kind: 'emergent', why2: `asked ${ask.toFixed(1)}, pool ${R.pool.toFixed(2)} (vein strength ${R.ley.toFixed(2)}), overdrawn by ${over.toFixed(2)}` }); }
+      // by hand: trained people draw what their pools give, and past that, their own years. By engine: machines burn crystal
+      const hand = R.pop * Math.min(0.5, R.mages * COST.LEVER * (drawn + over) * 0.25);
       let engine = 0;
       if (g.fired.engines != null) {
         if (R.seam == null) R.seam = SEAM * R.ley * (p.W.crystal / CRYSTAL0);          // person-years of work in the region's crystal, when the first engine is built
-        const want = (R.ley >= 0.35 ? R.pop * Math.min(1, R.ley * 1.4) * Math.min(1, R.mages / 0.02) : R.pop * R.ley) - hand;
+        const want = Math.max(0, R.pop * Math.min(1, R.ley * 1.5) - hand);
         engine = Math.max(0, Math.min(want, R.seam / dt)); R.seam -= engine * dt;
         if (R.seam <= 0 && !R.seamOut && want > 0) { R.seamOut = y; g.note(y, '⛏️', `The crystal seams of ${R.name} are worked out, ${Math.round(y - p.g.fired.engines).toLocaleString('en-US')} years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands`, { kind: 'emergent', big: true, why2: 'crystal is hardened mana laid down over billions of years; engines burned it in centuries' }); }
       }
       power += hand + engine; } }
+  p.poolOk = popW > 0 ? poolW / popW : 1; p.over = popW > 0 ? overW / popW : 0;      // how far the pools cover what is asked, and how far past them the trained are pushed
   p.manaShare = p.pop > 0 ? Math.min(1, 12 * users / p.pop) : 0;                       // how far mana reaches into ordinary life
   p.manaPower = p.pop > 0 ? Math.min(0.95, power / p.pop) : 0;                          // the share of the world's work done by mana instead of fuel
 }
@@ -374,7 +389,7 @@ function state(p) {
   p.co2 = 280 + (p.natural < 0 ? p.natural * 16 : p.natural * 5) + p.excess;
   p.warming = 0.78 * 3 * Math.log2((280 + p.excess) / 280);
   p.temp = p.natural + p.warming;
-  p.gdp = interp(GDP, c, true) * (1 + 0.5 * p.manaShare); p.lifeExp = interp(LIFEEXP, c) + 8 * p.manaShare - 3 * p.manaShare;   // mana heals and lengthens life, and wears on mind, body and core
+  p.gdp = interp(GDP, c, true) * (1 + 0.5 * p.manaShare); p.lifeExp = interp(LIFEEXP, c) + 6 * p.manaShare * (p.poolOk ?? 1);   // menders lengthen life, as far as their pools reach
   if (total > p.peak) { p.peak = total; p.peakY = y; }
 }
 const fmtPop = n => n >= 1e9 ? (n / 1e9).toFixed(n >= 1e10 ? 1 : 2) + ' billion' : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + ' million' : Math.round(n / 1000) + ',000';
