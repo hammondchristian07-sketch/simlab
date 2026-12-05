@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-05 05:23 UTC from commit 6a1ac26._
+_Generated 2026-12-05 16:48 UTC from commit e529f82._
 
 ## Universe
 
@@ -43,7 +43,7 @@ One step is one million years. Cycle 97: from the Big Bang to the moment the sto
 
 ### After today (projections)
 
-- **14.39 billion years after the Big Bang** 👁️ The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. Cycle 97 ran for 14.39 billion years. People lasted 600,730,196 years and were 10.3 billion at their most
+- **14.39 billion years after the Big Bang** 👁️ The story is over, but the Watcher wants to see how it could end. It blinks: the eye closes, and the whole cosmos will bang again from a copy of the first moment. Cycle 97 ran for 14.39 billion years. People lasted 594,400,000 years and were 10.3 billion at their most
 
 ## World
 
@@ -68,87 +68,112 @@ One step is 100,000 years. Iveskaal, the world the gods chose and shaped, from i
 - **3.69 billion years ago** 🌿 Growth and Life finds the living things that life power sparked, and begins to tend them. It did not make them
 - **3.68 billion years ago** 🕳️ Death and Endings gives every living thing an end, so that there is room for the next, and shapes the still, quiet country where things come to rest. It says that everything must end. Time and Order does not agree
 - **3.60 billion years ago** 🕯️ Souls and Making shapes sheltered valleys and river plains: a land made for making things in. There is nobody yet to live there
-- **3.41 billion years ago** 🌱 Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites
+- **3.38 billion years ago** 🌱 Some microbes have come up from the deep vents into the sunlit water and begun to live on light
+- **3.34 billion years ago** 🧬 Near the veins, where mana seeps into water and soil, one line of living things has changed faster than its kin and become something the rest of the world has no match for: a microbe of the sunlit sea that lives on light, that glows in the vein-warmed water
 - **3.00 billion years ago** 🧩 Plate tectonics is running: crust is made at ridges and destroyed at trenches, and continents begin to grow (the timing is debated)
 - **2.99 billion years ago** 🔥 Fire and Forge works along the seams where crust is made and destroyed: chains of volcanoes, mountains with metal in their roots, and the richest veins. The volcanoes themselves stay natural
 - **2.98 billion years ago** ☀️ Light and Sun clears the sky over the wide dry lands: bright plains and deserts under a hard sun
 - **2.95 billion years ago** 🏛️ The gods build a heaven for themselves: Ammaruun, another plane, lying over the sky. It has vast halls and courts, and each god has a realm of its own there. They make servants for it: made things with no souls and no will, perfectly obedient
 - **2.94 billion years ago** 🌫️ Three layers now lie one over another: Ammaruun above, the mortal world, and the below. Where two of them press close a thin spot opens for a while, and then closes. None stays in one place. Near one the weather turns strange, and under a thin spot to Ammaruun there is a light with no source
-- **2.93 billion years ago** 🫧 Cyanobacteria begin splitting water and releasing oxygen as waste
 - **2.90 billion years ago** ⚔️ The gods quarrel as they work. The feuds are small, but they leave odd places behind: a plateau of standing stones that no wind has ever worn (Sky and weather against Earth and stone); and a forest that grows in warm ash and burns once every hundred years (Growth and life against Fire and forge)
+- **2.73 billion years ago** 🫧 A line of light-eating microbes has found how to split water. Oxygen is its waste, and for now the rocks and the sea soak all of it up
 - **2.72 billion years ago** 🗺️ The lands gather into a first great continent
-- **2.48 billion years ago** 💨 The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time
-- **2.47 billion years ago** ❄️ Oxygen destroys the methane that kept the young world warm. It freezes, perhaps to the equator, on and off for 200 million years
 - **2.40 billion years ago** ⚫ A drop of the dark sea, come in through a thin place in the skin of the cosmos, falls on this world. It is hunger and nothing else. It passes through the mortal layer without a mark and comes to rest in the lowest place there is: the bottom of the below, where it lies like a still black lake. The gods do not notice. What it touches, rots
+- **2.28 billion years ago** 💨 The rocks and the sea can take up no more oxygen, and it begins to gather in the air. To most of the old microbes it is poison
+- **2.27 billion years ago** ❄️ Oxygen destroys the methane that kept the young world warm. It freezes, perhaps to the equator, on and off for 200 million years
 - **2.02 billion years ago** ☄️ An asteroid 10–15 km across strikes the world
+- **2.02 billion years ago** 💀 1 of the 11 living lines end in the Vredefort impact. The places they held stand empty, for whatever comes through to take them
 - **1.85 billion years ago** 🥀 Around the black lake a hundredth of the below is dead: grey trees, black water. The rot spreads only by touch, from each dead thing to the living thing beside it
 - **1.80 billion years ago** 🗺️ The lands join again into one great continent
-- **1.73 billion years ago** 🧫 Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion
+- **1.56 billion years ago** 🧫 One cell has taken another inside itself and kept it alive, as a helper that burns oxygen. This is the first complex cell, far larger than any microbe
 - **1.29 billion years ago** 🫧 Half the below has rotted, and the formless spirits who lived there will not stay. They flee upward through the thin spots into the mortal world. Some bind themselves to a place: a spring, a wood, a hill. Others wander. They will be here when people come, and people will call them the folk spirits
-- **1.15 billion years ago** 🧬 The first many-celled living thing that reproduces sexually: a red seaweed
 - **1.10 billion years ago** 🗺️ The lands gather once more into a single great continent
+- **953 million years ago** 🧬 Complex cells have begun to stay together after they divide, and to share the work between them: the first bodies of many cells
 - **750 million years ago** 🌋 The great continent breaks apart. Fresh rock weathering in the warm belt pulls carbon dioxide out of the air
 - **744 million years ago** 🌑 Nothing is left of the beautiful below. It is dead forest and black rivers from end to end, with the lake at its deepest point. This is Uldaska. It presses on the world above it, and what comes through a thin spot from below now is rot
 - **717 million years ago** 🧊 The world freezes over: ice reaches the warm belt, and it stays frozen for 57 million years
 - **645 million years ago** 🧊 A second great freezing, ended after about 10 million years by volcanic carbon dioxide
-- **634 million years ago** 💨 Oxygen rises again, toward levels that large animals need
-- **581 million years ago** 🪼 The first large living things: soft-bodied creatures on the sea floor
+- **618 million years ago** 💨 Oxygen has risen again, to the level that a body with muscles needs
+- **552 million years ago** 🪼 The first animals: bodies with nerves and muscle, that move by their own will
 - **550 million years ago** 🗺️ The southern lands join into one
-- **546 million years ago** 🦐 Within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws
-- **544 million years ago** 🧬 Near the veins, where mana seeps into water and soil, one line of animals has changed faster than its kin and become something the rest of the world has no match for: a grazer with six legs, the middle pair for digging at crystal. Away from the veins, life goes on at its own slow pace
-- **525 million years ago** 🐟 The first animals with backbones: small jawless fish
-- **479 million years ago** 🌿 Plants colonise the land (an ozone layer now shields it from ultraviolet light)
-- **445 million years ago** 💀 A mass extinction: the southern land sits over the pole, ice sheets grow, sea level falls. About 85% of sea species die
-- **435 million years ago** 🦈 Fish with jaws spread through the seas
-- **411 million years ago** 🐉 Some animals live on the veins: they drink at the glowing springs and swallow crystal with their food. Over the generations the core that every living thing carries grows strong in them, strong enough to use. These are the first cored beasts. Some become cunning; some only become stronger
-- **397 million years ago** 🌳 The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide
-- **389 million years ago** 🦣 One line of cored beasts has fed on the richest veins for 23 million years and grown past any natural size: the titans. Nothing hunts them. Every other beast gives way. The age of titans begins
-- **387 million years ago** 🦎 Fish with limbs crawl onto land: the ancestors of every four-limbed beast
-- **372 million years ago** 💀 A mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, while great eruptions burn in the north. About 75% of species die
+- **517 million years ago** 🦐 Animals have spread into every way of making a living in the sea: grazers, hunters, eaters of anything. Hunters and hunted now drive each other, to size and to speed
+- **503 million years ago** 🐁 Some animals now burn their food to keep their own heat. It costs them many times the food, and it frees them from the weather
+- **469 million years ago** 🧬 Twenty strange lines now live along the veins, among them a 2.6 g animal of the sunlit sea that hunts in packs, that carries its own light through the water. Everywhere else the living are what they would have been without mana
+- **444 million years ago** 🐉 Some animals live on the veins: they drink at the glowing springs and swallow crystal with their food. Over the generations the core that every living thing carries grows strong in them, strong enough to use. These are the first cored beasts. Some become cunning; some only become stronger
+- **422 million years ago** 🦣 One line of cored beasts has fed on the richest veins for 23 million years and grown past any natural size: the titans. Nothing hunts them. Every other beast gives way. The age of titans begins
+- **402 million years ago** 🌿 The first plants have taken hold on land, on shores that the ozone now screens from the worst of the sun
+- **376 million years ago** 🦴 The last of the warm-blooded sea animals (2nd line) are gone, 113 million years after the first of them. At their height there were 17 lines of them
+- **352 million years ago** 🦎 Animals have followed the plants out of the water
+- **345 million years ago** 🛸 A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods
 - **335 million years ago** 🗺️ All the lands collide into one
-- **326 million years ago** 🥚 Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south
-- **312 million years ago** 🛸 A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods
-- **252 million years ago** 🌋 Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst the world will know
-- **252 million years ago** 🦴 With most of the old animals gone, the survivors inherit an empty world
-- **233 million years ago** 🦕 The first of the great reptiles
-- **226 million years ago** 🐁 The first mammals: small, furred, mostly active at night
-- **201 million years ago** 🌋 The one great land begins to split, and the rift pours out lava. A mass extinction kills about 76% of species
-- **201 million years ago** 🦖 Their rivals gone, the great reptiles become the dominant land animals
+- **323 million years ago** 🦴 The last of the land animals (5th line) are gone, 22 million years after the first of them. At their height there were 10 lines of them
+- **318 million years ago** 🦣 The largest animal in the sea yet: an 18 tonnes animal of the sunlit sea that hunts in packs, one of the sea animals (3rd line)
+- **310 million years ago** 🦣 The largest animal in the sea yet: a 200 tonnes animal of the sunlit sea that eats anything and lives in bands, one of the sea animals (3rd line)
+- **252 million years ago** 🌋 Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen.
+- **252 million years ago** 💀 84 of the 163 living lines end in the Siberian Traps eruptions: 69 of 103 lines of animals, and 14 of the 14 with bodies over 10 kg. Whole kinds are gone with them: the warm-blooded sea animals (4th line), the warm-blooded land animals (7th line). The places they held stand empty, for whatever comes through to take them
+- **204 million years ago** 🦴 The last of the land animals (7th line) are gone, 139 million years after the first of them. At their height there were 11 lines of them
+- **201 million years ago** 🌋 The one great land begins to split, and the rift pours out lava
+- **201 million years ago** 💀 58 of the 137 living lines end in the Central Atlantic eruptions: 41 of 83 lines of animals, and 1 of the 1 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
+- **201 million years ago** 🦴 The veins carry 44% of their first flow, and the titans have eaten much of the difference themselves. A giant needs more mana than the land now gives. No one strikes them down: they starve, each generation smaller and fewer than the last. The age of titans is over, 220 million years after it began
+- **199 million years ago** 🦴 The last of the warm-blooded land animals (2nd line) are gone, 131 million years after the first of them. At their height there were 13 lines of them
 - **175 million years ago** 🌊 The one great land breaks up, and new seas open between the pieces
-- **151 million years ago** 🪶 Feathered reptiles take to the air: the first birds
-- **148 million years ago** 🌸 Flowering plants appear and, with their pollinators, spread over the land
-- **97.0 million years ago** 🧬 A hundred strange lines now live along the veins, among them reef-builders whose shells are half stone and half glass. Everywhere else the beasts are the familiar kinds
+- **154 million years ago** 👑 The first large animals on land are the land animals (21st line)
+- **150 million years ago** 🦣 The largest animal on land yet: a 1.1 tonnes animal of the land that eats anything and lives in bands, one of the land animals (21st line)
+- **116 million years ago** 🦣 The largest animal on land yet: a 13 tonnes animal of the land that eats anything and lives in bands, one of the land animals (21st line)
+- **104 million years ago** 🦴 The last of the land animals (13th line) are gone, 176 million years after the first of them. At their height there were 22 lines of them
 - **94.0 million years ago** 🌋 Undersea eruptions and the hottest climate of the last 300 million years leave the seas short of oxygen
-- **93.8 million years ago** 🦴 The veins carry 41% of their first flow, and the titans have eaten much of the difference themselves. A giant needs more mana than the land now gives. No one strikes them down: they starve, each generation smaller and fewer than the last. The age of titans is over, 295 million years after it began
+- **94.0 million years ago** 💀 29 of the 212 living lines end in an ocean anoxic event: 22 of 144 lines of animals, and 5 of the 30 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
+- **89.0 million years ago** 👑 The land animals (23rd line) now have more lines of large animals on land than the land animals (21st line), who held it before them
+- **87.1 million years ago** 🌊 The last titans have gone down into the deepest trenches of the sea, where the crust is thinnest and the veins still run rich. A few will outlast everything else of their kind: old, wary, and cunning without being people
+- **81.7 million years ago** 🦴 The last of the warm-blooded sea animals (6th line) are gone, 99 million years after the first of them. At their height there were 11 lines of them
 - **66.3 million years ago** 🌋 Vast eruptions bury a whole land in lava, stressing the climate
-- **66.0 million years ago** ☄️ An asteroid about 12 km across strikes the world. Fires, darkness and cold follow. About 76% of species die, among them every great reptile except the birds
-- **66.0 million years ago** 🐿️ With the great reptiles gone, mammals spread into every way of life, from bats to whales
-- **61.3 million years ago** 🌊 The last titans have gone down into the deepest trenches of the sea, where the crust is thinnest and the veins still run rich. A few will outlast everything else of their kind: old, wary, and cunning without being people
-- **56.2 million years ago** 🐒 The first true primates: grasping hands, forward-facing eyes
+- **66.3 million years ago** 💀 22 of the 221 living lines end in the Deccan eruptions: 20 of 156 lines of animals, and 4 of the 25 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
+- **66.0 million years ago** ☄️ An asteroid about 12 km across strikes the world. Fires, darkness and cold follow
+- **66.0 million years ago** 💀 99 of the 203 living lines end in the Chicxulub impact: 78 of 138 lines of animals, and 19 of the 21 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
 - **56.0 million years ago** 🔥 A burst of carbon, probably from undersea volcanoes, warms the world by about 5 °C in a few thousand years
+- **56.0 million years ago** 💀 5 of the 169 living lines end in the PETM: 5 of 114 lines of animals, and 1 of the 9 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
+- **55.5 million years ago** 🦴 The last of the warm-blooded land animals (13th line) are gone, 101 million years after the first of them. At their height there were 14 lines of them
 - **50.0 million years ago** 🏔️ Two lands collide and a great mountain range begins to rise. Weathering of the new mountains slowly cools the world
+- **44.8 million years ago** 🦴 The last of the sea animals (3rd line) are gone, 419 million years after the first of them. At their height there were 50 lines of them
 - **34.0 million years ago** 🧊 The southern polar land is cut off by a cold circling current, and its ice sheet forms. The warm greenhouse world is over
 - **33.0 million years ago** 🗺️ The world is finished: nowhere is left unshaped. Geology did the work, slowly, with the gods guiding it. There are seven continents, and each feels the god who shaped most of it: Atekaska, the Heartland (Growth and Life, with Earth and Stone: middling and temperate, in the middle of the map); Drukaska, the still country (Death and Endings); Thakaska, the Emberlands (Fire and Forge, with Earth and Stone: mountains and rich veins); Dromkaska, the Stormreach (Sky and Weather, with Sea and Water: island chains); Alkaska, the White Reach (Light and Sun: bright plains and deserts); Ivenataska, the Cradle (Souls and Making); Telkaska, the Greatwood (wild Growth and Life: vast forests). Four great seas divide them: the Deep, the Storm Sea, the Gold Sea and the Cold Sea. Only the poles are bare ice. The land will go on drifting, a little, as land does
+- **32.8 million years ago** 🌳 Plants with wood now stand tall enough to shade one another: the first forests. Their roots break rock into soil
 - **30.0 million years ago** ⚔️ The world is finished, and now it has to be settled whether it is to last. Time and Order says that everything made should last for ever. Death and Endings says that everything must end. They are opposites, and neither can give way. The other seven gods side with Time and Order: eight against one. The war in heaven begins
 - **29.9 million years ago** ☄️ A weapon thrown by one of the gods comes down out of Ammaruun and strikes the mortal world. Where it lands the ground is simply gone: a crater so wide that the sea pours in and fills it. It will be called Kudunaska, the Struck Sea. Mountains are thrown up around it and the land is split by rifts. Dust hides the sun for years, and about a tenth of all living kinds die
+- **29.9 million years ago** 💀 16 of the 204 living lines end in the war in heaven: 14 of 139 lines of animals, and 4 of the 25 with bodies over 10 kg. The places they held stand empty, for whatever comes through to take them
 - **29.8 million years ago** 🕳️ Death and Endings is beaten. The others cast it down out of Ammaruun, through the mortal world and into Uldaska, and its fall tears a pit through Drukaska, the still country it shaped itself. It is chained there, near the black lake. Around the pit the veins run dry and the land goes grey: from now on this continent is the Deadland. The layers stay bruised there, and thin spots open more often. On the old battlefields too, where much died at once, the land runs dry
 - **29.8 million years ago** 💀 Death and Endings is in chains, and no god rules death any more. The domain goes wild. From now on dying is uneven: some creatures die of almost nothing and some linger long past their time. And sometimes a dead beast gets up again. It happens most in the Deadland, but it can happen anywhere
 - **29.7 million years ago** 👑 Time and Order takes the Throne of Ammaruun. It is cold order: not cruel, only indifferent. Everything must hold, whoever suffers for it. The other seven take seats below it. There are five great seas now, and two scars side by side: the Struck Sea, and across it the Deadland and its pit
 - **29.6 million years ago** 🕯️ The victors want worship, and the power that comes of it. Souls and Making makes the first souls: lesser ones for the beasts now, and full ones for whatever minds may wake later. A soul is born with a body. When the body dies the soul goes down a river that forks by its weight: whom it worshipped, how it died, what it did. Then it is born again, remembering nothing. The gods have none themselves. But death is wild, and the river misfires: some souls skip it and their bodies get up again, and some miss it altogether and drift out to the dark sea, where they are lost for good
-- **24.7 million years ago** 🦧 The first apes
+- **22.4 million years ago** 🐒 In the forests, some animals have hands that grasp
+- **13.6 million years ago** 🧠 One line has a brain far larger than its body needs: a 340 g animal of the land that eats plants, lives in bands, has grasping hands and is quick-witted, one of the land animals (21st line). A brain is costly. It pays only for an animal that has others of its kind to keep track of, or hands to put it to use
 - **8.0 million years ago** 🌾 As the world cools and dries, grasslands spread and forests shrink
-- **7.1 million years ago** 🚶 The human line parts from the line of its nearest ape kin. Its members walk upright
-- **3.5 million years ago** 🪨 The oldest stone tools
-- **3.0 million years ago** 🧠 The first early humans
 - **2.8 million years ago** 🌎 A land bridge rises between two of the continents, redirecting the ocean currents
 - **2.6 million years ago** ❄️ The ice ages begin: ice sheets advance and retreat over the northern lands, paced by wobbles in the world's orbit
-- **2.1 million years ago** 🔥 A taller, bigger-brained kind of human, the first to leave the land where it arose and, in time, to control fire
-- **530 thousand years ago** 🧍 Humans: the first people of the kind that lives today
 - **74 thousand years ago** 🌋 A super-eruption, the largest of the last two million years
 
 ### After today (projections)
 
-- **250 million years from now** 🗺️ The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for mammals
+- **5.7 million years from now** 🧍 Among the warm-blooded land animals (17th line), one line has crossed a threshold that nothing living here has crossed before. It is a 29 kg warm-blooded animal of the land that eats plants, lives in bands, has grasping hands and is quick-witted. Its kind keeps fire, makes tools with which to make other tools, and teaches its young what the old have learned. These are the first people of this world. Nothing planned them: hands came of the forests, bands came of being hunted, and the brain came of a cold, unsteady climate that kept changing what it took to stay alive
+- **8.7 million years from now** 🦴 The last of the land animals (21st line) are gone, 178 million years after the first of them. At their height there were 20 lines of them
+- **10.0 million years from now** 👑 The warm-blooded land animals (17th line) now have more lines of large animals on land than the land animals (23rd line), who held it before them
+- **31.4 million years from now** 🦴 The last of the land animals (23rd line) are gone, 153 million years after the first of them. At their height there were 20 lines of them
+- **36.3 million years from now** 🦴 The last of the land animals (25th line) are gone, 65 million years after the first of them. At their height there were 15 lines of them
+- **37.6 million years from now** 🦴 The last of the warm-blooded land animals (10th line) are gone, 221 million years after the first of them. At their height there were 22 lines of them
+- **40.9 million years from now** 🪶 Animals have taken to the air
+- **87.6 million years from now** 🦴 The last of the seaweeds (3rd line) are gone, 714 million years after the first of them. At their height there were 8 lines of them
+- **94.9 million years from now** 🦴 The last of the warm-blooded land animals (20th line) are gone, 101 million years after the first of them. At their height there were 11 lines of them
+- **134 million years from now** 🦴 The last of the land animals (29th line) are gone, 102 million years after the first of them. At their height there were 18 lines of them
+- **167 million years from now** 🦴 The last of the land animals (36th line) are gone, 64 million years after the first of them. At their height there were 15 lines of them
+- **171 million years from now** 👑 The land animals (34th line) now have more lines of large animals on land than the warm-blooded land animals (17th line), who held it before them
+- **196 million years from now** 🦴 The last of the flying animals are gone, 155 million years after the first of them. At their height there were 10 lines of them
+- **216 million years from now** 🦴 The last of the warm-blooded sea animals (11th line) are gone, 244 million years after the first of them. At their height there were 28 lines of them
+- **250 million years from now** 🗺️ The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for large animals
+- **250 million years from now** 💀 53 of the 420 living lines end in the heat of the new supercontinent: 33 of 331 lines of animals, and 9 of the 85 with bodies over 10 kg. Whole kinds are gone with them: the warm-blooded sea animals (15th line). The places they held stand empty, for whatever comes through to take them
+- **276 million years from now** 🦴 The last of the land animals (4th line) are gone, 622 million years after the first of them. At their height there were 47 lines of them
+- **329 million years from now** 🦴 The last of the warm-blooded sea animals (14th line) are gone, 260 million years after the first of them. At their height there were 20 lines of them
+- **445 million years from now** 🦴 The last of the sea animals (6th line) are gone, 737 million years after the first of them. At their height there were 90 lines of them
+- **567 million years from now** 🦴 The last of the warm-blooded sea animals (24th line) are gone, 79 million years after the first of them. At their height there were 11 lines of them
 - **600 million years from now** 🍂 Carbon dioxide has fallen too low for most plants (the brightening Sun speeds the weathering that removes it). Forests die back
 
 ## People
@@ -159,13 +184,15 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 
 - **year 0 of the people** 🫧 The folk spirits were here first. Of 60 lands, 18 have a kindly spirit bound to them, 13 a trickster, and 12 one that takes no notice of people. The rest have only wanderers
 - **year 0 of the people** 🕳️ People inherit a scarred world. The pit lies in the Glassfield; around it is the Deadland, 6 lands of grey country where the veins are dry and little grows. Old battlefields of the war in heaven lie in the Crystal Deeps, the Bread Plain, the Deep Lochs
+- **year 0 of the people** 🧍 The people the canon calls humans are, on this world, a 29 kg warm-blooded animal of the land that eats plants, lives in bands, has grasping hands and is quick-witted: one of the warm-blooded land animals (17th line). In size, and in what they eat, they are close to the humans the canon describes
+- **year 0 of the people** 🧬 The canon's beast-born races are named for beasts, and a race can only wake from a beast that exists. Of 35, this world has a living animal of the right shape for 17. It never grew one for 18: the Horsekin, the Oxkin, the Crowkin, the Ravenkin, the Beekin, the Batkin, the Hawkkin, the Snakekin, the Deerkin, the Lizardkin, the Goatkin, the Eaglekin and others. Those races will never wake here
 - **year 0 of the people** 🧬 Humans are not the first minds on Iveskaal. Before the war in heaven each god made a people of its own, and 8 of those elder peoples are still here, few and long-lived: the Stoneheld, the Firstmade, the Gilded, the Emberkin, the Rootborn, the Windborn, the Hourkeepers, the Tidekin. The Lastwardens, made to guide the dead, died out when their god was chained
 - **year 0 of the people** 🧍 A few tens of thousands of humans live in the Cradle, hunting and gathering, with fire, stone tools and speech
 - **year 0 of the people** 🕯️ As human minds wake, full souls come with them, and they are not new. 10.3 billion souls came through the blink from the cycles before, with about 630 lives behind each of them. They wait in the river to be born. None of them remembers
 - **year 0 of the people** 🌊 A soul misses the river. It drifts out of the world to the dark sea, toward a bone-white shore, and there it will crumble to dust. It is the first to be lost for good. A new soul will be made in its place, with no lives behind it
 - **year 0 of the people** 🕯️ The souls of the living now have about a hundred lives behind them, on average. Nobody remembers any of them, apart from a very few whom their neighbours call mad, or holy
-- **year 13,426 of the people** 🧬 In the Deep Caves a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Batkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them. People will call such races beast-born, and mean it as an insult
 - **year 21,301 of the people** 🧬 The people of the Greenmarsh have lived apart there for 21,000 years, and are no longer quite human: the Fenwise. They are the first people to branch from the human root. There will be dozens
+- **year 25,651 of the people** 🧬 In the Greenmarsh a kind of beast that has lived beside people for 26,000 years, on ground where mana rises, has woken to a mind of its own: the Frogkin (here the beast is a 1.9 g animal of the land that hunts). Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them. People will call such races beast-born, and mean it as an insult
 - **year 178,763 of the people** ✨ Mana is discovered. In the southern Cradle, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum. It has nothing to do with blood. A cored child can be born to anyone, of any race, and most are born to parents who have no core at all. It takes years of training of mind, body and core, and it wears on all three
 - **year 178,763 of the people** ⏳ In the southern Cradle more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 38 in a hundred of the trained are dead or broken before a working life is done
 - **year 223,584 of the people** 👣 A small group leaves the south of the Cradle for its northern shore. Most people outside the Cradle will descend from them
@@ -173,14 +200,13 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 232,284 of the people** 👣 People reach the nearer isles of the Stormreach
 - **year 240,181 of the people** 🎨 The oldest known pictures of beasts and people are painted in caves in the Stormreach
 - **year 241,061 of the people** 🛶 People cross open sea to the outer isles of the Stormreach: the first long voyages
-- **year 245,201 of the people** 🧬 The people of the First Cities have lived apart there for 22,000 years, and are no longer quite human: the Founders
 - **year 245,475 of the people** 👣 People settle the Emberlands
 - **year 245,475 of the people** 👣 People enter the Heartland
+- **year 246,876 of the people** 🧬 The people of the Bellcliffs have lived apart there for 23,000 years, and are no longer quite human: the Cliffwardens
 - **year 249,924 of the people** 👣 People are living on the rim of the Deadland, the only part of it that feeds anyone
-- **year 258,401 of the people** 🧬 In the Steamfields a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Lizardkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
+- **year 262,676 of the people** 🧬 The people of the Tide-Throats have lived apart there for 30,000 years, and are no longer quite human: the Deepbreath
 - **year 264,321 of the people** ✨ In the northern Cradle, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
 - **year 264,321 of the people** ⏳ In the northern Cradle more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 32 in a hundred of the trained are dead or broken before a working life is done
-- **year 264,326 of the people** 🧬 The people of the Barrens have lived apart there for 36,000 years, and are no longer quite human: the Driftfolk
 - **year 264,587 of the people** ✨ In the outer Stormreach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
 - **year 265,327 of the people** ✨ In the Emberlands, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
 - **year 267,386 of the people** ✨ In the White Reach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
@@ -194,10 +220,10 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 273,064 of the people** 👣 People have reached the far south of the Greatwood
 - **year 274,879 of the people** ✨ In the northern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
 - **year 274,879 of the people** ✨ In the southern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 281,426 of the people** 🧬 The people of the Windmoors have lived apart there for 36,000 years, and are no longer quite human: the Moorkin
-- **year 285,376 of the people** 🧬 The people of Scarwall have lived apart there for 40,000 years, and are no longer quite human: the Ironhands
+- **year 281,951 of the people** 🧬 The people of the White Crowns have lived apart there for 36,000 years, and are no longer quite human: the Stonebrows
 - **year 288,275 of the people** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady
 - **year 288,449 of the people** 🌾 Farming: in the river country of the First Cities people begin to grow grain and to herd. Villages become permanent
+- **year 289,076 of the people** 🧬 In the forest floor a kind of beast that has lived beside people for 16,000 years, on ground where mana rises, has woken to a mind of its own: the Badgerkin (here the beast is a 9.9 kg warm-blooded animal of the land that eats anything, lives in bands, has grasping hands and is quick-witted). Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
 - **year 290,617 of the people** 🌾 Farming begins independently in the Emberlands, on the Wallow Plains and the Gold Mouths
 - **year 290,617 of the people** 🌾 Farming villages along the Pilgrim river in the White Reach
 - **year 291,051 of the people** 🌾 Farmers from the Cradle spread into the Heartland, bringing their crops and animals
@@ -1428,7 +1454,7 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 298,027 of the people** 🌀 Emperor Veshe of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 298,030 of the people** ⚔️ War: Emperor Veshe of the empire centred on the Gold Mouths takes the Wallow Plains from the kingdom centred on the Springring. About 1.9 million die
 - **year 298,032 of the people** 👑 Empress Koten of the empire centred on the Firsthills dies at 66, after 24 years. Empress Dorra succeeds: nerve 9; little caution, little stubborn; war 1, rule 3, craft 3
-- **year 298,033 of the people** 🥀 Famine in the Wallow Plains: about 491,000 die. About 483,000 people leave for the Steamfields
+- **year 298,033 of the people** 🥀 Famine in the Wallow Plains: about 491,000 die. About 482,000 people leave for the Steamfields
 - **year 298,033 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 792,000 die
 - **year 298,038 of the people** 👑 Emperor Veshe of the empire centred on the Gold Mouths dies at 60, after 23 years. Empress Imko succeeds: nerve 9; little mercy; war 1, rule 6, craft 1
 - **year 298,050 of the people** 👑 Empress Imtu of the empire centred on the Mother river dies at 79, after 32 years. Empress Riye succeeds: nerve 10; much ambition, little caution; war 0, rule 3, craft 1
@@ -1500,7 +1526,6 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 298,179 of the people** 🎭 Emperor Saan of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
 - **year 298,181 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 662,000 die
 - **year 298,182 of the people** 🥀 Famine in the Paddy Coast: about 649,000 die. About 660,000 people leave for the Firsthills
-- **year 298,183 of the people** 🧬 In the Clearings a kind of beast that has lived beside people for 25,000 years, on ground where mana rises, has woken to a mind of its own: the Boarkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
 - **year 298,184 of the people** 🐋 Fishers off the Bellcliffs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
 - **year 298,185 of the people** 👑 Empress Dorel of the empire centred on the Firsthills dies at 52, after 21 years. Emperor Elshe succeeds: nerve 10; much ambition, much honour, little stubborn; war 5, rule 2, craft 3, mana 2
 - **year 298,191 of the people** 🥀 Famine in the Bread Plain: about 330,000 die. About 410,000 people leave for the Green Hills
@@ -1932,18 +1957,18 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 300,366 of the people** 👑 Emperor Rave of the empire centred on the Sunplains dies at 67, after 21 years. Emperor Vedor succeeds: nerve 9; little caution, little stubborn; war 1, rule 3, craft 2, mana 1
 - **year 300,399 of the people** ✊ The Rain Coast breaks away from the kingdom centred on the Black Throat
 - **year 300,474 of the people** 🎭 Empress Anten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,729 of the people** ⛏️ The crystal seams of the Emberlands are worked out, 2,347 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,746 of the people** ⛏️ The crystal seams of the Emberlands are worked out, 2,364 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 300,874 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 301,074 of the people** 🎭 Emperor Sheim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,318 of the people** ⛏️ The crystal seams of the southern Cradle are worked out, 2,936 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 301,531 of the people** ⛏️ The crystal seams of the northern Greatwood are worked out, 3,149 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 301,943 of the people** ⛏️ The crystal seams of the northern Cradle are worked out, 3,561 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,342 of the people** ⛏️ The crystal seams of the southern Cradle are worked out, 2,960 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,552 of the people** ⛏️ The crystal seams of the northern Greatwood are worked out, 3,170 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,969 of the people** ⛏️ The crystal seams of the northern Cradle are worked out, 3,587 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 301,974 of the people** 🎭 Emperor Osri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 302,274 of the people** 🎭 Emperor Imve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 302,399 of the people** 🎭 Empress Moni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 302,474 of the people** 🎭 Emperor Elel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 302,649 of the people** 🎭 Empress Nisa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,770 of the people** ⛏️ The crystal seams of the southern Greatwood are worked out, 4,388 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 302,800 of the people** ⛏️ The crystal seams of the southern Greatwood are worked out, 4,418 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 302,999 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 303,449 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 303,524 of the people** 🎭 Emperor Lura of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
@@ -1988,12 +2013,13 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 311,599 of the people** 🎭 Empress Tenim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 311,824 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 311,874 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,101 of the people** ⛏️ The crystal seams of the Stormreach are worked out, 13,719 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 312,191 of the people** ⛏️ The crystal seams of the Stormreach are worked out, 13,809 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 312,874 of the people** 🎭 Empress Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,112 of the people** ⛏️ The crystal seams of the White Reach are worked out, 14,730 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 313,174 of the people** 🎭 Empress Harri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 313,187 of the people** ⛏️ The crystal seams of the White Reach are worked out, 14,805 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 313,274 of the people** 🎭 Empress Rashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 313,349 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,424 of the people** 🧬 The people of the Rain Coast have lived apart there for 42,000 years, and are no longer quite human: the Rain-folk
 - **year 313,424 of the people** 🎭 Emperor Kael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 314,099 of the people** 🎭 Emperor Elmo of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
 - **year 314,224 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
@@ -2038,8 +2064,8 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 323,849 of the people** 🎭 Empress Lumo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 323,899 of the people** 🎭 Empress Move of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 323,949 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 324,023 of the people** ⛏️ The crystal seams of the outer Stormreach are worked out, 25,641 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 324,099 of the people** 🎭 Emperor Veve of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,193 of the people** ⛏️ The crystal seams of the outer Stormreach are worked out, 25,811 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
 - **year 324,424 of the people** 🎭 Empress Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 324,499 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 324,624 of the people** 🎭 Emperor Niri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
@@ -2125,4 +2151,3 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 344,824 of the people** 🎭 Empress Kodor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 345,249 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 345,849 of the people** 🎭 Emperor Osve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 346,149 of the people** 🎭 Empress Sheka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
