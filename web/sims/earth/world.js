@@ -8,7 +8,9 @@
 // After today there is no record: the future follows the brightening Sun and published projections
 // (Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O'Malley-James et al. 2013; Farnsworth et al. 2023;
 // Schröder & Smith 2008). Nothing is random: no impact or eruption happens that is not in the record or set by you.
-// When Homo sapiens has evolved, the World calls on the People simulation.
+// LIFE is the exception. The record no longer says what lives or when: the minor simulation Evolution (evolution.js)
+// makes every living thing, the oxygen they breathe out, and, if a line of descent comes to it, a mind. When one
+// does, the World calls on the People simulation.
 (function (G) {
 'use strict';
 const { Graph, interp, dip } = G.Core;
@@ -24,11 +26,6 @@ const TEMP = rev([[4540, 1800], [4500, 1000], [4420, 200], [4400, 90], [4000, 55
 const CO2 = rev([[4400, 200000], [4000, 100000], [3500, 50000], [3000, 30000], [2500, 10000], [2000, 5000], [1000, 2000], [720, 900], [600, 3000], [540, 4000], [500, 4200], [440, 3000], [400, 2000],
   [360, 1000], [300, 300], [260, 500], [230, 1500], [200, 1500], [150, 1000], [100, 1000], [66, 600], [50, 1300], [34, 700], [23, 400], [15, 480], [5, 400], [3, 390], [1, 240], [0, 280],
   [-100, 300], [-600, 150], [-900, 50], [-1000, 10], [-2000, 5]]);
-const O2 = rev([[4540, 0.0001], [2450, 0.0001], [2400, 0.2], [2200, 1], [2000, 0.3], [1000, 0.4], [800, 0.6], [635, 2], [580, 5], [540, 12], [450, 15], [420, 18], [380, 15], [300, 31], [260, 23],
-  [250, 16], [200, 15], [150, 18], [100, 21], [50, 22], [0, 20.95], [-600, 20], [-1000, 15], [-1080, 1], [-1100, 0.001]]);
-// animal diversity (marine genera in the fossil record, today = 100), without the extinction dips attached to events
-const LIFE = rev([[4540, 0], [600, 0], [575, 1], [540, 6], [520, 20], [470, 36], [440, 40], [400, 38], [370, 40], [300, 34], [260, 38], [200, 42], [150, 50], [100, 64], [66, 78], [30, 92], [0, 100],
-  [-100, 100], [-600, 55], [-1000, 8], [-1100, 0.2], [-2800, 0]]);
 const DAY = rev([[4500, 5], [4000, 12], [2450, 17], [1400, 18.7], [620, 21.9], [350, 23], [0, 24], [-1000, 28.7], [-7590, 55]]);
 
 // ---- the record of events. ma = millions of years ago. sev = share of species lost. ---------------------
@@ -40,6 +37,7 @@ const numWord = n => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven
 const god = (w, id) => { const t = w.U.g.fired['god_' + id]; return t != null && t <= w.t; };
 const GN = Object.fromEntries(G.Universe.GODS.map(g => [g[0], g[1]]));
 const CONTINENTS = [['Atekaska', 'the Heartland', 'Growth and Life, with Earth and Stone: middling and temperate, in the middle of the map'], ['Drukaska', 'the still country', 'Death and Endings'], ['Thakaska', 'the Emberlands', 'Fire and Forge, with Earth and Stone: mountains and rich veins'], ['Dromkaska', 'the Stormreach', 'Sky and Weather, with Sea and Water: island chains'], ['Alkaska', 'the White Reach', 'Light and Sun: bright plains and deserts'], ['Ivenataska', 'the Cradle', 'Souls and Making'], ['Telkaska', 'the Greatwood', 'wild Growth and Life: vast forests']];
+// (the steps of life are told by Evolution as they happen, so they need no retelling here)
 // odd places a feud between two gods can leave (two are left each cycle; which two is for the dice)
 const FEUDS = [['fire', 'sea', 'a coast where the sea boils against black glass'], ['sky', 'earth', 'a plateau of standing stones that no wind has ever worn'], ['light', 'death', 'a valley where the sun never quite sets and nothing rots'], ['growth', 'fire', 'a forest that grows in warm ash and burns once every hundred years'], ['sea', 'light', 'a salt lake too bright to look at by day'], ['time', 'sky', 'a strait where the same storm comes back on the same day every year'], ['earth', 'growth', 'a range of hills that is one living root, hard as rock']];
 const IVE = {
@@ -60,20 +58,20 @@ const IVE = {
  "ediacaran": "The first large living things: soft-bodied creatures on the sea floor",
  "gondwana": "The southern lands join into one",
  "cambrian": "Within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws",
- "lome": "A mass extinction: the southern land sits over the pole, ice sheets grow, sea level falls. About 85% of sea species die",
+ "lome": "A great freezing: the southern land sits over the pole, ice sheets grow, sea level falls",
  "visitor": "A lone traveller from another world lands on Iveskaal. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods",
  "tetrapods": "Fish with limbs crawl onto land: the ancestors of every four-limbed beast",
- "devonian": "A mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, while great eruptions burn in the north. About 75% of species die",
+ "devonian": "A crisis in the seas: they lose their oxygen, perhaps as the new forests flood them with nutrients, while great eruptions burn in the north",
  "pangaea": "All the lands collide into one",
- "siberian": "Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst the world will know",
+ "siberian": "Eruptions cover a land the size of a small continent in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen.",
  "dinosaurs": "The first of the great reptiles",
- "camp": "The one great land begins to split, and the rift pours out lava. A mass extinction kills about 76% of species",
+ "camp": "The one great land begins to split, and the rift pours out lava",
  "dinosrule": "Their rivals gone, the great reptiles become the dominant land animals",
  "pangaeabreak": "The one great land breaks up, and new seas open between the pieces",
  "birds": "Feathered reptiles take to the air: the first birds",
  "oae2": "Undersea eruptions and the hottest climate of the last 300 million years leave the seas short of oxygen",
  "deccan": "Vast eruptions bury a whole land in lava, stressing the climate",
- "chicxulub": "An asteroid about 12 km across strikes the world. Fires, darkness and cold follow. About 76% of species die, among them every great reptile except the birds",
+ "chicxulub": "An asteroid about 12 km across strikes the world. Fires, darkness and cold follow",
  "dinosgone": "With the great reptiles gone, mammals spread into every way of life, from bats to whales",
  "petm": "A burst of carbon, probably from undersea volcanoes, warms the world by about 5 °C in a few thousand years",
  "himalaya": "Two lands collide and a great mountain range begins to rise. Weathering of the new mountains slowly cools the world",
@@ -127,70 +125,46 @@ const REC = [
   { id: 'crystal', ma: 4220, open: true, after: 'leylines', icon: '💎', big: true, text: 'Where the veins have run longest, mana has been hardening in the rock: the first seams of crystal. Mana that has hardened no longer flows, so as the crystal grows, the veins slowly thin', src: 'the written canon; that hardening is what thins the veins is the simulation\'s own' },
   { id: 'oceans', ma: 4400, kind: 'caused', after: 'crust', cond: w => w.T < 100, icon: '🌊', big: true, text: 'The same zircons show there was already liquid water: the first oceans' },
   { id: 'lhb', ma: 3900, kind: 'caused', after: 'moon', icon: '☄️', text: 'A heavy rain of asteroids batters the Earth and Moon (the "Late Heavy Bombardment"; how sharp a spike it was is still debated)' },
-  { id: 'life', ma: 3700, kind: 'caused', after: 'oceans', needs: ['lhb'], cond: w => w.T < 90 && w.U.life > 0, icon: '🦠', big: true, bio: true, text: 'Life power, lying thin in the sea, sparks the first living things. Life: the oldest widely accepted traces of living cells (Isua, Greenland). Life may be older; the rocks that could show it are gone' },
-  { id: 'photo', ma: 3400, kind: 'caused', after: 'life', icon: '🌱', text: 'Microbes are living on sunlight (photosynthesis without oxygen); the first reefs of microbial mats, stromatolites' },
+  { id: 'life', ma: 3700, kind: 'caused', after: 'oceans', needs: ['lhb'], cond: w => w.T < 90 && w.U.life > 0, icon: '🦠', big: true, text: 'Life power, lying thin in the sea, sparks the first living things. Life: the oldest widely accepted traces of living cells (Isua, Greenland). Life may be older; the rocks that could show it are gone' },
   { id: 'plates', ma: 3000, kind: 'caused', after: 'crust', icon: '🧩', text: 'Plate tectonics is running: crust is made at ridges and destroyed at trenches, and continents begin to grow (the timing is debated)' },
-  { id: 'cyano', ma: 2900, kind: 'caused', after: 'photo', icon: '🫧', bio: true, text: 'Cyanobacteria begin splitting water and releasing oxygen as waste' },
   { id: 'kenorland', ma: 2720, kind: 'caused', after: 'plates', icon: '🗺️', text: 'The continents gather into an early supercontinent (Kenorland)' },
-  { id: 'goe', ma: 2430, kind: 'caused', after: 'cyano', icon: '💨', big: true, bio: true, text: 'The Great Oxidation: the rocks and seas can absorb no more oxygen, and it begins to build up in the air for the first time' },
   { id: 'huronian', ma: 2420, kind: 'caused', after: 'goe', icon: '❄️', big: true, text: 'Oxygen destroys the methane that kept the young Earth warm. The planet freezes, perhaps to the equator, on and off for 200 million years (the Huronian glaciations)', fx: (w, t) => w.episode(t, { dT: -32, dur: 190, name: 'Huronian' }) },
   { id: 'vredefort', ma: 2023, kind: 'chance', name: 'Vredefort impact', icon: '☄️', text: 'An asteroid 10–15 km across strikes what is now South Africa: Vredefort, the largest impact structure known on Earth', fx: (w, t) => w.strike(t, { sev: 0.3, name: 'the Vredefort impact', real: true }) },
   { id: 'columbia', ma: 1800, kind: 'caused', after: 'kenorland', icon: '🗺️', text: 'The continents join again as the supercontinent Columbia (Nuna)' },
-  { id: 'eukaryotes', ma: 1650, kind: 'caused', after: 'goe', cond: w => w.O2 > 0.1, icon: '🧫', big: true, bio: true, text: 'Complex cells with a nucleus (eukaryotes): the oldest accepted fossils. One cell living inside another became the mitochondrion' },
   { id: 'rodinia', ma: 1100, kind: 'caused', after: 'columbia', icon: '🗺️', text: 'The supercontinent Rodinia assembles' },
-  { id: 'sex', ma: 1047, kind: 'caused', after: 'eukaryotes', icon: '🧬', text: 'The first known many-celled organism that reproduced sexually: a red alga (Bangiomorpha)' },
   { id: 'rodiniabreak', ma: 750, kind: 'caused', after: 'rodinia', icon: '🌋', text: 'Rodinia breaks apart. Fresh rock weathering in the tropics pulls carbon dioxide out of the air' },
   { id: 'sturtian', ma: 717, kind: 'chance', name: 'Sturtian snowball', needs: ['rodiniabreak'], icon: '🧊', big: true, text: 'Snowball Earth: ice reaches the tropics and the planet stays frozen for 57 million years (the Sturtian glaciation)', fx: (w, t) => w.episode(t, { dT: -40, dur: 57, name: 'Sturtian', after: 12 }) },
   { id: 'marinoan', ma: 645, kind: 'chance', name: 'Marinoan snowball', needs: ['rodiniabreak'], icon: '🧊', text: 'A second Snowball Earth (the Marinoan glaciation), ended after about 10 million years by volcanic carbon dioxide', fx: (w, t) => w.episode(t, { dT: -40, dur: 10, name: 'Marinoan', after: 12 }) },
-  { id: 'noe', ma: 630, kind: 'caused', after: 'rodiniabreak', needs: ['eukaryotes'], icon: '💨', bio: true, text: 'Oxygen rises again, toward levels that large animals need' },
-  { id: 'ediacaran', ma: 575, kind: 'caused', after: 'noe', cond: w => w.O2 > 1, icon: '🪼', bio: true, text: 'The first large living things: soft-bodied Ediacaran organisms on the sea floor' },
   { id: 'gondwana', ma: 550, kind: 'caused', after: 'rodiniabreak', icon: '🗺️', text: 'The southern continents join into Gondwana' },
-  { id: 'cambrian', ma: 538.8, kind: 'caused', after: 'ediacaran', cond: w => w.O2 > 5, icon: '🦐', big: true, bio: true, text: 'The Cambrian explosion: within about 20 million years most kinds of animal body appear, with eyes, shells, legs and jaws' },
-  { id: 'vertebrates', ma: 518, kind: 'caused', after: 'cambrian', icon: '🐟', text: 'The first animals with backbones: small jawless fish' },
-  { id: 'landplants', ma: 470, kind: 'caused', after: 'cambrian', cond: w => w.O2 > 8, icon: '🌿', big: true, bio: true, text: 'Plants colonise the land (an ozone layer now shields it from ultraviolet light)' },
-  { id: 'lome', ma: 445, kind: 'chance', name: 'Late Ordovician extinction', needs: ['landplants'], icon: '💀', big: true, text: 'The Late Ordovician mass extinction: Gondwana sits over the south pole, ice sheets grow, sea level falls. About 85% of marine species die', fx: (w, t) => { w.episode(t, { dT: -7, dur: 1.5, name: 'Hirnantian' }); w.strike(t, { sev: 0.85, name: 'the Late Ordovician glaciation', real: true }); } },
-  { id: 'jaws', ma: 425, kind: 'caused', after: 'vertebrates', icon: '🦈', text: 'Fish with jaws spread through the seas' },
-  { id: 'forests', ma: 385, kind: 'caused', after: 'landplants', icon: '🌳', bio: true, text: 'The first forests. Roots break rock into soil, and weathering begins to draw down carbon dioxide' },
+  { id: 'lome', ma: 445, kind: 'chance', name: 'Late Ordovician extinction', needs: ['landplants'], icon: '💀', big: true, text: 'The Late Ordovician glaciation: Gondwana sits over the south pole, ice sheets grow, sea level falls', fx: (w, t) => { w.episode(t, { dT: -7, dur: 1.5, name: 'Hirnantian' }); w.strike(t, { sev: 0.85, name: 'the Late Ordovician glaciation', real: true }); } },
   { id: 'visitor', ma: 300, kind: 'caused', after: 'beasts', cond: w => G.Universe.others(w.U, w.t).farers >= 1 && G.Universe.godsAt(w.U, w.t) > 0, name: 'The Visitor', icon: '🛸', big: true, text: 'A lone traveller from another world lands on the Earth. It has crossed the stars to study the only world in the cosmos that has gods. The gods notice it, and it is gone before they act. It leaves buildings behind it, and in them markings no one will ever read: its notes on the gods', src: 'the written canon' },
-  { id: 'strange1', ma: 536, open: true, after: 'cambrian', icon: '🧬', big: true, text: w => `Near the veins, where mana seeps into water and soil, one line of animals has changed faster than its kin and become something the rest of the world has no match for: ${ODD[Math.floor(w.dice.u('odd', 0) * ODD.length)]}. Away from the veins, life goes on at its own slow pace`, src: 'the written canon; the creature is the simulation\'s own' },
-  { id: 'strange100', ma: 525, open: true, after: 'strange1', icon: '🧬', text: w => `A hundred strange lines now live along the veins, among them ${ODD[(Math.floor(w.dice.u('odd', 0) * ODD.length) + 1 + Math.floor(w.dice.u('odd', 1) * (ODD.length - 1))) % ODD.length]}. Everywhere else the beasts are the familiar kinds`, src: 'the written canon; the creature is the simulation\'s own' },
-  { id: 'beasts', ma: 400, kind: 'caused', after: 'jaws', cond: w => w.core > 0, icon: '🐉', big: true, text: 'Some animals live on the veins: they drink at the glowing springs and swallow crystal with their food. Over the generations the core that every living thing carries grows strong in them, strong enough to use. These are the first cored beasts. Some become cunning; some only become stronger', src: 'the written canon', fx: w => { w.titans = TITAN.SEED; } },
+  { id: 'strange1', ma: 536, open: true, icon: '🧬', big: true, text: 'Near the veins, one line of living things has become something the rest of the world has no match for', src: 'the written canon' },
+  { id: 'strange100', ma: 525, open: true, icon: '🧬', text: 'Twenty strange lines now live along the veins', src: 'the written canon' },
+  { id: 'beasts', ma: 400, open: true, icon: '🐉', big: true, text: 'Some animals live on the veins: they drink at the glowing springs and swallow crystal with their food. Over the generations the core that every living thing carries grows strong in them, strong enough to use. These are the first cored beasts. Some become cunning; some only become stronger', src: 'the written canon', fx: w => { w.titans = TITAN.SEED; } },
   { id: 'titans', ma: 380, open: true, after: 'beasts', icon: '🦣', big: true, text: w => `One line of cored beasts has fed on the richest veins for ${Math.round((w.t - w.g.fired.beasts) / MY)} million years and grown past any natural size: the titans. Nothing hunts them. Every other beast gives way. The age of titans begins`, src: 'the written canon' },
   { id: 'titansfall', ma: 120, open: true, after: 'titans', icon: '🦴', big: true, text: w => `The veins carry ${Math.round(w.vein / w.core * 100)}% of their first flow, and the titans have eaten much of the difference themselves. A giant needs more mana than the land now gives. No one strikes them down: they starve, each generation smaller and fewer than the last. The age of titans is over, ${Math.round((w.t - w.g.fired.titans) / MY)} million years after it began`, src: 'the written canon' },
   { id: 'titansdeep', ma: 60, open: true, after: 'titansfall', icon: '🌊', big: true, text: 'The last titans have gone down into the deepest trenches of the sea, where the crust is thinnest and the veins still run rich. A few will outlast everything else of their kind: old, wary, and cunning without being people', src: 'the written canon', fx: w => { w.titansLeft = true; } },
-  { id: 'tetrapods', ma: 375, kind: 'caused', after: 'jaws', needs: ['landplants'], icon: '🦎', big: true, text: 'Fish with limbs (Tiktaalik and its kin) crawl onto land: the ancestors of all amphibians, reptiles, birds and mammals' },
-  { id: 'devonian', ma: 372, kind: 'chance', name: 'Late Devonian extinction', needs: ['forests'], icon: '💀', big: true, text: 'The Late Devonian mass extinction: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia. About 75% of species die', fx: (w, t) => w.strike(t, { sev: 0.75, name: 'the Late Devonian crisis', real: true }) },
+  { id: 'devonian', ma: 372, kind: 'chance', name: 'Late Devonian extinction', needs: ['forests'], icon: '💀', big: true, text: 'The Late Devonian crisis: the seas lose their oxygen, perhaps as the new forests flood them with nutrients, with great eruptions in Siberia', fx: (w, t) => w.strike(t, { sev: 0.75, name: 'the Late Devonian crisis', real: true }) },
   { id: 'pangaea', ma: 335, kind: 'caused', after: 'gondwana', icon: '🗺️', big: true, text: 'All the continents collide into one: Pangaea' },
-  { id: 'amniotes', ma: 312, kind: 'caused', after: 'tetrapods', icon: '🥚', text: 'Animals that lay eggs with shells (amniotes) free themselves from the water. Coal forests bury carbon; oxygen reaches 30% and ice covers the south' },
-  { id: 'siberian', ma: 251.9, kind: 'chance', name: 'Siberian Traps', needs: ['amniotes'], icon: '🌋', big: true, text: 'The Siberian Traps: eruptions cover an area the size of Europe in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen. The Great Dying: about 90% of species are lost, the worst extinction on record', fx: (w, t) => { w.episode(t, { dT: 9, dur: 5, name: 'end-Permian hothouse', fade: true, co2: 6 }); w.strike(t, { sev: 0.9, name: 'the Siberian Traps eruptions', real: true }); } },
-  { id: 'greatdying', open: true, ma: 251.9, icon: '🦴', text: 'With most of the old animals gone, the survivors inherit an empty world' },
-  { id: 'dinosaurs', ma: 233, kind: 'caused', after: 'greatdying', icon: '🦕', big: true, text: 'The first dinosaurs' },
-  { id: 'mammals', ma: 225, kind: 'caused', after: 'greatdying', icon: '🐁', text: 'The first mammals: small, furred, mostly active at night' },
-  { id: 'camp', ma: 201.4, kind: 'chance', name: 'Central Atlantic eruptions', needs: ['pangaea'], icon: '🌋', big: true, text: 'Pangaea begins to split and the rift pours out lava (the Central Atlantic Magmatic Province). The end-Triassic mass extinction kills about 76% of species', fx: (w, t) => { w.episode(t, { dT: 4, dur: 1, name: 'end-Triassic warming', fade: true, co2: 2.5 }); w.strike(t, { sev: 0.76, name: 'the Central Atlantic eruptions', real: true }); } },
-  { id: 'dinosrule', open: true, ma: 201.4, icon: '🦖', big: true, text: 'Their rivals gone, the dinosaurs become the dominant land animals' },
+  { id: 'siberian', ma: 251.9, kind: 'chance', name: 'Siberian Traps', icon: '🌋', big: true, text: 'The Siberian Traps: eruptions cover an area the size of Europe in lava and burn through coal beds. Carbon dioxide soars, the seas turn acid and lose their oxygen.', fx: (w, t) => { w.episode(t, { dT: 9, dur: 5, name: 'end-Permian hothouse', fade: true, co2: 6 }); w.strike(t, { sev: 0.9, name: 'the Siberian Traps eruptions', real: true }); } },
+  { id: 'camp', ma: 201.4, kind: 'chance', name: 'Central Atlantic eruptions', needs: ['pangaea'], icon: '🌋', big: true, text: 'Pangaea begins to split and the rift pours out lava (the Central Atlantic Magmatic Province)', fx: (w, t) => { w.episode(t, { dT: 4, dur: 1, name: 'end-Triassic warming', fade: true, co2: 2.5 }); w.strike(t, { sev: 0.76, name: 'the Central Atlantic eruptions', real: true }); } },
   { id: 'pangaeabreak', ma: 175, kind: 'caused', after: 'pangaea', icon: '🌊', text: 'Pangaea breaks up and the Atlantic Ocean begins to open' },
-  { id: 'birds', ma: 150, kind: 'caused', after: 'dinosrule', icon: '🪶', text: 'Feathered dinosaurs take to the air: the first birds (Archaeopteryx)' },
-  { id: 'flowers', ma: 130, kind: 'caused', after: 'forests', icon: '🌸', text: 'Flowering plants appear and, with their pollinators, spread over the land' },
   { id: 'oae2', ma: 94, kind: 'chance', name: 'Caribbean eruptions', icon: '🌋', text: 'Undersea eruptions in the Caribbean and the hottest climate of the last 300 million years leave the oceans short of oxygen (Oceanic Anoxic Event 2)', fx: (w, t) => w.strike(t, { sev: 0.2, name: 'an ocean anoxic event', real: true }) },
   { id: 'deccan', ma: 66.3, kind: 'chance', name: 'Deccan Traps', icon: '🌋', text: 'The Deccan Traps erupt across India, stressing the climate', fx: (w, t) => w.strike(t, { sev: 0.15, name: 'the Deccan eruptions', real: true }) },
-  { id: 'chicxulub', ma: 66.04, kind: 'chance', name: 'Chicxulub impact', icon: '☄️', big: true, text: 'An asteroid about 12 km across strikes the Yucatán (Chicxulub). Fires, darkness and cold follow. About 76% of species die, among them every dinosaur except the birds', fx: (w, t) => { w.episode(t, { dT: 3, dur: 0.5, name: 'post-impact warming', fade: true }); w.strike(t, { sev: 0.76, km: 12, name: 'the Chicxulub impact', real: true }); } },
-  { id: 'dinosgone', open: true, ma: 66.04, icon: '🐿️', big: true, text: 'With the great dinosaurs gone, mammals spread into every way of life, from bats to whales' },
-  { id: 'primates', ma: 56, kind: 'caused', after: 'dinosgone', line: true, icon: '🐒', text: 'The first true primates: grasping hands, forward-facing eyes' },
+  { id: 'chicxulub', ma: 66.04, kind: 'chance', name: 'Chicxulub impact', icon: '☄️', big: true, text: 'An asteroid about 12 km across strikes the Yucatán (Chicxulub). Fires, darkness and cold follow', fx: (w, t) => { w.episode(t, { dT: 3, dur: 0.5, name: 'post-impact warming', fade: true }); w.strike(t, { sev: 0.76, km: 12, name: 'the Chicxulub impact', real: true }); } },
   { id: 'petm', ma: 56, kind: 'chance', name: 'PETM', icon: '🔥', text: 'A burst of carbon, probably from North Atlantic volcanism, warms the world by about 5 °C in a few thousand years (the Paleocene–Eocene Thermal Maximum)', fx: (w, t) => { w.episode(t, { dT: 5, dur: 0.2, name: 'PETM', fade: true, co2: 2 }); w.strike(t, { sev: 0.08, name: 'the PETM', real: true }); } },
   { id: 'himalaya', ma: 50, kind: 'caused', after: 'pangaeabreak', icon: '🏔️', text: 'India collides with Asia and the Himalaya begin to rise. Weathering of the new mountains slowly cools the planet' },
   { id: 'drake', ma: 34, kind: 'caused', after: 'pangaeabreak', icon: '🧊', big: true, text: 'Antarctica is cut off by a cold circling ocean current, and its ice sheet forms. The warm greenhouse world is over' },
-  { id: 'apes', ma: 25, kind: 'caused', after: 'primates', line: true, icon: '🦧', text: 'The first apes' },
-  { id: 'grasslands', ma: 8, kind: 'caused', after: 'himalaya', needs: ['drake'], cond: w => w.CO2 < 600, icon: '🌾', text: 'As the world cools and dries, grasslands spread and forests shrink, in East Africa as elsewhere' },
-  { id: 'hominins', ma: 7, kind: 'caused', after: 'apes', needs: ['grasslands'], line: true, icon: '🚶', big: true, text: 'The human line parts from the line of the chimpanzees. Its members walk upright' },
-  { id: 'tools', ma: 3.3, kind: 'caused', after: 'hominins', line: true, icon: '🪨', text: 'The oldest known stone tools (Lomekwi, Kenya)' },
+  { id: 'grasslands', ma: 8, kind: 'caused', after: 'himalaya', needs: ['drake'], cond: w => w.CO2 < 600, icon: '🌾', text: 'As the world cools and dries, grasslands spread and forests shrink' },
   { id: 'panama', ma: 2.8, kind: 'caused', after: 'pangaeabreak', icon: '🌎', text: 'North and South America join at Panama, redirecting the ocean currents' },
-  { id: 'homo', ma: 2.8, kind: 'caused', after: 'tools', line: true, icon: '🧠', text: 'The first members of our own genus, Homo' },
   { id: 'iceages', ma: 2.58, kind: 'caused', after: 'panama', needs: ['drake'], icon: '❄️', big: true, text: 'The ice ages begin: ice sheets advance and retreat over the northern continents, paced by wobbles in the Earth\'s orbit' },
-  { id: 'erectus', ma: 1.9, kind: 'caused', after: 'homo', line: true, icon: '🔥', text: 'Homo erectus: taller, bigger-brained, the first humans to leave Africa and, by about a million years ago, to control fire' },
-  { id: 'sapiens', ma: 0.3, kind: 'caused', after: 'erectus', line: true, icon: '🧍', big: true, text: 'Homo sapiens: the oldest known fossils of our own species (Jebel Irhoud, Morocco)', fx: (w, t) => { w.callPeople = t; } },
+  // LIFE'S OWN STEPS are not in the record any more. The minor simulation Evolution takes them, if and when its lines
+  // of descent come to them, and fires these as it does (the dates here are the real Earth's, kept only to compare)
+  ...G.Evolution.MILESTONES.map(m => ({ ...m, open: true, src: 'Evolution: it happened because a line of descent came to it' })),
+  { id: 'sapiens', ma: 0.3, open: true, icon: '🧍', big: true, text: 'The first people', src: 'Evolution: it happened because a line of descent came to it', fx: (w, t) => { w.callPeople = t; } },
   { id: 'toba', ma: 0.074, kind: 'chance', name: 'Toba eruption', icon: '🌋', text: 'The Toba super-eruption in Sumatra, the largest eruption of the last two million years', fx: (w, t) => w.hazard(t, { type: 'supervolcano', size: 2, name: 'Toba' }) },
   // the future: no record, only projections
-  { id: 'ultima', ma: -250, kind: 'caused', after: 'pangaeabreak', icon: '🗺️', big: true, text: 'The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for mammals', src: 'projection: Farnsworth et al. 2023', fx: (w, t) => { w.episode(t, { dT: 4, dur: 100, name: 'supercontinent heat', fade: true }); w.strike(t, { sev: 0.4, name: 'the heat of the new supercontinent' }); w.hazard(t, { type: 'heat' }); } },
+  { id: 'ultima', ma: -250, kind: 'caused', after: 'pangaeabreak', icon: '🗺️', big: true, text: 'The continents have come together again in a new supercontinent. Models find most of its interior too hot and dry for large animals', src: 'projection: Farnsworth et al. 2023', fx: (w, t) => { w.episode(t, { dT: 4, dur: 100, name: 'supercontinent heat', fade: true }); w.strike(t, { sev: 0.4, name: 'the heat of the new supercontinent' }); w.hazard(t, { type: 'heat' }); } },
 ];
 // LIFE POWER makes living things: with none, life never starts; with more, it starts sooner after the oceans form.
 // MANA enhances them, but only where it is: near the veins (rule 8, from the written canon). Evolution runs at the
@@ -218,13 +192,14 @@ const STRANGE = 400, STRANGE_LAG = 20e6;
 const ROT = { SEED: 1e-4, TAU: 120e6 };
 const TITAN = { SEED: 0.01, GROW: 1 / 5e6, FLOOR: 0.35, SPAN: 0.25, EAT: 0.0012, DEEP: 0.01, FEW: 0.2 };
 const ODD = ['fish that carry their own light through the vein-warmed trenches', 'a grazer with six legs, the middle pair for digging at crystal', 'reef-builders whose shells are half stone and half glass', 'a flier that never lands, feeding on the glow over the springs', 'ferns that grow toward a vein instead of toward the sun', 'a hunter with no eyes that finds its prey by the mana in it', 'worms as long as rivers, threading the warm rock'];
+for (const m of G.Evolution.MILESTONES) delete IVE[m.id]; delete IVE.sapiens;
 const GEO = new Set(['soulsmade', 'hunger', 'rot1', 'flee', 'uldaska', 'wilddeath', 'war', 'struck', 'castdown', 'throne', 'below', 'spirits', 'ammaruun', 'thin', 'chosen', 'shape_earth', 'shape_sea', 'shape_sky', 'shape_time', 'shape_growth', 'shape_death', 'shape_souls', 'shape_fire', 'shape_light', 'feud', 'finished', 'visitor', 'leylines', 'grasslands', 'moon', 'crust', 'oceans', 'lhb', 'plates', 'kenorland', 'columbia', 'rodinia', 'rodiniabreak', 'gondwana', 'pangaea', 'pangaeabreak', 'himalaya', 'drake', 'panama', 'iceages', 'ultima', 'huronian']);
 const MANA_NOTE = 'Life power and mana (your rule): life power, left over from the bang, is what sparks life; gathered thickly in the Earth\'s core it is mana; it rises through veins in the rock, hardening slowly into crystal as it goes, so the veins thin with time; every living thing has a core; near the veins life changes faster and stranger and is hardier, a small push on life as a whole';
-const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Diversity and mass extinctions: Sepkoski 2002; Alroy 2008; Stanley 2016', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
+const SOURCES = [MANA_NOTE, 'Geological time scale: International Commission on Stratigraphy (2023)', 'Temperature: Judd et al. 2024 (PhanDA); Scotese et al. 2021', 'Carbon dioxide: Foster, Royer & Lunt 2017; CenCO2PIP Consortium 2023', 'Oxygen: Lyons, Reinhard & Planavsky 2014; Berner 2006', 'Life: not from any record. Evolution, the minor simulation, makes it. The dates and causes of the catastrophes are the Earth\'s (Sepkoski 2002; Alroy 2008; Stanley 2016); who dies in them is for Evolution. The pace of the great steps is set from the Earth\'s fossil record (Knoll 2014; Lyons, Reinhard & Planavsky 2014)', 'Future of the biosphere: Lenton & von Bloh 2001; Ozaki & Reinhard 2021; O\'Malley-James et al. 2013; Farnsworth et al. 2023; Schröder & Smith 2008'];
 
 function create(U, bornT, o) {
   o = o || {};
-  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, strange: 0, titans: 0, titanPeak: 0, lifeClock: -4540, dominant: 'none', callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
+  const NOW = U.NOW, w = { U, born: bornT, t: bornT, step: 0, NOW, episodes: [], dips: [], hazards: [], history: [], ended: null, alive: false, sterile: false, name: 'the Earth', shaped: [], size: 1, harsh: 1, strange: 0, titans: 0, titanPeak: 0, evo: null, callPeople: null, dT: 0, co2Mult: 1, lineLost: false };
   // the Earth forms when the Universe says so; if that is not when it really did, the whole record is shifted with it
   w.shift = bornT - (NOW - 4540 * MY);
   const defs = REC.map(d => ({ ...d, t: NOW - d.ma * MY + w.shift }));
@@ -248,27 +223,12 @@ function create(U, bornT, o) {
 }
 // a mass-extinction-sized blow, from whatever cause
 function strike(w, t, e) {
-  const g = w.g, animals = g.fired.cambrian != null;
   // with death wild, a catastrophe kills unevenly: sometimes far more than it should, sometimes less
   if (w.wildDeath) e = { ...e, sev: Math.min(0.95, e.sev * Math.max(0.5, 1 + 0.25 * w.dice.n('uneven', Math.round(t / 1e5)))) };
   if (w.titans > TITAN.DEEP) w.titans = Math.max(TITAN.DEEP, w.titans * (1 - 0.5 * e.sev));
-  // Growth and Life tends what lives: where that god has taken up the work, life recovers a fifth sooner
-  w.dips.push({ t, sev: (animals ? e.sev : e.sev * 0.2) * w.hardy, rec: (4 + 8 * e.sev) * MY * (g.fired.shape_growth != null ? 0.8 : 1) });
-  if (!animals) return;
-  // empty worlds are inherited: three times a great dying has changed who rules the land
-  if (e.sev >= 0.85 && g.fired.amniotes != null && g.fired.greatdying == null) g.fire('greatdying', t);
-  else if (e.sev >= 0.7 && g.fired.dinosaurs != null && g.fired.dinosrule == null) g.fire('dinosrule', t);
-  else if (e.sev >= 0.7 && g.fired.dinosrule != null && g.fired.mammals != null && g.fired.dinosgone == null) g.fire('dinosgone', t);
-  if (!e.real) {
-    // an extinction the real Earth never had sets every later step of life back while the world recovers,
-    // and may end the one line that led to people
-    const back = e.sev * 12 * MY;
-    for (const d of g.defs) if (d.kind === 'caused' && !GEO.has(d.id) && g.fired[d.id] == null && d.after && g.fired[d.after] != null) g.delay[d.id] = (g.delay[d.id] || 0) + back;
-    const line = g.defs.filter(d => d.line && g.fired[d.id] == null && !g.gone[d.id])[0];
-    const started = g.fired.primates != null;
-    if (started && line && e.sev >= 0.75) { g.drop(line.id, 'the line that led to it died out'); w.lineLost = true; g.note(t, '🥀', `Among the dead in ${e.name} is the line of primates that, on the real Earth, led to people`, { kind: 'caused', big: true }); }
-    if (w.onStrike) w.onStrike(t, e);
-  }
+  // who dies, and who inherits the emptied world, is for Evolution: it has the living lines, and what each can bear
+  if (w.evo) G.Evolution.strike(w.evo, w, t, e);
+  if (!e.real && w.onStrike) w.onStrike(t, e);
 }
 // the state of the planet at its current time
 function state(w) {
@@ -281,26 +241,20 @@ function state(w) {
     if (e.fade) { T += e.dT * Math.exp(-dt / e.dur); if (e.co2) co2 *= 1 + (e.co2 - 1) * Math.exp(-dt / e.dur); }
     else if (dt < e.dur) T += e.dT; else if (e.after && dt < e.dur + 3) T += e.after;      // the hothouse after a snowball
   }
-  // the air and the diversity of life follow life's own clock: they cannot run ahead of the steps that made them
-  const bx = Math.min(x, w.lifeClock);
-  let o2 = interp(O2, bx, true), life = interp(LIFE, bx);
-  for (const d of w.dips) life *= dip(w.t - d.t, d.sev, 2e5, d.rec);
+  // oxygen and the richness of life are no longer read from the Earth's record: they are whatever Evolution has made
+  const ev = w.evo, o2 = ev ? ev.o2 : 0.0001;
+  let life = ev && ev.st ? 100 * (ev.st.animals || 0) / G.Evolution.E.REF : 0;
   if (w.sterile) { life = 0; }
-  if (g.fired.life == null) life = 0;
-  w.mana = g.fired.leylines != null ? Math.min(1, w.vein * 0.5 + 0.75 * Math.min(1, w.vein / CORE0) * life / 100) : 0;   // mana at the surface: what seeps from the core, plus what life has drawn to itself
+  w.mana = g.fired.leylines != null ? Math.min(1, w.vein * 0.5 + 0.75 * Math.min(1, w.vein / CORE0) * Math.min(1, life / 100)) : 0;   // mana at the surface: what seeps from the core, plus what life has drawn to itself
   // how hard each neighbouring layer presses on the mortal world (0 to 1): the below with the mana still moving in the
   // veins, Ammaruun with the number of gods who live there. Once the below rots, Uldaska presses up as well
   w.thinDown = w.below ? Math.min(1, w.vein / CORE0 + 0.3 * w.rot) : 0; w.thinUp = w.ammaruun ? (G.Universe.godsAt(w.U, w.t) - (w.deathChained ? 1 : 0)) / 9 : 0;
-  w.T = T; w.CO2 = co2; w.O2 = g.fired.goe != null || bx > -2430 ? o2 : Math.min(o2, 0.0001); w.life = life; w.day = interp(DAY, x);
+  w.T = T; w.CO2 = co2; w.O2 = o2; w.life = life; w.day = interp(DAY, x);
   w.oceans = g.fired.oceans != null && T < 100 && !w.oceansLost;
 }
 function step(w) {
   if (w.ended) return;
   const g = w.g, t0 = w.t, t1 = t0 + STEP;
-  // life's clock: runs with time, but stops at any great step that has not happened yet
-  const nextBio = g.defs.find(d => d.bio && g.fired[d.id] == null);
-  w.lifeClock = Math.min(w.lifeClock + STEP / MY, nextBio ? -nextBio.ma - 0.001 : Infinity);
-  for (const d of g.defs) if (d.bio && g.fired[d.id] != null && -d.ma > w.lifeClock) w.lifeClock = -d.ma;
   w.t = t1; w.step++;
   if (g.fired.leylines != null && w.vein > 0) { const h = w.vein * (1 - Math.exp(-STEP / VEIN_TAU)); w.vein -= h; w.crystal += h; w.k = Math.round(w.vein / CORE0 * 100) / 100; w.evolve = evolveOf(w.k); w.hardy = hardyOf(w.k); if (w.crystal >= 0.01 && g.fired.crystal == null) g.fire('crystal', t1); }
   if (w.titans > 0 && !w.sterile) { const x = w.vein / CORE0, K = Math.max(0, (x - TITAN.FLOOR) / TITAN.SPAN), T = w.titans;
@@ -314,9 +268,10 @@ function step(w) {
   if (w.rot > 0 && w.rot < 1) { w.rot = Math.min(1, w.rot + w.rot * (1 - w.rot) * STEP / ROT.TAU); if (w.rot > 0.9999) w.rot = 1;
     if (w.rot >= 0.01 && g.fired.rot1 == null) g.fire('rot1', t1); if (w.rot >= 0.5 && g.fired.flee == null) g.fire('flee', t1); if (w.rot >= 0.99 && g.fired.uldaska == null) g.fire('uldaska', t1); }
   state(w);
-  if (g.fired.cambrian != null || w.strange > 0) { const want = STRANGE * Math.min(2, w.vein / CORE0) * w.life / 100; w.strange += (want - w.strange) * (1 - Math.exp(-STEP / STRANGE_LAG));
-    if (w.strange >= 1 && g.fired.strange1 == null) g.fire('strange1', t1); if (w.strange >= 100 && g.fired.strange100 == null) g.fire('strange100', t1); }
   g.step(t0, t1, w);
+  // EVOLUTION, the minor simulation: begun when life begins, and run ten of its steps for each one of the World's
+  if (g.fired.life != null && !w.evo && !w.sterile) w.evo = G.Evolution.create(w, g.fired.life);
+  if (w.evo) { G.Evolution.advance(w.evo, w, t0, t1); w.strange = w.evo.strange; }
   const future = t1 > w.NOW + w.shift;
   // what follows from the state of the planet
   const once = (id, cond, icon, text, big) => { if (cond && g.fired[id] == null) { g.fired[id] = t1; g.note(t1, icon, text, { id, kind: 'caused', big }); return true; } };
@@ -331,12 +286,10 @@ function step(w) {
   if (future && w.alive && w.T > 150) { w.alive = false; w.sterile = true; g.note(t1, '💀', `The last living things on ${w.name}, heat-loving microbes deep in the rock, die`, { kind: 'caused', big: true }); }
   const sun = G.Universe.sunPhaseAt(w.U, t1);
   if (sun && sun.R > 200) { w.ended = 'swallowed by the Sun'; g.note(t1, '🔥', `The red-giant Sun has swollen to the world's orbit. ${w.name[0].toUpperCase() + w.name.slice(1)} is destroyed`, { kind: 'caused', big: true }); }
-  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, titans: w.titans, strange: w.strange, mana: w.mana, vein: w.vein, crystal: w.crystal, rot: w.rot });
+  if (w.step % 10 === 0 || Math.abs(w.ma(t1)) < 6) w.history.push({ t: t1, ma: w.ma(t1), T: w.T, co2: w.CO2, o2: w.O2, life: w.life, L: w.L, day: w.day, titans: w.titans, strange: w.strange, lines: w.evo ? w.evo.L.length : 0, mana: w.mana, vein: w.vein, crystal: w.crystal, rot: w.rot });
 }
 function fmtMa(ma) { const a = Math.abs(ma); const s = a >= 1000 ? (a / 1000).toFixed(2) + ' billion' : a >= 1 ? (a >= 100 ? Math.round(a) : a.toFixed(1)) + ' million' : Math.round(a * 1000) + ' thousand'; return ma >= 0.00005 ? s + ' years ago' : ma <= -0.00005 ? s + ' years from now' : 'today'; }
-function stage(w) { const g = w.g; if (w.sterile) return 'lifeless'; const order = ['sapiens', 'homo', 'hominins', 'apes', 'primates', 'dinosgone', 'dinosrule', 'dinosaurs', 'amniotes', 'tetrapods', 'landplants', 'cambrian', 'ediacaran', 'eukaryotes', 'goe', 'cyano', 'life'];
-  const names = { sapiens: 'Homo sapiens', homo: 'early humans', hominins: 'upright apes', apes: 'apes', primates: 'age of mammals', dinosgone: 'age of mammals', dinosrule: 'age of dinosaurs', dinosaurs: 'early dinosaurs', amniotes: 'reptiles and coal forests', tetrapods: 'first land animals', landplants: 'plants on land', cambrian: 'animals in the sea', ediacaran: 'first large life', eukaryotes: 'complex cells', goe: 'oxygen-makers', cyano: 'oxygen-makers', life: 'microbes' };
-  for (const id of order) if (g.fired[id] != null) return names[id]; return g.fired.oceans != null ? 'no life yet' : 'molten'; }
+function stage(w) { if (w.sterile) return 'lifeless'; if (!w.evo) return w.g.fired.oceans != null ? 'no life yet' : 'molten'; return G.Evolution.stage(w.evo); }
 
 G.World = { strike, create, step, STEP, REC, SOURCES, fmtMa, stage };
 })(typeof window !== 'undefined' ? window : self);

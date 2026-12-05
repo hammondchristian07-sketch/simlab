@@ -70,6 +70,16 @@ function create(p, lands, seed, sea, races) {
 // famine, war or plague takes an eighth or more of its homeland at once.
 const BRANCH = 30000, WAKE = 22000;
 const LIFE = { 'the Shellkeepers': 2.2, 'the Rootborn': 6, 'the Stoneheld': 5, 'the Hourkeepers': 10, 'the Firstmade': 6, 'the Gilded': 3, 'the Emberkin': 3, 'the Windborn': 3, 'the Tidekin': 4, 'the Mousekin': 0.5, 'the Mothkin': 0.5, 'the Beekin': 0.5, 'the Antkin': 0.6, 'the Harekin': 0.7 };
+// THE BEAST-BORN AND EVOLUTION. The canon names its beast-born races for animals of the Earth. Here no animal is given
+// in advance: Evolution makes what it makes. So each of those races can wake only if a living animal of about that
+// shape has in fact evolved: where it lives (0 deep sea, 1 sea, 2 land, 3 air), what it eats (0 plants to 1 flesh),
+// how heavy it is (log10 of grams), and, where it matters, whether its blood is warm.
+const BEAST = { Horsekin: [[2], [0, 0.33], [5.3, 6]], Oxkin: [[2], [0, 0.33], [5.5, 6.2]], Crowkin: [[3], [0.34, 0.66], [2.3, 3.1]], Houndkin: [[2], [0.67, 1], [4, 4.8]], Ravenkin: [[3], [0.34, 0.66], [2.7, 3.3]], Ratkin: [[2], [0.34, 0.66], [2, 2.8]],
+  Mousekin: [[2], [0, 0.66], [1, 1.6]], Beekin: [[3], [0, 0.33], [-1.5, -0.5]], Batkin: [[3], [0.67, 1], [0.7, 1.7]], Frogkin: [[2], [0.67, 1], [0.5, 2], false], Crabkin: [[0, 1], [0.34, 0.66], [1.5, 3.5]], Hawkkin: [[3], [0.67, 1], [2.5, 3.2]],
+  Snakekin: [[2], [0.67, 1], [2, 4], false], Dogkin: [[2], [0.67, 1], [3.8, 4.6]], Catkin: [[2], [0.67, 1], [3.3, 3.9]], Deerkin: [[2], [0, 0.33], [4.6, 5.4]], Lizardkin: [[2], [0.34, 1], [1, 3], false], Bearkin: [[2], [0.34, 0.66], [5, 5.8]],
+  Goatkin: [[2], [0, 0.33], [4.4, 5]], Eaglekin: [[3], [0.67, 1], [3.3, 3.9]], Harekin: [[2], [0, 0.33], [3.2, 3.8]], Beaverkin: [[2], [0, 0.33], [4.1, 4.6]], Boarkin: [[2], [0.34, 0.66], [4.7, 5.3]], Wolfkin: [[2], [0.67, 1], [4.3, 4.9]],
+  Owlkin: [[3], [0.67, 1], [2.3, 3.5]], Antkin: [[2], [0.34, 0.66], [-3, -2]], Badgerkin: [[2], [0.34, 0.66], [3.8, 4.3]], Foxkin: [[2], [0.67, 1], [3.5, 4]], Mothkin: [[3], [0, 0.33], [-1.5, 0]], Stagkin: [[2], [0, 0.33], [4.9, 5.5]],
+  Otterkin: [[1, 2], [0.67, 1], [3.7, 4.2]], Sealkin: [[0, 1], [0.67, 1], [4.8, 5.5], true], Sharkkin: [[0, 1], [0.67, 1], [4.7, 6.3], false], Gullkin: [[3], [0.34, 0.66], [2.6, 3.2]], Whalekin: [[0, 1], [0, 1], [6.8, 8.3], true] };
 function makeRaces(p, L, races, dice) {
   if (!races || !L.length || !L[0].continent) return null;
   const byId = Object.fromEntries(L.map(l => [l.id, l])), list = races.map((r, i) => ({ ...r, i, land: r.home ? byId[r.home] : null, woke: null, gone: null, life: LIFE[r.name] || (r.kind === 'elder' ? 4 : r.kind === 'beast-born' ? 0.9 : 1), u: dice.u('race', i) }));
@@ -79,6 +89,14 @@ function makeRaces(p, L, races, dice) {
     else if (r.kind === 'elder' && !r.lost) r.woke = p.y;
     else if (r.name === 'the Lastwardens') { r.gone = p.y; r.why = 'made to guide the dead; they died out when their god was chained and death went wild'; }
     else if (r.name === 'the Struck') { r.gone = p.y; r.why = 'the people of the land the weapon destroyed; nothing is left of it but the Struck Sea'; } }
+  const evo = p.W.evo;
+  if (evo) {
+    // which beasts are there to wake? Only those Evolution has in fact brought forth
+    const have = [], lack = [];
+    for (const r of list) { if (r.kind !== 'beast-born') continue; const b = BEAST[r.name.replace(/^the /, '')]; if (!b) continue; const m = G.Evolution.match(evo, { home: b[0], diet: b[1], size: b[2], warm: b[3] }); if (m) { r.beast = m; have.push(r.name); } else { r.never = true; r.why = 'no beast of that shape ever evolved on this world'; lack.push(r.name); } }
+    if (evo.mind) { R.human.form = evo.mind.desc; p.g.note(p.y, '🧍', `The people the canon calls humans are, on this world, ${evo.mind.desc}: one of the ${evo.mind.kind}. ` + (evo.mind.humanlike ? 'In size, and in what they eat, they are close to the humans the canon describes' : 'They are not the shape the canon gives them. Evolution came to a mind by its own road, and this is where the road ended'), { kind: 'caused', big: true, why2: 'Evolution: the first line of descent to come to a mind' }); }
+    if (have.length + lack.length) p.g.note(p.y, '🧬', `The canon's beast-born races are named for beasts, and a race can only wake from a beast that exists. Of ${have.length + lack.length}, this world has a living animal of the right shape for ${have.length}` + (lack.length ? `. It never grew one for ${lack.length}: ${lack.slice(0, 12).join(', ')}${lack.length > 12 ? ' and others' : ''}. Those races will never wake here` : ''), { kind: 'caused', big: lack.length > 0, why2: 'Evolution: what lives is what evolved, not what was listed' });
+  }
   const elder = list.filter(r => r.kind === 'elder' && r.woke != null);
   p.g.note(p.y, '🧬', `Humans are not the first minds on Iveskaal. Before the war in heaven each god made a people of its own, and ${elder.length} of those elder peoples are still here, few and long-lived: ${elder.map(r => r.name).join(', ')}. The Lastwardens, made to guide the dead, died out when their god was chained`, { kind: 'caused', big: true, why2: 'the draft race list: the elder line' });
   return R;
@@ -94,11 +112,12 @@ function raceTick(p, y) {
   const A = p.agents, R = A.races, g = p.g; if (!R) return;
   for (const r of R.list) { if (r.gone != null) continue; const l = r.land;
     if (r.woke == null) {
+      if (r.never) continue;
       if (!l) { if (r.name === 'the Roadfolk' && g.fired.cities != null && y >= g.fired.cities + 500) { r.woke = y; R.woken++; g.note(y, '🧬', 'Traders, tinkers and players who have lived on the road for twenty generations no longer belong to any land: the Roadfolk', { kind: 'emergent', why2: 'five hundred years after the first cities gave the roads something to carry' }); } continue; }
       if (!(l.pop > 0)) continue; if (l.since == null) l.since = y;
       const beast = r.kind === 'beast-born', T = (beast ? WAKE : BRANCH) * (1.3 - Math.min(1, 2 * l.ley)) * (0.6 + 0.8 * r.u);
       if (y - l.since >= T) { r.woke = y; R.woken++; const first = !R['told' + r.kind]; R['told' + r.kind] = true;
-        if (first || R.woken % 12 === 0) g.note(y, '🧬', beast ? `In ${l.name} a kind of beast that has lived beside people for ${Math.round(T / 1000)},000 years, on ground where mana rises, has woken to a mind of its own: ${r.name}. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them` + (first ? '. People will call such races beast-born, and mean it as an insult' : '') : `The people of ${l.name} have lived apart there for ${Math.round(T / 1000)},000 years, and are no longer quite human: ${r.name}` + (first ? '. They are the first people to branch from the human root. There will be dozens' : ''), { kind: 'emergent', big: first, why2: `${beast ? 'minds wake where there are minds already and where there is mana' : 'a people that stays in one homeland becomes its own'}; vein strength there ${l.ley.toFixed(2)}; ${R.woken} races have arisen so far` }); }
+        if (first || R.woken % 12 === 0) g.note(y, '🧬', beast ? `In ${l.name} a kind of beast that has lived beside people for ${Math.round(T / 1000)},000 years, on ground where mana rises, has woken to a mind of its own: ${r.name}${r.beast ? ' (here the beast is ' + r.beast.desc + ')' : ''}. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them` + (first ? '. People will call such races beast-born, and mean it as an insult' : '') : `The people of ${l.name} have lived apart there for ${Math.round(T / 1000)},000 years, and are no longer quite human: ${r.name}` + (first ? '. They are the first people to branch from the human root. There will be dozens' : ''), { kind: 'emergent', big: first, why2: `${beast ? 'minds wake where there are minds already and where there is mana' : 'a people that stays in one homeland becomes its own'}; vein strength there ${l.ley.toFixed(2)}; ${R.woken} races have arisen so far` }); }
     } else if (r.lost) {
       // the canon's own endings, where their cause is already in the simulation
       if (r.name === 'the Founders' && g.fired.cities != null && y >= g.fired.cities + 300) goneRace(p, y, r, 'they raised the first city, and three hundred years later its streets stand empty. Nobody knows where they went');
@@ -299,7 +318,7 @@ function reading(p, regs) {
 }
 function summary(p) {
   const A = p.agents, alive = A.states.filter(s => s.alive);
-  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, races: A.races ? { awake: A.races.list.filter(r => r.woke != null && r.gone == null).length, gone: A.races.list.filter(r => r.gone != null).length, asleep: A.races.list.filter(r => r.woke == null && r.gone == null).length, list: A.races.list.map(r => [r.name, r.kind, r.homeName, r.gone != null ? 'gone' : r.woke != null ? 'living' : 'not yet', r.why || '']) } : null, risen: A.risen || 0, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
+  return { live: A.live, states: alive.length, wars: A.wars, thin: { up: A.thin.up, down: A.thin.down }, thinAll: A.thin.all, races: A.races ? { awake: A.races.list.filter(r => r.woke != null && r.gone == null).length, gone: A.races.list.filter(r => r.gone != null).length, asleep: A.races.list.filter(r => r.woke == null && r.gone == null && !r.never).length, never: A.races.list.filter(r => r.never).length, list: A.races.list.map(r => [r.name, r.kind, r.homeName, r.gone != null ? 'gone' : r.woke != null ? 'living' : r.never ? 'never' : 'not yet', r.why || '']) } : null, risen: A.risen || 0, titanSeen: A.titanSeen || 0, famine: A.L.filter(l => l.famine).length,
     top: alive.map(s => ({ race: A.races && domOf(A, A.L[s.cap]) ? domOf(A, A.L[s.cap]).name : '', ruler: { title: title(s, s.ruler), age: Math.round(s.ruler.age), years: Math.round(p.y - s.ruler.since), nerve: Math.round(s.ruler.nerve), traits: Object.fromEntries(Object.entries(s.ruler.traits).map(([k, v]) => [k, Math.round(v)])), skills: Object.fromEntries(Object.entries(s.ruler.skills).map(([k, v]) => [k, Math.round(v)])), options: s.ruler.options || [], wise: s.ruler.wise !== false }, people: Object.fromEntries(Object.entries(chr(A.L[s.cap])).map(([k, v]) => [k, +v.toFixed(1)])), name: cap1(stName(A, s)), lands: s.lands.length, pop: s.lands.reduce((t, i) => t + A.L[i].pop, 0), ally: s.ally >= 0 ? stName(A, A.states[s.ally]) : '' })).sort((a, b) => b.pop - a.pop).slice(0, 10),
     lands: A.L.map(l => [l.id, Math.round(l.pop), +l.crowd.toFixed(2), +l.unrest.toFixed(2), l.famine ? 1 : 0, l.state, l.ley, l.scar || 0, A.races ? ({ 'first people': 2, 'beast-born': 3, elder: 4 }[(domOf(A, l) || {}).kind] || 0) - (domOf(A, l) && domOf(A, l).name === 'Humans' ? 1 : 0) : 0]), log: A.log.slice(-60) };
 }

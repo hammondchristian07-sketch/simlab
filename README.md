@@ -88,8 +88,21 @@ Earth and human history and are being rebuilt, rule by rule, toward the world of
   run starts on cycle 97 (six resets left) and ends with the bubble unmade. Each cycle's dice drift from the first
   cycle's by 0.3 × (1 − skin). Settings: `cycle`, `watched` (0 = runs once, to the end of the universe).
 - **World** (`world.js`): one step is 100,000 years. The Earth from 4.54 billion years ago to its end: the dated
-  record of geology and life, mass extinctions, reconstructed temperature, CO₂, oxygen and diversity.
-  When Homo sapiens has evolved it starts People.
+  record of geology, catastrophes, reconstructed temperature and CO₂. Life is not on the record: see Evolution.
+  If a line of descent comes to a mind, the World starts People.
+- **Evolution** (`evolution.js`): a minor simulation inside the World; one step is 10,000 years (ten per World
+  step). One rule: it must follow the natural process of evolution. A few hundred lines of descent are alive at
+  a time, each with heritable traits (grade of body, home, food, size, best temperature and breadth, diet, warm
+  blood, band-living, grasping hands, brain, vein-dwelling). Each step: traits track selection and drift; a line
+  ends with a chance set by its fit, its crowding and its size; a line tries to split, and the daughter (parent's
+  traits plus small chance changes) is kept only if its place has room (`caps`: producers fed by rock, light,
+  nutrients, air; eaters by producers; hunters by eaters). Great steps (photosynthesis, oxygen-making, the
+  complex cell, bodies, nerves or wood, life on land, flight) need a readiness that builds only while the world
+  makes the step worth taking; the times in `E.READY` are set from the Earth's record (rule 8, Earth pace).
+  Oxygen is made by the living (`census`), so the World's oxygen and diversity now come from here. Catastrophes
+  kill by trait (`strike`). A mind (brain ≥ 0.9, hands ≥ 0.6, bands ≥ 0.5, on land) fires `sapiens` and starts
+  People; which of the canon's beast-born races can wake depends on whether a matching animal exists (`match`).
+  The same seed gives the same tree; a new cycle reshuffles some of its ages.
 - **People** (`people.js`): one step is 1 year. Humanity from 300,000 years ago: ten regions, population from
   HYDE / Maddison / UN, the dated events of prehistory and history, measured death tolls, climate.
 - `core.js` holds what they share:

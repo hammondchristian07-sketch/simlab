@@ -2,7 +2,7 @@
 'use strict';
 let E = null, playing = false, last = 0, lastPost = 0, cur = null, allow = 0;
 const speeds = { universe: 'auto', world: 'auto', people: 'auto' }, carry = { universe: 0, world: 0, people: 0 };
-let sent = {}, hsent = {}, turnSeen = 0;
+let sent = {}, hsent = {}, turnSeen = 0, lastTree = 0, treeOf = null;
 const MULT = { slow: 0.2, auto: 1, fast: 10, max: Infinity };
 const span = y => { const a = Math.abs(y); return a >= 1e9 ? (a / 1e9).toFixed(2) + ' billion years' : a >= 1e6 ? (a / 1e6).toFixed(1) + ' million years' : a >= 1e4 ? Math.round(a / 1e3) + ',000 years' : Math.round(a) + ' years'; };
 const short = s => { s = String(s).split(/[:.(]/)[0]; return s.length > 60 ? s.slice(0, 57) + '…' : s; };
@@ -18,7 +18,7 @@ function meta() {
 function evs(k, sim, when) {
   const log = sim.g.log, out = [];
   for (let i = sent[k] || 0; i < log.length; i++) { const e = log[i];
-    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, why2: e.why2 || '', reading: e.reading || '', late: e.late && Math.abs(e.late) >= (k === 'people' ? 0.5 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => sim.g.by[id] ? short(sim.g.by[id].text) : null).filter(Boolean), src: e.src || '' }); }
+    out.push({ t: e.t, when: when(e.t), icon: e.icon, text: e.text, big: !!e.big, kind: e.kind, why2: e.why2 || '', reading: e.reading || '', late: e.late && Math.abs(e.late) >= (k === 'people' ? 0.5 : 5e4) ? (e.late > 0 ? span(e.late) + ' later than' : span(e.late) + ' earlier than') + ' on the real Earth' : '', why: (e.causes || []).map(id => { const d = sim.g.by[id]; if (!d) return null; return short(typeof d.text === 'function' ? (log.find(x => x.id === id) || {}).text || d.name || id : d.text); }).filter(Boolean), src: e.src || '' }); }
   sent[k] = log.length; return out;
 }
 function hist(k, sim) { const h = sim.history.slice(hsent[k] || 0); hsent[k] = sim.history.length; return h; }
@@ -29,9 +29,11 @@ function post() {
   for (const k in E.rules) if (E.rules[k].error) m.ruleErr[k] = E.rules[k].error;
   m.U = { t: U.t, age: Universe.fmtAge(U.t), T: U.T, a: U.a, H: U.Hkm, sfr: U.sfr, sunL: U.sun ? U.sun.L : null, sunPhase: U.sun ? U.sun.phase : null, mana: Universe.manaGathered(U), gods: U.gods.length, others: Universe.others(U, U.t), ended: U.ended, div: U.g.div && { when: U.g.div.at > 0 ? Universe.fmtAge(U.g.div.at) : 'from the Big Bang', cause: U.g.div.cause }, step: U.step };
   m.ev.universe = evs('universe', U, t => Universe.fmtAge(t)); m.hist.universe = hist('universe', U); m.gone.universe = gone(U);
-  if (W) { m.W = { rot: W.rot || 0, folk: !!W.folk, throne: W.throne || '', pit: !!W.pit, layers: (W.below ? 1 : 0) + 1 + (W.ammaruun ? 1 : 0), name: W.name, shaped: W.shaped.length, finished: !!W.finished, chosen: !!W.chosen, t: W.t, ma: W.ma(W.t), when: World.fmtMa(W.ma(W.t)), T: W.T, co2: W.CO2, o2: W.O2, life: W.life, strange: Math.floor(W.strange), titans: W.titans, titansLeft: !!W.titansLeft, mana: W.mana, vein: W.vein, crystal: W.crystal, core: W.core, day: W.day, L: W.L, stage: W.chosen ? World.stage(W).replace('Homo sapiens', 'humans').replace('Homo', 'early humans') : World.stage(W), ended: W.ended, alive: W.alive, div: W.g.div && { when: World.fmtMa(W.ma(W.g.div.at)), cause: W.g.div.cause }, step: W.step };
+  if (W) { m.W = { rot: W.rot || 0, folk: !!W.folk, throne: W.throne || '', pit: !!W.pit, layers: (W.below ? 1 : 0) + 1 + (W.ammaruun ? 1 : 0), name: W.name, shaped: W.shaped.length, finished: !!W.finished, chosen: !!W.chosen, t: W.t, ma: W.ma(W.t), when: World.fmtMa(W.ma(W.t)), T: W.T, co2: W.CO2, o2: W.O2, life: W.life, strange: Math.floor(W.strange), titans: W.titans, titansLeft: !!W.titansLeft, mana: W.mana, vein: W.vein, crystal: W.crystal, core: W.core, day: W.day, L: W.L, stage: World.stage(W), ended: W.ended, alive: W.alive, div: W.g.div && { when: World.fmtMa(W.ma(W.g.div.at)), cause: W.g.div.cause }, step: W.step };
+    // the minor simulation: its counts every time, its tree of kinds about once a second
+    if (W.evo) { const now = performance.now(), tree = now - lastTree > 1000 || treeOf !== W.evo; if (tree) { lastTree = now; treeOf = W.evo; } m.Evo = Evolution.summary(W.evo, W, tree); }
     m.ev.world = evs('world', W, t => World.fmtMa(W.ma(t))); m.hist.world = hist('world', W); m.gone.world = gone(W); }
-  if (P) { m.P = { y: P.y, when: P.label(P.y), pop: P.pop, regions: Object.fromEntries(People.RID.map(r => [r, P.regions[r].pop])), co2: P.co2, temp: P.temp, warming: P.warming, sea: P.sea, gdp: P.gdp, lifeExp: P.lifeExp, cored: P.cored || 0, poolOk: P.poolOk ?? 1, over: P.over || 0, souls: P.souls ? { total: P.souls.total, mean: P.souls.mean, lost: P.souls.lostYear, old: People.soulShare(P, 500) } : null, mana: P.manaShare, manaPower: P.manaPower, ley: Object.fromEntries(People.RID.map(r => [r, [P.regions[r].ley, P.regions[r].blood, P.regions[r].mages, P.regions[r].mana != null]])), alive: P.alive, ended: P.ended, shift: P.shift, peak: P.peak, peakWhen: P.peakY != null ? P.label(P.peakY) : '', div: P.g.div && { when: P.label(P.g.div.at), cause: P.g.div.cause }, step: P.step };
+  if (P) { m.P = { y: P.y, when: P.label(P.y), pop: P.pop, regions: Object.fromEntries(People.RID.map(r => [r, P.regions[r].pop])), co2: P.co2, temp: P.temp, warming: P.warming, sea: P.sea, gdp: P.gdp, lifeExp: P.lifeExp, cored: P.cored || 0, poolOk: P.poolOk ?? 1, over: P.over || 0, souls: P.souls ? { total: P.souls.total, mean: P.souls.mean, lost: P.souls.lostYear, old: People.soulShare(P, 500) } : null, mana: P.manaShare, manaPower: P.manaPower, ley: Object.fromEntries(People.RID.map(r => [r, [P.regions[r].ley, P.regions[r].blood, P.regions[r].mages, P.regions[r].mana != null]])), form: W.evo && W.evo.mind ? W.evo.mind.desc : '', alive: P.alive, ended: P.ended, shift: P.shift, peak: P.peak, peakWhen: P.peakY != null ? P.label(P.peakY) : '', div: P.g.div && { when: P.label(P.g.div.at), cause: P.g.div.cause }, step: P.step };
     if (P.agents) { m.A = Agents.summary(P); m.A.log = m.A.log.map(e => ({ when: P.label(e.t), icon: e.icon, text: e.text, why: e.why })); }
     m.ev.people = evs('people', P, y => P.label(y)); m.hist.people = hist('people', P); m.gone.people = gone(P); }
   postMessage(m);

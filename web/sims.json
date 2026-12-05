@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "shell": {
     "latest": 2,
     "download": "https://github.com/hammondchristian07-sketch/simlab/releases/latest/download/SimLab.apk",
@@ -9,7 +9,7 @@
     {
       "id": "earth",
       "title": "Iveskaal",
-      "description": "A universe that is a bubble in a dark sea, the world its gods chose and shaped, and the peoples who live on it: three linked simulations, built rule by rule from the written canon on top of real physics. Every event has a cause.",
+      "description": "A universe that is a bubble in a dark sea, the world its gods chose and shaped, and the peoples who live on it: three linked simulations, with life made afresh by a fourth that follows evolution and nothing else, built rule by rule from the written canon on top of real physics. Every event has a cause.",
       "icon": "🌍",
       "color": "#16324a",
       "added": "2026-12-02"
