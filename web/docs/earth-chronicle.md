@@ -2,7 +2,7 @@
 
 Every setting at its measured value, no rules. Up to today each event is from the real record. After today: published projections only. Nothing is random.
 
-_Generated 2026-12-05 05:16 UTC from commit a42ad49._
+_Generated 2026-12-05 05:23 UTC from commit 6a1ac26._
 
 ## Universe
 
@@ -167,1760 +167,1962 @@ One step is one year. The peoples of Iveskaal, from the first humans. Started by
 - **year 13,426 of the people** 🧬 In the Deep Caves a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Batkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them. People will call such races beast-born, and mean it as an insult
 - **year 21,301 of the people** 🧬 The people of the Greenmarsh have lived apart there for 21,000 years, and are no longer quite human: the Fenwise. They are the first people to branch from the human root. There will be dozens
 - **year 178,763 of the people** ✨ Mana is discovered. In the southern Cradle, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum. It has nothing to do with blood. A cored child can be born to anyone, of any race, and most are born to parents who have no core at all. It takes years of training of mind, body and core, and it wears on all three
-- **year 223,192 of the people** 👣 A small group leaves the south of the Cradle for its northern shore. Most people outside the Cradle will descend from them
-- **year 227,489 of the people** 👣 People follow the coasts of the Gold Sea into the White Reach
-- **year 231,825 of the people** 👣 People reach the nearer isles of the Stormreach
-- **year 239,662 of the people** 🎨 The oldest known pictures of beasts and people are painted in caves in the Stormreach
-- **year 240,535 of the people** 🛶 People cross open sea to the outer isles of the Stormreach: the first long voyages
-- **year 244,801 of the people** 🧬 The people of the First Cities have lived apart there for 22,000 years, and are no longer quite human: the Founders
-- **year 244,918 of the people** 👣 People settle the Emberlands
-- **year 244,918 of the people** 👣 People enter the Heartland
-- **year 249,336 of the people** 👣 People are living on the rim of the Deadland, the only part of it that feeds anyone
-- **year 257,826 of the people** 🧬 In the Steamfields a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Lizardkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
-- **year 263,901 of the people** 🧬 The people of the Barrens have lived apart there for 36,000 years, and are no longer quite human: the Driftfolk
-- **year 263,930 of the people** ✨ In the northern Cradle, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 264,062 of the people** ✨ In the outer Stormreach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 264,770 of the people** ✨ In the Emberlands, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 266,960 of the people** ✨ In the White Reach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 271,018 of the people** 👣 With the seas low, a bridge of land and ice joins the far north to the Greatwood. People cross the Deep on foot
-- **year 271,301 of the people** 🧬 The people of the Crystal Deeps have lived apart there for 26,000 years, and are no longer quite human: the Deepdelvers
-- **year 271,559 of the people** ✨ In the Stormreach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 271,977 of the people** ✨ In the Heartland, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 272,342 of the people** 👣 People have reached the far south of the Greatwood
-- **year 274,156 of the people** ✨ In the southern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 274,166 of the people** ✨ In the northern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
-- **year 280,851 of the people** 🧬 The people of the Windmoors have lived apart there for 36,000 years, and are no longer quite human: the Moorkin
-- **year 284,801 of the people** 🧬 The people of Scarwall have lived apart there for 40,000 years, and are no longer quite human: the Ironhands
+- **year 178,763 of the people** ⏳ In the southern Cradle more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 38 in a hundred of the trained are dead or broken before a working life is done
+- **year 223,584 of the people** 👣 A small group leaves the south of the Cradle for its northern shore. Most people outside the Cradle will descend from them
+- **year 227,914 of the people** 👣 People follow the coasts of the Gold Sea into the White Reach
+- **year 232,284 of the people** 👣 People reach the nearer isles of the Stormreach
+- **year 240,181 of the people** 🎨 The oldest known pictures of beasts and people are painted in caves in the Stormreach
+- **year 241,061 of the people** 🛶 People cross open sea to the outer isles of the Stormreach: the first long voyages
+- **year 245,201 of the people** 🧬 The people of the First Cities have lived apart there for 22,000 years, and are no longer quite human: the Founders
+- **year 245,475 of the people** 👣 People settle the Emberlands
+- **year 245,475 of the people** 👣 People enter the Heartland
+- **year 249,924 of the people** 👣 People are living on the rim of the Deadland, the only part of it that feeds anyone
+- **year 258,401 of the people** 🧬 In the Steamfields a kind of beast that has lived beside people for 13,000 years, on ground where mana rises, has woken to a mind of its own: the Lizardkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
+- **year 264,321 of the people** ✨ In the northern Cradle, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 264,321 of the people** ⏳ In the northern Cradle more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 32 in a hundred of the trained are dead or broken before a working life is done
+- **year 264,326 of the people** 🧬 The people of the Barrens have lived apart there for 36,000 years, and are no longer quite human: the Driftfolk
+- **year 264,587 of the people** ✨ In the outer Stormreach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 265,327 of the people** ✨ In the Emberlands, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 267,386 of the people** ✨ In the White Reach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 267,386 of the people** ⏳ In the White Reach more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 38 in a hundred of the trained are dead or broken before a working life is done
+- **year 271,732 of the people** 👣 With the seas low, a bridge of land and ice joins the far north to the Greatwood. People cross the Deep on foot
+- **year 271,876 of the people** 🧬 The people of the Crystal Deeps have lived apart there for 26,000 years, and are no longer quite human: the Deepdelvers
+- **year 272,018 of the people** ✨ In the Stormreach, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 272,018 of the people** ⏳ In the Stormreach more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 37 in a hundred of the trained are dead or broken before a working life is done
+- **year 272,534 of the people** ✨ In the Heartland, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 272,534 of the people** ⏳ In the Heartland more is asked of the trained than their pools hold, because the veins there are thin and their pools are small. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 40 in a hundred of the trained are dead or broken before a working life is done
+- **year 273,064 of the people** 👣 People have reached the far south of the Greatwood
+- **year 274,879 of the people** ✨ In the northern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 274,879 of the people** ✨ In the southern Greatwood, where veins run under the ground, enough people with old souls now live together that some of them find out what they can do. A soul that has lived about 500 lives grows a knot in it, a core, and a mark comes out on the body to show it. Through the core a person can draw mana, and feel a vein as a warmth, or a hum
+- **year 281,426 of the people** 🧬 The people of the Windmoors have lived apart there for 36,000 years, and are no longer quite human: the Moorkin
+- **year 285,376 of the people** 🧬 The people of Scarwall have lived apart there for 40,000 years, and are no longer quite human: the Ironhands
 - **year 288,275 of the people** 🌤️ The ice age ends. The climate becomes warm and, unusually, steady
-- **year 288,447 of the people** 🌾 Farming: in the river country of the First Cities people begin to grow grain and to herd. Villages become permanent
-- **year 290,598 of the people** 🌾 Farming begins independently in the Emberlands, on the Wallow Plains and the Gold Mouths
-- **year 290,598 of the people** 🌾 Farming villages along the Pilgrim river in the White Reach
-- **year 291,028 of the people** 🌾 Farmers from the Cradle spread into the Heartland, bringing their crops and animals
-- **year 292,318 of the people** 🐎 Herding reaches the Springring, on the living rim of the Deadland
-- **year 292,318 of the people** 🥔 Farming begins independently in the clearings of the Greatwood
-- **year 292,318 of the people** 🌽 Farming begins independently on the northern edges of the Greatwood
-- **year 292,318 of the people** 🍌 Farming begins independently on the outer isles of the Stormreach
-- **year 293,607 of the people** 🏛️ The first cities rise in the Cradle: tens of thousands of people in one place, with temples, rulers, taxes and crafts
-- **year 293,628 of the people** 🌟 For some weeks a light with no source hangs over the Long Pines: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,631 of the people** 🥀 Famine in the Long Pines: about 12,000 die. About 16,000 people leave for the Barrens
-- **year 293,631 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 240,000 die
-- **year 293,634 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 126,000 die
-- **year 293,637 of the people** 🧟 In the Steamfields some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 293,637 of the people** 🥀 Famine in the Steamfields: about 62,000 die. About 62,000 people leave for the Crystal Deeps
-- **year 293,637 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 240,000 die
-- **year 293,637 of the people** 🥀 Famine in the Blacksand Coast: about 8,000 die. About 12,000 people leave for the Anvils
-- **year 293,637 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 31,000 die
-- **year 293,639 of the people** 🥀 Famine in the Green Isle: about 24,000 die. About 24,000 people leave for the Low Shores
-- **year 293,642 of the people** 🥀 Famine in the First Cities: about 98,000 die. About 101,000 people leave for the Greenmarsh
-- **year 293,642 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 318,000 die
-- **year 293,643 of the people** 🐋 Fishers off the Greatwood east see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,654 of the people** 🌫️ A thin spot opens in the Mistwood, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 108% of normal
-- **year 293,658 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 208,000 die
-- **year 293,695 of the people** 🥀 Famine in the Steamfields: about 37,000 die. About 49,000 people leave for the Crystal Deeps
-- **year 293,695 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 288,000 die
-- **year 293,701 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 106,000 die
+- **year 288,449 of the people** 🌾 Farming: in the river country of the First Cities people begin to grow grain and to herd. Villages become permanent
+- **year 290,617 of the people** 🌾 Farming begins independently in the Emberlands, on the Wallow Plains and the Gold Mouths
+- **year 290,617 of the people** 🌾 Farming villages along the Pilgrim river in the White Reach
+- **year 291,051 of the people** 🌾 Farmers from the Cradle spread into the Heartland, bringing their crops and animals
+- **year 292,351 of the people** 🐎 Herding reaches the Springring, on the living rim of the Deadland
+- **year 292,351 of the people** 🥔 Farming begins independently in the clearings of the Greatwood
+- **year 292,351 of the people** 🌽 Farming begins independently on the northern edges of the Greatwood
+- **year 292,351 of the people** 🍌 Farming begins independently on the outer isles of the Stormreach
+- **year 293,651 of the people** 🏛️ The first cities rise in the Cradle: tens of thousands of people in one place, with temples, rulers, taxes and crafts
+- **year 293,678 of the people** 🐋 Fishers off the Deep Lochs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,684 of the people** 🌟 For some weeks a light with no source hangs over the Sunplains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,685 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 107,000 die
+- **year 293,686 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 226,000 die
+- **year 293,688 of the people** 🥀 Famine in the Steamfields: about 18,000 die. About 38,000 people leave for the Crystal Deeps
+- **year 293,696 of the people** ⏳ In the northern Greatwood more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 61 in a hundred of the trained are dead or broken before a working life is done
 - **year 293,702 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 176,000 die
-- **year 293,709 of the people** 🥀 Famine in the Long Pines: about 17,000 die. About 29,000 people leave for the Sunwall
-- **year 293,722 of the people** 🥀 Famine in the Long Pines: about 22,000 die. About 31,000 people leave for the Ice Edge
-- **year 293,738 of the people** ☠️ Disease follows famine and flight in the Ice Edge and spreads to its neighbours: about 225,000 die
-- **year 293,739 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 143,000 die
-- **year 293,744 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 256,000 die
-- **year 293,759 of the people** 🧟 In the Firsthills some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 293,780 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 80,000 die
-- **year 293,782 of the people** 🌟 For some weeks a light with no source hangs over the Mistwood: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,783 of the people** ✍️ Writing is invented in the First Cities, to keep accounts. History begins
-- **year 293,784 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 228,000 die
-- **year 293,791 of the people** 🐋 Fishers off the Springring see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,812 of the people** 🥀 Famine in the Long Pines: about 23,000 die. About 14,000 people leave for the White Pans
-- **year 293,812 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 270,000 die
-- **year 293,814 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 152,000 die
-- **year 293,834 of the people** 🥀 Famine in the First Cities: about 149,000 die. About 105,000 people leave for the Firsthills
-- **year 293,834 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 369,000 die
+- **year 293,703 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 68,000 die
+- **year 293,705 of the people** 🥀 Famine in the Long Pines: about 10,000 die. About 20,000 people leave for the Sunplains
+- **year 293,706 of the people** 🧟 In the Blacksand Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 293,709 of the people** 🥀 Famine in the Sunplains: about 40,000 die. About 37,000 people leave for the Sunwall
+- **year 293,709 of the people** 🥀 Famine in the Pilgrim river: about 27,000 die. About 55,000 people leave for the Sunwall
+- **year 293,709 of the people** 🥀 Famine in the Long Pines: about 9,000 die. About 15,000 people leave for the Sunwall
+- **year 293,709 of the people** 🥀 Famine in the White Shore: about 45,000 die. About 43,000 people leave for the Sunwall
+- **year 293,709 of the people** 🥀 Famine in the Sunwall: about 15,000 die. About 43,000 people leave for the Burning Sands
+- **year 293,710 of the people** ⏳ In the White Reach more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 52 in a hundred of the trained are dead or broken before a working life is done
+- **year 293,714 of the people** 🥀 Famine in the Steamfields: about 19,000 die. About 22,000 people leave for the Hearth and the Bellows
+- **year 293,720 of the people** 🥀 Famine in the Sunwall: about 26,000 die. About 20,000 people leave for the Sunplains
+- **year 293,721 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 145,000 die
+- **year 293,722 of the people** 🥀 Famine in the Long Pines: about 17,000 die. About 24,000 people leave for the Ice Edge
+- **year 293,723 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 197,000 die
+- **year 293,726 of the people** 🥀 Famine in the Sunwall: about 31,000 die. About 22,000 people leave for the Long Pines
+- **year 293,744 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 254,000 die
+- **year 293,745 of the people** 🥀 Famine in the Mistwood: about 15,000 die. About 13,000 people leave for the Steamfields
+- **year 293,755 of the people** 🥀 Famine in the Three Valleys: about 34,000 die. About 20,000 people leave for the Round Lakes
+- **year 293,755 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 271,000 die
+- **year 293,756 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 245,000 die
+- **year 293,773 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 136,000 die
+- **year 293,781 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 60,000 die
+- **year 293,811 of the people** 🐋 Fishers off the Windmoors see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,813 of the people** 🥀 Famine in the Long Pines: about 12,000 die. About 12,000 people leave for the White Pans
+- **year 293,813 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 210,000 die
+- **year 293,814 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 107,000 die
+- **year 293,828 of the people** ✍️ Writing is invented in the First Cities, to keep accounts. History begins
+- **year 293,834 of the people** 🥀 Famine in the First Cities: about 151,000 die. About 106,000 people leave for the Firsthills
+- **year 293,834 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 365,000 die
+- **year 293,835 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 293,841 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
 - **year 293,850 of the people** 🥀 Famine in the Long Pines: about 33,000 die. About 42,000 people leave for the Sunwall
-- **year 293,850 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 277,000 die
+- **year 293,850 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 272,000 die
 - **year 293,853 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 63,000 die
-- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 252,000 die
-- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 229,000 die
+- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 248,000 die
+- **year 293,858 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 224,000 die
 - **year 293,860 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 88% of normal
-- **year 293,896 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 950 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 293,896 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 133,000 die
-- **year 293,901 of the people** 🧟 In the Steamfields some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 293,908 of the people** 🥀 The Founders of the First Cities are gone: they raised the first city, and three hundred years later its streets stand empty. Nobody knows where they went
+- **year 293,888 of the people** ⏳ In the outer Stormreach more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 54 in a hundred of the trained are dead or broken before a working life is done
+- **year 293,896 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 900 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 293,896 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 130,000 die
 - **year 293,910 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 58,000 die
-- **year 293,917 of the people** 🐋 Fishers off the wood edges see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 293,926 of the people** 🥀 Famine in the Blacksand Coast: about 26,000 die. About 34,000 people leave for the Crystal Deeps
-- **year 293,926 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 201,000 die
-- **year 293,930 of the people** 🥀 Famine in the Blacksand Coast: about 18,000 die. About 25,000 people leave for the Steamfields
-- **year 293,945 of the people** 🌟 For some weeks a light with no source hangs over the Bellcliffs: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 293,945 of the people** 🥀 Famine in the Pilgrim river: about 78,000 die. About 89,000 people leave for the Sunwall
-- **year 293,945 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 238,000 die
-- **year 293,947 of the people** 🥀 Famine in the Long Pines: about 33,000 die. About 31,000 people leave for the Barrens
-- **year 293,950 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 245,000 die
-- **year 293,984 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 106,000 die
+- **year 293,926 of the people** 🥀 Famine in the Blacksand Coast: about 26,000 die. About 33,000 people leave for the Crystal Deeps
+- **year 293,926 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 196,000 die
+- **year 293,930 of the people** 🥀 Famine in the Blacksand Coast: about 18,000 die. About 24,000 people leave for the Steamfields
+- **year 293,931 of the people** 🐋 Fishers off the Firsthills see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 293,945 of the people** 🥀 Famine in the Pilgrim river: about 76,000 die. About 87,000 people leave for the Sunwall
+- **year 293,945 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 233,000 die
+- **year 293,947 of the people** 🥀 Famine in the Long Pines: about 32,000 die. About 31,000 people leave for the Barrens
+- **year 293,950 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 240,000 die
+- **year 293,952 of the people** 🥀 The Founders of the First Cities are gone: they raised the first city, and three hundred years later its streets stand empty. Nobody knows where they went
+- **year 293,984 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 104,000 die
+- **year 293,986 of the people** 🌟 For some weeks a light with no source hangs over the Long Pines: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
 - **year 293,989 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 80,000 die
-- **year 293,993 of the people** 🥀 Famine in the First Cities: about 39,000 die. About 57,000 people leave for the Round Lakes
-- **year 293,993 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 272,000 die
-- **year 293,996 of the people** 🥀 Famine in the Long Pines: about 20,000 die. About 30,000 people leave for the Barrens
-- **year 293,996 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 290,000 die
-- **year 293,996 of the people** 🥀 Famine in the White Shore: about 23,000 die. About 51,000 people leave for the Sunwall
-- **year 293,997 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 234,000 die
-- **year 293,998 of the people** 🥀 Famine in the Steamfields: about 31,000 die. About 35,000 people leave for the Wallow Plains
+- **year 293,993 of the people** 🥀 Famine in the First Cities: about 38,000 die. About 56,000 people leave for the Round Lakes
+- **year 293,993 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 266,000 die
+- **year 293,995 of the people** 🧟 In the Firsthills some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 293,996 of the people** 🥀 Famine in the Long Pines: about 19,000 die. About 30,000 people leave for the Barrens
+- **year 293,996 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 284,000 die
+- **year 293,996 of the people** 🥀 Famine in the White Shore: about 23,000 die. About 50,000 people leave for the Sunwall
+- **year 293,997 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 228,000 die
+- **year 293,998 of the people** 🥀 Famine in the Steamfields: about 31,000 die. About 34,000 people leave for the Wallow Plains
 - **year 294,018 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
-- **year 294,026 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 115,000 die
-- **year 294,037 of the people** 🐋 A ship out of the Sea-cliffs does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,042 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 231,000 die
-- **year 294,048 of the people** 🌾 Farming spreads through the Stormreach, by boat from isle to isle
-- **year 294,048 of the people** 🌾 Farming begins independently in the south of the Cradle, and spreads across it
-- **year 294,052 of the people** 🧟 In the Mistwood some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,059 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 269,000 die
+- **year 294,026 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 112,000 die
+- **year 294,042 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 227,000 die
+- **year 294,059 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 262,000 die
 - **year 294,061 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 96,000 die
-- **year 294,096 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 278,000 die
-- **year 294,102 of the people** 🥀 Famine in the Three Valleys: about 21,000 die. About 27,000 people leave for the Greenmarsh
-- **year 294,102 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 241,000 die
-- **year 294,108 of the people** 🧬 Traders, tinkers and players who have lived on the road for twenty generations no longer belong to any land: the Roadfolk
-- **year 294,110 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 185,000 die
-- **year 294,115 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,076 of the people** 🐋 Fishers off the Rain Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,095 of the people** 🌾 Farming spreads through the Stormreach, by boat from isle to isle
+- **year 294,095 of the people** 🌾 Farming begins independently in the south of the Cradle, and spreads across it
+- **year 294,096 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 271,000 die
+- **year 294,102 of the people** 🥀 Famine in the Three Valleys: about 20,000 die. About 27,000 people leave for the Greenmarsh
+- **year 294,102 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 236,000 die
+- **year 294,110 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 181,000 die
 - **year 294,121 of the people** 🥀 Famine in the Long Pines: about 30,000 die. About 27,000 people leave for the Sunwall
-- **year 294,121 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 278,000 die
-- **year 294,139 of the people** 🥀 Famine in the First Cities: about 60,000 die. About 84,000 people leave for the Greenmarsh
-- **year 294,139 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 313,000 die
-- **year 294,147 of the people** 🥀 Famine in the Steamfields: about 81,000 die. About 44,000 people leave for the Gold Mouths
-- **year 294,147 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 429,000 die
-- **year 294,149 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 34,000 die
-- **year 294,150 of the people** 🥀 Famine in the Long Pines: about 18,000 die. About 19,000 people leave for the Ice Edge
-- **year 294,157 of the people** 🐋 Fishers off the Clearings see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,164 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 111,000 die
-- **year 294,171 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 345,000 die
+- **year 294,121 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 272,000 die
+- **year 294,122 of the people** 🧟 In the Sunplains some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 294,137 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,139 of the people** 🥀 Famine in the First Cities: about 59,000 die. About 83,000 people leave for the Greenmarsh
+- **year 294,139 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 307,000 die
+- **year 294,147 of the people** 🥀 Famine in the Steamfields: about 79,000 die. About 43,000 people leave for the Gold Mouths
+- **year 294,147 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 419,000 die
+- **year 294,149 of the people** ☠️ Disease follows famine and flight in the Low Shores and spreads to its neighbours: about 33,000 die
+- **year 294,150 of the people** 🥀 Famine in the Long Pines: about 17,000 die. About 19,000 people leave for the Ice Edge
+- **year 294,151 of the people** ⏳ In the Stormreach more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 35 in a hundred of the trained are dead or broken before a working life is done
+- **year 294,152 of the people** 🧬 Traders, tinkers and players who have lived on the road for twenty generations no longer belong to any land: the Roadfolk
+- **year 294,164 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 109,000 die
+- **year 294,171 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 339,000 die
 - **year 294,186 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 91% of normal
-- **year 294,201 of the people** 🧟 In the Three Valleys some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 294,222 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 319,000 die
-- **year 294,261 of the people** 🥀 Famine in the Long Pines: about 26,000 die. About 28,000 people leave for the Sunplains
-- **year 294,261 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 281,000 die
-- **year 294,266 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 218,000 die
-- **year 294,277 of the people** 🌟 For some weeks a light with no source hangs over the White Shore: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,285 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 253,000 die
-- **year 294,300 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 161,000 die
-- **year 294,303 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 117,000 die
-- **year 294,315 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 296,000 die
-- **year 294,318 of the people** 🥀 Famine in the First Cities: about 71,000 die. About 92,000 people leave for the Greenmarsh
-- **year 294,318 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 319,000 die
-- **year 294,321 of the people** 🐋 A ship out of the Pilgrim river does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,330 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 258,000 die
-- **year 294,332 of the people** 🥀 Famine in the White Pans: about 36,000 die. About 34,000 people leave for the Long Pines
-- **year 294,332 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 303,000 die
-- **year 294,332 of the people** 🥀 Famine in the White Shore: about 22,000 die. About 28,000 people leave for the Sunwall
+- **year 294,222 of the people** 🐋 A ship out of the Bellcliffs does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,222 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 311,000 die
+- **year 294,261 of the people** 🥀 Famine in the Long Pines: about 25,000 die. About 27,000 people leave for the Sunplains
+- **year 294,261 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 274,000 die
+- **year 294,266 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 213,000 die
+- **year 294,285 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 247,000 die
+- **year 294,292 of the people** 🌟 For some weeks a light with no source hangs over the Three Valleys: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,300 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 158,000 die
+- **year 294,303 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 115,000 die
+- **year 294,315 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 292,000 die
+- **year 294,318 of the people** 🥀 Famine in the First Cities: about 70,000 die. About 91,000 people leave for the Greenmarsh
+- **year 294,318 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 314,000 die
+- **year 294,330 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 252,000 die
+- **year 294,332 of the people** 🥀 Famine in the White Pans: about 36,000 die. About 33,000 people leave for the Long Pines
+- **year 294,332 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 296,000 die
+- **year 294,332 of the people** 🥀 Famine in the White Shore: about 22,000 die. About 27,000 people leave for the Sunwall
 - **year 294,332 of the people** 🧟 In the Mistwood some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,333 of the people** 🥀 Famine in the Steamfields: about 39,000 die. About 38,000 people leave for the Gravelwaste
+- **year 294,333 of the people** 🥀 Famine in the Steamfields: about 38,000 die. About 37,000 people leave for the Gravelwaste
 - **year 294,349 of the people** 🌊 A titan surfaces off Scarwall and the sea comes in over the coast: about 3,000 drown. It is gone again by morning. For a generation that shore is left empty
 - **year 294,349 of the people** 🌫️ A thin spot opens in the Long Pines, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
-- **year 294,350 of the people** 🥀 Famine in the Long Pines: about 41,000 die. About 35,000 people leave for the Sunwall
-- **year 294,352 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 173,000 die
-- **year 294,394 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 167,000 die
-- **year 294,395 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 78,000 die
-- **year 294,400 of the people** 🏛️ Planned cities with drains and standard weights rise along the Pilgrim river
-- **year 294,431 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 397,000 die
-- **year 294,435 of the people** 🔺 The greatest tomb in the Cradle is completed
-- **year 294,436 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,452 of the people** 🥀 Famine in the First Cities: about 112,000 die. About 134,000 people leave for the Shell Isles
-- **year 294,452 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 390,000 die
+- **year 294,350 of the people** 🥀 Famine in the Long Pines: about 40,000 die. About 34,000 people leave for the Sunwall
+- **year 294,352 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 169,000 die
+- **year 294,366 of the people** 🐋 A ship out of the Springring does not come home. A second ship saw what took it: something the size of an island, rising and going down again
+- **year 294,394 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 163,000 die
+- **year 294,395 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 76,000 die
+- **year 294,431 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 388,000 die
+- **year 294,450 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,452 of the people** 🏛️ Planned cities with drains and standard weights rise along the Pilgrim river
+- **year 294,452 of the people** 🥀 Famine in the First Cities: about 110,000 die. About 132,000 people leave for the Shell Isles
+- **year 294,452 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 384,000 die
 - **year 294,452 of the people** 🥀 Famine in the Three Valleys: about 35,000 die. About 30,000 people leave for the Shell Isles
-- **year 294,452 of the people** 🥀 Famine in the Bellcliffs: about 31,000 die. About 28,000 people leave for the Windmoors
+- **year 294,452 of the people** 🥀 Famine in the Bellcliffs: about 31,000 die. About 27,000 people leave for the Windmoors
+- **year 294,453 of the people** ⏳ In the northern Cradle more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 52 in a hundred of the trained are dead or broken before a working life is done
 - **year 294,456 of the people** 🧟 In the Anvils some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 294,462 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 354,000 die
-- **year 294,466 of the people** 🌊 A titan surfaces off the Sunplains and the sea comes in over the coast: about 12,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 294,468 of the people** 🥀 Famine in the White Pans: about 37,000 die. About 43,000 people leave for the Long Pines
-- **year 294,468 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 420,000 die
-- **year 294,469 of the people** 🐋 A ship out of the Mistglens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,485 of the people** 🥀 Famine in the Long Pines: about 59,000 die. About 51,000 people leave for the Barrens
-- **year 294,494 of the people** 🥀 Famine in the Heartland towns: about 32,000 die. About 24,000 people leave for the Windmoors
-- **year 294,494 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 214,000 die
+- **year 294,462 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 346,000 die
+- **year 294,466 of the people** 🌊 A titan surfaces off the Sunplains and the sea comes in over the coast: about 11,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 294,468 of the people** 🥀 Famine in the White Pans: about 36,000 die. About 42,000 people leave for the Long Pines
+- **year 294,468 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 410,000 die
+- **year 294,485 of the people** 🥀 Famine in the Long Pines: about 58,000 die. About 50,000 people leave for the Barrens
+- **year 294,487 of the people** 🔺 The greatest tomb in the Cradle is completed
+- **year 294,493 of the people** 🐋 Fishers off the Snowfells see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,494 of the people** 🥀 Famine in the Heartland towns: about 31,000 die. About 24,000 people leave for the Windmoors
+- **year 294,494 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 209,000 die
 - **year 294,500 of the people** 🌫️ A thin spot opens in the Steamfields, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 69% of normal
-- **year 294,502 of the people** 🥀 Famine in the Steamfields: about 47,000 die. About 93,000 people leave for the Gravelwaste
-- **year 294,502 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 421,000 die
+- **year 294,502 of the people** 🥀 Famine in the Steamfields: about 46,000 die. About 91,000 people leave for the Gravelwaste
+- **year 294,502 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 411,000 die
 - **year 294,503 of the people** 🌊 A titan surfaces off the Grey Bowl and the sea comes in over the coast: about 250 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 294,524 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 191,000 die
-- **year 294,528 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 129,000 die
-- **year 294,542 of the people** ⚔️ War: Chief Luhar of the state centred on the Pilgrim river takes the Ice Edge, ending the state there. About 67,000 die
-- **year 294,542 of the people** ☠️ Disease follows war in the Ice Edge and spreads to its neighbours: about 267,000 die
-- **year 294,544 of the people** ✊ The Ice Edge breaks away from the state centred on the Pilgrim river
-- **year 294,546 of the people** 🥀 Famine in the First Cities: about 123,000 die. About 118,000 people leave for the Deep Caves
-- **year 294,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 419,000 die
-- **year 294,574 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 308,000 die
+- **year 294,524 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 187,000 die
+- **year 294,528 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 126,000 die
+- **year 294,546 of the people** 🥀 Famine in the First Cities: about 121,000 die. About 116,000 people leave for the Deep Caves
+- **year 294,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 412,000 die
+- **year 294,574 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 301,000 die
 - **year 294,578 of the people** 🥀 Famine in the Blacksand Coast: about 15,000 die. About 18,000 people leave for the Gold Mouths
 - **year 294,584 of the people** 🧟 In the Three Valleys some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 294,590 of the people** 🌟 For some weeks a light with no source hangs over the Anvils: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 294,596 of the people** 🥀 Famine in the Heartland towns: about 32,000 die. About 41,000 people leave for the Mother river
-- **year 294,596 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 195,000 die
-- **year 294,608 of the people** 🐋 Fishers off the Barrens see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,608 of the people** 🥀 Famine in the Long Pines: about 33,000 die. About 21,000 people leave for the Ice Edge
-- **year 294,608 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 427,000 die
-- **year 294,612 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 527,000 die
-- **year 294,631 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 215,000 die
-- **year 294,651 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 135,000 die
-- **year 294,666 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 355,000 die
-- **year 294,695 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 79,000 die
-- **year 294,697 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 362,000 die
-- **year 294,697 of the people** 🥀 Famine in the Long Pines: about 27,000 die. About 32,000 people leave for the Sunwall
-- **year 294,697 of the people** 🥀 Famine in the White Shore: about 35,000 die. About 53,000 people leave for the Sunwall
-- **year 294,717 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 213,000 die
-- **year 294,721 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 413,000 die
+- **year 294,596 of the people** 🥀 Famine in the Heartland towns: about 31,000 die. About 40,000 people leave for the Mother river
+- **year 294,596 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 190,000 die
+- **year 294,607 of the people** 🥀 Famine in the Long Pines: about 25,000 die. About 26,000 people leave for the White Shore
+- **year 294,607 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 414,000 die
+- **year 294,607 of the people** 🌟 For some weeks a light with no source hangs over the White Shore: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 294,608 of the people** 🥀 Famine in the White Pans: about 24,000 die. About 27,000 people leave for the Barrens
+- **year 294,612 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 515,000 die
+- **year 294,630 of the people** 🐋 Fishers off the Pilgrim river see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 294,631 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 211,000 die
+- **year 294,651 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 132,000 die
+- **year 294,666 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 349,000 die
+- **year 294,695 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 77,000 die
+- **year 294,697 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 355,000 die
+- **year 294,697 of the people** 🥀 Famine in the Long Pines: about 30,000 die. About 35,000 people leave for the Sunwall
+- **year 294,697 of the people** 🥀 Famine in the White Shore: about 45,000 die. About 69,000 people leave for the Sunwall
+- **year 294,702 of the people** 🥀 Famine in the Sunwall: about 38,000 die. About 47,000 people leave for the Burning Sands
+- **year 294,717 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 209,000 die
+- **year 294,721 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 404,000 die
 - **year 294,730 of the people** 🧟 In the Paddy Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 294,738 of the people** 🥀 Famine in the Long Pines: about 37,000 die. About 34,000 people leave for the Sunwall
-- **year 294,738 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 360,000 die
+- **year 294,738 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 27,000 people leave for the Sunwall
+- **year 294,738 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 350,000 die
 - **year 294,744 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 90% of normal
-- **year 294,754 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 441,000 die
+- **year 294,754 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 435,000 die
 - **year 294,761 of the people** 🌟 For some weeks a light with no source hangs over the Pilgrim river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
 - **year 294,765 of the people** 🐋 Fishers off the Fallen Wall see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 294,775 of the people** 🥀 Famine in the Pilgrim river: about 67,000 die. About 62,000 people leave for the Ice Edge
-- **year 294,775 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 431,000 die
-- **year 294,801 of the people** 🥀 Famine in the Mistwood: about 21,000 die. About 32,000 people leave for the Gravelwaste
-- **year 294,801 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 435,000 die
-- **year 294,802 of the people** 🥀 Famine in the Wallow Plains: about 131,000 die. About 177,000 people leave for the Bone Plain
-- **year 294,821 of the people** 🥀 Famine in the Heartland towns: about 17,000 die. About 19,000 people leave for the Barrens
-- **year 294,821 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 214,000 die
-- **year 294,844 of the people** 🥀 Famine in the First Cities: about 54,000 die. About 82,000 people leave for the Firsthills
-- **year 294,844 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 340,000 die
+- **year 294,775 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 348,000 die
+- **year 294,775 of the people** 🥀 Famine in the Pilgrim river: about 60,000 die. About 56,000 people leave for the Ice Edge
+- **year 294,777 of the people** ⚔️ War: Chief Shelu of the state centred on the Pilgrim river takes the Ice Edge, ending the state there. About 70,000 die
+- **year 294,778 of the people** ✊ The Ice Edge breaks away from the state centred on the Pilgrim river
+- **year 294,801 of the people** 🥀 Famine in the Mistwood: about 20,000 die. About 31,000 people leave for the Gravelwaste
+- **year 294,801 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 425,000 die
+- **year 294,802 of the people** 🥀 Famine in the Wallow Plains: about 127,000 die. About 172,000 people leave for the Bone Plain
+- **year 294,821 of the people** 🥀 Famine in the Heartland towns: about 17,000 die. About 18,000 people leave for the Barrens
+- **year 294,821 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 209,000 die
+- **year 294,844 of the people** 🥀 Famine in the First Cities: about 53,000 die. About 81,000 people leave for the Firsthills
+- **year 294,844 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 335,000 die
 - **year 294,856 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 294,857 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 544,000 die
-- **year 294,859 of the people** 🥀 Famine in the White Shore: about 12,000 die. About 31,000 people leave for the Sunwall
-- **year 294,859 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 285,000 die
-- **year 294,883 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 146,000 die
-- **year 294,884 of the people** 🥀 Famine in the Heartland towns: about 33,000 die. About 34,000 people leave for the Windmoors
-- **year 294,884 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 239,000 die
-- **year 294,914 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 427,000 die
+- **year 294,857 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 531,000 die
+- **year 294,859 of the people** 🥀 Famine in the White Shore: about 12,000 die. About 30,000 people leave for the Sunwall
+- **year 294,859 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 278,000 die
+- **year 294,883 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 143,000 die
+- **year 294,884 of the people** 🥀 Famine in the Heartland towns: about 32,000 die. About 33,000 people leave for the Windmoors
+- **year 294,884 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 234,000 die
 - **year 294,927 of the people** 🌟 For some weeks a light with no source hangs over the Long Pines: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
 - **year 294,932 of the people** 🐋 A ship out of the Firsthills does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 294,934 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 292,000 die
-- **year 294,936 of the people** 🥀 Famine in the First Cities: about 92,000 die. About 64,000 people leave for the Three Valleys
-- **year 294,936 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 623,000 die
+- **year 294,934 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 286,000 die
+- **year 294,936 of the people** 🥀 Famine in the First Cities: about 91,000 die. About 63,000 people leave for the Three Valleys
+- **year 294,936 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 613,000 die
 - **year 294,940 of the people** 🌫️ A thin spot opens in the Paddy Coast, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 54% of normal
-- **year 294,940 of the people** 🥀 Famine in the Paddy Coast: about 56,000 die. About 71,000 people leave for the First Cities
-- **year 294,940 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 533,000 die
-- **year 294,959 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 392,000 die
+- **year 294,940 of the people** 🥀 Famine in the Paddy Coast: about 55,000 die. About 70,000 people leave for the First Cities
+- **year 294,940 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 524,000 die
+- **year 294,959 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 383,000 die
 - **year 294,987 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 295,000 of the people** 🥀 Famine in the Blacksand Coast: about 56,000 die. About 45,000 people leave for the Anvils
-- **year 295,000 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 399,000 die
-- **year 295,003 of the people** 🥀 Famine in the Steamfields: about 31,000 die. About 40,000 people leave for the Gravelwaste
-- **year 295,004 of the people** 🥀 Famine in the Pilgrim river: about 43,000 die. About 69,000 people leave for the Sunwall
-- **year 295,004 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 484,000 die
-- **year 295,005 of the people** 🥀 Famine in the Long Pines: about 57,000 die. About 60,000 people leave for the Pilgrim river
-- **year 295,006 of the people** 🥀 Famine in the Sunplains: about 58,000 die. About 101,000 people leave for the Barrens
-- **year 295,006 of the people** 🥀 Famine in the White Pans: about 41,000 die. About 63,000 people leave for the Barrens
-- **year 295,006 of the people** 🥀 Famine in the White Shore: about 97,000 die. About 101,000 people leave for the Sunwall
-- **year 295,006 of the people** 🥀 Famine in the Sunwall: about 47,000 die. About 63,000 people leave for the Ice Edge
-- **year 295,010 of the people** ✊ The Ice Edge breaks away from the state centred on the Pilgrim river
-- **year 295,040 of the people** 🥀 Famine in the Pilgrim river: about 68,000 die. About 81,000 people leave for the Long Pines
-- **year 295,040 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 596,000 die
-- **year 295,047 of the people** 🥀 Famine in the Steamfields: about 126,000 die. About 108,000 people leave for the Gravelwaste
-- **year 295,047 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 480,000 die
-- **year 295,050 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 209,000 die
-- **year 295,051 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 398,000 die
+- **year 295,000 of the people** 🥀 Famine in the Blacksand Coast: about 55,000 die. About 44,000 people leave for the Anvils
+- **year 295,000 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 390,000 die
+- **year 295,003 of the people** 🥀 Famine in the Steamfields: about 30,000 die. About 39,000 people leave for the Gravelwaste
+- **year 295,004 of the people** 🥀 Famine in the Pilgrim river: about 64,000 die. About 103,000 people leave for the Sunwall
+- **year 295,004 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 479,000 die
+- **year 295,004 of the people** 🥀 Famine in the Long Pines: about 24,000 die. About 32,000 people leave for the Sunwall
+- **year 295,005 of the people** 🥀 Famine in the White Pans: about 36,000 die. About 24,000 people leave for the Pilgrim river
+- **year 295,006 of the people** 🥀 Famine in the Sunplains: about 67,000 die. About 118,000 people leave for the Barrens
+- **year 295,006 of the people** 🥀 Famine in the White Shore: about 97,000 die. About 101,000 people leave for the Pilgrim river
+- **year 295,006 of the people** 🥀 Famine in the Sunwall: about 60,000 die. About 80,000 people leave for the Pilgrim river
+- **year 295,012 of the people** 🥀 Famine in the Pilgrim river: about 70,000 die. About 100,000 people leave for the White Shore
+- **year 295,040 of the people** 🥀 Famine in the Pilgrim river: about 69,000 die. About 81,000 people leave for the Long Pines
+- **year 295,040 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 587,000 die
+- **year 295,047 of the people** 🥀 Famine in the Steamfields: about 123,000 die. About 105,000 people leave for the Gravelwaste
+- **year 295,047 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 469,000 die
+- **year 295,050 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 204,000 die
+- **year 295,051 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 391,000 die
 - **year 295,052 of the people** 🐋 A ship out of the White Crowns does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 295,054 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 110,000 die
+- **year 295,054 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 107,000 die
 - **year 295,077 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,087 of the people** 🥀 Famine in the Heartland towns: about 29,000 die. About 22,000 people leave for the Bread Plain
-- **year 295,087 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 330,000 die
-- **year 295,089 of the people** 🥀 Famine in the Three Valleys: about 22,000 die. About 39,000 people leave for the Paddy Coast
-- **year 295,089 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 432,000 die
+- **year 295,080 of the people** 🥀 Famine in the Long Pines: about 36,000 die. About 24,000 people leave for the Sunwall
+- **year 295,080 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 449,000 die
+- **year 295,087 of the people** 🥀 Famine in the Heartland towns: about 28,000 die. About 21,000 people leave for the Barrens
+- **year 295,087 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 322,000 die
+- **year 295,089 of the people** 🥀 Famine in the Three Valleys: about 21,000 die. About 38,000 people leave for the Paddy Coast
+- **year 295,089 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 425,000 die
 - **year 295,092 of the people** 🌫️ A thin spot opens in the Long Pines, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 80% of normal
-- **year 295,093 of the people** 🥀 Famine in the Long Pines: about 13,000 die. About 23,000 people leave for the Ice Edge
-- **year 295,093 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 449,000 die
+- **year 295,094 of the people** 🥀 Famine in the Long Pines: about 51,000 die. About 68,000 people leave for the Barrens
 - **year 295,103 of the people** 🥀 Famine in the Blacksand Coast: about 14,000 die. About 23,000 people leave for the Crystal Deeps
-- **year 295,103 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 356,000 die
-- **year 295,116 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 168,000 die
+- **year 295,103 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 348,000 die
+- **year 295,116 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 165,000 die
 - **year 295,129 of the people** 🧟 In the Hearth and the Bellows some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,173 of the people** 🥀 Famine in the Heartland towns: about 32,000 die. About 49,000 people leave for the Barrens
-- **year 295,173 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 287,000 die
-- **year 295,178 of the people** 🥀 Famine in the First Cities: about 58,000 die. About 82,000 people leave for the Paddy Coast
-- **year 295,178 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 480,000 die
-- **year 295,180 of the people** 🥀 Famine in the Long Pines: about 35,000 die. About 42,000 people leave for the Barrens
-- **year 295,180 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 530,000 die
-- **year 295,198 of the people** 🥀 Famine in the Mistwood: about 19,000 die. About 30,000 people leave for the Steamfields
-- **year 295,198 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 445,000 die
-- **year 295,204 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 108,000 die
+- **year 295,140 of the people** ⏳ In the southern Greatwood more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 36 in a hundred of the trained are dead or broken before a working life is done
+- **year 295,173 of the people** 🥀 Famine in the Heartland towns: about 31,000 die. About 48,000 people leave for the Barrens
+- **year 295,173 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 281,000 die
+- **year 295,178 of the people** 🥀 Famine in the First Cities: about 57,000 die. About 80,000 people leave for the Paddy Coast
+- **year 295,178 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 473,000 die
+- **year 295,180 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 35,000 people leave for the Barrens
+- **year 295,180 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 518,000 die
+- **year 295,198 of the people** 🥀 Famine in the Mistwood: about 19,000 die. About 29,000 people leave for the Steamfields
+- **year 295,198 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 435,000 die
+- **year 295,204 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 106,000 die
 - **year 295,228 of the people** 🌟 For some weeks a light with no source hangs over the Steamfields: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,240 of the people** 🥀 Famine in the First Cities: about 157,000 die. About 278,000 people leave for the Deep Caves
-- **year 295,240 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 537,000 die
+- **year 295,240 of the people** 🥀 Famine in the First Cities: about 154,000 die. About 273,000 people leave for the Deep Caves
+- **year 295,240 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 528,000 die
 - **year 295,248 of the people** 🌫️ A thin spot opens in the Three Valleys, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 66% of normal
-- **year 295,248 of the people** 🥀 Famine in the Three Valleys: about 50,000 die. About 63,000 people leave for the Firsthills
-- **year 295,253 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 394,000 die
-- **year 295,253 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 634,000 die
-- **year 295,256 of the people** 🥀 Famine in the Long Pines: about 16,000 die. About 27,000 people leave for the Sunplains
-- **year 295,256 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 409,000 die
-- **year 295,283 of the people** 🏛️ Bronze-working kingdoms on the Wallow Plains, and the first writing of the Emberlands
+- **year 295,248 of the people** 🥀 Famine in the Three Valleys: about 49,000 die. About 62,000 people leave for the Firsthills
+- **year 295,253 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 386,000 die
+- **year 295,253 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 619,000 die
+- **year 295,256 of the people** 🥀 Famine in the Long Pines: about 17,000 die. About 29,000 people leave for the Sunplains
+- **year 295,256 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 400,000 die
 - **year 295,286 of the people** 🐋 A ship out of the First Cities does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 295,286 of the people** 🥀 Famine in the Pilgrim river: about 70,000 die. About 67,000 people leave for the Sunplains
-- **year 295,286 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 420,000 die
-- **year 295,286 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 54,000 people leave for the White Pans
-- **year 295,288 of the people** 🥀 Famine in the White Pans: about 23,000 die. About 36,000 people leave for the Long Pines
-- **year 295,294 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 101,000 die
-- **year 295,295 of the people** 🥀 Famine in the Steamfields: about 129,000 die. About 111,000 people leave for the Hearth and the Bellows
-- **year 295,295 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 645,000 die
+- **year 295,286 of the people** 🥀 Famine in the Pilgrim river: about 69,000 die. About 66,000 people leave for the Sunplains
+- **year 295,286 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 410,000 die
+- **year 295,286 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 53,000 people leave for the White Pans
+- **year 295,287 of the people** 🥀 Famine in the White Pans: about 19,000 die. About 24,000 people leave for the White Shore
+- **year 295,294 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 99,000 die
+- **year 295,295 of the people** 🥀 Famine in the Steamfields: about 126,000 die. About 108,000 people leave for the Hearth and the Bellows
+- **year 295,295 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 630,000 die
 - **year 295,320 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,339 of the people** 🥀 Famine in the Long Pines: about 21,000 die. About 33,000 people leave for the Pilgrim river
-- **year 295,339 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 543,000 die
-- **year 295,340 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 298,000 die
+- **year 295,340 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 291,000 die
+- **year 295,340 of the people** 🥀 Famine in the Long Pines: about 47,000 die. About 52,000 people leave for the Barrens
+- **year 295,340 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 488,000 die
+- **year 295,345 of the people** 🏛️ Bronze-working kingdoms on the Wallow Plains, and the first writing of the Emberlands
 - **year 295,380 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,382 of the people** 🥀 Famine in the Bellcliffs: about 22,000 die. About 31,000 people leave for the Round Lakes
-- **year 295,382 of the people** ☠️ Disease follows famine and flight in the Bellcliffs and spreads to its neighbours: about 584,000 die
-- **year 295,386 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 688,000 die
-- **year 295,388 of the people** 🥀 Famine in the First Cities: about 85,000 die. About 139,000 people leave for the Bellcliffs
-- **year 295,396 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 102,000 die
-- **year 295,407 of the people** 🥀 Famine in the Sunplains: about 123,000 die. About 180,000 people leave for the Long Pines
-- **year 295,407 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 566,000 die
-- **year 295,407 of the people** 🥀 Famine in the Pilgrim river: about 205,000 die. About 198,000 people leave for the Long Pines
+- **year 295,382 of the people** 🥀 Famine in the Bellcliffs: about 21,000 die. About 31,000 people leave for the Round Lakes
+- **year 295,382 of the people** ☠️ Disease follows famine and flight in the Bellcliffs and spreads to its neighbours: about 574,000 die
+- **year 295,386 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 672,000 die
+- **year 295,388 of the people** 🥀 Famine in the First Cities: about 84,000 die. About 136,000 people leave for the Bellcliffs
+- **year 295,396 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 99,000 die
+- **year 295,407 of the people** 🥀 Famine in the Sunplains: about 120,000 die. About 175,000 people leave for the Long Pines
+- **year 295,407 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 552,000 die
+- **year 295,407 of the people** 🥀 Famine in the Pilgrim river: about 198,000 die. About 191,000 people leave for the Long Pines
 - **year 295,407 of the people** 🥀 Famine in the White Pans: about 60,000 die. About 50,000 people leave for the Long Pines
-- **year 295,407 of the people** 🥀 Famine in the Long Pines: about 56,000 die. About 78,000 people leave for the Sunwall
+- **year 295,407 of the people** 🥀 Famine in the Long Pines: about 51,000 die. About 70,000 people leave for the Sunwall
+- **year 295,407 of the people** ⚔️ War: Chief Bador of the state centred on the White Shore takes the Long Pines, ending the state there. About 120,000 die
 - **year 295,409 of the people** 🐋 Fishers off the Greatwood east see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,413 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 269,000 die
-- **year 295,413 of the people** 🥀 Famine in the Heartland towns: about 21,000 die. About 36,000 people leave for Scarwall
-- **year 295,413 of the people** 🥀 Famine in the Long Pines: about 30,000 die. About 43,000 people leave for the Sunwall
+- **year 295,413 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 263,000 die
+- **year 295,413 of the people** 🥀 Famine in the Heartland towns: about 21,000 die. About 35,000 people leave for Scarwall
+- **year 295,413 of the people** 🥀 Famine in the Long Pines: about 48,000 die. About 68,000 people leave for the Sunwall
+- **year 295,414 of the people** ⏳ In the Heartland more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 44 in a hundred of the trained are dead or broken before a working life is done
 - **year 295,416 of the people** 🌊 A titan surfaces off the Steamfields and the sea comes in over the coast: about 10,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,437 of the people** 🥀 Famine in the Long Pines: about 47,000 die. About 45,000 people leave for the Ice Edge
-- **year 295,437 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 477,000 die
-- **year 295,441 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 295,438 of the people** 🥀 Famine in the Long Pines: about 42,000 die. About 59,000 people leave for the White Shore
+- **year 295,438 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 447,000 die
+- **year 295,441 of the people** 🧟 In the Pilgrim river some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
 - **year 295,453 of the people** 🌫️ A thin spot opens in the Pilgrim river, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 86% of normal
-- **year 295,454 of the people** 🥀 Famine in the Heartland towns: about 53,000 die. About 33,000 people leave for the Barrens
-- **year 295,454 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 367,000 die
-- **year 295,456 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 118,000 die
-- **year 295,472 of the people** 🥀 Famine in the Long Pines: about 22,000 die. About 49,000 people leave for the White Pans
-- **year 295,472 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 565,000 die
-- **year 295,484 of the people** 🥀 Famine in the Paddy Coast: about 24,000 die. About 32,000 people leave for the First Cities
-- **year 295,484 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 362,000 die
+- **year 295,454 of the people** 🥀 Famine in the Heartland towns: about 52,000 die. About 32,000 people leave for the Barrens
+- **year 295,454 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 359,000 die
+- **year 295,456 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 116,000 die
+- **year 295,472 of the people** 🥀 Famine in the Long Pines: about 19,000 die. About 44,000 people leave for the White Pans
+- **year 295,472 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 547,000 die
+- **year 295,484 of the people** 🥀 Famine in the Paddy Coast: about 24,000 die. About 31,000 people leave for the First Cities
+- **year 295,484 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 357,000 die
+- **year 295,485 of the people** ⏳ In the southern Cradle more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 36 in a hundred of the trained are dead or broken before a working life is done
 - **year 295,503 of the people** 🌊 A titan surfaces off the Green Hills and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
 - **year 295,538 of the people** 🥀 Famine in the Mistwood: about 21,000 die. About 34,000 people leave for the Gold Mouths
-- **year 295,538 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 636,000 die
+- **year 295,538 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 621,000 die
 - **year 295,545 of the people** 🐋 Fishers off the Three Valleys see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,546 of the people** 🥀 Famine in the First Cities: about 320,000 die. About 220,000 people leave for the Bellcliffs
-- **year 295,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 724,000 die
+- **year 295,546 of the people** 🥀 Famine in the First Cities: about 314,000 die. About 216,000 people leave for the Bellcliffs
+- **year 295,546 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 712,000 die
 - **year 295,564 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
 - **year 295,573 of the people** 🧟 In the Bellcliffs some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 295,575 of the people** 🥀 Famine in the Bellcliffs: about 73,000 die. About 61,000 people leave for the Round Lakes
-- **year 295,579 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 425,000 die
-- **year 295,579 of the people** 🥀 Famine in the Heartland towns: about 139,000 die. About 98,000 people leave for the Barrens
-- **year 295,616 of the people** 🥀 Famine in the Long Pines: about 87,000 die. About 115,000 people leave for the Ice Edge
-- **year 295,616 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 714,000 die
-- **year 295,616 of the people** 🥀 Famine in the White Shore: about 68,000 die. About 104,000 people leave for the Sunwall
-- **year 295,616 of the people** ⚔️ War: Chief Saka of the state centred on the Sunplains takes the Long Pines, ending the state there. About 333,000 die
-- **year 295,616 of the people** ⚔️ War: Queen Veye of the kingdom centred on the Pilgrim river takes the White Shore, ending the state there. About 323,000 die
-- **year 295,622 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 558,000 die
-- **year 295,622 of the people** ⚔️ War: Chief Koim of the state centred on the Steamfields takes the Gravelwaste, ending the state there. About 143,000 die
+- **year 295,575 of the people** 🥀 Famine in the Bellcliffs: about 72,000 die. About 60,000 people leave for the Round Lakes
+- **year 295,579 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 416,000 die
+- **year 295,579 of the people** 🥀 Famine in the Heartland towns: about 136,000 die. About 96,000 people leave for the Barrens
+- **year 295,616 of the people** 🥀 Famine in the Long Pines: about 85,000 die. About 112,000 people leave for the Ice Edge
+- **year 295,616 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 697,000 die
+- **year 295,616 of the people** 🥀 Famine in the White Shore: about 67,000 die. About 103,000 people leave for the Sunwall
+- **year 295,622 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 545,000 die
+- **year 295,622 of the people** ⚔️ War: Chief Kori of the state centred on the Steamfields takes the Gravelwaste, ending the state there. About 142,000 die
 - **year 295,632 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
-- **year 295,635 of the people** ⚒️ Iron-working spreads from the Cradle. Tools and weapons become cheap
-- **year 295,635 of the people** 🗿 The first cities of the Greatwood
-- **year 295,638 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 105,000 die
-- **year 295,669 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 689,000 die
-- **year 295,695 of the people** 🥀 Famine in the Steamfields: about 99,000 die. About 117,000 people leave for the Anvils
-- **year 295,696 of the people** 🥀 Famine in the Heartland towns: about 95,000 die. About 89,000 people leave for the Barrens
-- **year 295,696 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 388,000 die
-- **year 295,696 of the people** 🥀 Famine in the Mistwood: about 62,000 die. About 90,000 people leave for the Crystal Deeps
+- **year 295,638 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 93,000 die
+- **year 295,669 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 582,000 die
+- **year 295,695 of the people** 🥀 Famine in the Steamfields: about 83,000 die. About 98,000 people leave for the Anvils
+- **year 295,696 of the people** 🥀 Famine in the Heartland towns: about 80,000 die. About 75,000 people leave for the Barrens
+- **year 295,696 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 330,000 die
+- **year 295,696 of the people** 🥀 Famine in the Mistwood: about 53,000 die. About 77,000 people leave for the Crystal Deeps
 - **year 295,697 of the people** 🧟 In the Steamfields some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 295,699 of the people** 🥀 Famine in the Long Pines: about 24,000 die. About 54,000 people leave for the Sunwall
-- **year 295,699 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 722,000 die
-- **year 295,704 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 856,000 die
-- **year 295,707 of the people** ⚔️ War: Chief Ansa of the state centred on the Gold Mouths takes the Crystal Deeps, ending the state there. About 236,000 die
-- **year 295,711 of the people** ⚔️ War: Queen Dormo of the kingdom centred on the Sunplains takes the Sunwall, ending the state there. About 300,000 die
-- **year 295,714 of the people** 🥀 Famine in the Sunwall: about 184,000 die. About 155,000 people leave for the Sunplains
+- **year 295,699 of the people** 🥀 Famine in the Long Pines: about 29,000 die. About 65,000 people leave for the Sunwall
+- **year 295,699 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 613,000 die
+- **year 295,702 of the people** ⚒️ Iron-working spreads from the Cradle. Tools and weapons become cheap
+- **year 295,702 of the people** 🗿 The first cities of the Greatwood
+- **year 295,704 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 825,000 die
 - **year 295,716 of the people** 🐋 Fishers off the Sea-cliffs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,719 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 153,000 die
-- **year 295,720 of the people** ⚔️ War: Queen Dormo of the kingdom centred on the Sunplains takes the Burning Sands, ending the state there. About 210,000 die
-- **year 295,729 of the people** 🥀 Famine in the Three Valleys: about 57,000 die. About 55,000 people leave for the Deep Caves
-- **year 295,729 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 492,000 die
-- **year 295,729 of the people** 🥀 Famine in the Long Pines: about 66,000 die. About 56,000 people leave for the Burning Sands
-- **year 295,729 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 751,000 die
-- **year 295,729 of the people** ⚔️ War: Queen Rara of the kingdom centred on the Sunplains takes the White Pans, ending the state there. About 171,000 die
+- **year 295,719 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 149,000 die
+- **year 295,728 of the people** 🥀 Famine in the White Pans: about 52,000 die. About 47,000 people leave for the Ice Edge
+- **year 295,728 of the people** 🥀 Famine in the Long Pines: about 53,000 die. About 48,000 people leave for the Ice Edge
+- **year 295,729 of the people** 🥀 Famine in the Three Valleys: about 56,000 die. About 54,000 people leave for the Deep Caves
+- **year 295,729 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 480,000 die
+- **year 295,732 of the people** 🥀 Famine in the White Pans: about 33,000 die. About 42,000 people leave for the Long Pines
+- **year 295,732 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 744,000 die
 - **year 295,733 of the people** 🌟 For some weeks a light with no source hangs over the Mother river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,736 of the people** ⚔️ War: Queen Bashe of the kingdom centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 225,000 die
-- **year 295,736 of the people** ☠️ Disease follows war in the Blacksand Coast and spreads to its neighbours: about 502,000 die
-- **year 295,739 of the people** 🥀 Famine in the Blacksand Coast: about 34,000 die. About 67,000 people leave for the Crystal Deeps
-- **year 295,760 of the people** 🥀 Famine in the First Cities: about 167,000 die. About 196,000 people leave for the Greenmarsh
-- **year 295,760 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 691,000 die
-- **year 295,766 of the people** 🔤 A script of two dozen letters that anyone can learn spreads along the Gold Sea
-- **year 295,774 of the people** 🥀 Famine in the First Cities: about 48,000 die. About 101,000 people leave for the Paddy Coast
-- **year 295,775 of the people** ⚔️ War: Queen Anan of the kingdom centred on the Gold Mouths takes the Anvils, ending the state there. About 227,000 die
-- **year 295,775 of the people** ☠️ Disease follows war in the Anvils and spreads to its neighbours: about 561,000 die
+- **year 295,760 of the people** 🥀 Famine in the First Cities: about 163,000 die. About 190,000 people leave for the Greenmarsh
+- **year 295,760 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 675,000 die
+- **year 295,774 of the people** 🥀 Famine in the First Cities: about 47,000 die. About 98,000 people leave for the Paddy Coast
 - **year 295,775 of the people** 🏜️ A drought lasting generations strikes from the Cradle to the White Reach. Old kingdoms fall
-- **year 295,776 of the people** 🥀 Famine in the Anvils: about 78,000 die. About 79,000 people leave for the Gravelwaste
-- **year 295,777 of the people** 🥀 Famine in the Firsthills: about 144,000 die. About 298,000 people leave for the Shell Isles
-- **year 295,777 of the people** 🥀 Famine in the Bellcliffs: about 45,000 die. About 55,000 people leave for the Mother river
-- **year 295,777 of the people** 🥀 Famine in the Sunplains: about 292,000 die. About 248,000 people leave for the Barrens
-- **year 295,777 of the people** ☠️ Disease follows famine and flight in the Sunplains and spreads to its neighbours: about 1.1 million die
-- **year 295,777 of the people** 🥀 Famine in the Pilgrim river: about 270,000 die. About 271,000 people leave for the Barrens
-- **year 295,777 of the people** 🥀 Famine in the White Pans: about 82,000 die. About 102,000 people leave for the Barrens
-- **year 295,777 of the people** 🥀 Famine in the Long Pines: about 85,000 die. About 148,000 people leave for the Barrens
-- **year 295,777 of the people** 🥀 Famine in the White Shore: about 133,000 die. About 163,000 people leave for the Ice Edge
-- **year 295,777 of the people** 🥀 Famine in the Sunwall: about 61,000 die. About 61,000 people leave for the Ice Edge
-- **year 295,777 of the people** ⚔️ War: Queen Baka of the kingdom centred on the Sunplains takes the Barrens, ending the state there. About 81,000 die
-- **year 295,778 of the people** 🥀 Famine in the Hearth and the Bellows: about 48,000 die. About 62,000 people leave for the Bone Plain
-- **year 295,778 of the people** 🥀 Famine in the Gold Mouths: about 280,000 die. About 296,000 people leave for the Blacksand Coast
-- **year 295,778 of the people** 🥀 Famine in the Mistwood: about 63,000 die. About 110,000 people leave for the Blacksand Coast
-- **year 295,778 of the people** 🥀 Famine in the Blacksand Coast: about 172,000 die. About 155,000 people leave for the Steamfields
-- **year 295,778 of the people** 🥀 Famine in the Wallow Plains: about 226,000 die. About 505,000 people leave for the Deadland ruins
-- **year 295,778 of the people** ✊ The Barrens breaks away from the kingdom centred on the Sunplains
-- **year 295,779 of the people** 🥀 Famine in the First Cities: about 419,000 die. About 360,000 people leave for the Greenmarsh
-- **year 295,779 of the people** 🥀 Famine in the Three Valleys: about 176,000 die. About 198,000 people leave for the Greenmarsh
-- **year 295,779 of the people** 🥀 Famine in the Steamfields: about 143,000 die. About 212,000 people leave for the Crystal Deeps
-- **year 295,782 of the people** 🥀 Famine in the Firsthills: about 148,000 die. About 239,000 people leave for the Greenmarsh
-- **year 295,782 of the people** 🥀 Famine in the Hearth and the Bellows: about 195,000 die. About 128,000 people leave for the Bone Plain
-- **year 295,784 of the people** 🥀 Famine in the First Cities: about 188,000 die. About 541,000 people leave for the Firsthills
-- **year 295,784 of the people** 🥀 Famine in the Three Valleys: about 97,000 die. About 211,000 people leave for the Shell Isles
-- **year 295,784 of the people** 🥀 Famine in the Gold Mouths: about 69,000 die. About 164,000 people leave for the Anvils
-- **year 295,784 of the people** 🥀 Famine in the Mistwood: about 137,000 die. About 75,000 people leave for the Wallow Plains
-- **year 295,784 of the people** 🥀 Famine in the Blacksand Coast: about 75,000 die. About 103,000 people leave for the Anvils
-- **year 295,784 of the people** 🥀 Famine in the Anvils: about 51,000 die. About 97,000 people leave for the Hearth and the Bellows
-- **year 295,784 of the people** ✊ The Gravelwaste breaks away from the state centred on the Steamfields
-- **year 295,784 of the people** ✊ The Anvils breaks away from the kingdom centred on the Gold Mouths
-- **year 295,785 of the people** 🥀 Famine in the Sunplains: about 375,000 die. About 474,000 people leave for the White Shore
-- **year 295,785 of the people** 🥀 Famine in the Pilgrim river: about 317,000 die. About 328,000 people leave for the White Shore
-- **year 295,785 of the people** 🥀 Famine in the White Shore: about 159,000 die. About 318,000 people leave for the Sunwall
-- **year 295,785 of the people** 🥀 Famine in the Sunwall: about 203,000 die. About 235,000 people leave for the Long Pines
-- **year 295,785 of the people** ✊ The Sunwall breaks away from the kingdom centred on the Sunplains
-- **year 295,785 of the people** 🏚️ The kingdom centred on the Sunplains collapses into 4 separate lands
-- **year 295,785 of the people** ✊ The White Shore breaks away from the state centred on the Pilgrim river
-- **year 295,785 of the people** ⚔️ War: King Ludor of the kingdom centred on the Pilgrim river takes the Burning Sands, ending the state there. About 331,000 die
-- **year 295,788 of the people** 🥀 Famine in the Firsthills: about 152,000 die. About 262,000 people leave for the Three Valleys
-- **year 295,788 of the people** 🥀 Famine in the Blacksand Coast: about 23,000 die. About 35,000 people leave for the Mistwood
-- **year 295,788 of the people** 🥀 Famine in the Anvils: about 85,000 die. About 85,000 people leave for the Steamfields
-- **year 295,788 of the people** ✊ The Blacksand Coast breaks away from the state centred on the Gold Mouths
-- **year 295,790 of the people** 🥀 Famine in the Three Valleys: about 119,000 die. About 171,000 people leave for the Deep Caves
-- **year 295,790 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 446,000 die
-- **year 295,790 of the people** 🥀 Famine in the Sunwall: about 166,000 die. About 90,000 people leave for the Pilgrim river
-- **year 295,791 of the people** 🥀 Famine in the First Cities: about 66,000 die. About 98,000 people leave for the Deep Caves
-- **year 295,791 of the people** 🥀 Famine in the Pilgrim river: about 201,000 die. About 200,000 people leave for the Sunplains
-- **year 295,791 of the people** 🥀 Famine in the Steamfields: about 73,000 die. About 171,000 people leave for the Gold Mouths
-- **year 295,791 of the people** 🏚️ The kingdom centred on the Pilgrim river collapses into 3 separate lands
-- **year 295,792 of the people** 🥀 Famine in the Bellcliffs: about 52,000 die. About 54,000 people leave for the Paddy Coast
-- **year 295,792 of the people** ⚔️ War: Chief Tenhar of the state centred on the Firsthills takes the Bellcliffs, ending the state there. About 278,000 die
-- **year 295,793 of the people** 🥀 Famine in the Heartland towns: about 69,000 die. About 96,000 people leave for the open plains
-- **year 295,793 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 389,000 die
-- **year 295,793 of the people** 🥀 Famine in the Long Pines: about 48,000 die. About 60,000 people leave for the Burning Sands
-- **year 295,793 of the people** 🥀 Famine in the White Shore: about 64,000 die. About 62,000 people leave for the Burning Sands
-- **year 295,793 of the people** 🥀 Famine in the Blacksand Coast: about 56,000 die. About 47,000 people leave for the Mistwood
-- **year 295,793 of the people** 🥀 Famine in the Wallow Plains: about 76,000 die. About 148,000 people leave for the Deadland ruins
-- **year 295,793 of the people** 🥀 Famine in the Anvils: about 73,000 die. About 48,000 people leave for the Gravelwaste
-- **year 295,794 of the people** 🥀 Famine in the Firsthills: about 122,000 die. About 152,000 people leave for the Greenmarsh
-- **year 295,794 of the people** 🥀 Famine in the Sunwall: about 16,000 die. About 46,000 people leave for the White Pans
-- **year 295,795 of the people** 🥀 Famine in the Steamfields: about 66,000 die. About 114,000 people leave for the Blacksand Coast
-- **year 295,795 of the people** 🥀 Famine in the Gold Mouths: about 230,000 die. About 251,000 people leave for the Blacksand Coast
-- **year 295,795 of the people** ✊ The Crystal Deeps breaks away from the state centred on the Gold Mouths
-- **year 295,796 of the people** 🥀 Famine in the Hearth and the Bellows: about 104,000 die. About 57,000 people leave for the Bone Plain
-- **year 295,797 of the people** ⚔️ War: Chief Sheten of the state centred on the Pilgrim river takes the Burning Sands, ending the state there. About 144,000 die
-- **year 295,798 of the people** 🥀 Famine in the Firsthills: about 146,000 die. About 157,000 people leave for the Three Valleys
-- **year 295,798 of the people** 🥀 Famine in the Three Valleys: about 19,000 die. About 48,000 people leave for the Round Lakes
-- **year 295,798 of the people** 🥀 Famine in the Bellcliffs: about 33,000 die. About 53,000 people leave for the Round Lakes
-- **year 295,798 of the people** 🥀 Famine in the Pilgrim river: about 180,000 die. About 274,000 people leave for the White Pans
-- **year 295,798 of the people** 🥀 Famine in the Sunwall: about 138,000 die. About 147,000 people leave for the Sunplains
-- **year 295,798 of the people** 🥀 Famine in the Wallow Plains: about 159,000 die. About 170,000 people leave for the Deadland ruins
-- **year 295,798 of the people** 🥀 Famine in the Anvils: about 91,000 die. About 74,000 people leave for the Gravelwaste
-- **year 295,798 of the people** ✊ The Burning Sands breaks away from the state centred on the Pilgrim river
-- **year 295,798 of the people** ⚔️ War: Chief Osel of the state centred on the First Cities takes the Three Valleys, ending the state there. About 195,000 die
-- **year 295,798 of the people** ⚔️ War: Chief Imos of the state centred on the Barrens takes the White Pans, ending the state there. About 98,000 die
-- **year 295,799 of the people** ✊ The Three Valleys breaks away from the state centred on the First Cities
-- **year 295,799 of the people** ✊ The White Pans breaks away from the state centred on the Barrens
-- **year 295,800 of the people** 🥀 Famine in the White Shore: about 149,000 die. About 112,000 people leave for the Sunwall
-- **year 295,800 of the people** 🥀 Famine in the Blacksand Coast: about 110,000 die. About 161,000 people leave for the Anvils
-- **year 295,801 of the people** 🥀 Famine in the Mistwood: about 70,000 die. About 59,000 people leave for the Wallow Plains
-- **year 295,802 of the people** 🥀 Famine in the Sunwall: about 247,000 die. About 182,000 people leave for the Pilgrim river
-- **year 295,802 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 202,000 die
-- **year 295,803 of the people** 🥀 Famine in the Sunplains: about 118,000 die. About 192,000 people leave for the Pilgrim river
-- **year 295,804 of the people** 🥀 Famine in the Pilgrim river: about 94,000 die. About 152,000 people leave for the Sunwall
-- **year 295,804 of the people** 🥀 Famine in the Blacksand Coast: about 21,000 die. About 38,000 people leave for the Steamfields
-- **year 295,805 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 871,000 die
-- **year 295,805 of the people** 🥀 Famine in the Anvils: about 53,000 die. About 74,000 people leave for the Gold Mouths
-- **year 295,806 of the people** 🥀 Famine in the Three Valleys: about 112,000 die. About 98,000 people leave for the First Cities
-- **year 295,806 of the people** 🥀 Famine in the Long Pines: about 117,000 die. About 108,000 people leave for the Sunplains
-- **year 295,808 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 695,000 die
-- **year 295,808 of the people** 🥀 Famine in the Sunwall: about 64,000 die. About 99,000 people leave for the Sunplains
-- **year 295,812 of the people** 🥀 Famine in the Pilgrim river: about 44,000 die. About 86,000 people leave for the Sunwall
-- **year 295,812 of the people** 🥀 Famine in the White Shore: about 54,000 die. About 63,000 people leave for the Sunwall
-- **year 295,812 of the people** 🥀 Famine in the Sunwall: about 79,000 die. About 67,000 people leave for the Long Pines
-- **year 295,813 of the people** 🥀 Famine in the Three Valleys: about 37,000 die. About 41,000 people leave for the Deep Caves
-- **year 295,815 of the people** 🥀 Famine in the Blacksand Coast: about 43,000 die. About 43,000 people leave for the Anvils
-- **year 295,816 of the people** 🥀 Famine in the Sunwall: about 96,000 die. About 71,000 people leave for the Burning Sands
-- **year 295,819 of the people** 🥀 Famine in the Three Valleys: about 49,000 die. About 77,000 people leave for the Shell Isles
-- **year 295,819 of the people** 🥀 Famine in the Sunplains: about 95,000 die. About 157,000 people leave for the Burning Sands
-- **year 295,819 of the people** 🥀 Famine in the Pilgrim river: about 147,000 die. About 90,000 people leave for the White Shore
-- **year 295,819 of the people** 🥀 Famine in the Long Pines: about 72,000 die. About 125,000 people leave for the White Shore
-- **year 295,819 of the people** 🥀 Famine in the White Shore: about 106,000 die. About 141,000 people leave for the Sunplains
+- **year 295,776 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 806,000 die
+- **year 295,776 of the people** ⚔️ War: Chief Doran of the state centred on the Sunplains takes the Burning Sands, ending the state there. About 271,000 die
+- **year 295,776 of the people** ☠️ Disease follows war in the Burning Sands and spreads to its neighbours: about 779,000 die
+- **year 295,776 of the people** ⚔️ War: Chief Veni of the state centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 281,000 die
+- **year 295,777 of the people** 🥀 Famine in the Firsthills: about 141,000 die. About 291,000 people leave for the Shell Isles
+- **year 295,777 of the people** 🥀 Famine in the Bellcliffs: about 45,000 die. About 54,000 people leave for the Mother river
+- **year 295,777 of the people** 🥀 Famine in the Sunplains: about 274,000 die. About 234,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the Pilgrim river: about 267,000 die. About 268,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the Long Pines: about 84,000 die. About 146,000 people leave for the Barrens
+- **year 295,777 of the people** 🥀 Famine in the White Shore: about 134,000 die. About 165,000 people leave for the Ice Edge
+- **year 295,777 of the people** 🥀 Famine in the Sunwall: about 69,000 die. About 69,000 people leave for the Ice Edge
+- **year 295,777 of the people** 🥀 Famine in the Blacksand Coast: about 142,000 die. About 159,000 people leave for the Crystal Deeps
+- **year 295,777 of the people** ✊ The Burning Sands breaks away from the state centred on the Sunplains
+- **year 295,778 of the people** 🥀 Famine in the Hearth and the Bellows: about 88,000 die. About 113,000 people leave for the Bone Plain
+- **year 295,778 of the people** 🥀 Famine in the Gold Mouths: about 322,000 die. About 340,000 people leave for the Anvils
+- **year 295,778 of the people** 🥀 Famine in the Mistwood: about 80,000 die. About 142,000 people leave for the Wallow Plains
+- **year 295,778 of the people** 🥀 Famine in the Wallow Plains: about 232,000 die. About 519,000 people leave for the Deadland ruins
+- **year 295,778 of the people** 🥀 Famine in the Anvils: about 130,000 die. About 175,000 people leave for the Steamfields
+- **year 295,778 of the people** ⚔️ War: King Sani of the kingdom centred on the Steamfields takes the Anvils, ending the state there. About 224,000 die
+- **year 295,779 of the people** ⏳ In the Emberlands more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 52 in a hundred of the trained are dead or broken before a working life is done
+- **year 295,779 of the people** 🥀 Famine in the Three Valleys: about 172,000 die. About 194,000 people leave for the Greenmarsh
+- **year 295,779 of the people** 🥀 Famine in the Steamfields: about 159,000 die. About 235,000 people leave for the Hearth and the Bellows
+- **year 295,779 of the people** ✊ The Anvils breaks away from the state centred on the Steamfields
+- **year 295,779 of the people** ⚔️ War: Chief Tenra of the state centred on the Heartland towns takes the Barrens, ending the state there. About 173,000 die
+- **year 295,780 of the people** ✊ The Barrens breaks away from the state centred on the Heartland towns
+- **year 295,781 of the people** 🥀 Famine in the First Cities: about 208,000 die. About 260,000 people leave for the Paddy Coast
+- **year 295,781 of the people** ⚔️ War: Chief Dordor of the state centred on the Pilgrim river takes the White Pans, ending the state there. About 320,000 die
+- **year 295,782 of the people** 🥀 Famine in the Firsthills: about 175,000 die. About 284,000 people leave for the Greenmarsh
+- **year 295,782 of the people** 🥀 Famine in the Sunplains: about 319,000 die. About 285,000 people leave for the Burning Sands
+- **year 295,782 of the people** 🥀 Famine in the Gold Mouths: about 75,000 die. About 163,000 people leave for the Blacksand Coast
+- **year 295,782 of the people** 🥀 Famine in the Wallow Plains: about 110,000 die. About 251,000 people leave for the Bone Plain
+- **year 295,782 of the people** ✊ The White Pans breaks away from the state centred on the Pilgrim river
+- **year 295,783 of the people** 🥀 Famine in the Pilgrim river: about 281,000 die. About 337,000 people leave for the Sunplains
+- **year 295,784 of the people** 🥀 Famine in the Hearth and the Bellows: about 68,000 die. About 75,000 people leave for the Wallow Plains
+- **year 295,784 of the people** 🥀 Famine in the Mistwood: about 92,000 die. About 50,000 people leave for the Wallow Plains
+- **year 295,785 of the people** 🥀 Famine in the White Shore: about 101,000 die. About 202,000 people leave for the Sunwall
+- **year 295,785 of the people** 🥀 Famine in the Sunwall: about 144,000 die. About 167,000 people leave for the Pilgrim river
+- **year 295,785 of the people** ⚔️ War: King Veni of the kingdom centred on the Gold Mouths takes the Crystal Deeps, ending the state there. About 135,000 die
+- **year 295,786 of the people** 🥀 Famine in the First Cities: about 96,000 die. About 109,000 people leave for the Shell Isles
+- **year 295,786 of the people** 🥀 Famine in the Three Valleys: about 100,000 die. About 105,000 people leave for the Shell Isles
+- **year 295,786 of the people** ✊ The Crystal Deeps breaks away from the state centred on the Gold Mouths
+- **year 295,787 of the people** 🥀 Famine in the Pilgrim river: about 135,000 die. About 142,000 people leave for the White Pans
+- **year 295,787 of the people** ⚔️ War: Chief Doran of the state centred on the Sunplains takes the Pilgrim river, ending the state there. About 374,000 die
+- **year 295,788 of the people** 🥀 Famine in the Firsthills: about 62,000 die. About 107,000 people leave for the Three Valleys
+- **year 295,788 of the people** 🥀 Famine in the Anvils: about 80,000 die. About 81,000 people leave for the Steamfields
+- **year 295,788 of the people** ✊ The Pilgrim river breaks away from the state centred on the Sunplains
+- **year 295,789 of the people** 🥀 Famine in the Sunplains: about 305,000 die. About 272,000 people leave for the White Shore
+- **year 295,789 of the people** 🥀 Famine in the White Shore: about 41,000 die. About 69,000 people leave for the White Pans
+- **year 295,790 of the people** 🥀 Famine in the First Cities: about 212,000 die. About 369,000 people leave for the Deep Caves
+- **year 295,790 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 545,000 die
+- **year 295,790 of the people** 🥀 Famine in the Three Valleys: about 107,000 die. About 154,000 people leave for the Deep Caves
+- **year 295,790 of the people** 🥀 Famine in the Sunwall: about 91,000 die. About 50,000 people leave for the Sunplains
+- **year 295,790 of the people** ⚔️ War: Chief Riim of the state centred on the Firsthills takes the First Cities, ending the state there. About 366,000 die
+- **year 295,790 of the people** ⚔️ War: Chief Raka of the state centred on the Pilgrim river takes the Sunwall, ending the state there. About 468,000 die
+- **year 295,791 of the people** 🥀 Famine in the Steamfields: about 68,000 die. About 158,000 people leave for the Gold Mouths
+- **year 295,791 of the people** ✊ The First Cities breaks away from the state centred on the Firsthills
+- **year 295,791 of the people** ✊ The Sunwall breaks away from the state centred on the Pilgrim river
+- **year 295,792 of the people** 🥀 Famine in the Bellcliffs: about 53,000 die. About 56,000 people leave for the Paddy Coast
+- **year 295,793 of the people** 🥀 Famine in the Heartland towns: about 61,000 die. About 85,000 people leave for the open plains
+- **year 295,793 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 374,000 die
+- **year 295,793 of the people** 🥀 Famine in the Hearth and the Bellows: about 98,000 die. About 59,000 people leave for the Bone Plain
+- **year 295,793 of the people** 🥀 Famine in the Blacksand Coast: about 59,000 die. About 50,000 people leave for the Mistwood
+- **year 295,793 of the people** 🥀 Famine in the Anvils: about 70,000 die. About 46,000 people leave for the Gravelwaste
+- **year 295,795 of the people** 🥀 Famine in the Steamfields: about 64,000 die. About 111,000 people leave for the Blacksand Coast
+- **year 295,795 of the people** 🥀 Famine in the Gold Mouths: about 188,000 die. About 206,000 people leave for the Blacksand Coast
+- **year 295,795 of the people** ✊ The Gravelwaste breaks away from the state centred on the Steamfields
+- **year 295,796 of the people** 🥀 Famine in the Long Pines: about 111,000 die. About 113,000 people leave for the Sunplains
+- **year 295,798 of the people** 🥀 Famine in the Bellcliffs: about 54,000 die. About 87,000 people leave for the Round Lakes
+- **year 295,798 of the people** 🥀 Famine in the Sunplains: about 101,000 die. About 127,000 people leave for the Pilgrim river
+- **year 295,798 of the people** 🥀 Famine in the White Shore: about 156,000 die. About 181,000 people leave for the Sunwall
+- **year 295,798 of the people** 🥀 Famine in the Sunwall: about 75,000 die. About 80,000 people leave for the White Pans
+- **year 295,798 of the people** 🥀 Famine in the Hearth and the Bellows: about 44,000 die. About 107,000 people leave for the Crystal Deeps
+- **year 295,798 of the people** 🥀 Famine in the Mistwood: about 42,000 die. About 54,000 people leave for the Crystal Deeps
+- **year 295,798 of the people** 🥀 Famine in the Anvils: about 90,000 die. About 73,000 people leave for the Crystal Deeps
+- **year 295,799 of the people** ⚔️ War: Chief Niten of the state centred on the Steamfields takes the Hearth and the Bellows, ending the state there. About 271,000 die
+- **year 295,800 of the people** 🥀 Famine in the Blacksand Coast: about 67,000 die. About 97,000 people leave for the Anvils
+- **year 295,800 of the people** ✊ The Hearth and the Bellows breaks away from the state centred on the Steamfields
+- **year 295,802 of the people** 🥀 Famine in the Sunwall: about 219,000 die. About 162,000 people leave for the Long Pines
+- **year 295,802 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 196,000 die
+- **year 295,803 of the people** 🥀 Famine in the Long Pines: about 85,000 die. About 121,000 people leave for the Pilgrim river
+- **year 295,803 of the people** ✊ The Long Pines breaks away from the state centred on the White Shore
+- **year 295,804 of the people** 🥀 Famine in the Pilgrim river: about 97,000 die. About 156,000 people leave for the White Shore
+- **year 295,804 of the people** 🥀 Famine in the White Shore: about 71,000 die. About 174,000 people leave for the Sunwall
+- **year 295,804 of the people** 🥀 Famine in the Blacksand Coast: about 25,000 die. About 45,000 people leave for the Steamfields
+- **year 295,804 of the people** ✊ The Blacksand Coast breaks away from the state centred on the Gold Mouths
+- **year 295,804 of the people** ⚔️ War: Chief Doran of the state centred on the Sunplains takes the White Shore, ending the state there. About 72,000 die
+- **year 295,805 of the people** 🥀 Famine in the Sunplains: about 229,000 die. About 125,000 people leave for the White Pans
+- **year 295,805 of the people** 🥀 Famine in the Mistwood: about 68,000 die. About 61,000 people leave for the Gravelwaste
+- **year 295,805 of the people** ✊ The White Shore breaks away from the state centred on the Sunplains
+- **year 295,806 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 688,000 die
+- **year 295,807 of the people** 🥀 Famine in the Anvils: about 118,000 die. About 102,000 people leave for the Gravelwaste
+- **year 295,807 of the people** ☠️ Disease follows famine and flight in the Anvils and spreads to its neighbours: about 708,000 die
+- **year 295,808 of the people** 🥀 Famine in the Long Pines: about 43,000 die. About 33,000 people leave for the Sunplains
+- **year 295,808 of the people** 🥀 Famine in the Sunwall: about 33,000 die. About 50,000 people leave for the Sunplains
+- **year 295,808 of the people** 🥀 Famine in the Wallow Plains: about 100,000 die. About 128,000 people leave for the Bone Plain
+- **year 295,809 of the people** 🥀 Famine in the Three Valleys: about 52,000 die. About 76,000 people leave for the Deep Caves
+- **year 295,809 of the people** 🥀 Famine in the Bellcliffs: about 28,000 die. About 37,000 people leave for the Mother river
+- **year 295,811 of the people** 🥀 Famine in the Gravelwaste: about 35,000 die. About 48,000 people leave for the Anvils
+- **year 295,813 of the people** 🥀 Famine in the Firsthills: about 126,000 die. About 74,000 people leave for the Deep Caves
+- **year 295,815 of the people** 🥀 Famine in the Blacksand Coast: about 42,000 die. About 41,000 people leave for the Anvils
+- **year 295,819 of the people** 🥀 Famine in the Three Valleys: about 55,000 die. About 87,000 people leave for the Shell Isles
+- **year 295,819 of the people** 🥀 Famine in the Bellcliffs: about 118,000 die. About 103,000 people leave for the Round Lakes
 - **year 295,819 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 295,819 of the people** 🥀 Famine in the Blacksand Coast: about 46,000 die. About 55,000 people leave for the Crystal Deeps
-- **year 295,820 of the people** 🥀 Famine in the First Cities: about 161,000 die. About 94,000 people leave for the Shell Isles
-- **year 295,820 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 860,000 die
-- **year 295,820 of the people** 🥀 Famine in the Anvils: about 34,000 die. About 66,000 people leave for the Steamfields
-- **year 295,822 of the people** 🥀 Famine in the Sunwall: about 47,000 die. About 63,000 people leave for the Pilgrim river
-- **year 295,823 of the people** 🥀 Famine in the Steamfields: about 66,000 die. About 93,000 people leave for the Gold Mouths
-- **year 295,824 of the people** 🥀 Famine in the Blacksand Coast: about 92,000 die. About 72,000 people leave for the Anvils
-- **year 295,824 of the people** 🥀 Famine in the Wallow Plains: about 85,000 die. About 115,000 people leave for the Bone Plain
-- **year 295,824 of the people** 🥀 Famine in the Anvils: about 95,000 die. About 108,000 people leave for the Gold Mouths
-- **year 295,825 of the people** 🥀 Famine in the Sunplains: about 92,000 die. About 107,000 people leave for the White Pans
-- **year 295,825 of the people** 🥀 Famine in the Mistwood: about 39,000 die. About 60,000 people leave for the Hearth and the Bellows
-- **year 295,825 of the people** ⚔️ War: Chief Kaba of the state centred on the Steamfields takes the Anvils, ending the state there. About 80,000 die
-- **year 295,826 of the people** 🥀 Famine in the First Cities: about 96,000 die. About 83,000 people leave for the Round Lakes
-- **year 295,826 of the people** 🥀 Famine in the White Pans: about 42,000 die. About 44,000 people leave for the Burning Sands
-- **year 295,826 of the people** ✊ The Anvils breaks away from the state centred on the Steamfields
-- **year 295,826 of the people** ⚔️ War: Chief Moshe of the state centred on the Heartland towns takes the Barrens, ending the state there. About 140,000 die
-- **year 295,826 of the people** ⚔️ War: Chief Imve of the state centred on the Hearth and the Bellows takes the Gravelwaste, ending the state there. About 223,000 die
-- **year 295,827 of the people** 🥀 Famine in the White Shore: about 97,000 die. About 156,000 people leave for the Sunwall
-- **year 295,827 of the people** ⚔️ War: Chief Baye of the state centred on the Sunplains takes the Sunwall, ending the state there. About 78,000 die
-- **year 295,828 of the people** 🥀 Famine in the Pilgrim river: about 96,000 die. About 125,000 people leave for the Sunplains
-- **year 295,828 of the people** ✊ The Sunwall breaks away from the state centred on the Sunplains
-- **year 295,828 of the people** ⚔️ War: Chief Sheten of the state centred on the Pilgrim river takes the White Shore, ending the state there. About 416,000 die
-- **year 295,829 of the people** 🥀 Famine in the Sunplains: about 61,000 die. About 109,000 people leave for the Long Pines
-- **year 295,829 of the people** ✊ The White Shore breaks away from the state centred on the Pilgrim river
-- **year 295,831 of the people** 🥀 Famine in the First Cities: about 79,000 die. About 128,000 people leave for the Greenmarsh
-- **year 295,831 of the people** 🥀 Famine in the Firsthills: about 137,000 die. About 132,000 people leave for the Greenmarsh
-- **year 295,831 of the people** 🥀 Famine in the Three Valleys: about 67,000 die. About 76,000 people leave for the Greenmarsh
-- **year 295,831 of the people** 🥀 Famine in the Long Pines: about 116,000 die. About 120,000 people leave for the Sunplains
+- **year 295,819 of the people** 🥀 Famine in the Blacksand Coast: about 40,000 die. About 48,000 people leave for the Crystal Deeps
+- **year 295,820 of the people** 🥀 Famine in the First Cities: about 267,000 die. About 157,000 people leave for the Shell Isles
+- **year 295,820 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 866,000 die
+- **year 295,820 of the people** 🥀 Famine in the Long Pines: about 67,000 die. About 110,000 people leave for the Pilgrim river
+- **year 295,820 of the people** 🥀 Famine in the White Shore: about 187,000 die. About 197,000 people leave for the Pilgrim river
+- **year 295,820 of the people** 🥀 Famine in the Sunwall: about 76,000 die. About 80,000 people leave for the Pilgrim river
+- **year 295,820 of the people** 🥀 Famine in the Anvils: about 30,000 die. About 60,000 people leave for the Steamfields
+- **year 295,820 of the people** ⚔️ War: Chief Moshe of the state centred on the Heartland towns takes the Barrens, ending the state there. About 131,000 die
+- **year 295,821 of the people** ✊ The Barrens breaks away from the state centred on the Heartland towns
+- **year 295,821 of the people** ⚔️ War: Chief Kako of the state centred on the Gold Mouths takes the Anvils, ending the state there. About 210,000 die
+- **year 295,822 of the people** ✊ The Anvils breaks away from the state centred on the Gold Mouths
+- **year 295,824 of the people** 🥀 Famine in the Steamfields: about 168,000 die. About 276,000 people leave for the Gravelwaste
+- **year 295,824 of the people** 🥀 Famine in the Blacksand Coast: about 77,000 die. About 60,000 people leave for the Gold Mouths
+- **year 295,825 of the people** 🥀 Famine in the Pilgrim river: about 108,000 die. About 99,000 people leave for the White Pans
+- **year 295,825 of the people** 🥀 Famine in the Mistwood: about 43,000 die. About 66,000 people leave for the Hearth and the Bellows
+- **year 295,825 of the people** 🥀 Famine in the Gravelwaste: about 62,000 die. About 98,000 people leave for the Hearth and the Bellows
+- **year 295,827 of the people** 🥀 Famine in the First Cities: about 44,000 die. About 82,000 people leave for the Greenmarsh
+- **year 295,827 of the people** 🥀 Famine in the Firsthills: about 120,000 die. About 83,000 people leave for the Greenmarsh
+- **year 295,827 of the people** 🥀 Famine in the Sunplains: about 186,000 die. About 252,000 people leave for the Ice Edge
+- **year 295,827 of the people** ⚔️ War: Chief Kako of the state centred on the Gold Mouths takes the Crystal Deeps, ending the state there. About 215,000 die
+- **year 295,829 of the people** 🥀 Famine in the White Shore: about 101,000 die. About 76,000 people leave for the Sunwall
 - **year 295,831 of the people** 🌫️ A thin spot opens in the Anvils, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
-- **year 295,832 of the people** ⚔️ War: Chief Bave of the state centred on the White Shore takes the Long Pines, ending the state there. About 247,000 die
-- **year 295,833 of the people** ✊ The Long Pines breaks away from the state centred on the White Shore
-- **year 295,834 of the people** 🥀 Famine in the Sunwall: about 65,000 die. About 71,000 people leave for the Pilgrim river
-- **year 295,835 of the people** ⚔️ War: Chief Kako of the state centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 345,000 die
-- **year 295,835 of the people** ☠️ Disease follows war in the Blacksand Coast and spreads to its neighbours: about 597,000 die
-- **year 295,836 of the people** 🥀 Famine in the Sunplains: about 91,000 die. About 130,000 people leave for the Ice Edge
-- **year 295,836 of the people** 🥀 Famine in the Pilgrim river: about 116,000 die. About 137,000 people leave for the Ice Edge
-- **year 295,836 of the people** 🥀 Famine in the White Shore: about 30,000 die. About 67,000 people leave for the Sunwall
-- **year 295,836 of the people** 🥀 Famine in the Hearth and the Bellows: about 89,000 die. About 83,000 people leave for the Bone Plain
-- **year 295,836 of the people** 🥀 Famine in the Blacksand Coast: about 52,000 die. About 79,000 people leave for the Steamfields
-- **year 295,836 of the people** 🥀 Famine in the Anvils: about 13,000 die. About 33,000 people leave for the Steamfields
-- **year 295,837 of the people** 🥀 Famine in the Mistwood: about 85,000 die. About 59,000 people leave for the Wallow Plains
-- **year 295,837 of the people** 🥀 Famine in the Wallow Plains: about 143,000 die. About 142,000 people leave for the Deadland ruins
-- **year 295,838 of the people** ⚔️ War: Chief Dorko of the state centred on the Long Pines takes the Burning Sands, ending the state there. About 83,000 die
-- **year 295,838 of the people** ☠️ Disease follows war in the Burning Sands and spreads to its neighbours: about 587,000 die
-- **year 295,839 of the people** ✊ The Burning Sands breaks away from the state centred on the Long Pines
-- **year 295,839 of the people** ⚔️ War: Chief Baye of the state centred on the Sunplains takes the White Pans, ending the state there. About 149,000 die
-- **year 295,840 of the people** ✊ The White Pans breaks away from the state centred on the Sunplains
-- **year 295,842 of the people** 🥀 Famine in the First Cities: about 112,000 die. About 180,000 people leave for the Deep Caves
-- **year 295,842 of the people** 🥀 Famine in the White Shore: about 64,000 die. About 72,000 people leave for the Sunwall
-- **year 295,843 of the people** 🥀 Famine in the Three Valleys: about 41,000 die. About 66,000 people leave for the Shell Isles
-- **year 295,843 of the people** ⚔️ War: King Yeve of the kingdom centred on the Firsthills takes the Three Valleys, ending the state there. About 236,000 die
-- **year 295,843 of the people** ⚔️ War: Chief Vetu of the state centred on the Steamfields takes the Crystal Deeps, ending the state there. About 291,000 die
-- **year 295,844 of the people** ✊ The Three Valleys breaks away from the state centred on the Firsthills
-- **year 295,844 of the people** ✊ The Crystal Deeps breaks away from the state centred on the Steamfields
-- **year 295,845 of the people** 🥀 Famine in the Sunwall: about 62,000 die. About 66,000 people leave for the Long Pines
-- **year 295,846 of the people** 🥀 Famine in the White Shore: about 47,000 die. About 94,000 people leave for the Sunplains
-- **year 295,847 of the people** 🥀 Famine in the Firsthills: about 139,000 die. About 149,000 people leave for the Shell Isles
-- **year 295,847 of the people** ✊ The Bellcliffs breaks away from the state centred on the Firsthills
-- **year 295,849 of the people** 🥀 Famine in the Steamfields: about 335,000 die. About 252,000 people leave for the Hearth and the Bellows
-- **year 295,850 of the people** ⚔️ War: Queen Kako of the kingdom centred on the Gold Mouths takes the Steamfields, ending the state there. About 374,000 die
-- **year 295,851 of the people** 🥀 Famine in the First Cities: about 272,000 die. About 298,000 people leave for the Bellcliffs
-- **year 295,851 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 752,000 die
-- **year 295,851 of the people** ✊ The Steamfields breaks away from the state centred on the Gold Mouths
-- **year 295,852 of the people** 🥀 Famine in the Bellcliffs: about 64,000 die. About 35,000 people leave for the Paddy Coast
-- **year 295,852 of the people** 🥀 Famine in the Long Pines: about 25,000 die. About 49,000 people leave for the White Shore
-- **year 295,852 of the people** 🥀 Famine in the Hearth and the Bellows: about 38,000 die. About 50,000 people leave for the Anvils
-- **year 295,853 of the people** 🥀 Famine in the Sunplains: about 175,000 die. About 127,000 people leave for the White Shore
-- **year 295,854 of the people** 🥀 Famine in the Pilgrim river: about 160,000 die. About 155,000 people leave for the Sunwall
-- **year 295,854 of the people** 🥀 Famine in the Sunwall: about 53,000 die. About 97,000 people leave for the Long Pines
-- **year 295,854 of the people** 🥀 Famine in the Gold Mouths: about 227,000 die. About 211,000 people leave for the Blacksand Coast
-- **year 295,854 of the people** 🥀 Famine in the Wallow Plains: about 280,000 die. About 391,000 people leave for the Deadland ruins
-- **year 295,858 of the people** 🥀 Famine in the White Shore: about 44,000 die. About 62,000 people leave for the Sunwall
-- **year 295,858 of the people** 🥀 Famine in the Sunwall: about 88,000 die. About 147,000 people leave for the Sunplains
-- **year 295,859 of the people** 🥀 Famine in the Bellcliffs: about 37,000 die. About 46,000 people leave for the First Cities
-- **year 295,859 of the people** 🥀 Famine in the Long Pines: about 57,000 die. About 103,000 people leave for the Pilgrim river
-- **year 295,860 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 336,000 die
-- **year 295,861 of the people** 🥀 Famine in the Sunplains: about 252,000 die. About 138,000 people leave for the Long Pines
-- **year 295,861 of the people** 🥀 Famine in the Pilgrim river: about 180,000 die. About 136,000 people leave for the Long Pines
-- **year 295,865 of the people** 🥀 Famine in the Long Pines: about 77,000 die. About 106,000 people leave for the Barrens
-- **year 295,867 of the people** 🥀 Famine in the Bellcliffs: about 74,000 die. About 99,000 people leave for the Windmoors
-- **year 295,867 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 773,000 die
-- **year 295,867 of the people** 🥀 Famine in the Blacksand Coast: about 45,000 die. About 101,000 people leave for the Anvils
-- **year 295,868 of the people** ☠️ Disease follows famine and flight in the Barrens and spreads to its neighbours: about 778,000 die
-- **year 295,868 of the people** 🥀 Famine in the Sunwall: about 28,000 die. About 43,000 people leave for the White Pans
-- **year 295,869 of the people** 🥀 Famine in the White Shore: about 42,000 die. About 84,000 people leave for the White Pans
-- **year 295,869 of the people** 🥀 Famine in the Hearth and the Bellows: about 70,000 die. About 83,000 people leave for the Gravelwaste
-- **year 295,869 of the people** 🥀 Famine in the Anvils: about 80,000 die. About 89,000 people leave for the Gravelwaste
-- **year 295,869 of the people** ⚔️ War: King Yera of the kingdom centred on the Pilgrim river takes the Sunwall, ending the state there. About 283,000 die
-- **year 295,869 of the people** ⚔️ War: Queen Rishe of the kingdom centred on the Gold Mouths takes the Anvils, ending the state there. About 239,000 die
-- **year 295,870 of the people** 🥀 Famine in the First Cities: about 56,000 die. About 84,000 people leave for the Greenmarsh
-- **year 295,870 of the people** ✊ The Sunwall breaks away from the state centred on the Pilgrim river
-- **year 295,871 of the people** 🥀 Famine in the Three Valleys: about 58,000 die. About 85,000 people leave for the Deep Caves
-- **year 295,873 of the people** 🥀 Famine in the Long Pines: about 57,000 die. About 79,000 people leave for the White Shore
-- **year 295,873 of the people** 🥀 Famine in the White Shore: about 176,000 die. About 144,000 people leave for the Burning Sands
-- **year 295,873 of the people** 🥀 Famine in the Anvils: about 57,000 die. About 59,000 people leave for the Crystal Deeps
+- **year 295,832 of the people** 🥀 Famine in the Long Pines: about 57,000 die. About 65,000 people leave for the White Shore
+- **year 295,834 of the people** 🥀 Famine in the Pilgrim river: about 41,000 die. About 90,000 people leave for the Barrens
+- **year 295,834 of the people** 🥀 Famine in the White Shore: about 152,000 die. About 131,000 people leave for the Sunwall
+- **year 295,835 of the people** 🥀 Famine in the Hearth and the Bellows: about 49,000 die. About 58,000 people leave for the Gold Mouths
+- **year 295,836 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 485,000 die
+- **year 295,836 of the people** 🥀 Famine in the Sunwall: about 102,000 die. About 126,000 people leave for the Long Pines
+- **year 295,837 of the people** 🥀 Famine in the Mistwood: about 116,000 die. About 81,000 people leave for the Crystal Deeps
+- **year 295,837 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 796,000 die
+- **year 295,837 of the people** 🥀 Famine in the Wallow Plains: about 141,000 die. About 141,000 people leave for the Deadland ruins
+- **year 295,837 of the people** 🥀 Famine in the Anvils: about 85,000 die. About 48,000 people leave for the Gravelwaste
+- **year 295,837 of the people** ⚔️ War: Queen Kako of the kingdom centred on the Gold Mouths takes the Gravelwaste, ending the state there. About 153,000 die
+- **year 295,838 of the people** 🥀 Famine in the First Cities: about 126,000 die. About 116,000 people leave for the Deep Caves
+- **year 295,838 of the people** 🥀 Famine in the Firsthills: about 70,000 die. About 70,000 people leave for the Deep Caves
+- **year 295,838 of the people** 🥀 Famine in the Three Valleys: about 60,000 die. About 60,000 people leave for the Deep Caves
+- **year 295,838 of the people** 🥀 Famine in the Long Pines: about 57,000 die. About 72,000 people leave for the Sunplains
+- **year 295,838 of the people** ✊ The Gravelwaste breaks away from the state centred on the Gold Mouths
+- **year 295,840 of the people** 🥀 Famine in the Pilgrim river: about 107,000 die. About 87,000 people leave for the White Pans
+- **year 295,841 of the people** 🔤 A script of two dozen letters that anyone can learn spreads along the Gold Sea
+- **year 295,842 of the people** 🥀 Famine in the First Cities: about 93,000 die. About 149,000 people leave for the Firsthills
+- **year 295,842 of the people** 🥀 Famine in the White Shore: about 127,000 die. About 142,000 people leave for the Sunwall
+- **year 295,843 of the people** 🥀 Famine in the Long Pines: about 53,000 die. About 73,000 people leave for the Burning Sands
+- **year 295,843 of the people** ⚔️ War: Chief Bave of the state centred on the Sunplains takes the Long Pines, ending the state there. About 177,000 die
+- **year 295,844 of the people** 🥀 Famine in the Sunwall: about 61,000 die. About 40,000 people leave for the Ice Edge
+- **year 295,844 of the people** ✊ The Long Pines breaks away from the state centred on the Sunplains
+- **year 295,845 of the people** 🥀 Famine in the Firsthills: about 54,000 die. About 110,000 people leave for the Deep Caves
+- **year 295,845 of the people** 🥀 Famine in the Three Valleys: about 29,000 die. About 49,000 people leave for the Deep Caves
+- **year 295,845 of the people** 🥀 Famine in the Pilgrim river: about 225,000 die. About 214,000 people leave for the Ice Edge
+- **year 295,847 of the people** ⚔️ War: Chief Saba of the state centred on the First Cities takes the Bellcliffs, ending the state there. About 150,000 die
+- **year 295,848 of the people** ✊ The Bellcliffs breaks away from the state centred on the First Cities
+- **year 295,849 of the people** 🥀 Famine in the Steamfields: about 145,000 die. About 109,000 people leave for the Mistwood
+- **year 295,850 of the people** ⚔️ War: Chief Bave of the state centred on the Sunplains takes the White Pans, ending the state there. About 106,000 die
+- **year 295,851 of the people** 🥀 Famine in the First Cities: about 281,000 die. About 307,000 people leave for the Deep Caves
+- **year 295,851 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 741,000 die
+- **year 295,851 of the people** 🥀 Famine in the Firsthills: about 119,000 die. About 120,000 people leave for the Deep Caves
+- **year 295,851 of the people** ✊ The White Pans breaks away from the state centred on the Sunplains
+- **year 295,852 of the people** 🥀 Famine in the Sunwall: about 50,000 die. About 55,000 people leave for the Sunplains
+- **year 295,853 of the people** 🥀 Famine in the Long Pines: about 112,000 die. About 89,000 people leave for the Pilgrim river
+- **year 295,854 of the people** 🥀 Famine in the Pilgrim river: about 201,000 die. About 196,000 people leave for the Sunwall
+- **year 295,854 of the people** 🥀 Famine in the Hearth and the Bellows: about 86,000 die. About 83,000 people leave for the Gravelwaste
+- **year 295,854 of the people** 🥀 Famine in the Gold Mouths: about 123,000 die. About 114,000 people leave for the Gravelwaste
+- **year 295,854 of the people** 🥀 Famine in the Mistwood: about 110,000 die. About 128,000 people leave for the Gravelwaste
+- **year 295,854 of the people** 🥀 Famine in the Wallow Plains: about 338,000 die. About 472,000 people leave for the Deadland ruins
+- **year 295,858 of the people** 🥀 Famine in the Sunwall: about 146,000 die. About 245,000 people leave for the Long Pines
+- **year 295,858 of the people** ⚔️ War: Chief Imra of the state centred on the Burning Sands takes the Sunwall, ending the state there. About 104,000 die
+- **year 295,859 of the people** 🥀 Famine in the Long Pines: about 64,000 die. About 114,000 people leave for the White Pans
+- **year 295,859 of the people** ✊ The Sunwall breaks away from the state centred on the Burning Sands
+- **year 295,860 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 323,000 die
+- **year 295,860 of the people** 🥀 Famine in the Gravelwaste: about 31,000 die. About 67,000 people leave for the Anvils
+- **year 295,861 of the people** 🥀 Famine in the Sunplains: about 160,000 die. About 88,000 people leave for the Barrens
+- **year 295,862 of the people** 🥀 Famine in the Pilgrim river: about 86,000 die. About 104,000 people leave for the Burning Sands
+- **year 295,866 of the people** ⚔️ War: Chief Bave of the state centred on the Sunplains takes the Burning Sands, ending the state there. About 217,000 die
+- **year 295,867 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 848,000 die
+- **year 295,867 of the people** 🥀 Famine in the Long Pines: about 68,000 die. About 124,000 people leave for the White Shore
+- **year 295,867 of the people** ⚔️ War: Queen Rishe of the kingdom centred on the Gold Mouths takes the Blacksand Coast, ending the state there. About 136,000 die
+- **year 295,867 of the people** ☠️ Disease follows war in the Blacksand Coast and spreads to its neighbours: about 430,000 die
+- **year 295,868 of the people** 🥀 Famine in the White Shore: about 64,000 die. About 69,000 people leave for the Sunplains
+- **year 295,868 of the people** 🥀 Famine in the Sunwall: about 26,000 die. About 40,000 people leave for the Sunplains
+- **year 295,868 of the people** 🥀 Famine in the Blacksand Coast: about 44,000 die. About 55,000 people leave for the Gold Mouths
+- **year 295,868 of the people** ⚔️ War: Chief Harlu of the state centred on the Pilgrim river takes the White Shore, ending the state there. About 399,000 die
+- **year 295,869 of the people** 🥀 Famine in the Anvils: about 65,000 die. About 72,000 people leave for the Steamfields
+- **year 295,869 of the people** ✊ The White Shore breaks away from the state centred on the Pilgrim river
+- **year 295,869 of the people** ⚔️ War: Chief Kaba of the state centred on the Steamfields takes the Anvils, ending the state there. About 264,000 die
+- **year 295,870 of the people** 🥀 Famine in the First Cities: about 54,000 die. About 81,000 people leave for the Greenmarsh
+- **year 295,870 of the people** 🥀 Famine in the Three Valleys: about 60,000 die. About 58,000 people leave for the Greenmarsh
+- **year 295,870 of the people** ✊ The Anvils breaks away from the state centred on the Steamfields
+- **year 295,872 of the people** 🥀 Famine in the Firsthills: about 112,000 die. About 95,000 people leave for the Paddy Coast
+- **year 295,872 of the people** 🥀 Famine in the Steamfields: about 94,000 die. About 124,000 people leave for the Wallow Plains
+- **year 295,872 of the people** ⚔️ War: Queen Rishe of the kingdom centred on the Gold Mouths takes the Steamfields, ending the state there. About 299,000 die
+- **year 295,873 of the people** ✊ The Burning Sands breaks away from the state centred on the Sunplains
+- **year 295,873 of the people** ✊ The Steamfields breaks away from the kingdom centred on the Gold Mouths
 - **year 295,874 of the people** 🐋 Fishers off the Deadland ruins see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 295,874 of the people** 🥀 Famine in the First Cities: about 94,000 die. About 126,000 people leave for the Firsthills
-- **year 295,874 of the people** 🥀 Famine in the Pilgrim river: about 49,000 die. About 142,000 people leave for the Sunplains
-- **year 295,884 of the people** ⚔️ War: Queen Rishe of the kingdom centred on the Gold Mouths takes the Crystal Deeps, ending the state there. About 234,000 die
-- **year 295,888 of the people** ⚔️ War: Queen Risa of the kingdom centred on the Heartland towns takes the Windmoors, ending the state there. About 107,000 die
-- **year 295,890 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 595,000 die
+- **year 295,874 of the people** 🥀 Famine in the Long Pines: about 104,000 die. About 82,000 people leave for the Sunplains
+- **year 295,883 of the people** ⚔️ War: Chief Vetu of the state centred on the Steamfields takes the Gravelwaste, ending the state there. About 122,000 die
+- **year 295,884 of the people** ⚔️ War: Chief Luos of the state centred on the Sunplains takes the Long Pines, ending the state there. About 230,000 die
+- **year 295,886 of the people** ✊ The Gravelwaste breaks away from the state centred on the Steamfields
 - **year 295,890 of the people** 🌟 For some weeks a light with no source hangs over the Firsthills: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 295,890 of the people** ✊ The Windmoors breaks away from the state centred on the Heartland towns
-- **year 295,894 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 154,000 die
-- **year 295,922 of the people** 🌊 A titan surfaces off the Pilgrim river and the sea comes in over the coast: about 42,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,930 of the people** 🌊 A titan surfaces off the Mistwood and the sea comes in over the coast: about 12,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,934 of the people** 🥀 Famine in the Steamfields: about 141,000 die. About 271,000 people leave for the Crystal Deeps
-- **year 295,934 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.5 million die
-- **year 295,934 of the people** ⚔️ War: Queen Anve of the kingdom centred on the Gold Mouths takes the Steamfields, ending the state there. About 393,000 die
-- **year 295,935 of the people** ✊ The Steamfields breaks away from the kingdom centred on the Gold Mouths
+- **year 295,894 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 149,000 die
+- **year 295,909 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the Barrens, ending the state there. About 236,000 die
+- **year 295,913 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the Burning Sands, ending the state there. About 137,000 die
+- **year 295,921 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the White Pans, ending the state there. About 200,000 die
+- **year 295,922 of the people** 🌊 A titan surfaces off the Pilgrim river and the sea comes in over the coast: about 39,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,930 of the people** 🌊 A titan surfaces off the Mistwood and the sea comes in over the coast: about 11,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 295,930 of the people** 🥀 Famine in the Heartland towns: about 88,000 die. About 80,000 people leave for the Barrens
+- **year 295,930 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 489,000 die
+- **year 295,931 of the people** ⚔️ War: King Imra of the kingdom centred on the Gold Mouths takes the Anvils, ending the state there. About 181,000 die
+- **year 295,934 of the people** 🥀 Famine in the Steamfields: about 133,000 die. About 255,000 people leave for the Crystal Deeps
+- **year 295,934 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.4 million die
+- **year 295,935 of the people** ⚔️ War: King Harye of the kingdom centred on the Sunplains takes the Sunwall, ending the state there. About 247,000 die
+- **year 295,935 of the people** ⚔️ War: King Imra of the kingdom centred on the Gold Mouths takes the Steamfields, ending the state there. About 748,000 die
 - **year 295,939 of the people** 🧟 In the Mother river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 295,943 of the people** ⚔️ War: Emperor Harye of the empire centred on the Sunplains takes the White Shore, ending the state there. About 144,000 die
+- **year 295,943 of the people** ☠️ Disease follows war in the White Shore and spreads to its neighbours: about 460,000 die
 - **year 295,947 of the people** 🌊 A titan surfaces off the Springring and the sea comes in over the coast: about 2,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 295,969 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 247,000 die
-- **year 295,971 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 437,000 die
+- **year 295,947 of the people** ⚔️ War: Queen Basa of the kingdom centred on the Gold Mouths takes the Gravelwaste, ending the state there. About 226,000 die
+- **year 295,952 of the people** ⚔️ War: Emperor Harye of the empire centred on the Sunplains takes the Pilgrim river, ending the state there. About 628,000 die
+- **year 295,960 of the people** 👑 Emperor Harye of the empire centred on the Sunplains dies at 64, after 30 years. Emperor Doros succeeds: nerve 9; much ambition, little honour; war 6, rule 5, craft 3, mana 1
+- **year 295,968 of the people** ⚔️ War: Queen Basa of the kingdom centred on the Gold Mouths takes the Mistwood, ending the state there. About 211,000 die
+- **year 295,969 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 238,000 die
+- **year 295,970 of the people** 🥀 Famine in the Mistwood: about 63,000 die. About 55,000 people leave for the Gravelwaste
+- **year 295,970 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 1.2 million die
+- **year 295,971 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 413,000 die
+- **year 295,972 of the people** 🌀 Emperor Doros of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 295,984 of the people** 🌀 Emperor Doros of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 295,985 of the people** 👑 Emperor Doros of the empire centred on the Sunplains dies at 71, after 25 years. Emperor Koan succeeds: nerve 8; much ambition, little honour, little stubborn; war 4, rule 6, craft 2
 - **year 295,986 of the people** 🌫️ A thin spot opens in the Hearth and the Bellows, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
-- **year 295,996 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 958,000 die
-- **year 295,996 of the people** 🥀 Famine in the Long Pines: about 79,000 die. About 48,000 people leave for the Sunwall
-- **year 295,996 of the people** 🥀 Famine in the White Shore: about 64,000 die. About 134,000 people leave for the Sunwall
-- **year 295,996 of the people** ⚔️ War: Chief Doran of the state centred on the Sunplains takes the Burning Sands, ending the state there. About 226,000 die
-- **year 295,996 of the people** ⚔️ War: Queen Harlu of the kingdom centred on the Pilgrim river takes the Sunwall, ending the state there. About 559,000 die
-- **year 295,998 of the people** 🥀 Famine in the Sunwall: about 116,000 die. About 153,000 people leave for the Long Pines
-- **year 295,998 of the people** ✊ The Sunwall breaks away from the state centred on the Pilgrim river
-- **year 296,000 of the people** 🌊 A titan surfaces off the Sunwall and the sea comes in over the coast: about 11,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,000 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 960,000 die
-- **year 296,002 of the people** 🥀 Famine in the Wallow Plains: about 115,000 die. About 149,000 people leave for the Crystal Deeps
-- **year 296,002 of the people** ⚔️ War: Chief Yeshe of the state centred on the Steamfields takes the Mistwood, ending the state there. About 324,000 die
-- **year 296,003 of the people** 🥀 Famine in the Mistwood: about 120,000 die. About 126,000 people leave for the Steamfields
-- **year 296,003 of the people** ✊ The Mistwood breaks away from the state centred on the Steamfields
-- **year 296,007 of the people** ⚔️ War: King Koten of the kingdom centred on the Gold Mouths takes the Steamfields, ending the state there. About 552,000 die
-- **year 296,009 of the people** 🥀 Famine in the Heartland towns: about 82,000 die. About 66,000 people leave for the Barrens
-- **year 296,009 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 478,000 die
-- **year 296,010 of the people** 🥀 Famine in the Bread Plain: about 43,000 die. About 44,000 people leave for the White Crowns
-- **year 296,010 of the people** 🥀 Famine in the Steamfields: about 257,000 die. About 234,000 people leave for the Anvils
-- **year 296,010 of the people** ✊ The Steamfields breaks away from the kingdom centred on the Gold Mouths
-- **year 296,018 of the people** 🥀 Famine in the Long Pines: about 39,000 die. About 46,000 people leave for the White Shore
-- **year 296,022 of the people** ⚔️ War: Queen Satu of the kingdom centred on the Sunplains takes the Long Pines, ending the state there. About 350,000 die
-- **year 296,024 of the people** 🥀 Famine in the First Cities: about 135,000 die. About 154,000 people leave for the Greenmarsh
-- **year 296,024 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 759,000 die
-- **year 296,025 of the people** 🥀 Famine in the Long Pines: about 137,000 die. About 143,000 people leave for the Ice Edge
-- **year 296,025 of the people** ✊ The Long Pines breaks away from the state centred on the Sunplains
+- **year 296,000 of the people** 🌊 A titan surfaces off the Sunwall and the sea comes in over the coast: about 10,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 296,007 of the people** 👑 Emperor Koan of the empire centred on the Sunplains dies at 46, after 22 years. Emperor Mohar succeeds: nerve 8; much ambition, little honour; war 4, rule 5, craft 3
+- **year 296,010 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 381,000 die
+- **year 296,018 of the people** 🥀 Famine in the Long Pines: about 44,000 die. About 51,000 people leave for the White Shore
+- **year 296,018 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 739,000 die
+- **year 296,024 of the people** 🥀 Famine in the First Cities: about 129,000 die. About 147,000 people leave for the Greenmarsh
+- **year 296,024 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 716,000 die
 - **year 296,039 of the people** 🐋 Fishers off the oldest glades see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,050 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 543,000 die
+- **year 296,050 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 521,000 die
 - **year 296,051 of the people** 🌟 For some weeks a light with no source hangs over the Blacksand Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,054 of the people** ⚔️ War: King Kani of the kingdom centred on the Heartland towns takes the Windmoors, ending the state there. About 216,000 die
-- **year 296,056 of the people** ✊ The Windmoors breaks away from the state centred on the Heartland towns
-- **year 296,065 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 223,000 die
+- **year 296,057 of the people** 👑 Emperor Mohar of the empire centred on the Sunplains dies at 75, after 50 years. Empress Rael succeeds: nerve 9; much ambition, little mercy; war 5, rule 3, craft 2, mana 1
+- **year 296,065 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 214,000 die
+- **year 296,069 of the people** 🌀 Empress Rael of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 296,071 of the people** 🧟 In the Anvils some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 296,072 of the people** ⚔️ War: King Saba of the kingdom centred on the First Cities takes the Round Lakes, ending the state there. About 211,000 die
-- **year 296,072 of the people** ☠️ Disease follows war in the Round Lakes and spreads to its neighbours: about 711,000 die
-- **year 296,079 of the people** ⚔️ War: King Saba of the kingdom centred on the First Cities takes the Greenmarsh, ending the state there. About 170,000 die
-- **year 296,115 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 485,000 die
-- **year 296,115 of the people** 🥀 Famine in the Heartland towns: about 153,000 die. About 144,000 people leave for the Barrens
-- **year 296,128 of the people** 🥀 Famine in the Long Pines: about 75,000 die. About 76,000 people leave for the White Shore
-- **year 296,128 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 723,000 die
-- **year 296,128 of the people** ⚔️ War: Queen Luos of the kingdom centred on the Sunplains takes the Long Pines, ending the state there. About 221,000 die
-- **year 296,132 of the people** 🥀 Famine in the Long Pines: about 39,000 die. About 74,000 people leave for the Barrens
-- **year 296,134 of the people** ⚔️ War: King Harye of the kingdom centred on the Sunplains takes the White Shore, ending the state there. About 402,000 die
-- **year 296,135 of the people** 🥀 Famine in the White Shore: about 83,000 die. About 101,000 people leave for the White Pans
-- **year 296,139 of the people** ⚔️ War: Queen Shehar of the kingdom centred on the First Cities takes the Paddy Coast, ending the state there. About 406,000 die
-- **year 296,139 of the people** ☠️ Disease follows war in the Paddy Coast and spreads to its neighbours: about 759,000 die
-- **year 296,141 of the people** ⚔️ War: Chief Katen of the state centred on the Steamfields takes the Mistwood, ending the state there. About 457,000 die
-- **year 296,141 of the people** ☠️ Disease follows war in the Mistwood and spreads to its neighbours: about 773,000 die
-- **year 296,143 of the people** 🥀 Famine in the Mistwood: about 104,000 die. About 138,000 people leave for the Blacksand Coast
-- **year 296,144 of the people** ⚔️ War: King Harye of the kingdom centred on the Sunplains takes the White Pans, ending the state there. About 220,000 die
-- **year 296,148 of the people** 🥀 Famine in the White Pans: about 74,000 die. About 119,000 people leave for the Sunplains
-- **year 296,152 of the people** ⚔️ War: King Harye of the kingdom centred on the Sunplains takes the Sunwall, ending the state there. About 213,000 die
-- **year 296,167 of the people** ⚔️ War: King Harye of the kingdom centred on the Sunplains takes the Barrens from the state centred on the Heartland towns. About 143,000 die
-- **year 296,167 of the people** ☠️ Disease follows war in the Barrens and spreads to its neighbours: about 801,000 die
+- **year 296,074 of the people** 👑 Empress Rael of the empire centred on the Sunplains dies at 58, after 17 years. Empress Motu succeeds: nerve 10; much ambition, little mercy, much honour; war 1, rule 3, craft 3, mana 1
+- **year 296,086 of the people** 🌀 Empress Motu of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,091 of the people** 👑 Empress Motu of the empire centred on the Sunplains dies at 55, after 17 years. Empress Tushe succeeds: nerve 8; little mercy; war 6, rule 2, craft 2, mana 1
+- **year 296,103 of the people** 🌀 Empress Tushe of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,106 of the people** 👑 Empress Tushe of the empire centred on the Sunplains dies at 53, after 15 years. Empress Tenko succeeds: nerve 6; little mercy, much honour, little stubborn; war 2, rule 4, craft 4
+- **year 296,106 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,107 of the people** ⚔️ War: Empress Sador of the empire centred on the Gold Mouths takes the Hearth and the Bellows, ending the state there. About 521,000 die
+- **year 296,107 of the people** ☠️ Disease follows war in the Hearth and the Bellows and spreads to its neighbours: about 1.0 million die
+- **year 296,108 of the people** 🥀 Famine in the Hearth and the Bellows: about 90,000 die. About 117,000 people leave for the Steamfields
+- **year 296,108 of the people** ✊ The Hearth and the Bellows breaks away from the kingdom centred on the Gold Mouths
+- **year 296,111 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 358,000 die
+- **year 296,113 of the people** 🥀 Famine in the Heartland towns: about 74,000 die. About 62,000 people leave for the Barrens
+- **year 296,116 of the people** 👑 Empress Tenko of the empire centred on the Sunplains dies at 42, after 10 years. Empress Moye succeeds: nerve 6; little mercy, much honour, little stubborn; war 5, rule 1, craft 3, mana 1
+- **year 296,116 of the people** 🎭 Empress Moye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,128 of the people** 🥀 Famine in the Long Pines: about 79,000 die. About 80,000 people leave for the White Shore
+- **year 296,128 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 693,000 die
+- **year 296,138 of the people** 👑 Empress Moye of the empire centred on the Sunplains dies at 44, after 22 years. Emperor Mosa succeeds: nerve 7; little ambition; war 1, rule 5, craft 2
+- **year 296,138 of the people** 🎭 Emperor Mosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,140 of the people** ⚔️ War: Chief Tenka of the state centred on the Firsthills takes the Greenmarsh, ending the state there. About 251,000 die
+- **year 296,140 of the people** ☠️ Disease follows war in the Greenmarsh and spreads to its neighbours: about 864,000 die
+- **year 296,153 of the people** ⚔️ War: King Tenka of the kingdom centred on the Firsthills takes the Round Lakes, ending the state there. About 154,000 die
+- **year 296,156 of the people** 👑 Emperor Mosa of the empire centred on the Sunplains dies at 49, after 18 years. Emperor Baye succeeds: nerve 7; little ambition, little mercy, little stubborn; war 3, rule 5, craft 3, mana 1
+- **year 296,156 of the people** 🎭 Emperor Baye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 296,172 of the people** 🌫️ A thin spot opens in the Blacksand Coast, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 87% of normal
-- **year 296,174 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 519,000 die
-- **year 296,175 of the people** 🤝 The state centred on the Wallow Plains and the state centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 296,186 of the people** 🥀 Famine in the Heartland towns: about 44,000 die. About 92,000 people leave for the Mother river
-- **year 296,187 of the people** 🥀 Famine in the First Cities: about 307,000 die. About 227,000 people leave for the Greenmarsh
-- **year 296,187 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.1 million die
-- **year 296,187 of the people** 🥀 Famine in the Three Valleys: about 49,000 die. About 94,000 people leave for the Greenmarsh
+- **year 296,173 of the people** ⚔️ War: Queen Baye of the kingdom centred on the Firsthills takes the Paddy Coast, ending the state there. About 155,000 die
+- **year 296,173 of the people** ☠️ Disease follows war in the Paddy Coast and spreads to its neighbours: about 509,000 die
+- **year 296,179 of the people** 🥀 Famine in the White Shore: about 105,000 die. About 90,000 people leave for the Sunwall
+- **year 296,179 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.0 million die
+- **year 296,184 of the people** 🥀 Famine in the Heartland towns: about 53,000 die. About 91,000 people leave for the Barrens
+- **year 296,184 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 450,000 die
+- **year 296,188 of the people** 🥀 Famine in the Heartland towns: about 40,000 die. About 68,000 people leave for the White Crowns
+- **year 296,190 of the people** 👑 Emperor Baye of the empire centred on the Sunplains dies at 70, after 34 years. Emperor Elni succeeds: nerve 7; little ambition, little caution, little mercy, little stubborn; war 2, rule 2, craft 2
+- **year 296,190 of the people** 🎭 Emperor Elni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,195 of the people** ⚔️ War: Chief Imsa of the state centred on the Mother river takes the Windmoors, ending the state there. About 183,000 die
 - **year 296,201 of the people** 🌟 For some weeks a light with no source hangs over the Long Pines: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 296,202 of the people** 👑 Emperor Elni of the empire centred on the Sunplains dies at 41, after 12 years. Emperor Lumo succeeds: nerve 9; little ambition, little caution; war 1, rule 3, craft 2
 - **year 296,216 of the people** 🐋 Fishers off the White Shore see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,226 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 296,258 of the people** 🌊 A titan surfaces off the Anvils and the sea comes in over the coast: about 10,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,258 of the people** 🥀 Famine in the Steamfields: about 223,000 die. About 140,000 people leave for the Gravelwaste
-- **year 296,258 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.4 million die
-- **year 296,261 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 394,000 die
-- **year 296,264 of the people** 📜 Within a few centuries, in separate lands, teachers arise whose words will be remembered for thousands of years
-- **year 296,273 of the people** ⚔️ War: King Nira of the kingdom centred on the First Cities takes the Three Valleys, ending the state there. About 311,000 die
-- **year 296,273 of the people** ☠️ Disease follows war in the Three Valleys and spreads to its neighbours: about 812,000 die
-- **year 296,279 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 219,000 die
-- **year 296,280 of the people** ⚔️ War: Emperor Nira of the empire centred on the First Cities takes the Bellcliffs, ending the state there. About 250,000 die
-- **year 296,285 of the people** 👑 Emperor Nira of the empire centred on the First Cities dies at 62, after 30 years. Emperor Koim succeeds: nerve 10; little mercy, little stubborn; war 4, rule 3, craft 1
-- **year 296,290 of the people** 🥀 Famine in the Steamfields: about 171,000 die. About 153,000 people leave for the Gravelwaste
-- **year 296,290 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.8 million die
-- **year 296,304 of the people** 🥀 Famine in the Bread Plain: about 56,000 die. About 118,000 people leave for the Heartland towns
-- **year 296,304 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 539,000 die
-- **year 296,313 of the people** 🥀 Famine in the White Shore: about 157,000 die. About 116,000 people leave for the Long Pines
-- **year 296,313 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.4 million die
-- **year 296,318 of the people** 👑 Emperor Koim of the empire centred on the First Cities dies at 56, after 33 years. Empress Bamo succeeds: nerve 7; much ambition, little caution, little stubborn; war 4, rule 6, craft 5, mana 2
-- **year 296,318 of the people** 🎭 Empress Bamo of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,326 of the people** 🥀 Famine in the Long Pines: about 54,000 die. About 57,000 people leave for the Pilgrim river
-- **year 296,330 of the people** 🤝 The state centred on the Steamfields and the kingdom centred on the Wallow Plains ally against the kingdom centred on the Gold Mouths
-- **year 296,339 of the people** 🥀 Famine in the Heartland towns: about 105,000 die. About 95,000 people leave for the Windmoors
-- **year 296,339 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 615,000 die
+- **year 296,216 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 549,000 die
+- **year 296,219 of the people** 🧟 In the Heartland towns some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 296,233 of the people** 👑 Emperor Lumo of the empire centred on the Sunplains dies at 61, after 31 years. Empress Moim succeeds: nerve 8; much ambition, little caution; war 5, rule 2, craft 1
+- **year 296,258 of the people** 🌊 A titan surfaces off the Anvils and the sea comes in over the coast: about 9,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 296,258 of the people** 🥀 Famine in the Steamfields: about 221,000 die. About 139,000 people leave for the Gravelwaste
+- **year 296,258 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.3 million die
+- **year 296,266 of the people** 👑 Empress Moim of the empire centred on the Sunplains dies at 61, after 33 years. Emperor Veim succeeds: nerve 7; much ambition, little caution, little mercy; war 0, rule 3, craft 2
+- **year 296,266 of the people** 🎭 Emperor Veim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,279 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 210,000 die
+- **year 296,290 of the people** 🥀 Famine in the Steamfields: about 164,000 die. About 146,000 people leave for the Gravelwaste
+- **year 296,290 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.7 million die
+- **year 296,295 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 666,000 die
+- **year 296,306 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 701,000 die
+- **year 296,310 of the people** 👑 Emperor Veim of the empire centred on the Sunplains dies at 74, after 44 years. Empress Tenten succeeds: nerve 9; much ambition; war 3, rule 2, craft 3
+- **year 296,313 of the people** 🥀 Famine in the White Shore: about 124,000 die. About 92,000 people leave for the Long Pines
+- **year 296,313 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.3 million die
+- **year 296,330 of the people** 👑 Empress Tenten of the empire centred on the Sunplains dies at 51, after 20 years. Empress Osmo succeeds: nerve 9; little caution, much honour, little stubborn; war 3, rule 3, craft 4
 - **year 296,345 of the people** 🌫️ A thin spot opens in the Long Pines, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 73% of normal
+- **year 296,347 of the people** 📜 Within a few centuries, in separate lands, teachers arise whose words will be remembered for thousands of years
 - **year 296,349 of the people** 🐋 Fishers off the Round Lakes see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 296,349 of the people** 👑 Empress Osmo of the empire centred on the Sunplains dies at 47, after 19 years. Empress Sheve succeeds: nerve 7; little caution, little mercy, little stubborn; war 1, rule 3, craft 3
+- **year 296,349 of the people** 🎭 Empress Sheve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 296,352 of the people** 🌟 For some weeks a light with no source hangs over the White Shore: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,359 of the people** 👑 Empress Bamo of the empire centred on the First Cities dies at 65, after 41 years. Emperor Kohar succeeds: nerve 9; an even temper; war 0, rule 4, craft 3, mana 2
-- **year 296,362 of the people** 🥀 Famine in the First Cities: about 197,000 die. About 286,000 people leave for the Greenmarsh
-- **year 296,362 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.0 million die
-- **year 296,370 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 298,000 die
-- **year 296,391 of the people** 👑 Emperor Kohar of the empire centred on the First Cities dies at 52, after 32 years. Emperor Katen succeeds: nerve 6; an even temper; war 4, rule 5, craft 6, mana 2
-- **year 296,391 of the people** 🎭 Emperor Katen of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,396 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.2 million die
-- **year 296,397 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 453,000 die
-- **year 296,397 of the people** ⚔️ War: Chief Yeshe of the state centred on the Heartland towns takes the open plains, ending the state there. About 253,000 die
-- **year 296,399 of the people** 🥀 Famine in the Bread Plain: about 112,000 die. About 177,000 people leave for Scarwall
-- **year 296,400 of the people** 🧟 In the Heartland towns some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 296,422 of the people** 🥀 Famine in the Long Pines: about 38,000 die. About 85,000 people leave for the Pilgrim river
-- **year 296,422 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 828,000 die
-- **year 296,423 of the people** ⚔️ War: Emperor Mosa of the empire centred on the Sunplains takes the Pilgrim river from the state centred on the Ice Edge. About 824,000 die
-- **year 296,425 of the people** 🥀 Famine in the Pilgrim river: about 113,000 die. About 206,000 people leave for the Burning Sands
-- **year 296,425 of the people** 🎭 Emperor Mosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 296,427 of the people** 👑 Emperor Katen of the empire centred on the First Cities dies at 70, after 36 years. Empress Ludor succeeds: nerve 6; little caution, much honour; war 1, rule 3, craft 3, mana 2
-- **year 296,427 of the people** 🎭 Empress Ludor of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 296,428 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.2 million die
-- **year 296,441 of the people** 👑 Emperor Mosa of the empire centred on the Sunplains dies at 49, after 18 years. Emperor Baye succeeds: nerve 7; little ambition, little mercy, little stubborn; war 4, rule 5, craft 3, mana 1
-- **year 296,441 of the people** 🎭 Emperor Baye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,446 of the people** 👑 Empress Ludor of the empire centred on the First Cities dies at 48, after 19 years. Emperor Tenshe succeeds: nerve 7; little caution, much honour; war 2, rule 3, craft 5
-- **year 296,446 of the people** 🎭 Emperor Tenshe of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,458 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.1 million die
-- **year 296,463 of the people** 👑 Emperor Tenshe of the empire centred on the First Cities dies at 49, after 17 years. Empress Harmo succeeds: nerve 9; much honour; war 3, rule 1, craft 4, mana 2
-- **year 296,482 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 675,000 die
-- **year 296,482 of the people** ⚔️ War: King Veshe of the kingdom centred on the Heartland towns takes the White Crowns, ending the state there. About 212,000 die
-- **year 296,485 of the people** 👑 Emperor Baye of the empire centred on the Sunplains dies at 68, after 44 years. Emperor Elni succeeds: nerve 7; little ambition, little caution, little mercy, little stubborn; war 3, rule 2, craft 2
-- **year 296,485 of the people** 🎭 Emperor Elni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,485 of the people** ⚔️ War: Empress Harmo of the empire centred on the First Cities takes the Firsthills, ending the state there. About 561,000 die
-- **year 296,485 of the people** ☠️ Disease follows war in the Firsthills and spreads to its neighbours: about 908,000 die
-- **year 296,487 of the people** 🤝 The state centred on the Wallow Plains and the state centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 296,493 of the people** 👑 Empress Harmo of the empire centred on the First Cities dies at 52, after 30 years. Empress Imye succeeds: nerve 9; much ambition, little mercy, much honour; war 2, rule 4, craft 3, mana 2
-- **year 296,497 of the people** 🥀 Famine in the Heartland towns: about 108,000 die. About 160,000 people leave for the Barrens
-- **year 296,497 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 217,000 die
-- **year 296,497 of the people** 👑 Emperor Elni of the empire centred on the Sunplains dies at 41, after 12 years. Emperor Lumo succeeds: nerve 9; little caution; war 1, rule 3, craft 2
+- **year 296,362 of the people** 🥀 Famine in the First Cities: about 206,000 die. About 298,000 people leave for the Greenmarsh
+- **year 296,362 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 986,000 die
+- **year 296,366 of the people** 👑 Empress Sheve of the empire centred on the Sunplains dies at 46, after 17 years. Emperor Yeka succeeds: nerve 7; little caution; war 5, rule 4, craft 2, mana 1
+- **year 296,366 of the people** 🎭 Emperor Yeka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,370 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 286,000 die
+- **year 296,371 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 725,000 die
+- **year 296,395 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 63, after 29 years. Emperor Elra succeeds: nerve 5; little caution; war 2, rule 4, craft 6
+- **year 296,395 of the people** 🎭 Emperor Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,396 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.1 million die
+- **year 296,399 of the people** 🥀 Famine in the Bread Plain: about 95,000 die. About 150,000 people leave for Scarwall
+- **year 296,408 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 609,000 die
+- **year 296,422 of the people** 🥀 Famine in the Long Pines: about 37,000 die. About 83,000 people leave for the Pilgrim river
+- **year 296,422 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 790,000 die
+- **year 296,425 of the people** 👑 Emperor Elra of the empire centred on the Sunplains dies at 58, after 30 years. Emperor Tenri succeeds: nerve 7; an even temper; war 3, rule 4, craft 2, mana 1
+- **year 296,425 of the people** 🎭 Emperor Tenri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,428 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.1 million die
+- **year 296,436 of the people** 🧟 In the Wallow Plains some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 296,446 of the people** 👑 Emperor Tenri of the empire centred on the Sunplains dies at 49, after 21 years. Emperor Dorra succeeds: nerve 9; little caution, little honour; war 3, rule 4, craft 3, mana 1
+- **year 296,458 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.0 million die
+- **year 296,458 of the people** 🌀 Emperor Dorra of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,467 of the people** 👑 Emperor Dorra of the empire centred on the Sunplains dies at 72, after 21 years. Empress Tenra succeeds: nerve 8; much ambition, little honour; war 1, rule 3, craft 3
+- **year 296,482 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 630,000 die
+- **year 296,482 of the people** ⚔️ War: King Bari of the kingdom centred on the Mother river takes the White Crowns, ending the state there. About 236,000 die
+- **year 296,483 of the people** 👑 Empress Tenra of the empire centred on the Sunplains dies at 40, after 16 years. Emperor Imko succeeds: nerve 9; much ambition, little honour; war 3, rule 4, craft 5, mana 1
+- **year 296,495 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 58, after 12 years. Empress Yeshe succeeds: nerve 9; an even temper; war 0, rule 4, craft 3
+- **year 296,497 of the people** 🥀 Famine in the Heartland towns: about 98,000 die. About 145,000 people leave for the Barrens
+- **year 296,497 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 209,000 die
 - **year 296,500 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 64% of normal
 - **year 296,508 of the people** 🐋 A ship out of the Barrens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
 - **year 296,509 of the people** 🌟 For some weeks a light with no source hangs over the First Cities: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,510 of the people** 🏯 The Emberlands are united under one ruler
-- **year 296,514 of the people** ☠️ Disease follows famine and flight in the Barrens and spreads to its neighbours: about 1.1 million die
-- **year 296,523 of the people** 👑 Empress Imye of the empire centred on the First Cities dies at 62, after 30 years. Emperor Osshe succeeds: nerve 9; much ambition, little mercy, much honour; war 2, rule 4, craft 4
-- **year 296,529 of the people** 👑 Emperor Lumo of the empire centred on the Sunplains dies at 62, after 32 years. Empress Moim succeeds: nerve 8; much ambition, little caution; war 5, rule 2, craft 1
+- **year 296,514 of the people** ☠️ Disease follows famine and flight in the Barrens and spreads to its neighbours: about 1.0 million die
+- **year 296,517 of the people** ⚔️ War: King Koka of the kingdom centred on the Firsthills takes the Bellcliffs, ending the state there. About 323,000 die
+- **year 296,519 of the people** 🎭 Empress Yeshe of the empire centred on the Sunplains chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 296,529 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 942,000 die
+- **year 296,529 of the people** ⚔️ War: King Koka of the kingdom centred on the Firsthills takes the First Cities, ending the state there. About 760,000 die
+- **year 296,532 of the people** 🥀 Famine in the First Cities: about 126,000 die. About 168,000 people leave for the Round Lakes
+- **year 296,532 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.1 million die
 - **year 296,534 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.3 million die
-- **year 296,534 of the people** 🥀 Famine in the Hearth and the Bellows: about 64,000 die. About 130,000 people leave for the Gravelwaste
-- **year 296,534 of the people** 🥀 Famine in the Mistwood: about 81,000 die. About 71,000 people leave for the Gravelwaste
-- **year 296,534 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 204,000 die
-- **year 296,539 of the people** 🧟 In the Hearth and the Bellows some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 296,556 of the people** 👑 Emperor Osshe of the empire centred on the First Cities dies at 54, after 33 years. Emperor Rari succeeds: nerve 8; little caution, little mercy; war 4, rule 2, craft 1
-- **year 296,562 of the people** 👑 Empress Moim of the empire centred on the Sunplains dies at 61, after 33 years. Emperor Veim succeeds: nerve 7; much ambition, little caution, little mercy; war 0, rule 3, craft 2
-- **year 296,562 of the people** 🎭 Emperor Veim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,564 of the people** ⚔️ War: Queen Imve of the kingdom centred on the Heartland towns takes the Windmoors, ending the state there. About 197,000 die
-- **year 296,564 of the people** ☠️ Disease follows war in the Windmoors and spreads to its neighbours: about 665,000 die
-- **year 296,565 of the people** ✊ The Windmoors breaks away from the kingdom centred on the Heartland towns
-- **year 296,572 of the people** 🥀 Famine in the Long Pines: about 156,000 die. About 313,000 people leave for the Ice Edge
+- **year 296,534 of the people** 🥀 Famine in the Hearth and the Bellows: about 60,000 die. About 122,000 people leave for the Gravelwaste
+- **year 296,534 of the people** 🥀 Famine in the Mistwood: about 77,000 die. About 67,000 people leave for the Gravelwaste
+- **year 296,534 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 197,000 die
+- **year 296,537 of the people** 👑 Empress Yeshe of the empire centred on the Sunplains dies at 72, after 42 years. Emperor Doran succeeds: nerve 10; much ambition; war 2, rule 5, craft 3, mana 1
+- **year 296,539 of the people** ⚔️ War: Emperor Koka of the empire centred on the Firsthills takes the Three Valleys from the state centred on the Shell Isles. About 202,000 die
+- **year 296,540 of the people** ⚔️ War: Empress Ralu of the empire centred on the Gold Mouths takes the Hearth and the Bellows, ending the state there. About 397,000 die
+- **year 296,544 of the people** 🥀 Famine in the Hearth and the Bellows: about 342,000 die. About 368,000 people leave for the Bone Plain
+- **year 296,544 of the people** ✊ The Hearth and the Bellows breaks away from the kingdom centred on the Gold Mouths
+- **year 296,546 of the people** 👑 Emperor Koka of the empire centred on the Firsthills dies at 63, after 35 years. Empress Tendor succeeds: nerve 7; much ambition; war 5, rule 5, craft 0
+- **year 296,546 of the people** 🎭 Empress Tendor of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,549 of the people** 🌀 Emperor Doran of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,560 of the people** 👑 Emperor Doran of the empire centred on the Sunplains dies at 67, after 23 years. Empress Imve succeeds: nerve 9; an even temper; war 2, rule 2, craft 4
+- **year 296,567 of the people** 🥀 Famine in the Bread Plain: about 23,000 die. About 65,000 people leave for the White Crowns
+- **year 296,567 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 662,000 die
+- **year 296,567 of the people** 🥀 Famine in the Heartland towns: about 125,000 die. About 95,000 people leave for the Green Hills
+- **year 296,567 of the people** ⚔️ War: Queen Lulu of the kingdom centred on the Mother river takes the open plains, ending the state there. About 190,000 die
+- **year 296,572 of the people** 🥀 Famine in the Long Pines: about 149,000 die. About 299,000 people leave for the Ice Edge
 - **year 296,572 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.2 million die
-- **year 296,575 of the people** 🥀 Famine in the Pilgrim river: about 236,000 die. About 374,000 people leave for the Long Pines
-- **year 296,575 of the people** 🥀 Famine in the White Shore: about 130,000 die. About 168,000 people leave for the Sunwall
-- **year 296,579 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.3 million die
-- **year 296,581 of the people** 👑 Emperor Kamo of the empire centred on the Black Throat dies at 52, after 24 years. Empress Yeos succeeds: nerve 9; much ambition, little stubborn; war 3, rule 2, craft 4, mana 2
-- **year 296,589 of the people** 👑 Emperor Rari of the empire centred on the First Cities dies at 61, after 33 years. Empress Koan succeeds: nerve 7; little caution, much mercy; war 3, rule 3, craft 3, mana 2
-- **year 296,589 of the people** 🎭 Empress Koan of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,599 of the people** 🥀 Famine in the Long Pines: about 68,000 die. About 72,000 people leave for the Pilgrim river
-- **year 296,606 of the people** 👑 Empress Koan of the empire centred on the First Cities dies at 51, after 17 years. Empress Luel succeeds: nerve 7; an even temper; war 1, rule 4, craft 5, mana 2
-- **year 296,606 of the people** 🎭 Empress Luel of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,607 of the people** 🥀 Famine in the Paddy Coast: about 79,000 die. About 133,000 people leave for the Greenmarsh
-- **year 296,607 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 944,000 die
-- **year 296,607 of the people** 👑 Emperor Veim of the empire centred on the Sunplains dies at 75, after 45 years. Empress Tenten succeeds: nerve 9; much ambition; war 2, rule 2, craft 3
-- **year 296,610 of the people** 🥀 Famine in the First Cities: about 445,000 die. About 369,000 people leave for the Firsthills
-- **year 296,610 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.7 million die
-- **year 296,613 of the people** 👑 Empress Yeos of the empire centred on the Black Throat dies at 61, after 32 years. Emperor Dordor succeeds: nerve 9; much ambition, little mercy, little stubborn; war 4, rule 5, craft 4, mana 2
-- **year 296,618 of the people** ⚔️ War: Queen Veten of the kingdom centred on the Heartland towns takes the Windmoors, ending the state there. About 113,000 die
-- **year 296,618 of the people** ☠️ Disease follows war in the Windmoors and spreads to its neighbours: about 608,000 die
-- **year 296,621 of the people** ✊ The Windmoors breaks away from the kingdom centred on the Heartland towns
-- **year 296,627 of the people** 👑 Empress Tenten of the empire centred on the Sunplains dies at 51, after 20 years. Empress Osmo succeeds: nerve 9; little caution, much honour, little stubborn; war 2, rule 3, craft 4
+- **year 296,575 of the people** 🥀 Famine in the Pilgrim river: about 234,000 die. About 371,000 people leave for the Long Pines
+- **year 296,575 of the people** 🥀 Famine in the White Shore: about 126,000 die. About 163,000 people leave for the Sunwall
+- **year 296,575 of the people** 🧟 In the Sunwall some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 296,575 of the people** 🎭 Empress Imve of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,579 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.2 million die
+- **year 296,584 of the people** 👑 Empress Tendor of the empire centred on the Firsthills dies at 63, after 38 years. Empress Kara succeeds: nerve 8; much ambition, little mercy; war 5, rule 3, craft 2
+- **year 296,598 of the people** 🏯 The Emberlands are united under one ruler
+- **year 296,598 of the people** ⚔️ War: King Katu of the kingdom centred on the Mother river takes Scarwall, ending the state there. About 131,000 die
+- **year 296,598 of the people** ☠️ Disease follows war in Scarwall and spreads to its neighbours: about 571,000 die
+- **year 296,599 of the people** 🥀 Famine in the Long Pines: about 75,000 die. About 79,000 people leave for the Pilgrim river
+- **year 296,602 of the people** 👑 Empress Imve of the empire centred on the Sunplains dies at 68, after 42 years. Emperor Veni succeeds: nerve 6; little mercy, much honour; war 2, rule 4, craft 4, mana 1
+- **year 296,602 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,610 of the people** 🥀 Famine in the First Cities: about 276,000 die. About 229,000 people leave for the Firsthills
+- **year 296,610 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.6 million die
+- **year 296,610 of the people** 🎭 Empress Kara of the empire centred on the Firsthills chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,615 of the people** 👑 Empress Kara of the empire centred on the Firsthills dies at 53, after 31 years. Emperor Yeba succeeds: nerve 8; much ambition, little mercy; war 2, rule 4, craft 6
+- **year 296,617 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 49, after 15 years. Emperor Saan succeeds: nerve 8; little mercy, little stubborn; war 1, rule 3, craft 2
 - **year 296,628 of the people** 🐋 Fishers off the Pilgrim river see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,629 of the people** 👑 Empress Luel of the empire centred on the First Cities dies at 54, after 23 years. Empress Koos succeeds: nerve 8; little caution, little stubborn; war 4, rule 3, craft 4, mana 2
-- **year 296,632 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 1.9 million die
-- **year 296,635 of the people** 👑 Emperor Dordor of the empire centred on the Black Throat dies at 56, after 22 years. Empress Rika succeeds: nerve 9; much ambition, little caution, little mercy, little honour, little stubborn; war 4, rule 3, craft 4, mana 2
-- **year 296,638 of the people** 🤝 The state centred on the Wallow Plains and the state centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 296,642 of the people** ⚔️ War: Queen Dorri of the kingdom centred on the Heartland towns takes Scarwall, ending the state there. About 332,000 die
-- **year 296,645 of the people** ✊ Scarwall breaks away from the kingdom centred on the Heartland towns
-- **year 296,646 of the people** 👑 Empress Osmo of the empire centred on the Sunplains dies at 47, after 19 years. Empress Sheve succeeds: nerve 7; little mercy, little stubborn; war 0, rule 3, craft 3
-- **year 296,646 of the people** 🎭 Empress Sheve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,651 of the people** 👑 Empress Koos of the empire centred on the First Cities dies at 49, after 22 years. Emperor Ossa succeeds: nerve 10; little caution; war 2, rule 3, craft 2, mana 2
+- **year 296,630 of the people** 👑 Emperor Yeba of the empire centred on the Firsthills dies at 48, after 15 years. Empress Sheshe succeeds: nerve 10; much ambition, little caution, much honour, much stubborn; war 4, rule 5, craft 2, mana 2
+- **year 296,632 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 1.8 million die
+- **year 296,642 of the people** 🌀 Empress Sheshe of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,642 of the people** ⚔️ War: Queen Kora of the kingdom centred on the Mother river takes the Bread Plain, ending the state there. About 353,000 die
+- **year 296,642 of the people** ☠️ Disease follows war in the Bread Plain and spreads to its neighbours: about 764,000 die
+- **year 296,644 of the people** 🥀 Famine in the Bread Plain: about 66,000 die. About 93,000 people leave for the Heartland towns
+- **year 296,650 of the people** 👑 Empress Sheshe of the empire centred on the Firsthills dies at 67, after 20 years. Empress Osten succeeds: nerve 7; little caution; war 1, rule 4, craft 4
+- **year 296,650 of the people** 🎭 Empress Osten of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,650 of the people** ⚔️ War: Queen Kora of the kingdom centred on the Mother river takes the Green Hills from the state centred on the Glassfield. About 185,000 die
+- **year 296,655 of the people** 👑 Emperor Saan of the empire centred on the Sunplains dies at 61, after 38 years. Emperor Nira succeeds: nerve 10; little caution, little mercy, little stubborn; war 0, rule 2, craft 2, mana 1
 - **year 296,663 of the people** 🌟 For some weeks a light with no source hangs over the Mother river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,663 of the people** 👑 Empress Sheve of the empire centred on the Sunplains dies at 46, after 17 years. Emperor Yeka succeeds: nerve 7; little caution; war 5, rule 4, craft 2, mana 1
-- **year 296,663 of the people** 🎭 Emperor Yeka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,669 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.7 million die
-- **year 296,669 of the people** 🥀 Famine in the Mistwood: about 75,000 die. About 95,000 people leave for the Wallow Plains
+- **year 296,667 of the people** 🌀 Emperor Nira of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,669 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.6 million die
+- **year 296,669 of the people** 🥀 Famine in the Mistwood: about 62,000 die. About 78,000 people leave for the Wallow Plains
+- **year 296,673 of the people** 👑 Emperor Nira of the empire centred on the Sunplains dies at 60, after 18 years. Empress Modor succeeds: nerve 8; little mercy, much honour, little stubborn; war 1, rule 4, craft 4
 - **year 296,676 of the people** 🌫️ A thin spot opens in the Bellcliffs, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 82% of normal
-- **year 296,679 of the people** 👑 Empress Rika of the empire centred on the Black Throat dies at 75, after 44 years. Empress Nilu succeeds: nerve 8; much ambition, little mercy, little stubborn; war 7, rule 5, craft 2
-- **year 296,679 of the people** ⚔️ War: King Harni of the kingdom centred on the Heartland towns takes the Windmoors, ending the state there. About 178,000 die
-- **year 296,679 of the people** ☠️ Disease follows war in the Windmoors and spreads to its neighbours: about 785,000 die
-- **year 296,681 of the people** 🏛️ One empire rules all the coasts of the Gold Sea. It and the empire of the Emberlands each hold about 60 million people
-- **year 296,685 of the people** 🥀 Famine in the First Cities: about 259,000 die. About 221,000 people leave for the Bellcliffs
+- **year 296,685 of the people** 🥀 Famine in the First Cities: about 434,000 die. About 370,000 people leave for the Bellcliffs
 - **year 296,685 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.5 million die
-- **year 296,685 of the people** 👑 Emperor Ossa of the empire centred on the First Cities dies at 65, after 34 years. Empress Momo succeeds: nerve 6; much ambition, much mercy, little stubborn; war 2, rule 2, craft 3, mana 2
-- **year 296,685 of the people** 🎭 Empress Momo of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 296,692 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 63, after 29 years. Emperor Elra succeeds: nerve 5; little caution; war 2, rule 4, craft 6
-- **year 296,692 of the people** 🎭 Emperor Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,691 of the people** 🥀 Famine in the Steamfields: about 141,000 die. About 117,000 people leave for the Blacksand Coast
+- **year 296,696 of the people** 👑 Empress Osten of the empire centred on the Firsthills dies at 67, after 46 years. Emperor Tuten succeeds: nerve 10; much ambition, much mercy; war 3, rule 6, craft 2
+- **year 296,699 of the people** 👑 Empress Modor of the empire centred on the Sunplains dies at 51, after 26 years. Emperor Ossa succeeds: nerve 6; little mercy; war 2, rule 6, craft 3
+- **year 296,699 of the people** 🎭 Emperor Ossa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 296,707 of the people** 🌊 A titan surfaces off the Deadland ruins and the sea comes in over the coast: about 1,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 296,708 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.8 million die
-- **year 296,710 of the people** 🥀 Famine in the Long Pines: about 126,000 die. About 111,000 people leave for the Burning Sands
-- **year 296,710 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.4 million die
-- **year 296,710 of the people** 👑 Empress Momo of the empire centred on the First Cities dies at 59, after 25 years. Emperor Koni succeeds: nerve 6; little caution, much mercy, little stubborn; war 4, rule 4, craft 2
-- **year 296,710 of the people** 🎭 Emperor Koni of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,711 of the people** 👑 Empress Nilu of the empire centred on the Black Throat dies at 58, after 32 years. Emperor Ramo succeeds: nerve 9; much ambition, little mercy; war 3, rule 3, craft 4, mana 2
-- **year 296,722 of the people** 👑 Emperor Elra of the empire centred on the Sunplains dies at 58, after 30 years. Emperor Tenri succeeds: nerve 7; an even temper; war 3, rule 4, craft 2, mana 1
-- **year 296,722 of the people** 🎭 Emperor Tenri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,724 of the people** ⚔️ War: Queen Harri of the kingdom centred on the Steamfields takes the Gravelwaste from the kingdom centred on the Hearth and the Bellows. About 355,000 die
-- **year 296,726 of the people** ✊ The Gravelwaste breaks away from the state centred on the Steamfields
-- **year 296,730 of the people** 👑 Emperor Koni of the empire centred on the First Cities dies at 50, after 20 years. Empress Riko succeeds: nerve 7; much honour; war 1, rule 5, craft 0
-- **year 296,730 of the people** 🎭 Empress Riko of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,732 of the people** ✝️ A teacher in the Cradle is put to death. The faith of his followers spreads across the Gold Sea
-- **year 296,735 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 1.1 million die
-- **year 296,736 of the people** 👑 Emperor Ramo of the empire centred on the Black Throat dies at 51, after 25 years. Emperor Anko succeeds: nerve 7; little caution; war 3, rule 1, craft 4
-- **year 296,743 of the people** 👑 Emperor Tenri of the empire centred on the Sunplains dies at 49, after 21 years. Emperor Dorra succeeds: nerve 9; little caution, little honour; war 3, rule 4, craft 3, mana 1
+- **year 296,708 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.7 million die
+- **year 296,710 of the people** 🥀 Famine in the Long Pines: about 121,000 die. About 106,000 people leave for the Burning Sands
+- **year 296,710 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.3 million die
+- **year 296,726 of the people** 👑 Emperor Ossa of the empire centred on the Sunplains dies at 48, after 27 years. Empress Yeye succeeds: nerve 9; much ambition; war 3, rule 6, craft 2
+- **year 296,735 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 1.0 million die
+- **year 296,741 of the people** 👑 Emperor Tuten of the empire centred on the Firsthills dies at 68, after 45 years. Empress Dorsa succeeds: nerve 9; much ambition, little caution, much honour; war 2, rule 2, craft 5, mana 2
 - **year 296,744 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 1.6 million die
-- **year 296,748 of the people** 👑 Empress Riko of the empire centred on the First Cities dies at 51, after 18 years. Empress Move succeeds: nerve 9; much mercy, much honour; war 2, rule 2, craft 3, mana 2
+- **year 296,753 of the people** 🌀 Empress Dorsa of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 296,755 of the people** 🧟 In the Bellcliffs some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
 - **year 296,757 of the people** 🐋 Fishers off the Hearth and the Bellows see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,757 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 238,000 die
-- **year 296,763 of the people** 👑 Emperor Anko of the empire centred on the Black Throat dies at 57, after 27 years. Empress Anim succeeds: nerve 9; little caution, little mercy, little stubborn; war 4, rule 2, craft 5
-- **year 296,766 of the people** ⚔️ War: King Veos of the kingdom centred on the Steamfields takes the Gravelwaste, ending the state there. About 243,000 die
-- **year 296,769 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.3 million die
+- **year 296,757 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 229,000 die
+- **year 296,759 of the people** 👑 Empress Dorsa of the empire centred on the Firsthills dies at 68, after 18 years. Emperor Lutu succeeds: nerve 10; much ambition, little caution; war 4, rule 4, craft 3, mana 2
+- **year 296,771 of the people** 🌀 Emperor Lutu of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,771 of the people** 👑 Empress Yeye of the empire centred on the Sunplains dies at 70, after 45 years. Emperor Kodor succeeds: nerve 9; much ambition, much honour; war 4, rule 5, craft 5, mana 1
+- **year 296,773 of the people** 🏛️ One empire rules all the coasts of the Gold Sea. It and the empire of the Emberlands each hold about 60 million people
 - **year 296,775 of the people** 🏜️ The coasts of the Gold Sea turn drier for more than a century
-- **year 296,777 of the people** 🥀 Famine in the First Cities: about 387,000 die. About 261,000 people leave for the Deep Caves
-- **year 296,777 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.3 million die
-- **year 296,778 of the people** 🥀 Famine in the Firsthills: about 1.3 million die. About 823,000 people leave for the Deep Caves
-- **year 296,778 of the people** 🥀 Famine in the Three Valleys: about 339,000 die. About 549,000 people leave for the Deep Caves
-- **year 296,778 of the people** 🥀 Famine in the Bellcliffs: about 172,000 die. About 372,000 people leave for the Windmoors
-- **year 296,778 of the people** 🎭 Empress Move of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 296,782 of the people** 🥀 Famine in the First Cities: about 313,000 die. About 322,000 people leave for the Round Lakes
-- **year 296,782 of the people** 🥀 Famine in the Firsthills: about 216,000 die. About 435,000 people leave for the Round Lakes
-- **year 296,785 of the people** 👑 Emperor Dorra of the empire centred on the Sunplains dies at 71, after 42 years. Empress Tenra succeeds: nerve 8; much ambition, little honour; war 1, rule 3, craft 3
-- **year 296,787 of the people** 🥀 Famine in the First Cities: about 561,000 die. About 365,000 people leave for the Shell Isles
-- **year 296,788 of the people** 🥀 Famine in the Three Valleys: about 99,000 die. About 107,000 people leave for the Deep Caves
-- **year 296,788 of the people** 🥀 Famine in the Bellcliffs: about 81,000 die. About 116,000 people leave for the Mother river
-- **year 296,789 of the people** 🤝 The state centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 296,793 of the people** 🥀 Famine in the First Cities: about 555,000 die. About 524,000 people leave for the Greenmarsh
-- **year 296,793 of the people** 👑 Empress Move of the empire centred on the First Cities dies after 45 years. The succession is fought over before Empress Antu holds the capital
-- **year 296,793 of the people** 🎭 Empress Antu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 296,794 of the people** 🥀 Famine in the Three Valleys: about 156,000 die. About 119,000 people leave for the Greenmarsh
-- **year 296,794 of the people** 🥀 Famine in the Bellcliffs: about 209,000 die. About 188,000 people leave for the Round Lakes
-- **year 296,794 of the people** ✊ The Bellcliffs breaks away from the empire centred on the First Cities
-- **year 296,799 of the people** 📄 Paper-making is recorded in the Emberlands
-- **year 296,799 of the people** 🥀 Famine in the Firsthills: about 205,000 die. About 368,000 people leave for the Deep Caves
-- **year 296,801 of the people** 🥀 Famine in the First Cities: about 322,000 die. About 241,000 people leave for the Three Valleys
-- **year 296,801 of the people** 👑 Empress Tenra of the empire centred on the Sunplains dies at 40, after 16 years. Emperor Imko succeeds: nerve 9; much ambition, little honour; war 3, rule 4, craft 5, mana 1
-- **year 296,802 of the people** 👑 Empress Anim of the empire centred on the Black Throat dies at 65, after 39 years. Empress Luan succeeds: nerve 10; much ambition; war 2, rule 2, craft 2
-- **year 296,803 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 808,000 die
-- **year 296,808 of the people** 🥀 Famine in the Three Valleys: about 184,000 die. About 278,000 people leave for the Paddy Coast
-- **year 296,808 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 1.4 million die
-- **year 296,810 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 392,000 die
-- **year 296,812 of the people** 🥀 Famine in the First Cities: about 1.2 million die. About 870,000 people leave for the Firsthills
-- **year 296,814 of the people** 🥀 Famine in the Firsthills: about 342,000 die. About 319,000 people leave for the Paddy Coast
+- **year 296,777 of the people** 🥀 Famine in the First Cities: about 339,000 die. About 229,000 people leave for the Deep Caves
+- **year 296,777 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.1 million die
+- **year 296,778 of the people** 🥀 Famine in the Firsthills: about 1.2 million die. About 775,000 people leave for the Deep Caves
+- **year 296,778 of the people** 🥀 Famine in the Three Valleys: about 321,000 die. About 519,000 people leave for the Deep Caves
+- **year 296,778 of the people** 🥀 Famine in the Bellcliffs: about 168,000 die. About 363,000 people leave for the Windmoors
+- **year 296,778 of the people** 🎭 Emperor Lutu of the empire centred on the Firsthills chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,780 of the people** 👑 Emperor Lutu of the empire centred on the Firsthills dies at 65, after 21 years. Emperor Harko succeeds: nerve 7; much ambition, much mercy; war 3, rule 4, craft 4, mana 2
+- **year 296,780 of the people** 🎭 Emperor Harko of the empire centred on the Firsthills chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 296,783 of the people** 🌀 Emperor Kodor of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,785 of the people** 🥀 Famine in the First Cities: about 593,000 die. About 550,000 people leave for the Greenmarsh
+- **year 296,785 of the people** 🥀 Famine in the Firsthills: about 216,000 die. About 450,000 people leave for the Greenmarsh
+- **year 296,788 of the people** 🥀 Famine in the Three Valleys: about 127,000 die. About 138,000 people leave for the Deep Caves
+- **year 296,793 of the people** 🥀 Famine in the First Cities: about 596,000 die. About 562,000 people leave for the Greenmarsh
+- **year 296,793 of the people** 🥀 Famine in the Three Valleys: about 98,000 die. About 91,000 people leave for the Greenmarsh
+- **year 296,794 of the people** ✊ The Bellcliffs breaks away from the empire centred on the Firsthills
+- **year 296,795 of the people** 🌀 Emperor Kodor of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,796 of the people** 👑 Emperor Kodor of the empire centred on the Sunplains dies at 71, after 25 years. Empress Imlu succeeds: nerve 9; much ambition, little stubborn; war 2, rule 4, craft 6, mana 1
+- **year 296,799 of the people** 🥀 Famine in the Firsthills: about 156,000 die. About 279,000 people leave for the Deep Caves
+- **year 296,801 of the people** 🥀 Famine in the First Cities: about 435,000 die. About 326,000 people leave for the Three Valleys
+- **year 296,803 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 765,000 die
+- **year 296,804 of the people** 🥀 Famine in the Three Valleys: about 208,000 die. About 155,000 people leave for the Deep Caves
+- **year 296,808 of the people** 👑 Empress Imlu of the empire centred on the Sunplains dies at 57, after 12 years. Empress Mohar succeeds: nerve 8; much ambition, little stubborn; war 3, rule 3, craft 4, mana 1
+- **year 296,810 of the people** 🥀 Famine in the Three Valleys: about 84,000 die. About 189,000 people leave for the Paddy Coast
+- **year 296,810 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 938,000 die
+- **year 296,810 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 377,000 die
+- **year 296,810 of the people** 🌀 Emperor Harko of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,812 of the people** 🥀 Famine in the First Cities: about 1.1 million die. About 857,000 people leave for the Firsthills
+- **year 296,814 of the people** 🥀 Famine in the Firsthills: about 425,000 die. About 397,000 people leave for the Paddy Coast
+- **year 296,820 of the people** 👑 Empress Mohar of the empire centred on the Sunplains dies at 54, after 12 years. Empress Koos succeeds: nerve 7; much mercy, little stubborn; war 1, rule 4, craft 2, mana 1
+- **year 296,820 of the people** 🎭 Empress Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 296,822 of the people** 🌟 For some weeks a light with no source hangs over the Mistwood: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,823 of the people** 👑 Empress Antu of the empire centred on the First Cities dies at 53, after 30 years. Empress Hardor succeeds: nerve 8; much caution, much mercy, little stubborn; war 3, rule 3, craft 3, mana 2
-- **year 296,825 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 57, after 24 years. Empress Yeshe succeeds: nerve 9; much ambition, little caution; war 0, rule 4, craft 3
+- **year 296,822 of the people** 👑 Emperor Harko of the empire centred on the Firsthills dies at 81, after 42 years. Emperor Dorra succeeds: nerve 6; much caution; war 2, rule 2, craft 3
+- **year 296,822 of the people** 🎭 Emperor Dorra of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,825 of the people** ✝️ A teacher in the Cradle is put to death. The faith of his followers spreads across the Gold Sea
 - **year 296,827 of the people** 🌫️ A thin spot opens in the Gold Mouths, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 115% of normal
-- **year 296,833 of the people** 🥀 Famine in the Steamfields: about 272,000 die. About 250,000 people leave for the Gold Mouths
-- **year 296,833 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 2.0 million die
-- **year 296,836 of the people** 👑 Empress Luan of the empire centred on the Black Throat dies at 54, after 34 years. Emperor Veel succeeds: nerve 7; an even temper; war 2, rule 3, craft 3, mana 2
-- **year 296,836 of the people** ⚔️ War: Empress Hardor of the empire centred on the First Cities takes the Bellcliffs, ending the state there. About 520,000 die
-- **year 296,838 of the people** ☠️ Disease follows famine and flight in the Bellcliffs and spreads to its neighbours: about 1.3 million die
-- **year 296,850 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 392,000 die
-- **year 296,850 of the people** 👑 Empress Hardor of the empire centred on the First Cities dies at 57, after 27 years. Emperor Basa succeeds: nerve 10; much caution, little stubborn; war 2, rule 2, craft 2, mana 2
-- **year 296,853 of the people** ☠️ A plague kills millions in the Gold Sea empire
-- **year 296,854 of the people** 🥀 Famine in the Firsthills: about 463,000 die. About 380,000 people leave for the First Cities
-- **year 296,854 of the people** 🥀 Famine in the Three Valleys: about 125,000 die. About 204,000 people leave for the First Cities
-- **year 296,856 of the people** 🥀 Famine in the First Cities: about 747,000 die. About 675,000 people leave for the Deep Caves
-- **year 296,867 of the people** 👑 Empress Yeshe of the empire centred on the Sunplains dies at 72, after 42 years. Emperor Doran succeeds: nerve 10; much ambition, little caution; war 2, rule 5, craft 3, mana 1
-- **year 296,878 of the people** 👑 Emperor Veel of the empire centred on the Black Throat dies at 67, after 42 years. Empress Riye succeeds: nerve 8; little caution, little stubborn; war 1, rule 4, craft 2, mana 2
-- **year 296,881 of the people** 👑 Emperor Basa of the empire centred on the First Cities dies at 57, after 31 years. Empress Nitu succeeds: nerve 7; much ambition, little stubborn; war 4, rule 4, craft 3
-- **year 296,881 of the people** 🎭 Empress Nitu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,887 of the people** 🥀 Famine in the Paddy Coast: about 131,000 die. About 148,000 people leave for the Round Lakes
-- **year 296,887 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.0 million die
-- **year 296,892 of the people** 🥀 Famine in the First Cities: about 231,000 die. About 226,000 people leave for the Shell Isles
-- **year 296,892 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.6 million die
-- **year 296,902 of the people** 🥀 Famine in the First Cities: about 824,000 die. About 693,000 people leave for the Deep Caves
-- **year 296,902 of the people** 🥀 Famine in the Firsthills: about 294,000 die. About 160,000 people leave for the Deep Caves
-- **year 296,910 of the people** 👑 Empress Riye of the empire centred on the Black Throat dies at 65, after 32 years. Empress Tenan succeeds: nerve 9; much ambition, little caution, little honour; war 3, rule 4, craft 2, mana 2
+- **year 296,831 of the people** 🥀 Famine in the Steamfields: about 66,000 die. About 133,000 people leave for the Hearth and the Bellows
+- **year 296,831 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.2 million die
+- **year 296,833 of the people** 🥀 Famine in the Wallow Plains: about 356,000 die. About 257,000 people leave for the Bone Plain
+- **year 296,839 of the people** ⚔️ War: Emperor Kora of the empire centred on the Mother river takes the Bellcliffs, ending the state there. About 282,000 die
+- **year 296,842 of the people** ☠️ Disease follows famine and flight in the Bellcliffs and spreads to its neighbours: about 1.3 million die
+- **year 296,845 of the people** 🥀 Famine in the Three Valleys: about 135,000 die. About 103,000 people leave for the Deep Caves
+- **year 296,854 of the people** 🥀 Famine in the Firsthills: about 442,000 die. About 364,000 people leave for the First Cities
+- **year 296,854 of the people** 🥀 Famine in the Three Valleys: about 107,000 die. About 175,000 people leave for the First Cities
+- **year 296,856 of the people** 🥀 Famine in the First Cities: about 691,000 die. About 624,000 people leave for the Deep Caves
+- **year 296,856 of the people** ✊ The First Cities breaks away from the kingdom centred on the Firsthills
+- **year 296,857 of the people** 👑 Empress Koos of the empire centred on the Sunplains dies at 68, after 37 years. Empress Sheim succeeds: nerve 10; much ambition, little caution; war 2, rule 5, craft 5
+- **year 296,862 of the people** 👑 Emperor Kora of the empire centred on the Mother river dies at 45, after 25 years. Empress Elten succeeds: nerve 8; much ambition, little honour; war 4, rule 5, craft 3, mana 1
+- **year 296,873 of the people** 🥀 Famine in the First Cities: about 277,000 die. About 260,000 people leave for the Firsthills
+- **year 296,873 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.4 million die
+- **year 296,873 of the people** 🤝 The state centred on the First Cities and the empire centred on the Mother river ally against the kingdom centred on the Firsthills
+- **year 296,874 of the people** 🌀 Empress Elten of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,875 of the people** 🧟 In the First Cities some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 296,875 of the people** 👑 Empress Elten of the empire centred on the Mother river dies at 56, after 13 years. Emperor Yeba succeeds: nerve 9; much ambition, little honour; war 2, rule 5, craft 5
+- **year 296,879 of the people** 🥀 Famine in the Three Valleys: about 74,000 die. About 86,000 people leave for the Deep Caves
+- **year 296,887 of the people** 🥀 Famine in the Firsthills: about 120,000 die. About 229,000 people leave for the Shell Isles
+- **year 296,892 of the people** 🥀 Famine in the First Cities: about 681,000 die. About 666,000 people leave for the Shell Isles
+- **year 296,894 of the people** 📄 Paper-making is recorded in the Emberlands
+- **year 296,897 of the people** 👑 Emperor Yeba of the empire centred on the Mother river dies at 49, after 22 years. Empress Kaim succeeds: nerve 10; much caution, little honour, little stubborn; war 4, rule 3, craft 4
+- **year 296,898 of the people** 🥀 Famine in the Bread Plain: about 65,000 die. About 127,000 people leave for the White Crowns
+- **year 296,898 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 711,000 die
+- **year 296,898 of the people** 🥀 Famine in the Heartland towns: about 44,000 die. About 96,000 people leave for the open plains
+- **year 296,898 of the people** 🥀 Famine in the Three Valleys: about 66,000 die. About 99,000 people leave for the Round Lakes
+- **year 296,900 of the people** 👑 Empress Sheim of the empire centred on the Sunplains dies at 70, after 43 years. Emperor Luri succeeds: nerve 10; much ambition, little caution; war 1, rule 3, craft 5, mana 1
+- **year 296,901 of the people** 🥀 Famine in the First Cities: about 172,000 die. About 232,000 people leave for the Round Lakes
+- **year 296,901 of the people** 🥀 Famine in the Firsthills: about 328,000 die. About 383,000 people leave for the Round Lakes
+- **year 296,901 of the people** ⚔️ War: Emperor Imra of the empire centred on the Firsthills takes the First Cities, ending the state there. About 899,000 die
+- **year 296,902 of the people** 🎭 Emperor Imra of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 296,902 of the people** ✊ The First Cities breaks away from the kingdom centred on the Firsthills
+- **year 296,903 of the people** 🥀 Famine in the Three Valleys: about 100,000 die. About 99,000 people leave for the Firsthills
+- **year 296,903 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 947,000 die
+- **year 296,905 of the people** 🥀 Famine in the First Cities: about 257,000 die. About 643,000 people leave for the Bellcliffs
 - **year 296,911 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 296,912 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 293,000 die
-- **year 296,914 of the people** 👑 Emperor Doran of the empire centred on the Sunplains dies at 67, after 47 years. Empress Imve succeeds: nerve 9; much ambition, little caution; war 2, rule 2, craft 4
-- **year 296,916 of the people** 👑 Empress Nitu of the empire centred on the First Cities dies at 59, after 35 years. Empress Sael succeeds: nerve 8; much ambition, little stubborn; war 4, rule 2, craft 2, mana 2
-- **year 296,922 of the people** 🥀 Famine in the Three Valleys: about 87,000 die. About 108,000 people leave for the First Cities
-- **year 296,922 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 1.2 million die
-- **year 296,923 of the people** 🧟 In the Paddy Coast some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 296,923 of the people** 🎭 Empress Sael of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,933 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.5 million die
-- **year 296,936 of the people** 👑 Empress Sael of the empire centred on the First Cities dies at 46, after 20 years. Empress Anba succeeds: nerve 7; much caution; war 2, rule 4, craft 1, mana 2
-- **year 296,936 of the people** 🎭 Empress Anba of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,937 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 315,000 die
-- **year 296,941 of the people** 🥀 Famine in the Long Pines: about 60,000 die. About 83,000 people leave for the Barrens
-- **year 296,941 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.9 million die
-- **year 296,942 of the people** 👑 Empress Tenan of the empire centred on the Black Throat dies at 60, after 32 years. Empress Dorshe succeeds: nerve 10; much ambition, little mercy; war 2, rule 2, craft 3
-- **year 296,945 of the people** 🤝 The state centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 296,955 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 821,000 die
-- **year 296,955 of the people** 🥀 Famine in the Heartland towns: about 222,000 die. About 198,000 people leave for the Barrens
-- **year 296,957 of the people** 👑 Empress Imve of the empire centred on the Sunplains dies at 69, after 43 years. Emperor Veni succeeds: nerve 7; little mercy, much honour; war 2, rule 4, craft 4, mana 1
-- **year 296,957 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 296,958 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 416,000 die
-- **year 296,970 of the people** ⚔️ War: Queen Sani of the kingdom centred on the Heartland towns takes the Bread Plain, ending the state there. About 447,000 die
-- **year 296,971 of the people** 👑 Empress Dorshe of the empire centred on the Black Throat dies at 56, after 29 years. Empress Moni succeeds: nerve 7; much ambition; war 2, rule 1, craft 4
-- **year 296,973 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 50, after 16 years. Emperor Saan succeeds: nerve 8; much ambition, little mercy, little stubborn; war 1, rule 3, craft 2
-- **year 296,974 of the people** 🥀 Famine in the Bread Plain: about 241,000 die. About 186,000 people leave for Scarwall
-- **year 296,975 of the people** ⚔️ War: Queen Sani of the kingdom centred on the Heartland towns takes Scarwall, ending the state there. About 223,000 die
+- **year 296,912 of the people** 🌀 Emperor Luri of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,914 of the people** 🥀 Famine in the Bellcliffs: about 34,000 die. About 75,000 people leave for the Mother river
+- **year 296,918 of the people** 👑 Emperor Luri of the empire centred on the Sunplains dies at 59, after 18 years. Emperor Kalu succeeds: nerve 6; little caution, little mercy; war 0, rule 2, craft 4, mana 1
+- **year 296,918 of the people** 🎭 Emperor Kalu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 296,919 of the people** 🥀 Famine in the Bellcliffs: about 49,000 die. About 117,000 people leave for the Mother river
+- **year 296,923 of the people** 🥀 Famine in the Bellcliffs: about 155,000 die. About 123,000 people leave for the Paddy Coast
+- **year 296,924 of the people** 🥀 Famine in the Three Valleys: about 56,000 die. About 94,000 people leave for the Shell Isles
+- **year 296,931 of the people** 🤝 The state centred on the First Cities and the empire centred on the Mother river ally against the kingdom centred on the Firsthills
+- **year 296,932 of the people** ⚔️ War: Empress Rako of the empire centred on the Gold Mouths takes the Wallow Plains from the kingdom centred on the Springring. About 1.3 million die
+- **year 296,932 of the people** ☠️ Disease follows war in the Wallow Plains and spreads to its neighbours: about 1.4 million die
+- **year 296,933 of the people** 🥀 Famine in the Wallow Plains: about 645,000 die. About 798,000 people leave for the Bone Plain
+- **year 296,933 of the people** ✊ The Wallow Plains breaks away from the kingdom centred on the Gold Mouths
+- **year 296,937 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 305,000 die
+- **year 296,938 of the people** 👑 Emperor Kalu of the empire centred on the Sunplains dies at 48, after 20 years. Empress Moye succeeds: nerve 9; much honour; war 3, rule 3, craft 4, mana 1
+- **year 296,938 of the people** 👑 Empress Kaim of the empire centred on the Mother river dies at 72, after 41 years. Empress Imra succeeds: nerve 9; much ambition, much caution, little stubborn; war 5, rule 4, craft 2
+- **year 296,938 of the people** ⚔️ War: Empress Imra of the empire centred on the Mother river takes the Heartland towns, ending the state there. About 314,000 die
+- **year 296,939 of the people** 🤝 The state centred on the First Cities and the kingdom centred on the Firsthills ally against the empire centred on the Mother river
+- **year 296,941 of the people** 🥀 Famine in the Long Pines: about 59,000 die. About 82,000 people leave for the Barrens
+- **year 296,941 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.8 million die
+- **year 296,945 of the people** 👑 Empress Imra of the empire centred on the Mother river dies at 40, after 7 years. Emperor Lulu succeeds: nerve 10; little caution, little stubborn; war 4, rule 3, craft 2, mana 1
+- **year 296,949 of the people** ☠️ A plague kills millions in the Gold Sea empire
+- **year 296,950 of the people** 🌀 Empress Moye of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,952 of the people** 👑 Empress Moye of the empire centred on the Sunplains dies at 49, after 14 years. Emperor Tenka succeeds: nerve 10; much caution; war 1, rule 4, craft 4, mana 1
+- **year 296,957 of the people** 🌀 Emperor Lulu of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 296,965 of the people** 👑 Emperor Lulu of the empire centred on the Mother river dies at 70, after 20 years. Emperor Basa succeeds: nerve 9; much honour; war 1, rule 4, craft 4
+- **year 296,975 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 1.3 million die
 - **year 296,976 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 296,976 of the people** ✊ Scarwall breaks away from the kingdom centred on the Heartland towns
+- **year 296,976 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 421,000 die
 - **year 296,981 of the people** 🌫️ A thin spot opens in the Hearth and the Bellows, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 76% of normal
-- **year 296,981 of the people** 👑 Empress Anba of the empire centred on the First Cities dies at 66, after 45 years. Emperor Rihar succeeds: nerve 8; much ambition; war 2, rule 3, craft 3
-- **year 297,001 of the people** 👑 Empress Moni of the empire centred on the Black Throat dies at 62, after 30 years. Empress Andor succeeds: nerve 6; much caution; war 1, rule 1, craft 2
-- **year 297,011 of the people** 🥀 Famine in the White Shore: about 131,000 die. About 155,000 people leave for the Sunwall
+- **year 296,987 of the people** 👑 Emperor Tenka of the empire centred on the Sunplains dies at 68, after 35 years. Empress Koim succeeds: nerve 8; an even temper; war 3, rule 2, craft 3
+- **year 296,991 of the people** 👑 Emperor Basa of the empire centred on the Mother river dies at 59, after 26 years. Emperor Doros succeeds: nerve 10; much ambition, much mercy, much honour; war 2, rule 4, craft 3, mana 1
+- **year 296,995 of the people** 🧟 In the Long Pines some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 296,999 of the people** 👑 Empress Koim of the empire centred on the Sunplains dies at 42, after 12 years. Emperor Kani succeeds: nerve 7; much ambition, little stubborn; war 1, rule 1, craft 2
+- **year 296,999 of the people** 🎭 Emperor Kani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,003 of the people** 🌀 Emperor Doros of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,010 of the people** 👑 Emperor Doros of the empire centred on the Mother river dies at 62, after 19 years. Empress Koel succeeds: nerve 10; an even temper; war 4, rule 5, craft 2
+- **year 297,011 of the people** 🥀 Famine in the White Shore: about 130,000 die. About 152,000 people leave for the Sunwall
 - **year 297,011 of the people** ☠️ Disease follows famine and flight in the White Shore and spreads to its neighbours: about 1.5 million die
-- **year 297,011 of the people** 👑 Emperor Saan of the empire centred on the Sunplains dies at 61, after 38 years. Emperor Nira succeeds: nerve 10; little mercy, little stubborn; war 0, rule 2, craft 2, mana 1
-- **year 297,012 of the people** 👑 Emperor Rihar of the empire centred on the First Cities dies at 60, after 31 years. Emperor Harmo succeeds: nerve 9; little stubborn; war 2, rule 2, craft 5, mana 2
-- **year 297,026 of the people** ⚔️ War: Queen Osel of the kingdom centred on the Heartland towns takes Scarwall, ending the state there. About 211,000 die
-- **year 297,028 of the people** 👑 Empress Andor of the empire centred on the Black Throat dies at 49, after 27 years. Emperor Dorshe succeeds: nerve 8; little caution; war 1, rule 3, craft 3, mana 2
-- **year 297,031 of the people** ⚔️ War: Queen Osel of the kingdom centred on the Heartland towns takes the Green Hills from the kingdom centred on the Grey Bowl. About 162,000 die
-- **year 297,031 of the people** ☠️ Disease follows war in the Green Hills and spreads to its neighbours: about 562,000 die
-- **year 297,048 of the people** 👑 Emperor Nira of the empire centred on the Sunplains dies at 60, after 37 years. Empress Modor succeeds: nerve 8; little mercy, much honour, little stubborn; war 1, rule 5, craft 4
-- **year 297,049 of the people** 👑 Emperor Harmo of the empire centred on the First Cities dies at 65, after 37 years. Emperor Tudor succeeds: nerve 8; much ambition; war 4, rule 3, craft 5
-- **year 297,050 of the people** 🧟 In the Wallow Plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 297,054 of the people** 🥀 Famine in the First Cities: about 138,000 die. About 245,000 people leave for the Bellcliffs
-- **year 297,054 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.4 million die
-- **year 297,064 of the people** 👑 Emperor Dorshe of the empire centred on the Black Throat dies at 62, after 36 years. Emperor Baan succeeds: nerve 9; little mercy, much honour; war 4, rule 3, craft 3, mana 2
-- **year 297,068 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 394,000 die
-- **year 297,072 of the people** ⚔️ War: King Osel of the kingdom centred on the Steamfields takes the Hearth and the Bellows from the kingdom centred on the Springring. About 788,000 die
-- **year 297,072 of the people** ☠️ Disease follows war in the Hearth and the Bellows and spreads to its neighbours: about 1.6 million die
-- **year 297,075 of the people** 🥀 Famine in the Hearth and the Bellows: about 129,000 die. About 160,000 people leave for the Gold Mouths
-- **year 297,075 of the people** 👑 Empress Modor of the empire centred on the Sunplains dies at 52, after 27 years. Emperor Ossa succeeds: nerve 7; little mercy; war 2, rule 6, craft 3
-- **year 297,075 of the people** 🎭 Emperor Ossa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,079 of the people** 🥀 Famine in the Heartland towns: about 93,000 die. About 130,000 people leave for the Barrens
-- **year 297,079 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 1.1 million die
-- **year 297,087 of the people** 👑 Emperor Baan of the empire centred on the Black Throat dies at 44, after 23 years. Empress Mori succeeds: nerve 9; an even temper; war 3, rule 2, craft 2
+- **year 297,016 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 278,000 die
+- **year 297,023 of the people** 👑 Emperor Kani of the empire centred on the Sunplains dies at 47, after 24 years. Empress Sheos succeeds: nerve 8; much honour, little stubborn; war 2, rule 3, craft 4
+- **year 297,052 of the people** 👑 Empress Koel of the empire centred on the Mother river dies at 65, after 42 years. Empress Rian succeeds: nerve 10; an even temper; war 2, rule 4, craft 2
+- **year 297,060 of the people** 👑 Empress Sheos of the empire centred on the Sunplains dies at 71, after 37 years. Empress Osos succeeds: nerve 8; much ambition, little stubborn; war 1, rule 4, craft 4, mana 1
+- **year 297,072 of the people** 🌀 Empress Osos of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,079 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.6 million die
+- **year 297,079 of the people** 👑 Empress Rian of the empire centred on the Mother river dies at 58, after 27 years. Emperor Lumo succeeds: nerve 6; an even temper; war 2, rule 4, craft 2
+- **year 297,079 of the people** 🎭 Emperor Lumo of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 297,081 of the people** 👑 Empress Osos of the empire centred on the Sunplains dies at 73, after 21 years. Emperor Shehar succeeds: nerve 9; an even temper; war 2, rule 4, craft 3
+- **year 297,083 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.8 million die
 - **year 297,090 of the people** 🐋 Fishers off the Long Pines see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,091 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.2 million die
-- **year 297,091 of the people** 🎭 Emperor Tudor of the empire centred on the First Cities chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
-- **year 297,092 of the people** 🥀 Famine in the First Cities: about 217,000 die. About 294,000 people leave for the Firsthills
-- **year 297,092 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.5 million die
-- **year 297,092 of the people** 🥀 Famine in the Paddy Coast: about 57,000 die. About 110,000 people leave for the Firsthills
-- **year 297,097 of the people** 👑 Emperor Tudor of the empire centred on the First Cities dies at 74, after 48 years. Emperor Tenni succeeds: nerve 5; an even temper; war 1, rule 2, craft 3, mana 2
-- **year 297,097 of the people** 🎭 Emperor Tenni of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,102 of the people** 👑 Emperor Ossa of the empire centred on the Sunplains dies at 48, after 27 years. Empress Yeye succeeds: nerve 9; much ambition; war 3, rule 6, craft 2
+- **year 297,090 of the people** 🤝 The state centred on the First Cities and the kingdom centred on the Firsthills ally against the empire centred on the Mother river
+- **year 297,091 of the people** 👑 Emperor Lumo of the empire centred on the Mother river dies at 45, after 12 years. Emperor Ralu succeeds: nerve 9; little honour; war 4, rule 1, craft 3
+- **year 297,093 of the people** 🥀 Famine in the Paddy Coast: about 217,000 die. About 167,000 people leave for the First Cities
+- **year 297,095 of the people** 🥀 Famine in the Bread Plain: about 97,000 die. About 97,000 people leave for Scarwall
+- **year 297,095 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 989,000 die
+- **year 297,097 of the people** 👑 Emperor Shehar of the empire centred on the Sunplains dies at 47, after 16 years. Empress Baten succeeds: nerve 6; an even temper; war 2, rule 4, craft 3
+- **year 297,097 of the people** 🎭 Empress Baten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,104 of the people** 🥀 Famine in the Steamfields: about 237,000 die. About 259,000 people leave for the Hearth and the Bellows
 - **year 297,106 of the people** ☠️ Disease follows famine and flight in the White Pans and spreads to its neighbours: about 1.5 million die
-- **year 297,110 of the people** 🥀 Famine in the Long Pines: about 93,000 die. About 123,000 people leave for the Ice Edge
-- **year 297,112 of the people** 👑 Empress Mori of the empire centred on the Black Throat dies at 50, after 25 years. Emperor Dorye succeeds: nerve 6; little stubborn; war 3, rule 4, craft 1, mana 2
-- **year 297,116 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.6 million die
-- **year 297,137 of the people** ⚔️ War: Emperor Yetu of the empire centred on the Heartland towns takes the Mother river, ending the state there. About 539,000 die
-- **year 297,137 of the people** ☠️ Disease follows war in the Mother river and spreads to its neighbours: about 1.2 million die
-- **year 297,139 of the people** 👑 Emperor Tenni of the empire centred on the First Cities dies at 68, after 42 years. Empress Andor succeeds: nerve 8; little mercy; war 2, rule 2, craft 3
-- **year 297,139 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 297,140 of the people** 🥀 Famine in the Mother river: about 104,000 die. About 222,000 people leave for the White Crowns
-- **year 297,140 of the people** 👑 Emperor Dorye of the empire centred on the Black Throat dies at 54, after 28 years. Empress Turi succeeds: nerve 10; much caution, little mercy; war 2, rule 4, craft 3, mana 2
-- **year 297,147 of the people** 👑 Empress Yeye of the empire centred on the Sunplains dies at 70, after 45 years. Emperor Kodor succeeds: nerve 9; much ambition, little mercy, much honour; war 3, rule 5, craft 5, mana 1
-- **year 297,148 of the people** 👑 Empress Andor of the empire centred on the First Cities dies at 38, after 9 years. Emperor Tenra succeeds: nerve 8; much honour, little stubborn; war 2, rule 4, craft 6, mana 2
+- **year 297,106 of the people** 👑 Emperor Ralu of the empire centred on the Mother river dies at 45, after 15 years. Empress Nilu succeeds: nerve 9; little ambition; war 3, rule 1, craft 4
+- **year 297,110 of the people** 🥀 Famine in the Long Pines: about 92,000 die. About 122,000 people leave for the Ice Edge
+- **year 297,128 of the people** 👑 Empress Baten of the empire centred on the Sunplains dies at 57, after 31 years. Emperor Sako succeeds: nerve 8; little honour, little stubborn; war 0, rule 3, craft 3
+- **year 297,146 of the people** 👑 Empress Nilu of the empire centred on the Mother river dies at 64, after 40 years. Emperor Harye succeeds: nerve 8; an even temper; war 2, rule 1, craft 4
+- **year 297,147 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 297,147 of the people** 🎭 Emperor Sako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,149 of the people** 🌟 For some weeks a light with no source hangs over the Sunplains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,154 of the people** 👑 Emperor Yetu of the empire centred on the Heartland towns dies at 68, after 46 years. Empress Dorlu succeeds: nerve 10; much ambition, little caution; war 3, rule 4, craft 3
-- **year 297,162 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 355,000 die
-- **year 297,170 of the people** 🥀 Famine in the Long Pines: about 74,000 die. About 123,000 people leave for the White Shore
+- **year 297,151 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 47, after 23 years. Emperor Vesa succeeds: nerve 8; much ambition, little honour; war 4, rule 3, craft 3, mana 1
+- **year 297,163 of the people** 👑 Emperor Vesa of the empire centred on the Sunplains dies at 52, after 12 years. Empress Koka succeeds: nerve 9; much ambition, little honour, little stubborn; war 5, rule 5, craft 4, mana 1
+- **year 297,166 of the people** 👑 Emperor Harye of the empire centred on the Mother river dies at 51, after 20 years. Emperor Sheten succeeds: nerve 9; little ambition; war 1, rule 5, craft 3
+- **year 297,170 of the people** 🥀 Famine in the Long Pines: about 73,000 die. About 122,000 people leave for the White Shore
 - **year 297,170 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.7 million die
 - **year 297,170 of the people** 🌫️ A thin spot opens in the Sunwall, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 77% of normal
-- **year 297,172 of the people** 🧟 In the White Shore some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 297,174 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 262,000 die
-- **year 297,177 of the people** 🥀 Famine in the First Cities: about 1.2 million die. About 1.3 million people leave for the Deep Caves
-- **year 297,177 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.4 million die
-- **year 297,183 of the people** 👑 Emperor Tenra of the empire centred on the First Cities dies at 58, after 35 years. Emperor Moka succeeds: nerve 7; little stubborn; war 0, rule 3, craft 3, mana 2
-- **year 297,183 of the people** 🎭 Emperor Moka of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,184 of the people** 👑 Empress Turi of the empire centred on the Black Throat dies at 75, after 44 years. Empress Imtu succeeds: nerve 9; much ambition; war 4, rule 3, craft 1
-- **year 297,186 of the people** ☠️ Plague kills tens of millions around the Gold Sea
+- **year 297,174 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 460,000 die
+- **year 297,175 of the people** 🌀 Empress Koka of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,177 of the people** 🥀 Famine in the First Cities: about 1.3 million die. About 1.4 million people leave for the Deep Caves
+- **year 297,177 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.5 million die
+- **year 297,182 of the people** 👑 Empress Koka of the empire centred on the Sunplains dies at 60, after 19 years. Emperor Riye succeeds: nerve 8; little honour, little stubborn; war 1, rule 5, craft 1
+- **year 297,186 of the people** ⚔️ War: Empress Anshe of the empire centred on the Firsthills takes the First Cities, ending the state there. About 1.4 million die
 - **year 297,188 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.3 million die
-- **year 297,189 of the people** 🥀 Famine in the Steamfields: about 234,000 die. About 293,000 people leave for the Blacksand Coast
-- **year 297,196 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 374,000 die
-- **year 297,197 of the people** 👑 Emperor Kodor of the empire centred on the Sunplains dies at 71, after 50 years. Empress Imlu succeeds: nerve 10; much ambition, little stubborn; war 2, rule 4, craft 6, mana 1
-- **year 297,198 of the people** 👑 Empress Dorlu of the empire centred on the Heartland towns dies at 76, after 44 years. Emperor Dorba succeeds: nerve 6; much ambition, little caution, much honour; war 2, rule 3, craft 2, mana 1
-- **year 297,198 of the people** 🎭 Emperor Dorba of the empire centred on the Heartland towns chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,212 of the people** 🥀 Famine in the Mistwood: about 55,000 die. About 94,000 people leave for the Blacksand Coast
-- **year 297,214 of the people** 👑 Empress Imtu of the empire centred on the Black Throat dies at 57, after 30 years. Empress Dorri succeeds: nerve 8; much ambition; war 1, rule 4, craft 1
-- **year 297,215 of the people** 👑 Emperor Moka of the empire centred on the First Cities dies at 66, after 32 years. Empress Salu succeeds: nerve 6; little caution, little stubborn; war 3, rule 3, craft 4, mana 2
-- **year 297,215 of the people** 🎭 Empress Salu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,221 of the people** 👑 Empress Imlu of the empire centred on the Sunplains dies at 56, after 24 years. Empress Mohar succeeds: nerve 8; much ambition, little stubborn; war 3, rule 3, craft 4, mana 1
-- **year 297,224 of the people** 👑 Emperor Dorba of the empire centred on the Heartland towns dies at 51, after 26 years. Empress Raos succeeds: nerve 8; little caution; war 2, rule 4, craft 2, mana 1
+- **year 297,188 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 313,000 die
+- **year 297,189 of the people** ⏳ In the Stormreach more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 35 in a hundred of the trained are dead or broken before a working life is done
+- **year 297,189 of the people** 🥀 Famine in the Steamfields: about 277,000 die. About 345,000 people leave for the Blacksand Coast
+- **year 297,192 of the people** 👑 Emperor Sheten of the empire centred on the Mother river dies at 50, after 26 years. Emperor Rishe succeeds: nerve 8; an even temper; war 2, rule 5, craft 3
+- **year 297,196 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 1.3 million die
+- **year 297,212 of the people** 🥀 Famine in the Mistwood: about 63,000 die. About 107,000 people leave for the Blacksand Coast
+- **year 297,217 of the people** 👑 Empress Anshe of the empire centred on the Firsthills dies at 60, after 31 years. Empress Ramo succeeds: nerve 7; little caution; war 2, rule 2, craft 1
+- **year 297,217 of the people** 🎭 Empress Ramo of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,217 of the people** 👑 Emperor Riye of the empire centred on the Sunplains dies at 68, after 35 years. Empress Niba succeeds: nerve 7; little caution, little stubborn; war 0, rule 5, craft 4
+- **year 297,217 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,226 of the people** 🐋 Fishers off the Round Lakes see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,234 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 312,000 die
-- **year 297,244 of the people** 🥀 Famine in the Gold Mouths: about 310,000 die. About 394,000 people leave for the Anvils
+- **year 297,236 of the people** 👑 Emperor Rishe of the empire centred on the Mother river dies at 72, after 44 years. Empress Harba succeeds: nerve 8; little honour; war 4, rule 3, craft 3
+- **year 297,240 of the people** 👑 Empress Ramo of the empire centred on the Firsthills dies at 57, after 23 years. Empress Oslu succeeds: nerve 7; an even temper; war 2, rule 3, craft 1, mana 2
+- **year 297,240 of the people** 🎭 Empress Oslu of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,244 of the people** 🥀 Famine in the Gold Mouths: about 286,000 die. About 364,000 people leave for the Anvils
 - **year 297,244 of the people** ☠️ Disease follows famine and flight in the Gold Mouths and spreads to its neighbours: about 1.8 million die
-- **year 297,246 of the people** 👑 Empress Mohar of the empire centred on the Sunplains dies at 54, after 25 years. Empress Koos succeeds: nerve 7; much ambition, much mercy, little stubborn; war 1, rule 5, craft 2, mana 1
-- **year 297,246 of the people** 🎭 Empress Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,250 of the people** 👑 Empress Raos of the empire centred on the Heartland towns dies at 51, after 26 years. Emperor Tumo succeeds: nerve 10; little caution; war 2, rule 3, craft 2, mana 1
-- **year 297,256 of the people** 👑 Empress Dorri of the empire centred on the Black Throat dies at 64, after 42 years. Empress Risa succeeds: nerve 9; much ambition, little stubborn; war 2, rule 3, craft 0
-- **year 297,261 of the people** ☪️ A prophet founds a new community of the faithful in the Cradle. Within a century it reaches from the Heartland to the White Reach
-- **year 297,263 of the people** 👑 Empress Salu of the empire centred on the First Cities dies at 76, after 48 years. Empress Riel succeeds: nerve 7; little stubborn; war 2, rule 2, craft 5, mana 2
-- **year 297,263 of the people** 🎭 Empress Riel of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 297,283 of the people** 👑 Empress Koos of the empire centred on the Sunplains dies at 68, after 37 years. Empress Sheim succeeds: nerve 10; much ambition, little caution; war 2, rule 5, craft 5
-- **year 297,283 of the people** 👑 Emperor Tumo of the empire centred on the Heartland towns dies at 61, after 33 years. Empress Vedor succeeds: nerve 7; much ambition, little caution, little honour; war 3, rule 1, craft 4, mana 1
-- **year 297,283 of the people** 🎭 Empress Vedor of the empire centred on the Heartland towns chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,286 of the people** 🥀 Famine in the Steamfields: about 117,000 die. About 291,000 people leave for the Anvils
+- **year 297,244 of the people** ⚔️ War: Emperor Kaba of the empire centred on the Black Throat takes the wood edges, ending the state there. About 165,000 die
+- **year 297,249 of the people** 👑 Empress Niba of the empire centred on the Sunplains dies at 56, after 32 years. Emperor Imos succeeds: nerve 7; little caution, little stubborn; war 3, rule 5, craft 2
+- **year 297,249 of the people** 🎭 Emperor Imos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,256 of the people** 👑 Emperor Kaba of the empire centred on the Black Throat dies at 57, after 37 years. Emperor Rashe succeeds: nerve 8; much ambition, little stubborn; war 4, rule 4, craft 5, mana 2
+- **year 297,267 of the people** 👑 Emperor Imos of the empire centred on the Sunplains dies at 52, after 18 years. Emperor Tuve succeeds: nerve 6; little ambition; war 3, rule 3, craft 2
+- **year 297,267 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 297,271 of the people** 👑 Empress Oslu of the empire centred on the Firsthills dies at 60, after 31 years. Emperor Tudor succeeds: nerve 7; much ambition, little caution, little mercy, little stubborn; war 2, rule 2, craft 2, mana 2
+- **year 297,271 of the people** 🎭 Emperor Tudor of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,273 of the people** 👑 Empress Harba of the empire centred on the Mother river dies at 70, after 37 years. Empress Elshe succeeds: nerve 8; much ambition, little caution, much mercy; war 1, rule 5, craft 1
+- **year 297,279 of the people** 🧟 In the Steamfields some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 297,286 of the people** 🥀 Famine in the Steamfields: about 161,000 die. About 400,000 people leave for the Anvils
 - **year 297,286 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 1.7 million die
-- **year 297,294 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 597,000 die
-- **year 297,297 of the people** 👑 Empress Riel of the empire centred on the First Cities dies at 63, after 34 years. Empress Vetu succeeds: nerve 6; little mercy; war 2, rule 2, craft 2
-- **year 297,297 of the people** 🎭 Empress Vetu of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 297,299 of the people** 🧟 In the Firsthills some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
+- **year 297,286 of the people** ☠️ Plague kills tens of millions around the Gold Sea
+- **year 297,295 of the people** 👑 Empress Elshe of the empire centred on the Mother river dies at 52, after 22 years. Emperor Dorba succeeds: nerve 7; much ambition, little caution, little mercy; war 2, rule 2, craft 4, mana 1
+- **year 297,295 of the people** 🎭 Emperor Dorba of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 297,295 of the people** 👑 Emperor Rashe of the empire centred on the Black Throat dies at 70, after 39 years. Emperor Sheye succeeds: nerve 8; much ambition, little caution; war 6, rule 5, craft 3
 - **year 297,299 of the people** 🌟 For some weeks a light with no source hangs over the Sunwall: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,301 of the people** 👑 Empress Risa of the empire centred on the Black Throat dies at 71, after 45 years. Emperor Elten succeeds: nerve 9; much ambition; war 3, rule 4, craft 1, mana 2
-- **year 297,311 of the people** 👑 Empress Vedor of the empire centred on the Heartland towns dies at 52, after 28 years. Empress Elka succeeds: nerve 8; little caution, little stubborn; war 1, rule 3, craft 2
-- **year 297,325 of the people** 👑 Emperor Elten of the empire centred on the Black Throat dies at 47, after 24 years. Empress Nira succeeds: nerve 8; much ambition, much honour; war 1, rule 3, craft 2, mana 2
-- **year 297,327 of the people** 👑 Empress Sheim of the empire centred on the Sunplains dies at 71, after 44 years. Emperor Luri succeeds: nerve 10; much ambition, little caution; war 1, rule 3, craft 5, mana 1
-- **year 297,330 of the people** 👑 Empress Elka of the empire centred on the Heartland towns dies at 40, after 19 years. Empress Imel succeeds: nerve 8; little caution, little mercy, little stubborn; war 1, rule 4, craft 0
-- **year 297,334 of the people** 👑 Empress Vetu of the empire centred on the First Cities dies at 70, after 37 years. Emperor Oslu succeeds: nerve 5; little mercy, little honour; war 1, rule 4, craft 2, mana 2
-- **year 297,334 of the people** 🎭 Emperor Oslu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,305 of the people** 👑 Emperor Tudor of the empire centred on the Firsthills dies at 58, after 34 years. Emperor Luhar succeeds: nerve 10; much ambition, little stubborn; war 2, rule 2, craft 6
+- **year 297,309 of the people** 👑 Emperor Tuve of the empire centred on the Sunplains dies at 64, after 42 years. Emperor Anshe succeeds: nerve 10; an even temper; war 3, rule 5, craft 2, mana 1
+- **year 297,319 of the people** 👑 Emperor Dorba of the empire centred on the Mother river dies at 46, after 24 years. Empress Vean succeeds: nerve 10; much ambition, little caution, little mercy; war 3, rule 2, craft 3, mana 1
+- **year 297,321 of the people** 👑 Emperor Anshe of the empire centred on the Sunplains dies at 59, after 12 years. Emperor Raim succeeds: nerve 8; little ambition; war 2, rule 4, craft 5
+- **year 297,322 of the people** 🎭 Emperor Sheye of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 297,331 of the people** 👑 Emperor Luhar of the empire centred on the Firsthills dies at 48, after 26 years. Emperor Yeri succeeds: nerve 10; much ambition, little caution; war 2, rule 2, craft 3
+- **year 297,331 of the people** 🌀 Empress Vean of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,331 of the people** 👑 Emperor Sheye of the empire centred on the Black Throat dies at 61, after 36 years. Emperor Nilu succeeds: nerve 8; much ambition; war 5, rule 3, craft 3, mana 2
+- **year 297,332 of the people** 👑 Empress Vean of the empire centred on the Mother river dies at 56, after 13 years. Empress Osshe succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 0, rule 2, craft 2
 - **year 297,338 of the people** 🌊 A titan surfaces off the oldest glades and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,342 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 373,000 die
-- **year 297,352 of the people** 🎭 Empress Imel of the empire centred on the Heartland towns chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,353 of the people** 👑 Empress Imel of the empire centred on the Heartland towns dies at 55, after 23 years. Emperor Sael succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 2, rule 5, craft 4, mana 1
-- **year 297,353 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
+- **year 297,339 of the people** 👑 Emperor Raim of the empire centred on the Sunplains dies at 44, after 18 years. Empress Rilu succeeds: nerve 9; an even temper; war 2, rule 3, craft 2
+- **year 297,342 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 365,000 die
+- **year 297,348 of the people** 👑 Emperor Yeri of the empire centred on the Firsthills dies at 47, after 17 years. Emperor Andor succeeds: nerve 9; much ambition, little mercy; war 4, rule 4, craft 2
+- **year 297,352 of the people** 👑 Emperor Nilu of the empire centred on the Black Throat dies at 42, after 21 years. Empress Luni succeeds: nerve 9; much ambition, little stubborn; war 4, rule 2, craft 0
+- **year 297,357 of the people** 👑 Empress Luni of the empire centred on the Black Throat dies at 38, after 5 years. Emperor Riri succeeds: nerve 10; much ambition, little honour, little stubborn; war 3, rule 0, craft 4
 - **year 297,359 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 1.8 million die
-- **year 297,359 of the people** 👑 Empress Nira of the empire centred on the Black Throat dies at 64, after 34 years. Empress Saka succeeds: nerve 7; little caution, little mercy, much honour; war 4, rule 6, craft 2, mana 2
-- **year 297,359 of the people** 🎭 Empress Saka of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to found schools to train the core
-- **year 297,360 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 919,000 die
-- **year 297,360 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Gold Mouths ally against the kingdom centred on the Steamfields
-- **year 297,364 of the people** 👑 Emperor Luri of the empire centred on the Sunplains dies at 59, after 37 years. Emperor Kalu succeeds: nerve 6; much ambition, little caution, little mercy; war 0, rule 2, craft 4, mana 1
-- **year 297,364 of the people** 🎭 Emperor Kalu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,367 of the people** 👑 Emperor Sael of the empire centred on the Heartland towns dies at 44, after 14 years. Empress Kahar succeeds: nerve 9; much ambition, little caution; war 6, rule 2, craft 2, mana 1
-- **year 297,368 of the people** 👑 Emperor Oslu of the empire centred on the First Cities dies at 61, after 34 years. Empress Imye succeeds: nerve 6; much ambition, little honour, little stubborn; war 1, rule 0, craft 2, mana 2
-- **year 297,368 of the people** 🎭 Empress Imye of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,371 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 559,000 die
-- **year 297,384 of the people** 👑 Emperor Kalu of the empire centred on the Sunplains dies at 48, after 20 years. Empress Moye succeeds: nerve 9; much ambition, much honour; war 3, rule 3, craft 4, mana 1
-- **year 297,389 of the people** 👑 Empress Saka of the empire centred on the Black Throat dies at 59, after 30 years. Empress Nika succeeds: nerve 6; little caution, much honour; war 0, rule 5, craft 3, mana 2
-- **year 297,389 of the people** 🎭 Empress Nika of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,360 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 909,000 die
+- **year 297,360 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 637,000 die
+- **year 297,360 of the people** 👑 Empress Osshe of the empire centred on the Mother river dies at 57, after 28 years. Emperor Harim succeeds: nerve 8; little caution, little stubborn; war 3, rule 1, craft 4, mana 1
+- **year 297,362 of the people** ☪️ A prophet founds a new community of the faithful in the Cradle. Within a century it reaches from the Heartland to the White Reach
+- **year 297,371 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 522,000 die
+- **year 297,371 of the people** 👑 Empress Rilu of the empire centred on the Sunplains dies at 61, after 32 years. Emperor Dormo succeeds: nerve 7; little stubborn; war 2, rule 4, craft 4
+- **year 297,371 of the people** 🎭 Emperor Dormo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,374 of the people** 👑 Emperor Andor of the empire centred on the Firsthills dies at 53, after 26 years. Empress Tenten succeeds: nerve 6; little caution, little stubborn; war 0, rule 3, craft 6, mana 2
+- **year 297,374 of the people** 🎭 Empress Tenten of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,387 of the people** 👑 Emperor Harim of the empire centred on the Mother river dies at 57, after 27 years. Empress Motu succeeds: nerve 8; little caution, little stubborn; war 1, rule 3, craft 2, mana 1
+- **year 297,389 of the people** 👑 Emperor Riri of the empire centred on the Black Throat dies at 58, after 32 years. Empress Bara succeeds: nerve 9; little caution, little mercy; war 2, rule 5, craft 3
+- **year 297,402 of the people** 👑 Emperor Dormo of the empire centred on the Sunplains dies at 53, after 31 years. Emperor Sako succeeds: nerve 10; much ambition, little caution; war 2, rule 4, craft 1
 - **year 297,403 of the people** 🐋 A ship out of the White Shore does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 297,405 of the people** 👑 Empress Kahar of the empire centred on the Heartland towns dies at 66, after 38 years. Emperor Yeshe succeeds: nerve 8; much ambition; war 4, rule 3, craft 5, mana 1
-- **year 297,409 of the people** 👑 Empress Imye of the empire centred on the First Cities dies at 72, after 41 years. Empress Anshe succeeds: nerve 9; much ambition, little honour, little stubborn; war 0, rule 2, craft 3, mana 2
-- **year 297,412 of the people** 👑 Empress Moye of the empire centred on the Sunplains dies at 48, after 28 years. Emperor Tenka succeeds: nerve 10; much ambition, much caution; war 1, rule 4, craft 4, mana 1
-- **year 297,416 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.3 million die
-- **year 297,416 of the people** 👑 Empress Nika of the empire centred on the Black Throat dies at 59, after 27 years. Emperor Sheri succeeds: nerve 7; little ambition, much caution, little stubborn; war 2, rule 5, craft 3, mana 2
-- **year 297,416 of the people** 🎭 Emperor Sheri of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,423 of the people** 🧟 In the First Cities some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 297,433 of the people** 👑 Emperor Yeshe of the empire centred on the Heartland towns dies at 56, after 28 years. Emperor Moten succeeds: nerve 10; much ambition, little honour; war 2, rule 4, craft 1
-- **year 297,434 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 463,000 die
-- **year 297,436 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 421,000 die
-- **year 297,439 of the people** 👑 Empress Anshe of the empire centred on the First Cities dies at 51, after 30 years. Emperor Elko succeeds: nerve 10; much ambition; war 4, rule 3, craft 5
-- **year 297,449 of the people** 👑 Emperor Sheri of the empire centred on the Black Throat dies at 64, after 33 years. Emperor Kaba succeeds: nerve 10; much honour, little stubborn; war 1, rule 5, craft 2
-- **year 297,451 of the people** 👑 Emperor Elko of the empire centred on the First Cities dies at 45, after 12 years. Empress Kaba succeeds: nerve 10; an even temper; war 1, rule 3, craft 3, mana 2
+- **year 297,405 of the people** 👑 Empress Tenten of the empire centred on the Firsthills dies at 54, after 31 years. Emperor Imra succeeds: nerve 8; little stubborn; war 1, rule 3, craft 3, mana 2
+- **year 297,407 of the people** 👑 Empress Motu of the empire centred on the Mother river dies at 43, after 20 years. Emperor Osra succeeds: nerve 9; little stubborn; war 4, rule 1, craft 3, mana 1
+- **year 297,416 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.2 million die
+- **year 297,416 of the people** 🧟 In the Mistwood some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 297,417 of the people** 🌀 Emperor Imra of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,418 of the people** 🎭 Emperor Imra of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,419 of the people** 🌀 Emperor Osra of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,422 of the people** 👑 Empress Bara of the empire centred on the Black Throat dies at 57, after 33 years. Emperor Haros succeeds: nerve 10; little caution, little honour, little stubborn; war 3, rule 3, craft 2
+- **year 297,424 of the people** 👑 Emperor Osra of the empire centred on the Mother river dies at 56, after 17 years. Emperor Imve succeeds: nerve 10; little caution, little stubborn; war 2, rule 3, craft 2, mana 1
+- **year 297,431 of the people** 👑 Emperor Imra of the empire centred on the Firsthills dies at 70, after 26 years. Empress Moan succeeds: nerve 6; little caution, much mercy, little honour, little stubborn; war 0, rule 3, craft 3
+- **year 297,431 of the people** 🎭 Empress Moan of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,431 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 54, after 29 years. Emperor Kamo succeeds: nerve 8; an even temper; war 4, rule 4, craft 2, mana 1
+- **year 297,434 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 450,000 die
+- **year 297,436 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 404,000 die
+- **year 297,436 of the people** 👑 Emperor Imve of the empire centred on the Mother river dies at 47, after 12 years. Emperor Sashe succeeds: nerve 7; much ambition, little caution, little stubborn; war 2, rule 5, craft 4
+- **year 297,436 of the people** 🎭 Emperor Sashe of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 297,443 of the people** 🌀 Emperor Kamo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,448 of the people** 👑 Emperor Haros of the empire centred on the Black Throat dies at 49, after 26 years. Emperor Veba succeeds: nerve 7; little caution, little stubborn; war 3, rule 3, craft 2
+- **year 297,448 of the people** 🎭 Emperor Veba of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
 - **year 297,455 of the people** 🌟 For some weeks a light with no source hangs over the Three Valleys: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,457 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.5 million die
-- **year 297,458 of the people** 🧬 In the Clearings a kind of beast that has lived beside people for 25,000 years, on ground where mana rises, has woken to a mind of its own: the Boarkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
-- **year 297,458 of the people** 🥀 Famine in the Pilgrim river: about 171,000 die. About 260,000 people leave for the Long Pines
-- **year 297,458 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 1.9 million die
-- **year 297,458 of the people** 👑 Emperor Tenka of the empire centred on the Sunplains dies at 68, after 46 years. Empress Koim succeeds: nerve 8; much ambition; war 3, rule 3, craft 3
-- **year 297,461 of the people** 🧨 Black powder is discovered by alchemists in the Emberlands; printing from carved blocks is already in use
-- **year 297,464 of the people** 👑 Emperor Moten of the empire centred on the Heartland towns dies at 62, after 31 years. Emperor Motu succeeds: nerve 9; much ambition, little honour; war 1, rule 2, craft 2, mana 1
-- **year 297,465 of the people** 👑 Empress Kaba of the empire centred on the First Cities dies at 48, after 14 years. Emperor Yeye succeeds: nerve 9; little ambition, little mercy, little stubborn; war 4, rule 2, craft 3
-- **year 297,471 of the people** 👑 Empress Koim of the empire centred on the Sunplains dies at 43, after 13 years. Emperor Kani succeeds: nerve 7; much ambition, little stubborn; war 1, rule 1, craft 2
-- **year 297,471 of the people** 🎭 Emperor Kani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,455 of the people** 👑 Emperor Kamo of the empire centred on the Sunplains dies at 71, after 24 years. Emperor Anra succeeds: nerve 9; little caution, little stubborn; war 3, rule 4, craft 0
+- **year 297,457 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.4 million die
+- **year 297,458 of the people** 🥀 Famine in the Pilgrim river: about 168,000 die. About 256,000 people leave for the Long Pines
+- **year 297,458 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 1.8 million die
+- **year 297,468 of the people** 👑 Empress Moan of the empire centred on the Firsthills dies at 57, after 37 years. Empress Imlu succeeds: nerve 7; much ambition; war 1, rule 5, craft 3, mana 2
+- **year 297,468 of the people** 🎭 Empress Imlu of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,471 of the people** 👑 Emperor Sashe of the empire centred on the Mother river dies at 64, after 35 years. Emperor Lusa succeeds: nerve 7; much ambition, little caution, little stubborn; war 1, rule 2, craft 4
+- **year 297,471 of the people** 🎭 Emperor Lusa of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
 - **year 297,476 of the people** 🌫️ A thin spot opens in the Bread Plain, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 122% of normal
-- **year 297,485 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 1.6 million die
-- **year 297,485 of the people** 👑 Emperor Kaba of the empire centred on the Black Throat dies at 56, after 36 years. Emperor Rashe succeeds: nerve 8; much ambition, little stubborn; war 2, rule 4, craft 5, mana 2
-- **year 297,486 of the people** 👑 Emperor Motu of the empire centred on the Heartland towns dies at 52, after 22 years. Empress Osra succeeds: nerve 10; much ambition, little caution; war 3, rule 4, craft 2, mana 1
-- **year 297,487 of the people** 👑 Emperor Yeye of the empire centred on the First Cities dies at 55, after 22 years. Empress Dorko succeeds: nerve 9; an even temper; war 3, rule 4, craft 4, mana 2
-- **year 297,495 of the people** 👑 Emperor Kani of the empire centred on the Sunplains dies at 47, after 24 years. Empress Sheos succeeds: nerve 8; much honour, little stubborn; war 2, rule 3, craft 4
-- **year 297,498 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 421,000 die
-- **year 297,503 of the people** 🥀 Famine in the Long Pines: about 184,000 die. About 166,000 people leave for the Sunwall
+- **year 297,481 of the people** 👑 Emperor Veba of the empire centred on the Black Throat dies at 63, after 33 years. Empress Luos succeeds: nerve 9; little stubborn; war 2, rule 3, craft 3, mana 2
+- **year 297,484 of the people** 👑 Emperor Anra of the empire centred on the Sunplains dies at 57, after 29 years. Emperor Elos succeeds: nerve 8; little ambition, little mercy; war 1, rule 5, craft 3, mana 1
+- **year 297,498 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 409,000 die
+- **year 297,500 of the people** 👑 Empress Imlu of the empire centred on the Firsthills dies at 63, after 32 years. Empress Rani succeeds: nerve 8; little stubborn; war 2, rule 4, craft 4, mana 2
+- **year 297,503 of the people** 🥀 Famine in the Long Pines: about 181,000 die. About 164,000 people leave for the Sunwall
 - **year 297,503 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.2 million die
-- **year 297,504 of the people** 🥀 Famine in the Mother river: about 198,000 die. About 334,000 people leave for the White Crowns
-- **year 297,505 of the people** 👑 Empress Osra of the empire centred on the Heartland towns dies at 52, after 19 years. Emperor Anmo succeeds: nerve 7; an even temper; war 2, rule 3, craft 2
-- **year 297,505 of the people** 🎭 Emperor Anmo of the empire centred on the Heartland towns chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,507 of the people** 👑 Empress Dorko of the empire centred on the First Cities dies at 42, after 20 years. Empress Balu succeeds: nerve 7; little caution, little stubborn; war 3, rule 4, craft 3
-- **year 297,507 of the people** 🎭 Empress Balu of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,519 of the people** 🥀 Famine in the Steamfields: about 249,000 die. About 287,000 people leave for the Mistwood
-- **year 297,519 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 2.2 million die
-- **year 297,519 of the people** 🎭 Emperor Rashe of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 297,520 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 905,000 die
-- **year 297,525 of the people** 👑 Emperor Rashe of the empire centred on the Black Throat dies at 71, after 40 years. Emperor Sheye succeeds: nerve 7; much ambition, little caution, much mercy; war 5, rule 5, craft 3
-- **year 297,525 of the people** 🎭 Emperor Sheye of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,529 of the people** 👑 Empress Balu of the empire centred on the First Cities dies at 52, after 22 years. Empress Sheka succeeds: nerve 9; little honour, little stubborn; war 3, rule 1, craft 3, mana 2
-- **year 297,532 of the people** 👑 Empress Sheos of the empire centred on the Sunplains dies at 71, after 37 years. Empress Osos succeeds: nerve 8; much ambition, little stubborn; war 1, rule 4, craft 4, mana 1
-- **year 297,536 of the people** 👑 Emperor Anmo of the empire centred on the Heartland towns dies at 52, after 31 years. Emperor Dorlu succeeds: nerve 7; little mercy, little honour; war 3, rule 5, craft 4
-- **year 297,536 of the people** 🎭 Emperor Dorlu of the empire centred on the Heartland towns chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,540 of the people** 🥀 Famine in the Long Pines: about 170,000 die. About 215,000 people leave for the Sunwall
-- **year 297,540 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.0 million die
+- **year 297,504 of the people** 🥀 Famine in the Mother river: about 196,000 die. About 330,000 people leave for the White Crowns
+- **year 297,504 of the people** ☠️ Disease follows famine and flight in the Mother river and spreads to its neighbours: about 1.6 million die
+- **year 297,505 of the people** 👑 Emperor Lusa of the empire centred on the Mother river dies at 65, after 34 years. Emperor Imra succeeds: nerve 6; much ambition, little caution, little mercy; war 3, rule 3, craft 5, mana 1
+- **year 297,505 of the people** 🎭 Emperor Imra of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 297,505 of the people** 👑 Empress Luos of the empire centred on the Black Throat dies at 56, after 24 years. Empress Vera succeeds: nerve 8; much ambition; war 3, rule 4, craft 0
+- **year 297,518 of the people** 👑 Empress Vera of the empire centred on the Black Throat dies at 45, after 13 years. Empress Kolu succeeds: nerve 8; an even temper; war 4, rule 4, craft 1, mana 2
+- **year 297,519 of the people** 🥀 Famine in the Steamfields: about 247,000 die. About 285,000 people leave for the Mistwood
+- **year 297,519 of the people** ☠️ Disease follows famine and flight in the Steamfields and spreads to its neighbours: about 2.1 million die
+- **year 297,519 of the people** 👑 Emperor Elos of the empire centred on the Sunplains dies at 69, after 35 years. Empress Veve succeeds: nerve 8; an even temper; war 4, rule 3, craft 1
+- **year 297,520 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 870,000 die
+- **year 297,527 of the people** 👑 Empress Rani of the empire centred on the Firsthills dies at 57, after 27 years. Emperor Dorve succeeds: nerve 7; little stubborn; war 2, rule 4, craft 1
+- **year 297,527 of the people** 🎭 Emperor Dorve of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,537 of the people** 👑 Emperor Imra of the empire centred on the Mother river dies at 58, after 32 years. Emperor Elos succeeds: nerve 8; much ambition, little caution, little stubborn; war 2, rule 4, craft 1
+- **year 297,540 of the people** 🥀 Famine in the Long Pines: about 169,000 die. About 213,000 people leave for the Sunwall
+- **year 297,540 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.9 million die
+- **year 297,543 of the people** 🎭 Empress Veve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,545 of the people** 🧟 In the Paddy Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 297,550 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
+- **year 297,551 of the people** 👑 Empress Veve of the empire centred on the Sunplains dies at 57, after 32 years. Emperor Kosa succeeds: nerve 7; much stubborn; war 4, rule 2, craft 3
+- **year 297,551 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,553 of the people** 🐋 A ship out of the Wallow Plains does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 297,558 of the people** 👑 Empress Sheka of the empire centred on the First Cities dies at 54, after 29 years. Empress Tuko succeeds: nerve 7; little mercy; war 2, rule 2, craft 3, mana 2
-- **year 297,558 of the people** 🎭 Empress Tuko of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,561 of the people** 👑 Emperor Sheye of the empire centred on the Black Throat dies at 61, after 36 years. Emperor Nilu succeeds: nerve 8; much ambition; war 4, rule 3, craft 3, mana 2
+- **year 297,557 of the people** 👑 Empress Kolu of the empire centred on the Black Throat dies at 71, after 39 years. Emperor Sari succeeds: nerve 9; much ambition, much honour; war 3, rule 3, craft 6, mana 2
+- **year 297,562 of the people** 👑 Emperor Dorve of the empire centred on the Firsthills dies at 69, after 35 years. Emperor Veri succeeds: nerve 9; little caution, little mercy; war 1, rule 1, craft 3
 - **year 297,564 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.4 million die
-- **year 297,571 of the people** 👑 Emperor Dorlu of the empire centred on the Heartland towns dies at 65, after 35 years. Emperor Niel succeeds: nerve 9; much ambition, little mercy; war 4, rule 3, craft 2
-- **year 297,574 of the people** 👑 Empress Osos of the empire centred on the Sunplains dies at 72, after 42 years. Emperor Shehar succeeds: nerve 9; much ambition; war 2, rule 5, craft 3
-- **year 297,582 of the people** 👑 Emperor Nilu of the empire centred on the Black Throat dies at 42, after 21 years. Empress Luni succeeds: nerve 9; little caution, little stubborn; war 3, rule 2, craft 0
-- **year 297,587 of the people** 👑 Empress Luni of the empire centred on the Black Throat dies at 38, after 5 years. Emperor Riri succeeds: nerve 10; little honour, little stubborn; war 3, rule 0, craft 4
-- **year 297,590 of the people** 👑 Emperor Niel of the empire centred on the Heartland towns dies at 44, after 19 years. Emperor Hardor succeeds: nerve 10; much caution; war 3, rule 5, craft 2
-- **year 297,591 of the people** 👑 Emperor Shehar of the empire centred on the Sunplains dies at 48, after 17 years. Empress Baten succeeds: nerve 6; much ambition; war 2, rule 4, craft 3
-- **year 297,591 of the people** 🎭 Empress Baten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,604 of the people** 👑 Empress Tuko of the empire centred on the First Cities dies at 75, after 46 years. Emperor Harsa succeeds: nerve 10; an even temper; war 3, rule 3, craft 3, mana 2
-- **year 297,604 of the people** 👑 Emperor Hardor of the empire centred on the Heartland towns dies at 48, after 14 years. Empress Dormo succeeds: nerve 10; an even temper; war 3, rule 3, craft 5
-- **year 297,611 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 406,000 die
+- **year 297,565 of the people** 🧨 Black powder is discovered by alchemists in the Emberlands; printing from carved blocks is already in use
+- **year 297,568 of the people** 👑 Emperor Kosa of the empire centred on the Sunplains dies at 48, after 17 years. Empress Bahar succeeds: nerve 8; an even temper; war 1, rule 3, craft 3, mana 1
+- **year 297,570 of the people** 👑 Emperor Elos of the empire centred on the Mother river dies at 53, after 33 years. Emperor Koan succeeds: nerve 10; much ambition, little caution, little stubborn; war 2, rule 3, craft 5
+- **year 297,580 of the people** 🌀 Empress Bahar of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,582 of the people** 👑 Empress Bahar of the empire centred on the Sunplains dies at 55, after 14 years. Emperor Yelu succeeds: nerve 9; much ambition, much mercy; war 2, rule 4, craft 3, mana 1
+- **year 297,592 of the people** 👑 Emperor Sari of the empire centred on the Black Throat dies at 58, after 35 years. Empress Oska succeeds: nerve 10; much ambition, much honour; war 2, rule 1, craft 3
+- **year 297,593 of the people** 👑 Emperor Veri of the empire centred on the Firsthills dies at 51, after 31 years. Emperor Yedor succeeds: nerve 8; little caution, much honour, little stubborn; war 2, rule 2, craft 4
+- **year 297,594 of the people** 🌀 Emperor Yelu of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,602 of the people** 👑 Emperor Yelu of the empire centred on the Sunplains dies at 61, after 20 years. Emperor Sador succeeds: nerve 6; little stubborn; war 1, rule 4, craft 4
+- **year 297,602 of the people** 🎭 Emperor Sador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,607 of the people** 👑 Emperor Koan of the empire centred on the Mother river dies at 65, after 37 years. Emperor Koan succeeds: nerve 8; little caution, much honour, little stubborn; war 4, rule 5, craft 1
+- **year 297,611 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 393,000 die
 - **year 297,612 of the people** 🌟 For some weeks a light with no source hangs over the Bread Plain: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,614 of the people** 🥀 Famine in the Long Pines: about 113,000 die. About 120,000 people leave for the White Shore
+- **year 297,614 of the people** 🥀 Famine in the Long Pines: about 112,000 die. About 119,000 people leave for the White Shore
 - **year 297,614 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.9 million die
-- **year 297,617 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.0 million die
-- **year 297,618 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 851,000 die
-- **year 297,618 of the people** 👑 Emperor Riri of the empire centred on the Black Throat dies at 57, after 31 years. Empress Bara succeeds: nerve 9; little caution, little mercy; war 2, rule 5, craft 3
-- **year 297,619 of the people** 👑 Emperor Harsa of the empire centred on the First Cities dies at 42, after 15 years. Empress Tushe succeeds: nerve 10; little honour; war 0, rule 2, craft 2
-- **year 297,622 of the people** 👑 Empress Baten of the empire centred on the Sunplains dies at 57, after 31 years. Emperor Sako succeeds: nerve 8; little honour, little stubborn; war 0, rule 3, craft 3
-- **year 297,623 of the people** 🎭 Emperor Sako of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 297,633 of the people** 👑 Empress Tushe of the empire centred on the First Cities dies at 38, after 14 years. Emperor Moka succeeds: nerve 7; little honour; war 2, rule 0, craft 0
-- **year 297,633 of the people** 🎭 Emperor Moka of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,638 of the people** 🥀 Famine in the White Shore: about 174,000 die. About 186,000 people leave for the Sunwall
-- **year 297,645 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 47, after 23 years. Emperor Vesa succeeds: nerve 8; much ambition, little honour; war 4, rule 3, craft 3, mana 1
-- **year 297,649 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 1.8 million die
-- **year 297,649 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Gold Mouths ally against the kingdom centred on the Steamfields
-- **year 297,651 of the people** 👑 Empress Bara of the empire centred on the Black Throat dies at 57, after 33 years. Emperor Haros succeeds: nerve 10; little caution, little honour, little stubborn; war 3, rule 3, craft 2
+- **year 297,618 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 825,000 die
+- **year 297,618 of the people** 👑 Empress Oska of the empire centred on the Black Throat dies at 57, after 26 years. Emperor Elel succeeds: nerve 7; much ambition; war 3, rule 4, craft 5
+- **year 297,618 of the people** 🎭 Emperor Elel of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,620 of the people** 👑 Emperor Yedor of the empire centred on the Firsthills dies at 54, after 27 years. Emperor Nisa succeeds: nerve 9; little caution, little mercy, much honour, little stubborn; war 1, rule 5, craft 3, mana 2
+- **year 297,623 of the people** ⚔️ War: Empress Yeten of the empire centred on the Gold Mouths takes the Hearth and the Bellows from the state centred on the Bone Plain. About 795,000 die
+- **year 297,623 of the people** ☠️ Disease follows war in the Hearth and the Bellows and spreads to its neighbours: about 1.8 million die
+- **year 297,625 of the people** 🥀 Famine in the Hearth and the Bellows: about 98,000 die. About 166,000 people leave for the Steamfields
+- **year 297,632 of the people** 🌀 Emperor Nisa of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,633 of the people** 👑 Emperor Nisa of the empire centred on the Firsthills dies at 56, after 13 years. Empress Kori succeeds: nerve 8; an even temper; war 3, rule 5, craft 1
+- **year 297,634 of the people** 🌀 Empress Yeten of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,635 of the people** 🥀 Famine in the Paddy Coast: about 181,000 die. About 170,000 people leave for the First Cities
+- **year 297,635 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.4 million die
+- **year 297,635 of the people** 🎭 Empress Kori of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 297,640 of the people** 🥀 Famine in the Long Pines: about 315,000 die. About 225,000 people leave for the Barrens
+- **year 297,640 of the people** 🥀 Famine in the White Shore: about 134,000 die. About 144,000 people leave for the Sunwall
+- **year 297,641 of the people** 👑 Emperor Koan of the empire centred on the Mother river dies at 61, after 34 years. Empress Imten succeeds: nerve 7; little caution, much honour; war 2, rule 2, craft 6, mana 1
+- **year 297,641 of the people** 🎭 Empress Imten of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 297,644 of the people** 👑 Empress Yeten of the empire centred on the Gold Mouths dies at 69, after 25 years. Empress Niri succeeds: nerve 9; much ambition, little caution; war 5, rule 4, craft 2, mana 2
 - **year 297,654 of the people** 🌫️ A thin spot opens in the Wallow Plains, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
-- **year 297,657 of the people** 👑 Empress Dormo of the empire centred on the Heartland towns dies at 73, after 53 years. Empress Koni succeeds: nerve 9; much ambition, little caution, little stubborn; war 4, rule 2, craft 5
-- **year 297,660 of the people** 👑 Emperor Moka of the empire centred on the First Cities dies at 49, after 27 years. Empress Saan succeeds: nerve 7; little honour; war 4, rule 3, craft 1, mana 2
-- **year 297,660 of the people** 🎭 Empress Saan of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,667 of the people** 🥀 Famine in the Sunwall: about 91,000 die. About 175,000 people leave for the Pilgrim river
+- **year 297,654 of the people** 👑 Emperor Sador of the empire centred on the Sunplains dies at 78, after 52 years. Empress Momo succeeds: nerve 7; an even temper; war 0, rule 5, craft 4
+- **year 297,654 of the people** 🎭 Empress Momo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,656 of the people** 👑 Empress Imten of the empire centred on the Mother river dies at 50, after 15 years. Emperor Nilu succeeds: nerve 9; much honour; war 3, rule 1, craft 3
+- **year 297,656 of the people** 👑 Empress Niri of the empire centred on the Gold Mouths dies at 55, after 12 years. Emperor Kani succeeds: nerve 8; much mercy, little stubborn; war 2, rule 4, craft 3
+- **year 297,667 of the people** 🥀 Famine in the Sunwall: about 88,000 die. About 170,000 people leave for the Pilgrim river
 - **year 297,667 of the people** ☠️ Disease follows famine and flight in the Sunwall and spreads to its neighbours: about 1.3 million die
-- **year 297,669 of the people** 👑 Emperor Vesa of the empire centred on the Sunplains dies at 51, after 24 years. Empress Koka succeeds: nerve 9; much ambition, little honour, little stubborn; war 5, rule 5, craft 4, mana 1
-- **year 297,670 of the people** 🥀 Famine in the Paddy Coast: about 270,000 die. About 341,000 people leave for the Firsthills
-- **year 297,670 of the people** ☠️ Disease follows famine and flight in the Paddy Coast and spreads to its neighbours: about 1.3 million die
-- **year 297,672 of the people** 🧟 In the Firsthills some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 297,677 of the people** 👑 Emperor Haros of the empire centred on the Black Throat dies at 49, after 26 years. Emperor Veba succeeds: nerve 7; little caution, little stubborn; war 3, rule 3, craft 2
-- **year 297,677 of the people** 🎭 Emperor Veba of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,669 of the people** 👑 Empress Kori of the empire centred on the Firsthills dies at 67, after 36 years. Emperor Elba succeeds: nerve 8; little stubborn; war 0, rule 4, craft 4
+- **year 297,673 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 297,673 of the people** 🎭 Emperor Kani of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,676 of the people** 👑 Empress Momo of the empire centred on the Sunplains dies at 51, after 22 years. Empress Yedor succeeds: nerve 9; little mercy; war 2, rule 4, craft 3
+- **year 297,676 of the people** 👑 Emperor Elel of the empire centred on the Black Throat dies at 79, after 58 years. Emperor Risa succeeds: nerve 9; much ambition; war 4, rule 3, craft 3, mana 2
 - **year 297,678 of the people** 🐋 Fishers off the Sunwall see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,684 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.8 million die
-- **year 297,694 of the people** 👑 Empress Koni of the empire centred on the Heartland towns dies at 62, after 37 years. Empress Yeye succeeds: nerve 8; much ambition, little caution; war 1, rule 5, craft 1
-- **year 297,701 of the people** 👑 Empress Saan of the empire centred on the First Cities dies at 63, after 41 years. Emperor Koshe succeeds: nerve 8; little honour; war 1, rule 3, craft 3, mana 2
-- **year 297,706 of the people** 👑 Empress Koka of the empire centred on the Sunplains dies at 59, after 37 years. Emperor Riye succeeds: nerve 8; much ambition, little honour, little stubborn; war 1, rule 5, craft 1
-- **year 297,710 of the people** 👑 Emperor Veba of the empire centred on the Black Throat dies at 63, after 33 years. Empress Luos succeeds: nerve 9; little caution, little stubborn; war 2, rule 3, craft 3, mana 2
-- **year 297,718 of the people** 👑 Empress Yeye of the empire centred on the Heartland towns dies at 54, after 24 years. Empress Osan succeeds: nerve 8; little mercy; war 5, rule 5, craft 4
-- **year 297,720 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 1.1 million die
-- **year 297,723 of the people** 🎭 Empress Osan of the empire centred on the Heartland towns chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,684 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.7 million die
+- **year 297,688 of the people** 👑 Emperor Nilu of the empire centred on the Mother river dies at 66, after 32 years. Emperor Moye succeeds: nerve 10; little caution, little mercy; war 3, rule 2, craft 3
+- **year 297,688 of the people** 👑 Emperor Kani of the empire centred on the Gold Mouths dies at 60, after 32 years. Empress Kahar succeeds: nerve 7; much ambition, little caution, much mercy; war 3, rule 4, craft 2, mana 2
+- **year 297,688 of the people** 🎭 Empress Kahar of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,701 of the people** 👑 Emperor Risa of the empire centred on the Black Throat dies at 48, after 25 years. Emperor Dordor succeeds: nerve 9; much ambition, little caution; war 3, rule 0, craft 4, mana 2
+- **year 297,713 of the people** 👑 Emperor Elba of the empire centred on the Firsthills dies at 66, after 44 years. Empress Lusa succeeds: nerve 8; little mercy, much honour; war 4, rule 2, craft 4
+- **year 297,713 of the people** 👑 Emperor Dordor of the empire centred on the Black Throat dies at 45, after 12 years. Emperor Rios succeeds: nerve 9; much ambition; war 0, rule 3, craft 2
+- **year 297,717 of the people** 👑 Empress Kahar of the empire centred on the Gold Mouths dies at 61, after 29 years. Emperor Vesa succeeds: nerve 7; little honour; war 3, rule 3, craft 3, mana 2
+- **year 297,717 of the people** 🎭 Emperor Vesa of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,718 of the people** 👑 Empress Lusa of the empire centred on the Firsthills dies at 38, after 5 years. Emperor Osko succeeds: nerve 7; little stubborn; war 0, rule 4, craft 3, mana 2
+- **year 297,718 of the people** 🎭 Emperor Osko of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,718 of the people** 👑 Empress Yedor of the empire centred on the Sunplains dies at 70, after 42 years. Empress Osye succeeds: nerve 9; little mercy; war 1, rule 2, craft 4
+- **year 297,719 of the people** 👑 Emperor Moye of the empire centred on the Mother river dies at 57, after 31 years. Emperor Anba succeeds: nerve 8; much ambition, little caution; war 2, rule 0, craft 3, mana 1
 - **year 297,725 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.2 million die
-- **year 297,730 of the people** ☠️ Disease follows famine and flight in the wood edges and spreads to its neighbours: about 616,000 die
-- **year 297,735 of the people** 👑 Empress Luos of the empire centred on the Black Throat dies at 57, after 25 years. Empress Vera succeeds: nerve 8; much ambition; war 3, rule 4, craft 0
-- **year 297,740 of the people** 👑 Empress Osan of the empire centred on the Heartland towns dies at 54, after 22 years. Emperor Riri succeeds: nerve 10; little mercy, little stubborn; war 4, rule 4, craft 3, mana 1
-- **year 297,741 of the people** 👑 Emperor Riye of the empire centred on the Sunplains dies at 68, after 35 years. Empress Niba succeeds: nerve 7; much ambition, little caution, little stubborn; war 0, rule 5, craft 4
-- **year 297,741 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,730 of the people** ☠️ Disease follows famine and flight in the wood edges and spreads to its neighbours: about 596,000 die
+- **year 297,731 of the people** 🌀 Emperor Anba of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,734 of the people** 🌀 Emperor Osko of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,739 of the people** 👑 Emperor Osko of the empire centred on the Firsthills dies at 66, after 21 years. Emperor Raten succeeds: nerve 9; little caution, much honour; war 0, rule 5, craft 5, mana 2
+- **year 297,739 of the people** 👑 Emperor Anba of the empire centred on the Mother river dies at 65, after 20 years. Emperor Kora succeeds: nerve 8; much ambition, little caution; war 1, rule 2, craft 3, mana 1
+- **year 297,740 of the people** 👑 Emperor Vesa of the empire centred on the Gold Mouths dies at 49, after 23 years. Empress Koos succeeds: nerve 9; little mercy; war 3, rule 2, craft 5, mana 2
 - **year 297,744 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 1.8 million die
-- **year 297,744 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 297,745 of the people** 👑 Emperor Koshe of the empire centred on the First Cities dies at 64, after 44 years. Empress Hartu succeeds: nerve 8; little caution; war 4, rule 2, craft 3
-- **year 297,748 of the people** 👑 Empress Vera of the empire centred on the Black Throat dies at 45, after 13 years. Empress Kolu succeeds: nerve 8; an even temper; war 4, rule 4, craft 1, mana 2
-- **year 297,754 of the people** 🥀 Famine in the Long Pines: about 130,000 die. About 138,000 people leave for the Pilgrim river
-- **year 297,754 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.0 million die
+- **year 297,748 of the people** 👑 Empress Koos of the empire centred on the Gold Mouths dies at 45, after 8 years. Emperor Koan succeeds: nerve 7; little mercy; war 2, rule 3, craft 3
+- **year 297,748 of the people** 🎭 Emperor Koan of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,751 of the people** 🌀 Emperor Raten of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,751 of the people** 🌀 Emperor Kora of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,752 of the people** 👑 Emperor Rios of the empire centred on the Black Throat dies at 67, after 39 years. Emperor Sari succeeds: nerve 6; much ambition; war 2, rule 4, craft 5
+- **year 297,752 of the people** 🎭 Emperor Sari of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 297,753 of the people** 👑 Empress Osye of the empire centred on the Sunplains dies at 66, after 35 years. Emperor Sheshe succeeds: nerve 9; little caution, little mercy, little stubborn; war 2, rule 2, craft 2, mana 1
+- **year 297,754 of the people** 🥀 Famine in the Long Pines: about 129,000 die. About 137,000 people leave for the Pilgrim river
+- **year 297,754 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 1.9 million die
+- **year 297,756 of the people** 👑 Emperor Kora of the empire centred on the Mother river dies at 63, after 17 years. Emperor Sheos succeeds: nerve 9; little caution, little mercy; war 1, rule 2, craft 3, mana 1
+- **year 297,757 of the people** 👑 Emperor Raten of the empire centred on the Firsthills dies at 63, after 18 years. Empress Baye succeeds: nerve 9; little mercy; war 2, rule 3, craft 5, mana 2
 - **year 297,762 of the people** ☠️ Disease follows famine and flight in the Round Lakes and spreads to its neighbours: about 1.8 million die
-- **year 297,762 of the people** 🎭 Empress Hartu of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
-- **year 297,764 of the people** 🥀 Famine in the Green Isle: about 132,000 die. About 171,000 people leave for the Tide-Throats
-- **year 297,764 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 406,000 die
-- **year 297,765 of the people** ☠️ Disease follows famine and flight in the open plains and spreads to its neighbours: about 1.0 million die
-- **year 297,772 of the people** 👑 Empress Hartu of the empire centred on the First Cities dies at 59, after 27 years. Emperor Yedor succeeds: nerve 7; an even temper; war 2, rule 3, craft 5, mana 2
-- **year 297,772 of the people** 🎭 Emperor Yedor of the empire centred on the First Cities chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 297,773 of the people** 👑 Empress Niba of the empire centred on the Sunplains dies at 56, after 32 years. Emperor Imos succeeds: nerve 7; little caution, little stubborn; war 3, rule 5, craft 2
-- **year 297,773 of the people** 🎭 Emperor Imos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,764 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 394,000 die
+- **year 297,765 of the people** 🥀 Famine in the Bread Plain: about 111,000 die. About 150,000 people leave for the Mother river
+- **year 297,765 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 1.1 million die
+- **year 297,765 of the people** 🌀 Emperor Sheshe of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,766 of the people** 👑 Empress Baye of the empire centred on the Firsthills dies at 49, after 9 years. Empress Anni succeeds: nerve 8; little mercy; war 2, rule 3, craft 5, mana 2
+- **year 297,772 of the people** 👑 Emperor Sheshe of the empire centred on the Sunplains dies at 64, after 19 years. Emperor Imko succeeds: nerve 8; an even temper; war 6, rule 2, craft 3, mana 1
+- **year 297,777 of the people** 👑 Emperor Koan of the empire centred on the Gold Mouths dies at 50, after 29 years. Empress Moko succeeds: nerve 10; much ambition, little stubborn; war 3, rule 1, craft 3, mana 2
+- **year 297,778 of the people** 🌀 Empress Anni of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 297,782 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,783 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 525,000 die
-- **year 297,785 of the people** 👑 Emperor Riri of the empire centred on the Heartland towns dies at 68, after 45 years. Empress Kani succeeds: nerve 8; much ambition, little mercy, little stubborn; war 0, rule 3, craft 2, mana 1
-- **year 297,786 of the people** 👑 Empress Kolu of the empire centred on the Black Throat dies at 70, after 38 years. Emperor Sari succeeds: nerve 9; much ambition, much mercy, much honour; war 2, rule 3, craft 6, mana 2
-- **year 297,791 of the people** 👑 Emperor Imos of the empire centred on the Sunplains dies at 52, after 18 years. Emperor Tuve succeeds: nerve 6; little ambition; war 3, rule 3, craft 2
-- **year 297,791 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 297,792 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 11,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,793 of the people** 👑 Emperor Yedor of the empire centred on the First Cities dies at 49, after 21 years. Empress Dorim succeeds: nerve 9; little caution; war 0, rule 1, craft 1, mana 2
+- **year 297,783 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 508,000 die
+- **year 297,784 of the people** 🌀 Emperor Imko of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,786 of the people** 👑 Emperor Sari of the empire centred on the Black Throat dies at 58, after 34 years. Empress Harlu succeeds: nerve 9; much honour, little stubborn; war 3, rule 4, craft 3, mana 2
+- **year 297,787 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 59, after 15 years. Empress Salu succeeds: nerve 7; an even temper; war 5, rule 3, craft 2, mana 1
+- **year 297,787 of the people** 🎭 Empress Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,789 of the people** 🌀 Empress Moko of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,790 of the people** 🎭 Empress Anni of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,792 of the people** 🌊 A titan surfaces off the Clearings and the sea comes in over the coast: about 10,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 297,795 of the people** 👑 Empress Anni of the empire centred on the Firsthills dies at 78, after 29 years. Empress Sari succeeds: nerve 8; an even temper; war 4, rule 3, craft 1, mana 2
+- **year 297,796 of the people** 👑 Emperor Sheos of the empire centred on the Mother river dies at 65, after 40 years. Empress Osten succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 3, craft 5
+- **year 297,799 of the people** 👑 Empress Moko of the empire centred on the Gold Mouths dies at 65, after 22 years. Emperor Yeba succeeds: nerve 6; an even temper; war 3, rule 1, craft 4
+- **year 297,799 of the people** 🎭 Emperor Yeba of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,804 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 1.5 million die
 - **year 297,807 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 2.0 million die
+- **year 297,807 of the people** 👑 Empress Sari of the empire centred on the Firsthills dies at 54, after 12 years. Emperor Ossa succeeds: nerve 8; an even temper; war 1, rule 3, craft 3
 - **year 297,809 of the people** 🐋 Fishers off the Rain Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
 - **year 297,820 of the people** ☠️ Disease follows famine and flight in the Three Valleys and spreads to its neighbours: about 2.0 million die
+- **year 297,820 of the people** 🎭 Emperor Ossa of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
 - **year 297,821 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 79% of normal
-- **year 297,821 of the people** 👑 Emperor Sari of the empire centred on the Black Throat dies at 58, after 35 years. Empress Oska succeeds: nerve 10; much ambition, much honour; war 2, rule 1, craft 3
-- **year 297,828 of the people** 👑 Empress Dorim of the empire centred on the First Cities dies at 67, after 35 years. Empress Harmo succeeds: nerve 9; much ambition, little caution; war 1, rule 4, craft 5
-- **year 297,833 of the people** 👑 Emperor Tuve of the empire centred on the Sunplains dies at 64, after 42 years. Emperor Anshe succeeds: nerve 10; an even temper; war 3, rule 5, craft 2, mana 1
-- **year 297,835 of the people** 👑 Empress Kani of the empire centred on the Heartland towns dies at 74, after 50 years. Emperor Elhar succeeds: nerve 10; an even temper; war 2, rule 2, craft 5, mana 1
-- **year 297,847 of the people** 👑 Empress Oska of the empire centred on the Black Throat dies at 57, after 26 years. Emperor Elel succeeds: nerve 7; much ambition, little caution; war 3, rule 4, craft 5
-- **year 297,847 of the people** 🎭 Emperor Elel of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,850 of the people** 👑 Empress Harmo of the empire centred on the First Cities dies at 50, after 22 years. Empress Lushe succeeds: nerve 8; much ambition, little honour, little stubborn; war 1, rule 4, craft 2, mana 2
-- **year 297,852 of the people** 🥀 Famine in the Green Isle: about 268,000 die. About 279,000 people leave for the Storm Teeth
-- **year 297,852 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 515,000 die
-- **year 297,856 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 3.1 million die
-- **year 297,856 of the people** 👑 Emperor Elhar of the empire centred on the Heartland towns dies at 43, after 21 years. Empress Harra succeeds: nerve 10; little caution, little stubborn; war 2, rule 4, craft 4, mana 1
-- **year 297,858 of the people** 👑 Emperor Anshe of the empire centred on the Sunplains dies at 59, after 25 years. Emperor Raim succeeds: nerve 8; an even temper; war 2, rule 4, craft 5
-- **year 297,864 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 912,000 die
-- **year 297,874 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 855,000 die
-- **year 297,876 of the people** 👑 Emperor Raim of the empire centred on the Sunplains dies at 44, after 18 years. Empress Rilu succeeds: nerve 9; an even temper; war 2, rule 3, craft 2
-- **year 297,883 of the people** 👑 Empress Harra of the empire centred on the Heartland towns dies at 48, after 27 years. Empress Koan succeeds: nerve 9; much ambition, little caution; war 0, rule 3, craft 4, mana 1
-- **year 297,884 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 867,000 die
-- **year 297,888 of the people** 🥀 Famine in the Bread Plain: about 91,000 die. About 117,000 people leave for the White Crowns
-- **year 297,895 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 297,897 of the people** 👑 Empress Lushe of the empire centred on the First Cities dies at 77, after 47 years. Empress Koni succeeds: nerve 9; much ambition, little honour; war 0, rule 2, craft 3
-- **year 297,905 of the people** 👑 Emperor Elel of the empire centred on the Black Throat dies at 79, after 58 years. Emperor Risa succeeds: nerve 9; much ambition; war 4, rule 3, craft 3, mana 2
-- **year 297,908 of the people** 👑 Empress Rilu of the empire centred on the Sunplains dies at 61, after 32 years. Emperor Dormo succeeds: nerve 7; little stubborn; war 2, rule 4, craft 4
-- **year 297,908 of the people** 🎭 Emperor Dormo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 297,911 of the people** 👑 Empress Koni of the empire centred on the First Cities dies at 48, after 14 years. Emperor Move succeeds: nerve 9; much ambition, little caution; war 3, rule 1, craft 3, mana 2
-- **year 297,912 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 1.2 million die
-- **year 297,912 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Gold Mouths ally against the kingdom centred on the Steamfields
-- **year 297,913 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 898,000 die
-- **year 297,929 of the people** 👑 Emperor Move of the empire centred on the First Cities dies at 48, after 18 years. Emperor Veten succeeds: nerve 8; much ambition, little mercy, much honour; war 1, rule 2, craft 5, mana 2
-- **year 297,930 of the people** 👑 Emperor Risa of the empire centred on the Black Throat dies at 48, after 25 years. Emperor Dordor succeeds: nerve 9; much ambition, little caution; war 2, rule 0, craft 4, mana 2
-- **year 297,931 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 2.1 million die
+- **year 297,825 of the people** 👑 Empress Salu of the empire centred on the Sunplains dies at 67, after 38 years. Empress Rasa succeeds: nerve 8; an even temper; war 1, rule 4, craft 1, mana 1
+- **year 297,827 of the people** 👑 Empress Harlu of the empire centred on the Black Throat dies at 63, after 41 years. Emperor Moye succeeds: nerve 8; much honour, little stubborn; war 2, rule 4, craft 3, mana 2
+- **year 297,828 of the people** 👑 Emperor Ossa of the empire centred on the Firsthills dies at 43, after 21 years. Empress Tenel succeeds: nerve 7; little caution, little stubborn; war 2, rule 4, craft 5, mana 2
+- **year 297,828 of the people** 🎭 Empress Tenel of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,829 of the people** 👑 Empress Osten of the empire centred on the Mother river dies at 58, after 33 years. Empress Rika succeeds: nerve 9; little caution, little mercy, little stubborn; war 3, rule 3, craft 2, mana 1
+- **year 297,830 of the people** 🎭 Empress Rasa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 297,840 of the people** 👑 Emperor Yeba of the empire centred on the Gold Mouths dies at 72, after 41 years. Empress Nimo succeeds: nerve 9; much ambition; war 3, rule 0, craft 4
+- **year 297,851 of the people** 👑 Empress Rika of the empire centred on the Mother river dies at 54, after 22 years. Empress Veka succeeds: nerve 9; an even temper; war 2, rule 5, craft 6
+- **year 297,852 of the people** 🥀 Famine in the Green Isle: about 258,000 die. About 269,000 people leave for the Storm Teeth
+- **year 297,852 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 497,000 die
+- **year 297,856 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 3.0 million die
+- **year 297,857 of the people** 👑 Empress Tenel of the empire centred on the Firsthills dies at 52, after 29 years. Emperor Veri succeeds: nerve 8; much mercy, little stubborn; war 1, rule 3, craft 2
+- **year 297,858 of the people** 👑 Emperor Moye of the empire centred on the Black Throat dies at 62, after 31 years. Emperor Moan succeeds: nerve 10; little stubborn; war 4, rule 5, craft 4, mana 2
+- **year 297,859 of the people** 👑 Empress Rasa of the empire centred on the Sunplains dies at 69, after 34 years. Emperor Veni succeeds: nerve 8; an even temper; war 1, rule 3, craft 3, mana 1
+- **year 297,861 of the people** 👑 Empress Nimo of the empire centred on the Gold Mouths dies at 47, after 21 years. Empress Yemo succeeds: nerve 8; little caution, little stubborn; war 1, rule 5, craft 4, mana 2
+- **year 297,864 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 868,000 die
+- **year 297,870 of the people** 👑 Empress Veka of the empire centred on the Mother river dies at 49, after 19 years. Emperor Yeni succeeds: nerve 8; little stubborn; war 5, rule 3, craft 3, mana 1
+- **year 297,873 of the people** 🌀 Empress Yemo of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,874 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 837,000 die
+- **year 297,874 of the people** 🎭 Empress Yemo of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,884 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 55, after 25 years. Empress Niye succeeds: nerve 10; much ambition, little mercy, little stubborn; war 2, rule 3, craft 1
+- **year 297,885 of the people** 👑 Emperor Yeni of the empire centred on the Mother river dies at 48, after 15 years. Empress Kari succeeds: nerve 9; much ambition, little mercy, little stubborn; war 3, rule 5, craft 5
+- **year 297,886 of the people** 👑 Emperor Veri of the empire centred on the Firsthills dies at 50, after 29 years. Empress Rive succeeds: nerve 7; much honour; war 1, rule 2, craft 6
+- **year 297,886 of the people** 🎭 Empress Rive of the empire centred on the Firsthills chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 297,886 of the people** 👑 Emperor Moan of the empire centred on the Black Throat dies at 59, after 28 years. Emperor Bashe succeeds: nerve 9; little caution, little stubborn; war 1, rule 1, craft 2
+- **year 297,888 of the people** 🥀 Famine in the Bread Plain: about 117,000 die. About 150,000 people leave for the White Crowns
+- **year 297,888 of the people** ☠️ Disease follows famine and flight in the Bread Plain and spreads to its neighbours: about 1.2 million die
+- **year 297,895 of the people** 👑 Empress Niye of the empire centred on the Sunplains dies at 39, after 11 years. Empress Raka succeeds: nerve 9; little honour, little stubborn; war 2, rule 3, craft 3, mana 1
+- **year 297,898 of the people** 👑 Empress Yemo of the empire centred on the Gold Mouths dies at 71, after 37 years. Emperor Kador succeeds: nerve 10; much ambition, much honour, little stubborn; war 3, rule 3, craft 2
+- **year 297,899 of the people** 🎭 Empress Kari of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,906 of the people** 👑 Empress Raka of the empire centred on the Sunplains dies at 55, after 11 years. Emperor Imten succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 3, mana 1
+- **year 297,907 of the people** 👑 Empress Kari of the empire centred on the Mother river dies at 52, after 22 years. Empress Tuka succeeds: nerve 10; much ambition, little stubborn; war 2, rule 6, craft 4
+- **year 297,912 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 1.1 million die
+- **year 297,913 of the people** ☠️ Disease follows famine and flight in the Greatwood east and spreads to its neighbours: about 836,000 die
+- **year 297,913 of the people** 🎭 Emperor Bashe of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
+- **year 297,914 of the people** 👑 Empress Rive of the empire centred on the Firsthills dies at 57, after 28 years. Empress Osye succeeds: nerve 8; much ambition, little caution; war 2, rule 2, craft 2, mana 2
+- **year 297,918 of the people** 🌀 Emperor Imten of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,919 of the people** 👑 Emperor Bashe of the empire centred on the Black Throat dies at 60, after 33 years. Emperor Raan succeeds: nerve 8; an even temper; war 3, rule 0, craft 3
+- **year 297,920 of the people** 👑 Empress Tuka of the empire centred on the Mother river dies at 47, after 13 years. Emperor Moni succeeds: nerve 6; little caution; war 2, rule 5, craft 4, mana 1
+- **year 297,920 of the people** 🎭 Emperor Moni of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 297,926 of the people** 🌀 Empress Osye of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,926 of the people** 👑 Emperor Imten of the empire centred on the Sunplains dies at 65, after 20 years. Emperor Tuye succeeds: nerve 9; much ambition, little caution, little mercy, little honour, little stubborn; war 3, rule 3, craft 3
+- **year 297,928 of the people** 👑 Emperor Kador of the empire centred on the Gold Mouths dies at 53, after 30 years. Empress Elos succeeds: nerve 10; much ambition, little mercy; war 3, rule 2, craft 3
+- **year 297,931 of the people** ☠️ Disease follows famine and flight in the Burning Sands and spreads to its neighbours: about 2.0 million die
 - **year 297,932 of the people** 🌟 For some weeks a light with no source hangs over the Paddy Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 297,933 of the people** 👑 Empress Koan of the empire centred on the Heartland towns dies at 73, after 50 years. Empress Shesa succeeds: nerve 8; little caution; war 1, rule 4, craft 3
+- **year 297,932 of the people** 🎭 Empress Osye of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 297,935 of the people** 🧟 In the Sunwall some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 297,936 of the people** ☠️ Disease follows famine and flight in Scarwall and spreads to its neighbours: about 1.2 million die
-- **year 297,937 of the people** 🎭 Empress Shesa of the empire centred on the Heartland towns chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
-- **year 297,939 of the people** 👑 Emperor Dormo of the empire centred on the Sunplains dies at 53, after 31 years. Emperor Sako succeeds: nerve 10; an even temper; war 2, rule 4, craft 1
+- **year 297,935 of the people** 👑 Emperor Raan of the empire centred on the Black Throat dies at 49, after 16 years. Emperor Koim succeeds: nerve 6; little caution, much honour; war 2, rule 2, craft 3
+- **year 297,935 of the people** 🎭 Emperor Koim of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
 - **year 297,940 of the people** 🐋 Fishers off the Green Hills see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 297,942 of the people** 👑 Emperor Dordor of the empire centred on the Black Throat dies at 45, after 12 years. Emperor Rios succeeds: nerve 9; much ambition; war 0, rule 3, craft 2
-- **year 297,952 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 2.6 million die
-- **year 297,953 of the people** 🌊 A titan surfaces off the White Crowns and the sea comes in over the coast: about 9,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 297,959 of the people** 👑 Emperor Veten of the empire centred on the First Cities dies at 52, after 30 years. Emperor Anra succeeds: nerve 9; much ambition, little mercy, little stubborn; war 2, rule 3, craft 4, mana 2
-- **year 297,961 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.8 million die
-- **year 297,962 of the people** 🥀 Famine in the First Cities: about 275,000 die. About 484,000 people leave for the Deep Caves
-- **year 297,962 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.0 million die
-- **year 297,962 of the people** 🥀 Famine in the Green Isle: about 177,000 die. About 161,000 people leave for the Snowfells
-- **year 297,962 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 617,000 die
-- **year 297,963 of the people** 👑 Empress Shesa of the empire centred on the Heartland towns dies at 55, after 30 years. Empress Saye succeeds: nerve 7; much ambition; war 0, rule 5, craft 4
-- **year 297,963 of the people** 🎭 Empress Saye of the empire centred on the Heartland towns chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
-- **year 297,966 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 989,000 die
-- **year 297,968 of the people** 👑 Emperor Sako of the empire centred on the Sunplains dies at 54, after 29 years. Emperor Kamo succeeds: nerve 8; an even temper; war 4, rule 4, craft 2, mana 1
-- **year 297,980 of the people** 🖨️ Printing with movable metal type. Books become cheap and ideas travel fast
-- **year 297,981 of the people** 👑 Emperor Rios of the empire centred on the Black Throat dies at 67, after 39 years. Emperor Sari succeeds: nerve 6; much ambition; war 2, rule 4, craft 5
-- **year 297,981 of the people** 🎭 Emperor Sari of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 297,986 of the people** 👑 Emperor Anra of the empire centred on the First Cities dies at 50, after 27 years. Empress Sheten succeeds: nerve 9; little mercy, little stubborn; war 3, rule 4, craft 3
-- **year 297,989 of the people** 🥀 Famine in the Heartland towns: about 491,000 die. About 356,000 people leave for the Barrens
-- **year 297,989 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 3.3 million die
-- **year 297,990 of the people** 🥀 Famine in the open plains: about 54,000 die. About 156,000 people leave for the Heartland towns
-- **year 297,993 of the people** 👑 Empress Saye of the empire centred on the Heartland towns dies at 56, after 30 years. Emperor Ramo succeeds: nerve 7; much mercy; war 1, rule 4, craft 5, mana 1
-- **year 297,993 of the people** 🎭 Emperor Ramo of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,007 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 3.5 million die
-- **year 298,014 of the people** ⛵ Ships from the Heartland cross the Deep and reach the Greatwood. Sickness and conquest kill most of its peoples; new crops go the other way and feed millions
-- **year 298,015 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.3 million die
-- **year 298,015 of the people** 👑 Emperor Kamo of the empire centred on the Sunplains dies at 69, after 47 years. Emperor Anra succeeds: nerve 10; little stubborn; war 3, rule 4, craft 0
-- **year 298,015 of the people** 👑 Emperor Sari of the empire centred on the Black Throat dies at 58, after 34 years. Empress Harlu succeeds: nerve 9; much honour, little stubborn; war 3, rule 4, craft 3, mana 2
-- **year 298,015 of the people** 🤝 The state centred on the Springring and the empire centred on the First Cities ally against the empire centred on the Heartland towns
-- **year 298,022 of the people** 👑 Empress Sheten of the empire centred on the First Cities dies at 62, after 36 years. Empress Lumo succeeds: nerve 8; much ambition, little mercy, little stubborn; war 2, rule 4, craft 1
-- **year 298,024 of the people** 👑 Emperor Ramo of the empire centred on the Heartland towns dies at 56, after 31 years. Emperor Komo succeeds: nerve 8; little caution; war 3, rule 3, craft 3, mana 1
-- **year 298,032 of the people** 👑 Empress Lumo of the empire centred on the First Cities dies at 41, after 10 years. Emperor Anel succeeds: nerve 9; little mercy, little stubborn; war 3, rule 3, craft 2
-- **year 298,042 of the people** 🤝 The kingdom centred on the Wallow Plains and the empire centred on the First Cities ally against the empire centred on the Heartland towns
-- **year 298,045 of the people** 👑 Emperor Anra of the empire centred on the Sunplains dies at 58, after 30 years. Emperor Elos succeeds: nerve 8; little mercy; war 1, rule 6, craft 3, mana 1
-- **year 298,051 of the people** 🌊 A titan surfaces off the Storm Teeth and the sea comes in over the coast: about 4,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,051 of the people** 👑 Emperor Anel of the empire centred on the First Cities dies at 48, after 19 years. Emperor Anve succeeds: nerve 10; little mercy, little stubborn; war 3, rule 2, craft 1, mana 2
-- **year 298,054 of the people** 👑 Emperor Komo of the empire centred on the Heartland towns dies at 61, after 30 years. Empress Moni succeeds: nerve 8; an even temper; war 1, rule 3, craft 2
-- **year 298,056 of the people** 👑 Empress Harlu of the empire centred on the Black Throat dies at 63, after 41 years. Emperor Moye succeeds: nerve 8; much honour, little stubborn; war 2, rule 4, craft 3, mana 2
-- **year 298,056 of the people** 🔭 Nature begins to be tested by experiment: the sun is put at the centre of the sky, and the paths of the two moons are measured
+- **year 297,940 of the people** 👑 Empress Osye of the empire centred on the Firsthills dies at 72, after 26 years. Emperor Hartu succeeds: nerve 10; an even temper; war 3, rule 3, craft 2, mana 2
+- **year 297,941 of the people** 👑 Emperor Tuye of the empire centred on the Sunplains dies at 45, after 15 years. Empress Yean succeeds: nerve 6; little caution, little stubborn; war 1, rule 4, craft 5
+- **year 297,941 of the people** 🎭 Empress Yean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,948 of the people** 👑 Empress Yean of the empire centred on the Sunplains dies at 41, after 7 years. Empress Veri succeeds: nerve 8; little ambition, little caution, little mercy, little stubborn; war 3, rule 3, craft 2, mana 1
+- **year 297,950 of the people** 👑 Emperor Hartu of the empire centred on the Firsthills dies at 51, after 10 years. Empress Dorel succeeds: nerve 6; much ambition, little caution, much mercy, little stubborn; war 2, rule 4, craft 2, mana 2
+- **year 297,950 of the people** 🎭 Empress Dorel of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 297,952 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 2.4 million die
+- **year 297,953 of the people** 🌊 A titan surfaces off the White Crowns and the sea comes in over the coast: about 8,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 297,954 of the people** ☠️ Disease follows famine and flight in the Windmoors and spreads to its neighbours: about 1.3 million die
+- **year 297,960 of the people** 🌀 Empress Veri of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,961 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 2.7 million die
+- **year 297,962 of the people** 🥀 Famine in the First Cities: about 173,000 die. About 305,000 people leave for the Deep Caves
+- **year 297,962 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 1.9 million die
+- **year 297,962 of the people** 🥀 Famine in the Green Isle: about 169,000 die. About 153,000 people leave for the Snowfells
+- **year 297,962 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 588,000 die
+- **year 297,965 of the people** 👑 Empress Elos of the empire centred on the Gold Mouths dies at 61, after 37 years. Empress Osve succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 3, craft 3
+- **year 297,965 of the people** 👑 Emperor Koim of the empire centred on the Black Throat dies at 62, after 30 years. Empress Osos succeeds: nerve 9; little caution, much honour; war 0, rule 2, craft 6, mana 2
+- **year 297,966 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 965,000 die
+- **year 297,966 of the people** 👑 Emperor Moni of the empire centred on the Mother river dies at 69, after 46 years. Empress Imve succeeds: nerve 8; an even temper; war 4, rule 3, craft 1
+- **year 297,972 of the people** 🌀 Empress Veri of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 297,974 of the people** 👑 Empress Veri of the empire centred on the Sunplains dies at 73, after 26 years. Empress Imten succeeds: nerve 9; little caution, little stubborn; war 2, rule 3, craft 3
+- **year 297,982 of the people** 👑 Empress Osos of the empire centred on the Black Throat dies at 41, after 17 years. Emperor Rive succeeds: nerve 8; little mercy, little stubborn; war 2, rule 3, craft 2
+- **year 297,988 of the people** 👑 Empress Imve of the empire centred on the Mother river dies at 49, after 22 years. Emperor Raan succeeds: nerve 8; little stubborn; war 3, rule 4, craft 4
+- **year 297,991 of the people** 🥀 Famine in the Heartland towns: about 158,000 die. About 144,000 people leave for the White Crowns
+- **year 297,991 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 1.7 million die
+- **year 297,991 of the people** 👑 Empress Osve of the empire centred on the Gold Mouths dies at 60, after 26 years. Emperor Ralu succeeds: nerve 8; little caution, little mercy; war 2, rule 5, craft 2
+- **year 297,998 of the people** 🌫️ A thin spot opens in the Sunwall, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 89% of normal
+- **year 298,006 of the people** 👑 Empress Imten of the empire centred on the Sunplains dies at 55, after 32 years. Emperor Luos succeeds: nerve 7; little caution, little stubborn; war 1, rule 5, craft 1, mana 1
+- **year 298,006 of the people** 🎭 Emperor Luos of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,007 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 2.4 million die
+- **year 298,008 of the people** 👑 Empress Dorel of the empire centred on the Firsthills dies at 81, after 58 years. Empress Koten succeeds: nerve 9; much ambition, little caution, much mercy; war 2, rule 3, craft 2, mana 2
+- **year 298,015 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.0 million die
+- **year 298,015 of the people** 👑 Emperor Ralu of the empire centred on the Gold Mouths dies at 52, after 24 years. Emperor Veshe succeeds: nerve 9; much ambition, little caution, little mercy; war 1, rule 3, craft 4, mana 2
+- **year 298,018 of the people** 👑 Emperor Raan of the empire centred on the Mother river dies at 54, after 30 years. Empress Imtu succeeds: nerve 6; much ambition, little stubborn; war 3, rule 4, craft 3, mana 1
+- **year 298,018 of the people** 🎭 Empress Imtu of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,020 of the people** 🌀 Empress Koten of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,024 of the people** 👑 Emperor Rive of the empire centred on the Black Throat dies at 69, after 42 years. Emperor Koka succeeds: nerve 9; little caution, much honour; war 0, rule 5, craft 6
+- **year 298,027 of the people** 🌀 Emperor Veshe of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,030 of the people** ⚔️ War: Emperor Veshe of the empire centred on the Gold Mouths takes the Wallow Plains from the kingdom centred on the Springring. About 1.9 million die
+- **year 298,032 of the people** 👑 Empress Koten of the empire centred on the Firsthills dies at 66, after 24 years. Empress Dorra succeeds: nerve 9; little caution, little stubborn; war 1, rule 3, craft 3
+- **year 298,033 of the people** 🥀 Famine in the Wallow Plains: about 491,000 die. About 483,000 people leave for the Steamfields
+- **year 298,033 of the people** ☠️ Disease follows famine and flight in the Rain Coast and spreads to its neighbours: about 792,000 die
+- **year 298,038 of the people** 👑 Emperor Veshe of the empire centred on the Gold Mouths dies at 60, after 23 years. Empress Imko succeeds: nerve 9; little mercy; war 1, rule 6, craft 1
+- **year 298,050 of the people** 👑 Empress Imtu of the empire centred on the Mother river dies at 79, after 32 years. Empress Riye succeeds: nerve 10; much ambition, little caution; war 0, rule 3, craft 1
+- **year 298,051 of the people** 🌊 A titan surfaces off the Storm Teeth and the sea comes in over the coast: about 3,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,053 of the people** 👑 Emperor Luos of the empire centred on the Sunplains dies at 76, after 47 years. Empress Harra succeeds: nerve 7; little caution; war 2, rule 5, craft 4
+- **year 298,053 of the people** 🎭 Empress Harra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 298,061 of the people** 🐋 Fishers off the Ice Edge see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,061 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 2.8 million die
-- **year 298,061 of the people** 🧟 In the Green Hills some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
-- **year 298,061 of the people** 🎭 Empress Moni of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 298,062 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 836,000 die
-- **year 298,068 of the people** 🥀 Famine in the Pilgrim river: about 789,000 die. About 1.2 million people leave for the Sunwall
-- **year 298,068 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 3.3 million die
-- **year 298,068 of the people** 🥀 Famine in the White Shore: about 491,000 die. About 629,000 people leave for the Sunwall
-- **year 298,068 of the people** 🎭 Emperor Elos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 298,069 of the people** 🥀 Famine in the Sunwall: about 200,000 die. About 325,000 people leave for the Sunplains
-- **year 298,069 of the people** 🤝 The kingdom centred on the Wallow Plains and the empire centred on the Sunplains ally against the empire centred on the Heartland towns
-- **year 298,073 of the people** 🥀 Famine in the Sunwall: about 312,000 die. About 309,000 people leave for the Pilgrim river
-- **year 298,073 of the people** ✊ The Sunwall breaks away from the empire centred on the Sunplains
-- **year 298,079 of the people** 🥀 Famine in the Sunwall: about 438,000 die. About 579,000 people leave for the Long Pines
-- **year 298,082 of the people** 👑 Emperor Anve of the empire centred on the First Cities dies at 61, after 31 years. Empress Yeko succeeds: nerve 8; little caution, little mercy; war 2, rule 1, craft 4, mana 2
-- **year 298,082 of the people** 👑 Emperor Elos of the empire centred on the Sunplains dies at 68, after 37 years. Empress Veve succeeds: nerve 8; an even temper; war 3, rule 3, craft 1
-- **year 298,085 of the people** 👑 Empress Moni of the empire centred on the Heartland towns dies at 59, after 31 years. Empress Basa succeeds: nerve 8; much ambition, little honour; war 2, rule 2, craft 1, mana 1
-- **year 298,087 of the people** 👑 Emperor Moye of the empire centred on the Black Throat dies at 62, after 31 years. Emperor Moan succeeds: nerve 10; little stubborn; war 4, rule 5, craft 4, mana 2
+- **year 298,061 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 1.4 million die
+- **year 298,062 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 612,000 die
+- **year 298,065 of the people** 👑 Empress Imko of the empire centred on the Gold Mouths dies at 56, after 27 years. Empress Yeel succeeds: nerve 9; much ambition, little mercy, little stubborn; war 3, rule 4, craft 2
+- **year 298,068 of the people** 🥀 Famine in the Pilgrim river: about 539,000 die. About 820,000 people leave for the Sunwall
+- **year 298,068 of the people** ☠️ Disease follows famine and flight in the Pilgrim river and spreads to its neighbours: about 2.3 million die
+- **year 298,068 of the people** 🥀 Famine in the White Shore: about 343,000 die. About 439,000 people leave for the Sunwall
+- **year 298,069 of the people** ⏳ In the White Reach more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 32 in a hundred of the trained are dead or broken before a working life is done
+- **year 298,069 of the people** 🥀 Famine in the Sunwall: about 125,000 die. About 203,000 people leave for the Sunplains
+- **year 298,069 of the people** 👑 Emperor Koka of the empire centred on the Black Throat dies at 74, after 45 years. Empress Tenka succeeds: nerve 8; little caution, much mercy, much honour; war 2, rule 3, craft 4, mana 2
+- **year 298,069 of the people** ✊ The Sunwall breaks away from the empire centred on the Sunplains
+- **year 298,070 of the people** 🧟 In the White Shore some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 298,070 of the people** 🤝 The state centred on the Sunwall and the empire centred on the Mother river ally against the empire centred on the Sunplains
+- **year 298,071 of the people** 👑 Empress Dorra of the empire centred on the Firsthills dies at 62, after 39 years. Emperor Tenra succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 4, craft 3, mana 2
+- **year 298,073 of the people** 🥀 Famine in the Sunwall: about 202,000 die. About 200,000 people leave for the Sunplains
+- **year 298,079 of the people** 🥀 Famine in the Sunwall: about 312,000 die. About 413,000 people leave for the Long Pines
+- **year 298,083 of the people** 🌀 Emperor Tenra of the empire centred on the Firsthills has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,083 of the people** 👑 Empress Harra of the empire centred on the Sunplains dies at 54, after 30 years. Emperor Elhar succeeds: nerve 8; an even temper; war 0, rule 4, craft 2, mana 1
+- **year 298,084 of the people** 👑 Empress Riye of the empire centred on the Mother river dies at 60, after 34 years. Emperor Osshe succeeds: nerve 8; little mercy, little stubborn; war 1, rule 3, craft 1, mana 1
+- **year 298,089 of the people** 🎭 Emperor Elhar of the empire centred on the Sunplains chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 298,089 of the people** 👑 Empress Yeel of the empire centred on the Gold Mouths dies at 49, after 24 years. Emperor Imba succeeds: nerve 9; much ambition, much mercy; war 1, rule 4, craft 5, mana 2
+- **year 298,091 of the people** 👑 Emperor Tenra of the empire centred on the Firsthills dies at 69, after 20 years. Empress Yeba succeeds: nerve 8; little caution, much honour; war 3, rule 6, craft 2, mana 2
 - **year 298,092 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,102 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 3.7 million die
-- **year 298,105 of the people** 🥀 Famine in the Steamfields: about 245,000 die. About 358,000 people leave for the Crystal Deeps
-- **year 298,106 of the people** 👑 Empress Yeko of the empire centred on the First Cities dies at 46, after 24 years. Emperor Harni succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 2, rule 3, craft 4, mana 2
-- **year 298,109 of the people** 🎭 Empress Basa of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,110 of the people** 👑 Empress Basa of the empire centred on the Heartland towns dies at 56, after 25 years. Emperor Koni succeeds: nerve 8; much ambition, little stubborn; war 2, rule 2, craft 5
-- **year 298,110 of the people** 🤝 The state centred on the Deadland ruins and the empire centred on the First Cities ally against the empire centred on the Heartland towns
-- **year 298,113 of the people** 🥀 Famine in the Heartland towns: about 370,000 die. About 450,000 people leave for the Barrens
-- **year 298,113 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 3.5 million die
-- **year 298,113 of the people** 🥀 Famine in the Green Hills: about 449,000 die. About 447,000 people leave for the Glassfield
-- **year 298,113 of the people** 👑 Emperor Harni of the empire centred on the First Cities dies at 41, after 7 years. Empress Nidor succeeds: nerve 9; much ambition, little stubborn; war 3, rule 4, craft 4, mana 2
-- **year 298,113 of the people** 🎭 Emperor Koni of the empire centred on the Heartland towns chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
-- **year 298,113 of the people** ⚔️ War: Empress Veve of the empire centred on the Sunplains takes the Sunwall, ending the state there. About 770,000 die
-- **year 298,113 of the people** ☠️ Disease follows war in the Sunwall and spreads to its neighbours: about 2.9 million die
-- **year 298,114 of the people** 👑 Empress Veve of the empire centred on the Sunplains dies at 57, after 32 years. Emperor Kosa succeeds: nerve 7; much ambition, much stubborn; war 4, rule 2, craft 3
-- **year 298,114 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,115 of the people** 👑 Emperor Moan of the empire centred on the Black Throat dies at 59, after 28 years. Emperor Bashe succeeds: nerve 9; little caution, little stubborn; war 1, rule 1, craft 2
-- **year 298,131 of the people** 👑 Emperor Kosa of the empire centred on the Sunplains dies at 48, after 17 years. Empress Bahar succeeds: nerve 9; much ambition; war 2, rule 2, craft 3, mana 1
-- **year 298,135 of the people** 👑 Emperor Koni of the empire centred on the Heartland towns dies at 46, after 25 years. Emperor Doran succeeds: nerve 9; little stubborn; war 1, rule 3, craft 2, mana 1
-- **year 298,136 of the people** 👑 Empress Nidor of the empire centred on the First Cities dies at 47, after 23 years. Emperor Kaim succeeds: nerve 8; little stubborn; war 2, rule 4, craft 5
-- **year 298,139 of the people** 🥀 Famine in the Mistwood: about 116,000 die. About 182,000 people leave for the Blacksand Coast
-- **year 298,139 of the people** ☠️ Disease follows famine and flight in the Mistwood and spreads to its neighbours: about 4.1 million die
-- **year 298,148 of the people** 👑 Emperor Bashe of the empire centred on the Black Throat dies at 60, after 33 years. Emperor Raan succeeds: nerve 8; an even temper; war 3, rule 0, craft 3
-- **year 298,150 of the people** 🥀 Famine in the First Cities: about 231,000 die. About 428,000 people leave for the Deep Caves
-- **year 298,150 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.9 million die
-- **year 298,150 of the people** 🎭 Emperor Kaim of the empire centred on the First Cities chooses to keep the peace and put the realm in order, though the wiser course was to open the stores to the hungry
-- **year 298,160 of the people** 👑 Empress Bahar of the empire centred on the Sunplains dies at 55, after 29 years. Emperor Yelu succeeds: nerve 9; much ambition, much mercy; war 3, rule 4, craft 3, mana 1
-- **year 298,160 of the people** 👑 Emperor Doran of the empire centred on the Heartland towns dies at 55, after 25 years. Empress Rael succeeds: nerve 7; an even temper; war 3, rule 2, craft 5
-- **year 298,160 of the people** 🎭 Empress Rael of the empire centred on the Heartland towns chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
-- **year 298,164 of the people** 👑 Emperor Kaim of the empire centred on the First Cities dies at 61, after 28 years. Empress Ramo succeeds: nerve 7; little stubborn; war 5, rule 5, craft 5, mana 2
-- **year 298,164 of the people** 🎭 Empress Ramo of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,164 of the people** 👑 Emperor Raan of the empire centred on the Black Throat dies at 49, after 16 years. Emperor Koim succeeds: nerve 6; little caution, much honour; war 2, rule 2, craft 3
+- **year 298,094 of the people** 👑 Emperor Osshe of the empire centred on the Mother river dies at 54, after 10 years. Emperor Lumo succeeds: nerve 8; much honour; war 5, rule 3, craft 5
+- **year 298,095 of the people** 🖨️ Printing with movable metal type. Books become cheap and ideas travel fast
+- **year 298,102 of the people** 🌀 Emperor Elhar of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,103 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 3.5 million die
+- **year 298,105 of the people** 🥀 Famine in the Steamfields: about 204,000 die. About 299,000 people leave for the Crystal Deeps
+- **year 298,108 of the people** 👑 Emperor Elhar of the empire centred on the Sunplains dies at 66, after 25 years. Empress Elmo succeeds: nerve 6; much honour; war 0, rule 3, craft 6, mana 1
+- **year 298,108 of the people** 🎭 Empress Elmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,109 of the people** 🌀 Emperor Imba of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,110 of the people** 🎭 Emperor Lumo of the empire centred on the Mother river chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,110 of the people** 👑 Emperor Imba of the empire centred on the Gold Mouths dies at 63, after 21 years. Emperor Lumo succeeds: nerve 9; much ambition, little stubborn; war 7, rule 3, craft 5, mana 2
+- **year 298,113 of the people** 🥀 Famine in the Heartland towns: about 252,000 die. About 306,000 people leave for the Barrens
+- **year 298,113 of the people** ☠️ Disease follows famine and flight in the Heartland towns and spreads to its neighbours: about 2.8 million die
+- **year 298,116 of the people** 👑 Empress Tenka of the empire centred on the Black Throat dies at 68, after 47 years. Emperor Kodor succeeds: nerve 9; much ambition, much mercy, much honour; war 2, rule 4, craft 4
+- **year 298,122 of the people** 👑 Empress Elmo of the empire centred on the Sunplains dies at 47, after 14 years. Empress Tenba succeeds: nerve 8; much ambition; war 2, rule 2, craft 3, mana 1
+- **year 298,124 of the people** 🌀 Emperor Lumo of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,129 of the people** ⛵ Ships from the Heartland cross the Deep and reach the Greatwood. Sickness and conquest kill most of its peoples; new crops go the other way and feed millions
+- **year 298,134 of the people** 🌀 Empress Tenba of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,136 of the people** 👑 Empress Yeba of the empire centred on the Firsthills dies at 71, after 45 years. Emperor Baten succeeds: nerve 8; much ambition, little caution, little stubborn; war 3, rule 2, craft 3
+- **year 298,136 of the people** 🌀 Emperor Lumo of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,137 of the people** 👑 Empress Tenba of the empire centred on the Sunplains dies at 63, after 15 years. Empress Veel succeeds: nerve 7; much ambition, much honour; war 3, rule 2, craft 2
+- **year 298,137 of the people** 🎭 Empress Veel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,137 of the people** 👑 Emperor Lumo of the empire centred on the Mother river dies at 63, after 43 years. Empress Saka succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 2, rule 3, craft 5
+- **year 298,138 of the people** 👑 Emperor Lumo of the empire centred on the Gold Mouths dies at 71, after 28 years. Emperor Dordor succeeds: nerve 9; much ambition; war 3, rule 5, craft 3
+- **year 298,140 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 3.1 million die
+- **year 298,140 of the people** 👑 Emperor Baten of the empire centred on the Firsthills dies at 38, after 4 years. Empress Tenye succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 1, rule 1, craft 4
+- **year 298,150 of the people** 🥀 Famine in the First Cities: about 219,000 die. About 405,000 people leave for the Deep Caves
+- **year 298,150 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.8 million die
+- **year 298,150 of the people** 👑 Emperor Kodor of the empire centred on the Black Throat dies at 57, after 34 years. Empress Ossa succeeds: nerve 8; much ambition, little stubborn; war 2, rule 2, craft 1
+- **year 298,160 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 54, after 23 years. Empress Raye succeeds: nerve 8; much ambition, little caution; war 2, rule 3, craft 4, mana 1
+- **year 298,161 of the people** 👑 Empress Ossa of the empire centred on the Black Throat dies at 39, after 11 years. Emperor Imye succeeds: nerve 10; much ambition, much caution, little stubborn; war 3, rule 4, craft 3
+- **year 298,164 of the people** 👑 Empress Tenye of the empire centred on the Firsthills dies at 51, after 24 years. Empress Dorel succeeds: nerve 10; much ambition, little caution, little stubborn; war 0, rule 3, craft 4
 - **year 298,165 of the people** 🌫️ A thin spot opens in the Bread Plain, and for a season the weather there obeys nothing: a warm winter and a harvest nobody can explain. Then it closes. The harvest is 108% of normal
-- **year 298,178 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 3.9 million die
-- **year 298,179 of the people** 🥀 Famine in the Mother river: about 271,000 die. About 370,000 people leave for the Heartland towns
-- **year 298,179 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.4 million die
-- **year 298,181 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 770,000 die
-- **year 298,182 of the people** 🥀 Famine in the Paddy Coast: about 726,000 die. About 737,000 people leave for the Firsthills
+- **year 298,172 of the people** 🌀 Empress Raye of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,172 of the people** 🔭 Nature begins to be tested by experiment: the sun is put at the centre of the sky, and the paths of the two moons are measured
+- **year 298,175 of the people** 👑 Empress Raye of the empire centred on the Sunplains dies at 63, after 15 years. Empress Imhar succeeds: nerve 9; much ambition, much honour; war 2, rule 3, craft 2
+- **year 298,178 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 3.3 million die
+- **year 298,179 of the people** 🥀 Famine in the Mother river: about 212,000 die. About 290,000 people leave for the Heartland towns
+- **year 298,179 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.3 million die
+- **year 298,179 of the people** 👑 Empress Saka of the empire centred on the Mother river dies at 64, after 42 years. Emperor Saan succeeds: nerve 6; much ambition, little caution, little mercy, little honour, little stubborn; war 3, rule 4, craft 2, mana 1
+- **year 298,179 of the people** 🎭 Emperor Saan of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to open the stores to the hungry
+- **year 298,181 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 662,000 die
+- **year 298,182 of the people** 🥀 Famine in the Paddy Coast: about 649,000 die. About 660,000 people leave for the Firsthills
+- **year 298,183 of the people** 🧬 In the Clearings a kind of beast that has lived beside people for 25,000 years, on ground where mana rises, has woken to a mind of its own: the Boarkin. Each of them is born with a full soul now. Their unwoken kin still live in the wild beside them
 - **year 298,184 of the people** 🐋 Fishers off the Bellcliffs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,188 of the people** 👑 Empress Rael of the empire centred on the Heartland towns dies at 51, after 28 years. Emperor Sador succeeds: nerve 9; much ambition, little stubborn; war 3, rule 1, craft 2
-- **year 298,191 of the people** 🥀 Famine in the Bread Plain: about 398,000 die. About 494,000 people leave for the Green Hills
-- **year 298,191 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 3.1 million die
-- **year 298,193 of the people** 🤝 The kingdom centred on the Wallow Plains and the empire centred on the First Cities ally against the empire centred on the Heartland towns
-- **year 298,194 of the people** 👑 Emperor Koim of the empire centred on the Black Throat dies at 62, after 30 years. Empress Osos succeeds: nerve 9; little caution, much honour; war 0, rule 2, craft 6, mana 2
-- **year 298,198 of the people** 👑 Empress Ramo of the empire centred on the First Cities dies at 59, after 34 years. Empress Ansa succeeds: nerve 6; much ambition, little stubborn; war 1, rule 4, craft 3, mana 2
-- **year 298,198 of the people** 🎭 Empress Ansa of the empire centred on the First Cities chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,185 of the people** 👑 Empress Dorel of the empire centred on the Firsthills dies at 52, after 21 years. Emperor Elshe succeeds: nerve 10; much ambition, much honour, little stubborn; war 5, rule 2, craft 3, mana 2
+- **year 298,191 of the people** 🥀 Famine in the Bread Plain: about 330,000 die. About 410,000 people leave for the Green Hills
+- **year 298,192 of the people** ☠️ Disease follows famine and flight in the Blacksand Coast and spreads to its neighbours: about 2.3 million die
+- **year 298,194 of the people** 👑 Emperor Dordor of the empire centred on the Gold Mouths dies at 78, after 56 years. Emperor Balu succeeds: nerve 9; much ambition, little mercy; war 3, rule 4, craft 3
+- **year 298,196 of the people** 👑 Emperor Imye of the empire centred on the Black Throat dies at 57, after 35 years. Empress Kaye succeeds: nerve 7; much ambition; war 3, rule 3, craft 1, mana 2
+- **year 298,196 of the people** ⚔️ War: Empress Imhar of the empire centred on the Sunplains takes the Sunwall, ending the state there. About 1.0 million die
+- **year 298,196 of the people** ☠️ Disease follows war in the Sunwall and spreads to its neighbours: about 3.3 million die
 - **year 298,201 of the people** 🧟 In the open plains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 298,201 of the people** 👑 Emperor Yelu of the empire centred on the Sunplains dies at 61, after 41 years. Emperor Sador succeeds: nerve 7; an even temper; war 1, rule 4, craft 4
-- **year 298,201 of the people** 🎭 Emperor Sador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,210 of the people** 👑 Emperor Sador of the empire centred on the Heartland towns dies at 54, after 22 years. Emperor Imve succeeds: nerve 8; little honour; war 1, rule 5, craft 4
-- **year 298,211 of the people** 👑 Empress Osos of the empire centred on the Black Throat dies at 41, after 17 years. Emperor Rive succeeds: nerve 8; little caution, little mercy, little stubborn; war 2, rule 3, craft 2
-- **year 298,212 of the people** 🥀 Famine in the Green Hills: about 318,000 die. About 782,000 people leave for Scarwall
-- **year 298,212 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 5.7 million die
-- **year 298,214 of the people** 🎭 Emperor Imve of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
-- **year 298,234 of the people** 👑 Emperor Imve of the empire centred on the Heartland towns dies at 58, after 24 years. Emperor Tenos succeeds: nerve 8; an even temper; war 3, rule 3, craft 5
-- **year 298,238 of the people** 🏭 Engines that burn coal begin to drive machines, first in the Heartland. Incomes, flat for millennia, begin to climb, and carbon dioxide begins to build up in the air
+- **year 298,204 of the people** 👑 Emperor Saan of the empire centred on the Mother river dies at 58, after 25 years. Emperor Tuni succeeds: nerve 8; little caution, little mercy; war 2, rule 3, craft 4, mana 1
+- **year 298,205 of the people** 👑 Empress Imhar of the empire centred on the Sunplains dies at 56, after 30 years. Emperor Nini succeeds: nerve 9; much honour; war 2, rule 5, craft 4
+- **year 298,205 of the people** 🎭 Emperor Tuni of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,212 of the people** 🥀 Famine in the Green Hills: about 268,000 die. About 659,000 people leave for Scarwall
+- **year 298,212 of the people** ☠️ Disease follows famine and flight in the Green Hills and spreads to its neighbours: about 4.8 million die
+- **year 298,214 of the people** 👑 Emperor Elshe of the empire centred on the Firsthills dies at 52, after 29 years. Emperor Dortu succeeds: nerve 7; much ambition, little caution, little honour, little stubborn; war 3, rule 5, craft 2, mana 2
+- **year 298,214 of the people** 🎭 Emperor Dortu of the empire centred on the Firsthills chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,215 of the people** 👑 Empress Kaye of the empire centred on the Black Throat dies at 50, after 19 years. Empress Molu succeeds: nerve 8; much ambition, little stubborn; war 0, rule 2, craft 2
+- **year 298,222 of the people** 👑 Emperor Balu of the empire centred on the Gold Mouths dies at 54, after 28 years. Emperor Veshe succeeds: nerve 10; much ambition, little honour, little stubborn; war 3, rule 4, craft 2, mana 2
+- **year 298,234 of the people** 👑 Emperor Tuni of the empire centred on the Mother river dies at 59, after 30 years. Empress Modor succeeds: nerve 7; little mercy; war 3, rule 4, craft 3, mana 1
+- **year 298,234 of the people** 🎭 Empress Modor of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,234 of the people** 🌀 Emperor Veshe of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 298,242 of the people** 🌟 For some weeks a light with no source hangs over the Steamfields: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,244 of the people** 🤝 The kingdom centred on the Wallow Plains and the kingdom centred on the Steamfields ally against the kingdom centred on the Gold Mouths
-- **year 298,253 of the people** 👑 Emperor Sador of the empire centred on the Sunplains dies at 78, after 52 years. Empress Momo succeeds: nerve 8; little caution, little mercy; war 0, rule 5, craft 4
-- **year 298,253 of the people** 👑 Emperor Rive of the empire centred on the Black Throat dies at 69, after 42 years. Emperor Koka succeeds: nerve 9; little caution, much honour; war 0, rule 5, craft 6
-- **year 298,256 of the people** 👑 Empress Ansa of the empire centred on the First Cities dies at 82, after 58 years. Emperor Kaim succeeds: nerve 10; much ambition; war 1, rule 3, craft 3, mana 2
-- **year 298,264 of the people** ⚙️ Machines are built that run on mana crystal dug from the veins, with no trained hand to guide them. Lands on the veins have power; lands far from them go on burning coal. The digging is deadly: tunnels collapse, and too much mana in the body brings crystal sickness, where the veins glow under the skin, then fever, then the body hardens. And a seam, once dug out, is gone
-- **year 298,269 of the people** 💉 The first protection against a plague, by a deliberate mild dose of it
-- **year 298,275 of the people** 👑 Empress Momo of the empire centred on the Sunplains dies at 51, after 22 years. Empress Yedor succeeds: nerve 9; little mercy; war 2, rule 4, craft 3
-- **year 298,277 of the people** 👑 Empress Raan of the empire centred on the Green Isle dies at 52, after 31 years. Emperor Osshe succeeds: nerve 8; much ambition, little mercy, little stubborn; war 3, rule 5, craft 2, mana 1
-- **year 298,287 of the people** 👑 Emperor Tenos of the empire centred on the Heartland towns dies at 78, after 53 years. Empress Koshe succeeds: nerve 7; much ambition; war 0, rule 5, craft 2
-- **year 298,287 of the people** 🎭 Empress Koshe of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,292 of the people** 👥 There are 1 billion people
-- **year 298,294 of the people** 🚂 The first public steam railway
-- **year 298,298 of the people** 👑 Emperor Kaim of the empire centred on the First Cities dies at 72, after 42 years. Emperor Niri succeeds: nerve 9; much ambition, little stubborn; war 2, rule 5, craft 4, mana 2
-- **year 298,298 of the people** 👑 Emperor Koka of the empire centred on the Black Throat dies at 74, after 45 years. Empress Tenka succeeds: nerve 8; little caution, much mercy, much honour; war 2, rule 3, craft 4, mana 2
-- **year 298,299 of the people** 👑 Emperor Osshe of the empire centred on the Green Isle dies at 51, after 22 years. Emperor Saan succeeds: nerve 5; little mercy; war 2, rule 6, craft 3, mana 1
-- **year 298,305 of the people** 🤝 The empire centred on the First Cities and the empire centred on the Sunplains ally against the empire centred on the Heartland towns
-- **year 298,314 of the people** 👑 Empress Koshe of the empire centred on the Heartland towns dies at 58, after 27 years. Empress Haros succeeds: nerve 7; much ambition, little caution, little mercy, much honour; war 1, rule 4, craft 3
-- **year 298,314 of the people** 🎭 Empress Haros of the empire centred on the Heartland towns chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,317 of the people** 👑 Empress Yedor of the empire centred on the Sunplains dies at 70, after 42 years. Empress Osye succeeds: nerve 9; little mercy; war 2, rule 2, craft 4
-- **year 298,325 of the people** 🔬 It is shown that diseases are caused by living things too small to see. Clean water and sewers follow, and death rates begin a long fall
-- **year 298,328 of the people** 👑 Emperor Niri of the empire centred on the First Cities dies at 55, after 30 years. Empress Dorsa succeeds: nerve 10; little caution; war 4, rule 4, craft 2
-- **year 298,340 of the people** 💡 Electric light and power; within a decade, engines small enough to drive a carriage
+- **year 298,244 of the people** 👑 Emperor Nini of the empire centred on the Sunplains dies at 63, after 39 years. Emperor Sheba succeeds: nerve 7; much ambition, little caution, little mercy; war 2, rule 6, craft 1, mana 1
+- **year 298,244 of the people** 🎭 Emperor Sheba of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,244 of the people** 👑 Empress Molu of the empire centred on the Black Throat dies at 56, after 29 years. Emperor Kove succeeds: nerve 9; much ambition, little caution, little stubborn; war 1, rule 3, craft 3
+- **year 298,245 of the people** 👑 Emperor Veshe of the empire centred on the Gold Mouths dies at 64, after 23 years. Emperor Harka succeeds: nerve 6; little stubborn; war 3, rule 2, craft 4, mana 2
+- **year 298,245 of the people** 🎭 Emperor Harka of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,246 of the people** 👑 Emperor Dortu of the empire centred on the Firsthills dies at 58, after 32 years. Empress Osdor succeeds: nerve 10; much ambition, little honour; war 2, rule 2, craft 0
+- **year 298,251 of the people** 👑 Empress Modor of the empire centred on the Mother river dies at 51, after 17 years. Emperor Kaan succeeds: nerve 10; little caution, little mercy, much honour; war 3, rule 3, craft 2, mana 1
+- **year 298,261 of the people** ☠️ Disease follows famine and flight in the Green Isle and spreads to its neighbours: about 585,000 die
+- **year 298,263 of the people** 🥀 Famine in the First Cities: about 169,000 die. About 337,000 people leave for the Paddy Coast
+- **year 298,263 of the people** ☠️ Disease follows famine and flight in the First Cities and spreads to its neighbours: about 2.3 million die
+- **year 298,263 of the people** ☠️ Disease follows famine and flight in the Crystal Deeps and spreads to its neighbours: about 3.9 million die
+- **year 298,264 of the people** 👑 Emperor Kaan of the empire centred on the Mother river dies at 43, after 13 years. Empress Luba succeeds: nerve 10; little stubborn; war 3, rule 2, craft 2, mana 1
+- **year 298,267 of the people** 👑 Emperor Kove of the empire centred on the Black Throat dies at 45, after 23 years. Empress Luhar succeeds: nerve 8; much ambition; war 2, rule 2, craft 3, mana 2
+- **year 298,268 of the people** 👑 Emperor Sheba of the empire centred on the Sunplains dies at 54, after 24 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 2
+- **year 298,281 of the people** 👑 Empress Luhar of the empire centred on the Black Throat dies at 46, after 14 years. Emperor Shehar succeeds: nerve 6; little stubborn; war 4, rule 3, craft 3
+- **year 298,284 of the people** 👑 Empress Saten of the empire centred on the Sunplains dies at 41, after 16 years. Emperor Yeka succeeds: nerve 10; much ambition, little caution, little stubborn; war 3, rule 5, craft 4
+- **year 298,284 of the people** 👑 Emperor Harka of the empire centred on the Gold Mouths dies at 71, after 39 years. Empress Sheten succeeds: nerve 7; much ambition, much honour; war 6, rule 2, craft 2
+- **year 298,284 of the people** 🎭 Empress Sheten of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,290 of the people** 👑 Empress Osdor of the empire centred on the Firsthills dies at 74, after 44 years. Emperor Elka succeeds: nerve 7; much ambition; war 0, rule 1, craft 2, mana 2
+- **year 298,290 of the people** 🎭 Emperor Elka of the empire centred on the Firsthills chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,290 of the people** 👑 Empress Sheten of the empire centred on the Gold Mouths dies at 38, after 6 years. Empress Harve succeeds: nerve 7; much ambition, little stubborn; war 3, rule 2, craft 3
+- **year 298,290 of the people** 🎭 Empress Harve of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,296 of the people** 👑 Empress Luba of the empire centred on the Mother river dies at 54, after 32 years. Emperor Tenten succeeds: nerve 8; little mercy, little stubborn; war 3, rule 3, craft 3, mana 1
+- **year 298,305 of the people** 👑 Emperor Shehar of the empire centred on the Black Throat dies at 55, after 24 years. Empress Tuba succeeds: nerve 9; much ambition, much honour, little stubborn; war 2, rule 2, craft 5, mana 2
+- **year 298,309 of the people** 🥀 Famine in the Long Pines: about 165,000 die. About 320,000 people leave for the Ice Edge
+- **year 298,309 of the people** ☠️ Disease follows famine and flight in the Long Pines and spreads to its neighbours: about 3.0 million die
+- **year 298,310 of the people** 👑 Emperor Elka of the empire centred on the Firsthills dies at 48, after 20 years. Empress Doran succeeds: nerve 8; much ambition; war 1, rule 2, craft 4
+- **year 298,317 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 62, after 33 years. Empress Niri succeeds: nerve 8; much ambition, little caution, little stubborn; war 1, rule 2, craft 0, mana 1
+- **year 298,317 of the people** 👑 Emperor Tenten of the empire centred on the Mother river dies at 49, after 21 years. Empress Luos succeeds: nerve 6; little mercy, little honour, little stubborn; war 2, rule 2, craft 2, mana 1
+- **year 298,317 of the people** 🎭 Empress Luos of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,317 of the people** 👑 Empress Harve of the empire centred on the Gold Mouths dies at 54, after 27 years. Emperor Baten succeeds: nerve 8; an even temper; war 4, rule 4, craft 3
+- **year 298,318 of the people** 👑 Empress Doran of the empire centred on the Firsthills dies at 38, after 8 years. Emperor Moba succeeds: nerve 8; much caution, little stubborn; war 4, rule 3, craft 1
+- **year 298,319 of the people** 🎭 Emperor Baten of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,325 of the people** 👑 Empress Luos of the empire centred on the Mother river dies at 48, after 8 years. Empress Kaba succeeds: nerve 7; little mercy; war 5, rule 5, craft 1
+- **year 298,325 of the people** 🎭 Empress Kaba of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
+- **year 298,327 of the people** ☠️ Disease follows famine and flight in the Shell Isles and spreads to its neighbours: about 1.5 million die
+- **year 298,328 of the people** ☠️ Disease follows famine and flight in the Gravelwaste and spreads to its neighbours: about 3.8 million die
+- **year 298,328 of the people** 👑 Emperor Baten of the empire centred on the Gold Mouths dies at 44, after 11 years. Emperor Veka succeeds: nerve 7; little honour; war 3, rule 4, craft 3
+- **year 298,328 of the people** 🎭 Emperor Veka of the empire centred on the Gold Mouths chooses to open the stores to the hungry, though the wiser course was to take a neighbour's land
+- **year 298,329 of the people** 🧟 In the Hearth and the Bellows some of the dead get up, days after so many were buried at once. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
+- **year 298,332 of the people** ☠️ Disease follows famine and flight in the White Crowns and spreads to its neighbours: about 4.0 million die
+- **year 298,332 of the people** 🎭 Emperor Moba of the empire centred on the Firsthills chooses to keep the peace and put the realm in order, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,335 of the people** 👑 Empress Kaba of the empire centred on the Mother river dies at 42, after 10 years. Empress Imel succeeds: nerve 6; little caution; war 0, rule 2, craft 1
+- **year 298,335 of the people** 🎭 Empress Imel of the empire centred on the Mother river chooses to seek an ally against a stronger neighbour, though the wiser course was to take a neighbour's land
 - **year 298,340 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,345 of the people** 👑 Empress Tenka of the empire centred on the Black Throat dies at 68, after 47 years. Emperor Kodor succeeds: nerve 9; much ambition, much mercy, much honour; war 2, rule 4, craft 4
-- **year 298,347 of the people** 👑 Emperor Saan of the empire centred on the Green Isle dies at 74, after 48 years. Emperor Kara succeeds: nerve 8; little mercy; war 4, rule 3, craft 2
-- **year 298,354 of the people** 👑 Empress Osye of the empire centred on the Sunplains dies at 68, after 37 years. Emperor Sheshe succeeds: nerve 9; little caution, little mercy; war 2, rule 2, craft 2, mana 1
-- **year 298,360 of the people** 👑 Empress Haros of the empire centred on the Heartland towns dies at 69, after 46 years. Emperor Kove succeeds: nerve 10; little mercy, much honour; war 3, rule 3, craft 2
-- **year 298,360 of the people** ✈️ The first powered flight
-- **year 298,365 of the people** 🧪 Fertiliser is made from the air itself. It will grow the food of about half of all people
-- **year 298,367 of the people** 👑 Empress Dorsa of the empire centred on the First Cities dies at 69, after 39 years. Emperor Sheye succeeds: nerve 10; an even temper; war 1, rule 5, craft 2, mana 2
-- **year 298,369 of the people** 🧟 In the Bread Plain some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 298,380 of the people** 👥 There are 2 billion people
-- **year 298,381 of the people** 💊 Medicines that kill infection are discovered, and are in wide use within twenty years
-- **year 298,384 of the people** 👑 Emperor Kodor of the empire centred on the Black Throat dies at 62, after 39 years. Empress Ossa succeeds: nerve 8; much ambition, little stubborn; war 2, rule 2, craft 1
-- **year 298,389 of the people** 👑 Emperor Kara of the empire centred on the Green Isle dies at 74, after 42 years. Empress Saan succeeds: nerve 7; little mercy; war 2, rule 3, craft 3
-- **year 298,392 of the people** 👑 Emperor Sheye of the empire centred on the First Cities dies at 54, after 25 years. Empress Nios succeeds: nerve 8; much ambition, much mercy; war 0, rule 4, craft 2, mana 2
+- **year 298,342 of the people** 👑 Empress Niri of the empire centred on the Sunplains dies at 58, after 25 years. Emperor Tutu succeeds: nerve 7; much ambition, little caution, little honour, little stubborn; war 5, rule 1, craft 3
+- **year 298,342 of the people** 🎭 Emperor Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,344 of the people** 👑 Emperor Moba of the empire centred on the Firsthills dies at 53, after 26 years. Empress Mosa succeeds: nerve 9; much ambition, little stubborn; war 3, rule 3, craft 3
+- **year 298,345 of the people** 👑 Empress Tuba of the empire centred on the Black Throat dies at 64, after 40 years. Emperor Yeim succeeds: nerve 7; much ambition, little caution, much honour; war 5, rule 3, craft 2, mana 2
+- **year 298,357 of the people** 🏭 Engines that burn coal begin to drive machines, first in the Heartland. Incomes, flat for millennia, begin to climb, and carbon dioxide begins to build up in the air
+- **year 298,364 of the people** 👑 Empress Imel of the empire centred on the Mother river dies at 58, after 29 years. Emperor Koos succeeds: nerve 9; much ambition, little caution; war 4, rule 2, craft 2
+- **year 298,370 of the people** 👑 Emperor Yeim of the empire centred on the Black Throat dies at 54, after 25 years. Empress Imra succeeds: nerve 8; much ambition; war 2, rule 2, craft 1
+- **year 298,371 of the people** 👑 Emperor Veka of the empire centred on the Gold Mouths dies at 75, after 43 years. Emperor Dorba succeeds: nerve 7; little caution; war 3, rule 5, craft 3, mana 2
+- **year 298,371 of the people** 🎭 Emperor Dorba of the empire centred on the Gold Mouths chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 298,375 of the people** 👑 Emperor Tutu of the empire centred on the Sunplains dies at 56, after 33 years. Empress Veel succeeds: nerve 9; much ambition, little honour, little stubborn; war 4, rule 4, craft 0
+- **year 298,378 of the people** 👑 Empress Mosa of the empire centred on the Firsthills dies at 67, after 34 years. Empress Veim succeeds: nerve 9; much mercy, little stubborn; war 3, rule 4, craft 3
+- **year 298,382 of the people** ⚙️ Machines are built that run on mana crystal dug from the veins, with no trained hand to guide them. Lands on the veins have power; lands far from them go on burning coal. The digging is deadly: tunnels collapse, and too much mana in the body brings crystal sickness, where the veins glow under the skin, then fever, then the body hardens. And a seam, once dug out, is gone
+- **year 298,388 of the people** 💉 The first protection against a plague, by a deliberate mild dose of it
 - **year 298,393 of the people** 🌫️ A thin spot opens in the Sunplains, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 94% of normal
-- **year 298,396 of the people** ☢️ Weapons are built that could destroy every city there is
+- **year 298,395 of the people** 👑 Empress Imra of the empire centred on the Black Throat dies at 55, after 25 years. Empress Basa succeeds: nerve 10; an even temper; war 2, rule 5, craft 2
 - **year 298,396 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,397 of the people** 🖥️ The first general-purpose calculating engines
-- **year 298,397 of the people** 👑 Emperor Sheshe of the empire centred on the Sunplains dies at 69, after 43 years. Emperor Imko succeeds: nerve 9; an even temper; war 6, rule 2, craft 3, mana 1
-- **year 298,403 of the people** 👑 Empress Ossa of the empire centred on the Black Throat dies at 47, after 19 years. Emperor Imye succeeds: nerve 10; much ambition, much caution, little stubborn; war 3, rule 4, craft 3
-- **year 298,407 of the people** 👑 Emperor Kove of the empire centred on the Heartland towns dies at 73, after 47 years. Emperor Dorye succeeds: nerve 8; much ambition; war 1, rule 3, craft 6, mana 1
-- **year 298,413 of the people** 🌾 New high-yield grains, with fertiliser and irrigation, more than double harvests
-- **year 298,415 of the people** 🥀 The Crystal-eaten of the Crystal Deeps are gone: a mining people, they dug crystal for the engines until crystal sickness took every one of them. Their last tunnels are sealed
-- **year 298,416 of the people** 🌕 People walk on Maaren, the larger moon
-- **year 298,421 of the people** 🎭 Empress Saan of the empire centred on the Green Isle chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,424 of the people** 👥 There are 4 billion people
-- **year 298,426 of the people** 🎉 The oldest plague of all is declared wiped out
-- **year 298,435 of the people** 🌐 A net of talking engines joins every land
-- **year 298,442 of the people** 👑 Emperor Dorye of the empire centred on the Heartland towns dies at 60, after 35 years. Empress Nika succeeds: nerve 8; much ambition, little caution; war 3, rule 2, craft 6, mana 1
-- **year 298,442 of the people** 👑 Empress Saan of the empire centred on the Green Isle dies at 80, after 53 years. Emperor Kave succeeds: nerve 7; much ambition, little mercy; war 2, rule 3, craft 2, mana 1
-- **year 298,442 of the people** 🎭 Emperor Kave of the empire centred on the Green Isle chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,447 of the people** 👑 Emperor Imko of the empire centred on the Sunplains dies at 78, after 50 years. Empress Salu succeeds: nerve 7; much ambition; war 5, rule 4, craft 2, mana 1
-- **year 298,447 of the people** 🎭 Empress Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,450 of the people** 🌊 A titan surfaces off the Rain Coast and the sea comes in over the coast: about 466,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,456 of the people** 👑 Empress Nios of the empire centred on the First Cities dies at 84, after 64 years. Empress Osan succeeds: nerve 10; much mercy; war 2, rule 3, craft 6, mana 2
-- **year 298,460 of the people** 😷 A new sickness circles the world: about 20 to 27 million deaths. A protection is made within a year
-- **year 298,460 of the people** 👑 Emperor Imye of the empire centred on the Black Throat dies at 79, after 57 years. Empress Kaye succeeds: nerve 7; much ambition; war 3, rule 3, craft 1, mana 2
-- **year 298,460 of the people** 🎭 Empress Kaye of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,462 of the people** 🤖 Engines that write and reason in ordinary speech come into everyday use
-- **year 298,464 of the people** 👥 There are 8 billion people
-- **year 298,475 of the people** 🌡️ The world is 1.5 °C warmer than before industry
+- **year 298,397 of the people** 👑 Emperor Dorba of the empire centred on the Gold Mouths dies at 48, after 26 years. Emperor Osni succeeds: nerve 8; little stubborn; war 2, rule 1, craft 4, mana 2
+- **year 298,408 of the people** 👑 Emperor Koos of the empire centred on the Mother river dies at 67, after 44 years. Empress Tuni succeeds: nerve 7; an even temper; war 2, rule 4, craft 4, mana 1
+- **year 298,408 of the people** 🎭 Empress Tuni of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,409 of the people** 🌀 Emperor Osni of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,410 of the people** 👥 There are 1 billion people
+- **year 298,412 of the people** 🤝 The empire centred on the Firsthills and the empire centred on the Sunplains ally against the empire centred on the Mother river
+- **year 298,413 of the people** 🚂 The first public steam railway
+- **year 298,415 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 65, after 40 years. Emperor Niel succeeds: nerve 7; much ambition; war 2, rule 4, craft 3, mana 1
+- **year 298,415 of the people** 🎭 Emperor Niel of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,418 of the people** 👑 Emperor Kara of the empire centred on the Green Isle dies at 68, after 36 years. Empress Saan succeeds: nerve 7; little mercy; war 3, rule 3, craft 3
+- **year 298,419 of the people** 👑 Empress Basa of the empire centred on the Black Throat dies at 51, after 24 years. Emperor Eltu succeeds: nerve 9; much ambition, little mercy; war 3, rule 2, craft 5, mana 2
+- **year 298,420 of the people** 👑 Empress Veim of the empire centred on the Firsthills dies at 62, after 42 years. Empress Anshe succeeds: nerve 9; much ambition, little stubborn; war 2, rule 2, craft 4, mana 2
+- **year 298,420 of the people** 🌀 Empress Tuni of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,421 of the people** 🌀 Emperor Osni of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,422 of the people** 👑 Emperor Osni of the empire centred on the Gold Mouths dies at 69, after 25 years. Empress Bara succeeds: nerve 8; much ambition; war 2, rule 1, craft 4, mana 2
+- **year 298,429 of the people** 👑 Empress Tuni of the empire centred on the Mother river dies at 63, after 21 years. Emperor Komo succeeds: nerve 7; much ambition, little caution; war 3, rule 2, craft 4, mana 1
+- **year 298,429 of the people** 🎭 Emperor Komo of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,434 of the people** 🌀 Empress Bara of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,434 of the people** 👑 Emperor Eltu of the empire centred on the Black Throat dies at 49, after 15 years. Empress Baos succeeds: nerve 9; an even temper; war 1, rule 6, craft 3, mana 2
+- **year 298,437 of the people** 👑 Emperor Komo of the empire centred on the Mother river dies at 46, after 8 years. Empress Tenhar succeeds: nerve 8; little caution, much honour, much stubborn; war 2, rule 2, craft 3, mana 1
+- **year 298,437 of the people** 👑 Empress Bara of the empire centred on the Gold Mouths dies at 59, after 15 years. Emperor Elko succeeds: nerve 7; little mercy, much honour, little stubborn; war 3, rule 1, craft 3, mana 2
+- **year 298,437 of the people** 🎭 Emperor Elko of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,439 of the people** 🎭 Empress Tenhar of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,443 of the people** 👑 Empress Anshe of the empire centred on the Firsthills dies at 56, after 23 years. Emperor Vehar succeeds: nerve 9; much ambition, little caution; war 2, rule 2, craft 2, mana 2
+- **year 298,444 of the people** 🔬 It is shown that diseases are caused by living things too small to see. Clean water and sewers follow, and death rates begin a long fall
+- **year 298,450 of the people** 🌊 A titan surfaces off the Rain Coast and the sea comes in over the coast: about 40,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,450 of the people** 👑 Emperor Niel of the empire centred on the Sunplains dies at 59, after 35 years. Emperor Kador succeeds: nerve 9; an even temper; war 1, rule 2, craft 3
+- **year 298,450 of the people** 🌀 Empress Tenhar of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,452 of the people** 👑 Empress Saan of the empire centred on the Green Isle dies at 61, after 34 years. Emperor Kave succeeds: nerve 7; much ambition, little mercy; war 3, rule 3, craft 2, mana 1
+- **year 298,455 of the people** 👑 Emperor Elko of the empire centred on the Gold Mouths dies at 58, after 18 years. Empress Harel succeeds: nerve 7; little stubborn; war 4, rule 2, craft 1, mana 2
+- **year 298,455 of the people** 🎭 Empress Harel of the empire centred on the Gold Mouths chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 298,458 of the people** 👑 Empress Tenhar of the empire centred on the Mother river dies at 62, after 21 years. Empress Lura succeeds: nerve 7; an even temper; war 3, rule 2, craft 1, mana 1
+- **year 298,458 of the people** 🎭 Empress Lura of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,459 of the people** 💡 Electric light and power; within a decade, engines small enough to drive a carriage
+- **year 298,462 of the people** 🧟 In the Heartland towns some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 298,467 of the people** 🌀 Empress Harel of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,473 of the people** 🌀 Empress Lura of the empire centred on the Mother river has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,474 of the people** 👑 Emperor Kador of the empire centred on the Sunplains dies at 57, after 24 years. Empress Kaos succeeds: nerve 8; much ambition; war 1, rule 4, craft 3, mana 1
 - **year 298,476 of the people** 🐋 Fishers off the Hearth and the Bellows see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,494 of the people** 👑 Emperor Kave of the empire centred on the Green Isle dies at 83, after 52 years. Empress Rini succeeds: nerve 7; little caution, little mercy; war 4, rule 3, craft 1
-- **year 298,494 of the people** 🎭 Empress Rini of the empire centred on the Green Isle chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
-- **year 298,501 of the people** 👑 Empress Nika of the empire centred on the Heartland towns dies at 83, after 59 years. Empress Bahar succeeds: nerve 10; little caution; war 5, rule 4, craft 2, mana 1
-- **year 298,505 of the people** 🌡️ The world is 2 °C warmer than before industry
-- **year 298,505 of the people** 👑 Empress Kaye of the empire centred on the Black Throat dies at 76, after 45 years. Empress Molu succeeds: nerve 8; much ambition, little stubborn; war 0, rule 2, craft 2
+- **year 298,476 of the people** 👑 Empress Baos of the empire centred on the Black Throat dies at 76, after 42 years. Empress Niel succeeds: nerve 8; much ambition, much honour; war 2, rule 3, craft 1
+- **year 298,477 of the people** 👑 Emperor Vehar of the empire centred on the Firsthills dies at 58, after 34 years. Empress Vedor succeeds: nerve 10; much ambition; war 2, rule 5, craft 4
+- **year 298,478 of the people** 👑 Empress Harel of the empire centred on the Gold Mouths dies at 71, after 23 years. Empress Niye succeeds: nerve 8; an even temper; war 3, rule 2, craft 5, mana 2
+- **year 298,478 of the people** 👑 Emperor Kave of the empire centred on the Green Isle dies at 57, after 26 years. Empress Rini succeeds: nerve 7; little mercy; war 5, rule 3, craft 1
+- **year 298,480 of the people** ✈️ The first powered flight
+- **year 298,480 of the people** 👑 Empress Lura of the empire centred on the Mother river dies at 66, after 22 years. Empress Hartu succeeds: nerve 9; little caution, much honour; war 4, rule 5, craft 1, mana 1
+- **year 298,482 of the people** 🎭 Empress Niye of the empire centred on the Gold Mouths chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 298,482 of the people** 🎭 Empress Niel of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,482 of the people** ✊ The Mistwood breaks away from the empire centred on the Gold Mouths
+- **year 298,485 of the people** 🧪 Fertiliser is made from the air itself. It will grow the food of about half of all people
+- **year 298,486 of the people** 👑 Empress Niye of the empire centred on the Gold Mouths dies at 43, after 8 years. Empress Tenka succeeds: nerve 6; little honour, little stubborn; war 1, rule 2, craft 3, mana 2
+- **year 298,486 of the people** 🎭 Empress Tenka of the empire centred on the Gold Mouths chooses to take a neighbour's land, though the wiser course was to keep the peace and put the realm in order
+- **year 298,487 of the people** 👑 Empress Hartu of the empire centred on the Mother river dies at 47, after 7 years. Emperor Kahar succeeds: nerve 7; little caution, little mercy, little stubborn; war 1, rule 4, craft 4
+- **year 298,487 of the people** 🎭 Emperor Kahar of the empire centred on the Mother river chooses to take a neighbour's land, though the wiser course was to seek an ally against a stronger neighbour
+- **year 298,497 of the people** 👑 Empress Rini of the empire centred on the Green Isle dies at 51, after 19 years. Emperor Yedor succeeds: nerve 6; much ambition; war 4, rule 3, craft 4, mana 1
+- **year 298,498 of the people** 🌀 Empress Tenka of the empire centred on the Gold Mouths has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,499 of the people** 👥 There are 2 billion people
+- **year 298,501 of the people** 💊 Medicines that kill infection are discovered, and are in wide use within twenty years
+- **year 298,502 of the people** 👑 Empress Tenka of the empire centred on the Gold Mouths dies at 62, after 16 years. Emperor Shelu succeeds: nerve 7; much ambition, little stubborn; war 0, rule 3, craft 5, mana 2
+- **year 298,502 of the people** 🎭 Emperor Shelu of the empire centred on the Gold Mouths chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,503 of the people** 👑 Empress Vedor of the empire centred on the Firsthills dies at 55, after 26 years. Emperor Riten succeeds: nerve 9; little caution, little mercy, little stubborn; war 3, rule 3, craft 4
 - **year 298,511 of the people** 🌫️ A great eruption veils the sun for a year and a half; a second follows. The coldest decade in two thousand years, and harvests fail across the north
-- **year 298,512 of the people** 👑 Empress Osan of the empire centred on the First Cities dies at 81, after 56 years. Empress Imten succeeds: nerve 9; much ambition, little caution, much honour, little stubborn; war 2, rule 3, craft 1, mana 2
-- **year 298,513 of the people** 👑 Empress Salu of the empire centred on the Sunplains dies at 94, after 66 years. Empress Rasa succeeds: nerve 8; much ambition; war 1, rule 4, craft 1, mana 1
-- **year 298,521 of the people** 👥 There are 10 billion people
-- **year 298,522 of the people** 🧟 In the Sunplains some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 298,537 of the people** 👑 Empress Rini of the empire centred on the Green Isle dies at 75, after 43 years. Emperor Yedor succeeds: nerve 6; much ambition, little caution; war 3, rule 3, craft 4, mana 1
-- **year 298,556 of the people** 🌊 A titan surfaces off the Firsthills and the sea comes in over the coast: about 1,936,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,559 of the people** 👑 Empress Bahar of the empire centred on the Heartland towns dies at 87, after 58 years. Empress Nishe succeeds: nerve 9; much ambition; war 2, rule 2, craft 3, mana 1
-- **year 298,562 of the people** 👑 Empress Molu of the empire centred on the Black Throat dies at 84, after 57 years. Emperor Kove succeeds: nerve 9; much ambition, little caution; war 1, rule 3, craft 3
-- **year 298,564 of the people** 👑 Empress Imten of the empire centred on the First Cities dies at 78, after 52 years. Empress Elba succeeds: nerve 9; much ambition, little caution, little mercy, little stubborn; war 3, rule 5, craft 4
-- **year 298,567 of the people** 🌟 For some weeks a light with no source hangs over the Wallow Plains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,567 of the people** ✊ The Bellcliffs breaks away from the empire centred on the First Cities
-- **year 298,582 of the people** 🌫️ A thin spot opens in the Pilgrim river, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 81% of normal
-- **year 298,584 of the people** 👑 Empress Rasa of the empire centred on the Sunplains dies at 97, after 71 years. Emperor Veni succeeds: nerve 8; an even temper; war 2, rule 3, craft 3, mana 1
-- **year 298,585 of the people** 🌊 A titan surfaces off the First Cities and the sea comes in over the coast: about 1,134,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,609 of the people** 👑 Empress Nishe of the empire centred on the Heartland towns dies at 73, after 50 years. Emperor Veos succeeds: nerve 10; much ambition, little caution; war 1, rule 0, craft 2, mana 1
-- **year 298,613 of the people** 👑 Emperor Yedor of the empire centred on the Green Isle dies at 103, after 76 years. Empress Tudor succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 4, rule 5, craft 4
-- **year 298,614 of the people** 👑 Emperor Kove of the empire centred on the Black Throat dies at 74, after 52 years. Empress Luhar succeeds: nerve 8; much ambition; war 2, rule 2, craft 3, mana 2
-- **year 298,628 of the people** ✊ The Paddy Coast breaks away from the kingdom centred on the First Cities
+- **year 298,516 of the people** ☢️ Weapons are built that could destroy every city there is
+- **year 298,516 of the people** 🥀 Famine in the Heartland towns: about 4.4 million die. About 5.2 million people leave for the Barrens
+- **year 298,516 of the people** ✊ The Heartland towns breaks away from the empire centred on the Mother river
+- **year 298,517 of the people** 🖥️ The first general-purpose calculating engines
+- **year 298,517 of the people** 🥀 Famine in the Bread Plain: about 4.5 million die. About 5.1 million people leave for the Mother river
+- **year 298,517 of the people** 🥀 Famine in the Windmoors: about 1.6 million die. About 2.1 million people leave for the Bellcliffs
+- **year 298,517 of the people** 🥀 Famine in the Green Hills: about 1.9 million die. About 2.4 million people leave for the Heartland towns
+- **year 298,517 of the people** 🥀 Famine in the open plains: about 2.9 million die. About 2.9 million people leave for the Barrens
+- **year 298,517 of the people** 👑 Empress Niel of the empire centred on the Black Throat dies at 70, after 41 years. Emperor Lura succeeds: nerve 9; much ambition, little stubborn; war 2, rule 5, craft 3, mana 2
+- **year 298,517 of the people** ✊ The Green Hills breaks away from the empire centred on the Mother river
+- **year 298,517 of the people** ✊ The Gravelwaste breaks away from the kingdom centred on the Gold Mouths
+- **year 298,517 of the people** ✊ The Wallow Plains breaks away from the kingdom centred on the Gold Mouths
+- **year 298,518 of the people** ⏳ In the Heartland more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 57 in a hundred of the trained are dead or broken before a working life is done
+- **year 298,518 of the people** 🥀 Famine in the Mother river: about 4.3 million die. About 5.8 million people leave for the Bellcliffs
+- **year 298,518 of the people** 🥀 Famine in the Hearth and the Bellows: about 674,000 die. About 887,000 people leave for the Bone Plain
+- **year 298,518 of the people** 🥀 Famine in the Wallow Plains: about 13 million die. About 9.2 million people leave for the Deadland ruins
+- **year 298,518 of the people** 🎭 Empress Kaos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,518 of the people** ✊ The Hearth and the Bellows breaks away from the kingdom centred on the Gold Mouths
+- **year 298,519 of the people** ⏳ In the northern Cradle more is asked of the trained than their pools hold, because of famine and war. Past the pool, a spell eats the caster's own life force. They pay in years: menders of forty who look seventy. And the mind strains the whole time: blackouts, lost days, and a few who never come back to themselves. About 37 in a hundred of the trained are dead or broken before a working life is done
+- **year 298,519 of the people** 🥀 Famine in the Steamfields: about 4.2 million die. About 4.7 million people leave for the Mistwood
+- **year 298,519 of the people** 🥀 Famine in the Gold Mouths: about 3.1 million die. About 3.2 million people leave for the Hearth and the Bellows
+- **year 298,519 of the people** 👑 Empress Kaos of the empire centred on the Sunplains dies at 76, after 45 years. Empress Harye succeeds: nerve 7; little stubborn; war 4, rule 6, craft 3
+- **year 298,519 of the people** 🎭 Empress Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,533 of the people** 🥀 The Crystal-eaten of the Crystal Deeps are gone: a mining people, they dug crystal for the engines until crystal sickness took every one of them. Their last tunnels are sealed
+- **year 298,533 of the people** 🌾 New high-yield grains, with fertiliser and irrigation, more than double harvests
+- **year 298,536 of the people** 🌕 People walk on Maaren, the larger moon
+- **year 298,539 of the people** 🎭 Emperor Yedor of the empire centred on the Green Isle chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
+- **year 298,545 of the people** 👥 There are 4 billion people
+- **year 298,546 of the people** 🎉 The oldest plague of all is declared wiped out
+- **year 298,556 of the people** 🌐 A net of talking engines joins every land
+- **year 298,556 of the people** 🌊 A titan surfaces off the Firsthills and the sea comes in over the coast: about 572,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,564 of the people** 🌫️ A thin spot opens in the Mother river, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 83% of normal
+- **year 298,565 of the people** 🌟 For some weeks a light with no source hangs over the Steamfields: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,565 of the people** 👑 Emperor Yedor of the empire centred on the Green Isle dies at 95, after 68 years. Empress Tudor succeeds: nerve 10; much ambition, little caution, little mercy, much honour; war 4, rule 4, craft 4
+- **year 298,580 of the people** 👑 Emperor Lura of the empire centred on the Black Throat dies at 87, after 63 years. Empress Yeni succeeds: nerve 10; much ambition; war 4, rule 7, craft 4
+- **year 298,581 of the people** 😷 A new sickness circles the world: about 20 to 27 million deaths. A protection is made within a year
+- **year 298,583 of the people** 🤖 Engines that write and reason in ordinary speech come into everyday use
+- **year 298,585 of the people** 🌊 A titan surfaces off the First Cities and the sea comes in over the coast: about 645,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 298,586 of the people** 👥 There are 8 billion people
+- **year 298,589 of the people** 👑 Empress Harye of the empire centred on the Sunplains dies at 91, after 70 years. Empress Anmo succeeds: nerve 5; little caution; war 1, rule 6, craft 2
+- **year 298,589 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,600 of the people** 🌡️ The world is 1.5 °C warmer than before industry
+- **year 298,619 of the people** 👑 Empress Tudor of the empire centred on the Green Isle dies at 82, after 54 years. Empress Rive succeeds: nerve 9; much ambition, little mercy, little stubborn; war 0, rule 5, craft 4, mana 1
+- **year 298,628 of the people** 🧟 In the Paddy Coast some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 298,634 of the people** 🌡️ The world is 2 °C warmer than before industry
 - **year 298,639 of the people** 🐋 Fishers off the Rain Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,640 of the people** 👑 Emperor Veni of the empire centred on the Sunplains dies at 83, after 56 years. Empress Niye succeeds: nerve 10; much ambition, little mercy, little stubborn; war 2, rule 3, craft 1
-- **year 298,652 of the people** 👑 Emperor Veos of the empire centred on the Heartland towns dies at 75, after 43 years. Emperor Kora succeeds: nerve 8; much ambition; war 2, rule 0, craft 3
-- **year 298,655 of the people** 👑 Empress Luhar of the empire centred on the Black Throat dies at 73, after 41 years. Emperor Shehar succeeds: nerve 6; little stubborn; war 4, rule 3, craft 3
-- **year 298,655 of the people** 🎭 Emperor Shehar of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,669 of the people** 👑 Empress Tudor of the empire centred on the Green Isle dies at 84, after 56 years. Empress Rive succeeds: nerve 9; much ambition, little mercy; war 0, rule 5, craft 4, mana 1
-- **year 298,680 of the people** 👑 Empress Niye of the empire centred on the Sunplains dies at 68, after 40 years. Empress Raka succeeds: nerve 10; much ambition, little honour; war 2, rule 4, craft 3, mana 1
-- **year 298,691 of the people** 🧟 In the Green Isle some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 298,704 of the people** 👑 Emperor Kora of the empire centred on the Heartland towns dies at 83, after 52 years. Empress Osra succeeds: nerve 8; much ambition; war 1, rule 1, craft 4, mana 1
-- **year 298,707 of the people** 👑 Emperor Shehar of the empire centred on the Black Throat dies at 83, after 52 years. Empress Tuba succeeds: nerve 9; much ambition, much honour; war 2, rule 3, craft 5, mana 2
-- **year 298,718 of the people** ✊ The Mother river breaks away from the kingdom centred on the Heartland towns
-- **year 298,721 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,730 of the people** 👑 Empress Rive of the empire centred on the Green Isle dies at 84, after 61 years. Emperor Tusa succeeds: nerve 8; much ambition, little stubborn; war 3, rule 6, craft 3
-- **year 298,731 of the people** 👑 Empress Raka of the empire centred on the Sunplains dies at 83, after 51 years. Emperor Imten succeeds: nerve 10; much ambition; war 1, rule 4, craft 3, mana 1
+- **year 298,643 of the people** 👥 There are 10 billion people
+- **year 298,644 of the people** 👑 Empress Anmo of the empire centred on the Sunplains dies at 81, after 55 years. Emperor Lusa succeeds: nerve 7; much ambition, much honour; war 4, rule 6, craft 4, mana 1
+- **year 298,644 of the people** 🎭 Emperor Lusa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,660 of the people** 👑 Empress Yeni of the empire centred on the Black Throat dies at 111, after 80 years. Emperor Riko succeeds: nerve 8; little caution; war 4, rule 3, craft 1
+- **year 298,680 of the people** 👑 Empress Rive of the empire centred on the Green Isle dies at 84, after 61 years. Emperor Tusa succeeds: nerve 8; much ambition, little stubborn; war 3, rule 6, craft 3
+- **year 298,710 of the people** 👑 Emperor Lusa of the empire centred on the Sunplains dies at 93, after 66 years. Empress Balu succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 4, craft 1
+- **year 298,716 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 298,729 of the people** 👑 Emperor Tusa of the empire centred on the Green Isle dies at 81, after 49 years. Emperor Elba succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 2, rule 6, craft 3
 - **year 298,736 of the people** 🌫️ A thin spot opens in the Green Isle, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 75% of normal
-- **year 298,762 of the people** ✊ The wood edges breaks away from the empire centred on the Black Throat
-- **year 298,775 of the people** 👑 Empress Tuba of the empire centred on the Black Throat dies at 92, after 68 years. Emperor Yeim succeeds: nerve 7; much ambition, little caution, much honour, much stubborn; war 5, rule 3, craft 2, mana 2
-- **year 298,775 of the people** 🎭 Emperor Yeim of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,779 of the people** 👑 Emperor Tusa of the empire centred on the Green Isle dies at 81, after 49 years. Emperor Elba succeeds: nerve 10; much ambition, little caution, little mercy, little stubborn; war 2, rule 6, craft 3
+- **year 298,737 of the people** 👑 Emperor Riko of the empire centred on the Black Throat dies at 98, after 77 years. Empress Koos succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 3, craft 4, mana 2
+- **year 298,776 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 298,783 of the people** 👑 Empress Balu of the empire centred on the Sunplains dies at 99, after 73 years. Empress Raten succeeds: nerve 10; much ambition, little caution; war 4, rule 3, craft 3
+- **year 298,795 of the people** 👑 Empress Koos of the empire centred on the Black Throat dies at 79, after 58 years. Empress Anhar succeeds: nerve 7; little caution, little stubborn; war 0, rule 4, craft 4, mana 2
+- **year 298,795 of the people** 🎭 Empress Anhar of the empire centred on the Black Throat chooses to found schools to train the core, though the wiser course was to keep the peace and put the realm in order
 - **year 298,798 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,800 of the people** 👑 Emperor Imten of the empire centred on the Sunplains dies at 93, after 69 years. Emperor Tuye succeeds: nerve 9; much ambition, little caution, little mercy, little honour, little stubborn; war 4, rule 4, craft 3
-- **year 298,828 of the people** 👑 Emperor Yeim of the empire centred on the Black Throat dies at 82, after 53 years. Empress Imra succeeds: nerve 8; much ambition; war 2, rule 3, craft 1
-- **year 298,835 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 1,000 lives. Nobody there trusts a grave for a generation
-- **year 298,844 of the people** 👑 Emperor Tuye of the empire centred on the Sunplains dies at 74, after 44 years. Empress Yean succeeds: nerve 7; much ambition; war 1, rule 4, craft 5
-- **year 298,844 of the people** 🎭 Empress Yean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 298,850 of the people** 👑 Emperor Elba of the empire centred on the Green Isle dies at 93, after 71 years. Empress Nian succeeds: nerve 9; much ambition; war 2, rule 3, craft 3, mana 1
+- **year 298,800 of the people** 👑 Emperor Elba of the empire centred on the Green Isle dies at 93, after 71 years. Empress Nian succeeds: nerve 9; much ambition; war 2, rule 3, craft 3, mana 1
+- **year 298,850 of the people** 👑 Empress Raten of the empire centred on the Sunplains dies at 97, after 67 years. Empress Yelu succeeds: nerve 10; much ambition; war 4, rule 4, craft 3, mana 1
+- **year 298,857 of the people** 👑 Empress Nian of the empire centred on the Green Isle dies at 87, after 57 years. Emperor Kara succeeds: nerve 9; little mercy; war 2, rule 1, craft 2, mana 1
+- **year 298,862 of the people** 🌀 Empress Yelu of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 298,870 of the people** 👑 Empress Anhar of the empire centred on the Black Throat dies at 107, after 75 years. Emperor Haran succeeds: nerve 9; little caution, little stubborn; war 2, rule 5, craft 1
+- **year 298,874 of the people** 🌀 Empress Yelu of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 298,876 of the people** 🌟 For some weeks a light with no source hangs over the Green Isle: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 298,879 of the people** 👑 Empress Yean of the empire centred on the Sunplains dies at 69, after 35 years. Empress Veri succeeds: nerve 9; little caution, little mercy; war 3, rule 3, craft 2, mana 1
-- **year 298,881 of the people** 👑 Empress Imra of the empire centred on the Black Throat dies at 83, after 53 years. Empress Basa succeeds: nerve 10; much ambition; war 2, rule 6, craft 2
-- **year 298,907 of the people** 👑 Empress Nian of the empire centred on the Green Isle dies at 87, after 57 years. Emperor Kara succeeds: nerve 9; little mercy; war 2, rule 1, craft 2, mana 1
+- **year 298,876 of the people** 👑 Empress Yelu of the empire centred on the Sunplains dies at 83, after 26 years. Empress Luten succeeds: nerve 6; an even temper; war 2, rule 2, craft 2, mana 1
+- **year 298,876 of the people** 🎭 Empress Luten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 298,900 of the people** 👑 Emperor Kara of the empire centred on the Green Isle dies at 76, after 43 years. Empress Raos succeeds: nerve 9; little caution, little stubborn; war 0, rule 3, craft 1
+- **year 298,911 of the people** 🧟 In the Deep Caves some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
 - **year 298,925 of the people** 🌫️ A thin spot opens in the Sunwall, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 55% of normal
-- **year 298,933 of the people** 👑 Empress Basa of the empire centred on the Black Throat dies at 79, after 52 years. Emperor Eltu succeeds: nerve 9; much ambition, little mercy; war 3, rule 2, craft 5, mana 2
+- **year 298,935 of the people** 👑 Empress Luten of the empire centred on the Sunplains dies at 83, after 59 years. Empress Dorye succeeds: nerve 9; much ambition, little stubborn; war 1, rule 4, craft 3
 - **year 298,938 of the people** 🌊 A titan surfaces off the Fallen Wall and the sea comes in over the coast: about 47,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 298,950 of the people** 👑 Emperor Kara of the empire centred on the Green Isle dies at 76, after 43 years. Empress Raos succeeds: nerve 9; little caution, little stubborn; war 0, rule 3, craft 1
+- **year 298,942 of the people** 👑 Emperor Haran of the empire centred on the Black Throat dies at 94, after 72 years. Empress Moten succeeds: nerve 6; much ambition, little caution, little mercy, little stubborn; war 3, rule 4, craft 4
+- **year 298,942 of the people** 🎭 Empress Moten of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 298,958 of the people** 🐋 Fishers off the Paddy Coast see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 298,959 of the people** 👑 Empress Veri of the empire centred on the Sunplains dies at 101, after 80 years. Empress Imten succeeds: nerve 9; little caution; war 2, rule 4, craft 3
-- **year 298,967 of the people** ⛏️ The crystal seams of the southern Cradle are worked out, 703 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 298,975 of the people** 👑 Emperor Eltu of the empire centred on the Black Throat dies at 76, after 42 years. Empress Baos succeeds: nerve 9; much ambition; war 1, rule 6, craft 3, mana 2
-- **year 299,020 of the people** 👑 Empress Imten of the empire centred on the Sunplains dies at 84, after 61 years. Emperor Luos succeeds: nerve 7; little caution, little stubborn; war 2, rule 5, craft 1, mana 1
-- **year 299,020 of the people** 🎭 Emperor Luos of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 299,022 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 299,023 of the people** 👑 Empress Raos of the empire centred on the Green Isle dies at 98, after 73 years. Emperor Anim succeeds: nerve 7; little caution, little mercy, much honour; war 3, rule 4, craft 4, mana 1
+- **year 298,973 of the people** 👑 Empress Raos of the empire centred on the Green Isle dies at 98, after 73 years. Emperor Anim succeeds: nerve 7; little caution, little mercy, much honour; war 3, rule 4, craft 4, mana 1
+- **year 298,991 of the people** 👑 Empress Dorye of the empire centred on the Sunplains dies at 82, after 56 years. Empress Bako succeeds: nerve 9; much ambition, little stubborn; war 2, rule 3, craft 2, mana 1
+- **year 298,999 of the people** 👑 Empress Moten of the empire centred on the Black Throat dies at 78, after 57 years. Empress Baan succeeds: nerve 9; much ambition, little stubborn; war 1, rule 3, craft 5
+- **year 299,003 of the people** 🌀 Empress Bako of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,015 of the people** 🌀 Empress Bako of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,016 of the people** 👑 Empress Bako of the empire centred on the Sunplains dies at 83, after 25 years. Emperor Saba succeeds: nerve 8; much ambition, much honour; war 0, rule 3, craft 3, mana 1
+- **year 299,026 of the people** 👑 Emperor Anim of the empire centred on the Green Isle dies at 75, after 53 years. Empress Iman succeeds: nerve 9; little mercy, much honour, little stubborn; war 0, rule 5, craft 3
 - **year 299,028 of the people** 🌟 For some weeks a light with no source hangs over the Green Isle: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,044 of the people** 👑 Empress Baos of the empire centred on the Black Throat dies at 103, after 69 years. Empress Niel succeeds: nerve 8; much ambition, much honour; war 2, rule 4, craft 1
-- **year 299,073 of the people** 🎭 Empress Niel of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,098 of the people** 👑 Emperor Luos of the empire centred on the Sunplains dies at 107, after 78 years. Empress Harra succeeds: nerve 7; little caution; war 3, rule 5, craft 4
-- **year 299,098 of the people** 🎭 Empress Harra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,106 of the people** 👑 Empress Niel of the empire centred on the Black Throat dies at 91, after 62 years. Emperor Lura succeeds: nerve 9; much ambition; war 2, rule 5, craft 3, mana 2
+- **year 299,028 of the people** 🌀 Emperor Saba of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,029 of the people** 🎭 Emperor Saba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,046 of the people** 👑 Empress Baan of the empire centred on the Black Throat dies at 75, after 47 years. Empress Kaba succeeds: nerve 10; much ambition; war 3, rule 3, craft 4
+- **year 299,052 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 299,056 of the people** 👑 Emperor Saba of the empire centred on the Sunplains dies at 78, after 40 years. Emperor Saan succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 3
+- **year 299,104 of the people** 👑 Empress Iman of the empire centred on the Green Isle dies at 99, after 78 years. Emperor Koim succeeds: nerve 7; little stubborn; war 3, rule 5, craft 5
 - **year 299,111 of the people** 🐋 Fishers off the forest floor see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,115 of the people** 👑 Empress Kaba of the empire centred on the Black Throat dies at 91, after 69 years. Emperor Moka succeeds: nerve 7; much ambition; war 1, rule 2, craft 4, mana 2
+- **year 299,115 of the people** 🎭 Emperor Moka of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,118 of the people** 🌫️ A thin spot opens in the Deep Caves, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 81% of normal
-- **year 299,127 of the people** ⛏️ The crystal seams of the White Reach are worked out, 863 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 299,157 of the people** 👑 Empress Harra of the empire centred on the Sunplains dies at 83, after 59 years. Emperor Elhar succeeds: nerve 8; much ambition; war 1, rule 4, craft 2, mana 1
-- **year 299,159 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 299,175 of the people** 👑 Emperor Lura of the empire centred on the Black Throat dies at 93, after 69 years. Empress Yeni succeeds: nerve 10; much ambition; war 4, rule 7, craft 4
+- **year 299,120 of the people** 👑 Emperor Saan of the empire centred on the Sunplains dies at 85, after 64 years. Emperor Kotu succeeds: nerve 8; much ambition, little caution, little stubborn; war 3, rule 4, craft 2
+- **year 299,170 of the people** 👑 Emperor Koim of the empire centred on the Green Isle dies at 98, after 66 years. Empress Niko succeeds: nerve 9; much ambition; war 5, rule 6, craft 3
+- **year 299,180 of the people** 👑 Emperor Kotu of the empire centred on the Sunplains dies at 89, after 60 years. Emperor Riri succeeds: nerve 7; much ambition, little caution; war 1, rule 7, craft 4, mana 1
+- **year 299,180 of the people** 🎭 Emperor Riri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 299,186 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 299,186 of the people** ✊ The Shell Isles breaks away from the kingdom centred on the Firsthills
+- **year 299,197 of the people** 👑 Emperor Moka of the empire centred on the Black Throat dies at 105, after 82 years. Empress Vehar succeeds: nerve 10; much ambition; war 2, rule 5, craft 2, mana 2
 - **year 299,202 of the people** 🌟 For some weeks a light with no source hangs over the Greenmarsh: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,223 of the people** 👑 Emperor Elhar of the empire centred on the Sunplains dies at 93, after 66 years. Empress Elmo succeeds: nerve 6; much honour; war 0, rule 3, craft 6, mana 1
-- **year 299,223 of the people** 🎭 Empress Elmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,209 of the people** 🌀 Empress Vehar of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,211 of the people** 👑 Empress Niko of the empire centred on the Green Isle dies at 72, after 41 years. Empress Yeye succeeds: nerve 9; much ambition, much caution, little mercy; war 1, rule 4, craft 4, mana 1
+- **year 299,221 of the people** 🌀 Empress Vehar of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,232 of the people** 🌋 A volcano in the Smoking Isles erupts, among the largest eruptions people have seen. Cold summers follow everywhere
+- **year 299,233 of the people** 🌀 Empress Vehar of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,239 of the people** 👑 Empress Vehar of the empire centred on the Black Throat dies at 94, after 42 years. Empress Anmo succeeds: nerve 8; much ambition, little caution, much honour; war 2, rule 3, craft 6
 - **year 299,242 of the people** 🐋 Fishers off the Ice Edge see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,255 of the people** 👑 Empress Yeni of the empire centred on the Black Throat dies at 111, after 80 years. Emperor Riko succeeds: nerve 8; little caution; war 4, rule 3, craft 1
-- **year 299,265 of the people** 👑 Empress Elmo of the empire centred on the Sunplains dies at 75, after 42 years. Empress Tenba succeeds: nerve 8; much ambition; war 2, rule 2, craft 3, mana 1
+- **year 299,248 of the people** 👑 Emperor Riri of the empire centred on the Sunplains dies at 96, after 68 years. Emperor Luim succeeds: nerve 9; much ambition, little caution; war 1, rule 4, craft 4
+- **year 299,272 of the people** 👑 Empress Yeye of the empire centred on the Green Isle dies at 88, after 61 years. Empress Moel succeeds: nerve 8; much ambition; war 1, rule 6, craft 2
 - **year 299,282 of the people** 🌫️ A thin spot opens in the Paddy Coast, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 78% of normal
+- **year 299,282 of the people** 👑 Empress Anmo of the empire centred on the Black Throat dies at 75, after 43 years. Emperor Rihar succeeds: nerve 10; much ambition, little caution, little mercy, much honour, little stubborn; war 2, rule 3, craft 3, mana 2
 - **year 299,288 of the people** 🌊 A titan surfaces off the Burning Sands and the sea comes in over the coast: about 359,000 drown. It is gone again by morning. For a generation that shore is left empty
 - **year 299,290 of the people** 🌧️ Three years of rain rot the crops of the Heartland: a great famine, in which perhaps one person in ten dies
-- **year 299,291 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 6,000 lives. Nobody there trusts a grave for a generation
-- **year 299,324 of the people** 👑 Empress Tenba of the empire centred on the Sunplains dies at 91, after 59 years. Empress Veel succeeds: nerve 8; much ambition, much honour, much stubborn; war 3, rule 3, craft 2
-- **year 299,332 of the people** 👑 Emperor Riko of the empire centred on the Black Throat dies at 98, after 77 years. Empress Koos succeeds: nerve 9; much ambition, little caution; war 3, rule 3, craft 4, mana 2
+- **year 299,294 of the people** 🌀 Emperor Rihar of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,306 of the people** 🌀 Emperor Rihar of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,309 of the people** 👑 Emperor Rihar of the empire centred on the Black Throat dies at 80, after 27 years. Emperor Yeel succeeds: nerve 10; much ambition; war 4, rule 4, craft 2, mana 2
+- **year 299,311 of the people** 🧟 In the Deep Caves some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 3,000 lives. Nobody there trusts a grave for a generation
+- **year 299,317 of the people** 👑 Emperor Luim of the empire centred on the Sunplains dies at 96, after 69 years. Emperor Dormo succeeds: nerve 9; much ambition; war 2, rule 3, craft 5, mana 1
+- **year 299,321 of the people** 🌀 Emperor Yeel of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,329 of the people** 🌀 Emperor Dormo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,332 of the people** 👑 Empress Moel of the empire centred on the Green Isle dies at 90, after 60 years. Emperor Tenba succeeds: nerve 8; much ambition, little caution; war 0, rule 5, craft 4
+- **year 299,333 of the people** 🌀 Emperor Yeel of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,341 of the people** 🌀 Emperor Dormo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,345 of the people** 🌀 Emperor Yeel of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,353 of the people** 🌀 Emperor Dormo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,355 of the people** 👑 Emperor Dormo of the empire centred on the Sunplains dies at 99, after 38 years. Emperor Elel succeeds: nerve 10; much ambition, little caution, much mercy; war 2, rule 2, craft 2, mana 1
+- **year 299,357 of the people** 🌀 Emperor Yeel of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,361 of the people** 👑 Emperor Yeel of the empire centred on the Black Throat dies at 100, after 52 years. Emperor Nisa succeeds: nerve 8; much ambition, little mercy; war 2, rule 5, craft 1, mana 2
 - **year 299,363 of the people** 🌟 For some weeks a light with no source hangs over the Pilgrim river: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,375 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 82, after 51 years. Empress Raye succeeds: nerve 9; much ambition, little caution; war 2, rule 3, craft 4, mana 1
+- **year 299,367 of the people** 🌀 Emperor Elel of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,373 of the people** 🌀 Emperor Nisa of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,379 of the people** 🌀 Emperor Elel of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,383 of the people** 🐋 Fishers off the Deep Lochs see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 299,390 of the people** 👑 Empress Koos of the empire centred on the Black Throat dies at 79, after 58 years. Empress Anhar succeeds: nerve 7; little caution, little stubborn; war 0, rule 4, craft 4, mana 2
-- **year 299,390 of the people** 🎭 Empress Anhar of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,417 of the people** 🧟 In the Pilgrim river some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
+- **year 299,384 of the people** 👑 Emperor Tenba of the empire centred on the Green Isle dies at 86, after 52 years. Emperor Riri succeeds: nerve 8; much ambition, much honour; war 1, rule 2, craft 1
+- **year 299,385 of the people** 🌀 Emperor Nisa of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,386 of the people** 🎭 Emperor Nisa of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,389 of the people** 👑 Emperor Elel of the empire centred on the Sunplains dies at 87, after 34 years. Emperor Niten succeeds: nerve 8; little caution, little stubborn; war 5, rule 3, craft 5, mana 1
+- **year 299,401 of the people** 🌀 Emperor Niten of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,406 of the people** 🎭 Emperor Niten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,417 of the people** 👑 Emperor Nisa of the empire centred on the Black Throat dies at 99, after 56 years. Empress Shedor succeeds: nerve 8; much ambition, little caution; war 2, rule 4, craft 3
+- **year 299,425 of the people** 👑 Emperor Niten of the empire centred on the Sunplains dies at 79, after 36 years. Empress Tendor succeeds: nerve 8; an even temper; war 1, rule 2, craft 3
 - **year 299,426 of the people** 🌊 A titan surfaces off the Snowfells and the sea comes in over the coast: about 251,000 drown. It is gone again by morning. For a generation that shore is left empty
-- **year 299,434 of the people** 👑 Empress Raye of the empire centred on the Sunplains dies at 91, after 59 years. Empress Imhar succeeds: nerve 9; much ambition, much honour; war 2, rule 4, craft 2
-- **year 299,459 of the people** 👑 Empress Anhar of the empire centred on the Black Throat dies at 101, after 69 years. Emperor Haran succeeds: nerve 9; little caution, little stubborn; war 2, rule 5, craft 1
-- **year 299,492 of the people** 👑 Empress Imhar of the empire centred on the Sunplains dies at 84, after 58 years. Emperor Nini succeeds: nerve 10; much ambition, much honour; war 2, rule 5, craft 4
+- **year 299,431 of the people** 🎭 Empress Shedor of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,440 of the people** 👑 Emperor Riri of the empire centred on the Green Isle dies at 84, after 56 years. Emperor Hartu succeeds: nerve 9; much ambition; war 5, rule 5, craft 4
+- **year 299,471 of the people** 👑 Empress Tendor of the empire centred on the Sunplains dies at 75, after 46 years. Empress Tenlu succeeds: nerve 8; much mercy; war 2, rule 1, craft 4, mana 1
+- **year 299,480 of the people** 👑 Empress Shedor of the empire centred on the Black Throat dies at 84, after 63 years. Empress Tutu succeeds: nerve 8; much ambition, little mercy; war 1, rule 3, craft 1, mana 2
+- **year 299,483 of the people** 🌀 Empress Tenlu of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,486 of the people** 🎭 Empress Tenlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,492 of the people** 🌀 Empress Tutu of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,493 of the people** 🎭 Empress Tutu of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,496 of the people** 🌊 A titan surfaces off Scarwall and the sea comes in over the coast: about 111,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,504 of the people** 👑 Emperor Hartu of the empire centred on the Green Isle dies at 95, after 64 years. Emperor Dorra succeeds: nerve 9; little mercy, much honour; war 2, rule 6, craft 1, mana 1
+- **year 299,506 of the people** 👑 Empress Tenlu of the empire centred on the Sunplains dies at 75, after 35 years. Empress Veel succeeds: nerve 6; much mercy; war 0, rule 3, craft 4, mana 1
+- **year 299,506 of the people** 🎭 Empress Veel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,509 of the people** 👑 Empress Tutu of the empire centred on the Black Throat dies at 69, after 29 years. Emperor Anye succeeds: nerve 9; little caution, much honour; war 3, rule 1, craft 3, mana 2
 - **year 299,516 of the people** 🌟 For some weeks a light with no source hangs over the Sunplains: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,521 of the people** 🌀 Emperor Anye of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,522 of the people** 🐋 A ship out of the Barrens does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 299,531 of the people** 👑 Emperor Haran of the empire centred on the Black Throat dies at 94, after 72 years. Empress Moten succeeds: nerve 6; much ambition, little caution, little mercy, little stubborn; war 3, rule 4, craft 4
-- **year 299,531 of the people** 🎭 Empress Moten of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,559 of the people** 👑 Emperor Nini of the empire centred on the Sunplains dies at 91, after 67 years. Emperor Sheba succeeds: nerve 8; much ambition, little caution, little mercy; war 2, rule 7, craft 1, mana 1
+- **year 299,533 of the people** 🌀 Emperor Anye of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,545 of the people** 🌀 Emperor Anye of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,546 of the people** 🎭 Emperor Anye of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,549 of the people** 👑 Emperor Anye of the empire centred on the Black Throat dies at 91, after 40 years. Emperor Koye succeeds: nerve 10; an even temper; war 2, rule 2, craft 3
+- **year 299,560 of the people** 👑 Emperor Dorra of the empire centred on the Green Isle dies at 79, after 56 years. Empress Luel succeeds: nerve 9; little caution, much honour; war 1, rule 5, craft 3, mana 1
 - **year 299,565 of the people** ❄️ A long cold: short summers, failed harvests and frozen rivers across the north for two generations
-- **year 299,588 of the people** 👑 Empress Moten of the empire centred on the Black Throat dies at 78, after 57 years. Empress Baan succeeds: nerve 9; much ambition, little stubborn; war 1, rule 3, craft 5
+- **year 299,580 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 101, after 74 years. Emperor Nimo succeeds: nerve 9; much ambition; war 3, rule 2, craft 1, mana 1
+- **year 299,591 of the people** 👑 Emperor Koye of the empire centred on the Black Throat dies at 67, after 42 years. Empress Luba succeeds: nerve 9; little caution, little mercy; war 3, rule 5, craft 1
+- **year 299,592 of the people** 🌀 Emperor Nimo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,596 of the people** 🧟 In the Round Lakes some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 7,000 lives. Nobody there trusts a grave for a generation
 - **year 299,598 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 89% of normal
-- **year 299,609 of the people** 👑 Emperor Sheba of the empire centred on the Sunplains dies at 80, after 50 years. Empress Saten succeeds: nerve 8; much ambition, little caution; war 3, rule 4, craft 2
-- **year 299,635 of the people** 👑 Empress Baan of the empire centred on the Black Throat dies at 75, after 47 years. Empress Kaba succeeds: nerve 10; much ambition; war 3, rule 3, craft 4
-- **year 299,648 of the people** 🎭 Empress Saten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,654 of the people** 👑 Empress Saten of the empire centred on the Sunplains dies at 70, after 45 years. Emperor Yeka succeeds: nerve 10; much ambition, little caution, little stubborn; war 3, rule 5, craft 4
+- **year 299,604 of the people** 🌀 Emperor Nimo of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,605 of the people** 👑 Emperor Nimo of the empire centred on the Sunplains dies at 84, after 25 years. Empress Osra succeeds: nerve 8; much ambition, little caution, little mercy; war 1, rule 5, craft 4
+- **year 299,616 of the people** 👑 Empress Luel of the empire centred on the Green Isle dies at 83, after 56 years. Empress Tenhar succeeds: nerve 9; much ambition, little caution; war 2, rule 4, craft 4
+- **year 299,623 of the people** ✊ The wood edges breaks away from the empire centred on the Black Throat
+- **year 299,649 of the people** 👑 Empress Luba of the empire centred on the Black Throat dies at 83, after 58 years. Emperor Lutu succeeds: nerve 9; little caution, little mercy; war 3, rule 4, craft 5
+- **year 299,656 of the people** 👑 Empress Osra of the empire centred on the Sunplains dies at 77, after 51 years. Emperor Yeka succeeds: nerve 8; much ambition; war 3, rule 3, craft 3, mana 1
+- **year 299,668 of the people** 🌀 Emperor Yeka of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,673 of the people** 🌟 For some weeks a light with no source hangs over the White Shore: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
+- **year 299,680 of the people** 🌀 Emperor Yeka of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,681 of the people** 👑 Empress Tenhar of the empire centred on the Green Isle dies at 87, after 65 years. Empress Tuni succeeds: nerve 7; little caution, much honour; war 2, rule 3, craft 2, mana 1
+- **year 299,683 of the people** 🎭 Emperor Yeka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,688 of the people** 🐋 A ship out of the Bone Plain does not come home. A second ship saw what took it: something the size of an island, rising and going down again
-- **year 299,704 of the people** 👑 Empress Kaba of the empire centred on the Black Throat dies at 91, after 69 years. Emperor Moka succeeds: nerve 7; much ambition; war 1, rule 2, craft 4, mana 2
-- **year 299,704 of the people** 🎭 Emperor Moka of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,715 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 90, after 61 years. Empress Niri succeeds: nerve 8; much ambition, little caution, little stubborn; war 0, rule 2, craft 0, mana 1
+- **year 299,703 of the people** 👑 Emperor Yeka of the empire centred on the Sunplains dies at 106, after 47 years. Emperor Bahar succeeds: nerve 10; an even temper; war 0, rule 1, craft 4
+- **year 299,720 of the people** 👑 Emperor Lutu of the empire centred on the Black Throat dies at 97, after 71 years. Empress Veim succeeds: nerve 9; little mercy; war 4, rule 5, craft 3, mana 2
+- **year 299,732 of the people** 🌀 Empress Veim of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,744 of the people** 🌀 Empress Veim of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,749 of the people** 👑 Emperor Bahar of the empire centred on the Sunplains dies at 75, after 46 years. Emperor Tuve succeeds: nerve 7; an even temper; war 2, rule 5, craft 2, mana 1
+- **year 299,749 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,750 of the people** 👑 Empress Tuni of the empire centred on the Green Isle dies at 95, after 69 years. Empress Harim succeeds: nerve 9; much honour, little stubborn; war 2, rule 2, craft 2
+- **year 299,756 of the people** 🌀 Empress Veim of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 299,758 of the people** 🌋 A fissure on the north coast of the Heartland pours out lava and poison gas for eight months; harvests fail across the continent
+- **year 299,759 of the people** 👑 Empress Veim of the empire centred on the Black Throat dies at 92, after 39 years. Empress Bari succeeds: nerve 8; little caution, little mercy, much honour, little stubborn; war 1, rule 5, craft 4, mana 2
 - **year 299,764 of the people** 🧟 In the Gold Mouths some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
-- **year 299,768 of the people** 👑 Empress Niri of the empire centred on the Sunplains dies at 86, after 53 years. Emperor Tutu succeeds: nerve 7; much ambition, little caution, little honour, little stubborn; war 4, rule 2, craft 3
-- **year 299,768 of the people** 🎭 Emperor Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,771 of the people** 🌀 Empress Bari of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,775 of the people** 🎭 Empress Bari of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,785 of the people** 🌫️ A thin spot opens in the Firsthills, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 92% of normal
-- **year 299,786 of the people** 👑 Emperor Moka of the empire centred on the Black Throat dies at 105, after 82 years. Empress Vehar succeeds: nerve 10; much ambition; war 2, rule 5, craft 2, mana 2
+- **year 299,789 of the people** 👑 Empress Bari of the empire centred on the Black Throat dies at 75, after 30 years. Empress Osos succeeds: nerve 9; much ambition, little caution, much honour; war 3, rule 3, craft 4, mana 2
 - **year 299,790 of the people** 🌋 The largest eruption in memory, in the Stormreach. The next year has no summer
+- **year 299,801 of the people** 🌀 Empress Osos of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,805 of the people** 👑 Emperor Tuve of the empire centred on the Sunplains dies at 80, after 56 years. Emperor Mohar succeeds: nerve 7; little ambition; war 5, rule 3, craft 5, mana 1
+- **year 299,805 of the people** 🎭 Emperor Mohar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,812 of the people** 🐋 Fishers off the Tide-Throats see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
+- **year 299,813 of the people** 🌀 Empress Osos of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,821 of the people** 👑 Empress Osos of the empire centred on the Black Throat dies at 80, after 32 years. Emperor Raos succeeds: nerve 10; little caution, much honour; war 1, rule 4, craft 2
+- **year 299,827 of the people** 👑 Empress Harim of the empire centred on the Green Isle dies at 98, after 77 years. Empress Elve succeeds: nerve 7; little ambition, little caution, little stubborn; war 1, rule 2, craft 1, mana 1
 - **year 299,828 of the people** 🌟 For some weeks a light with no source hangs over the Green Isle: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 299,829 of the people** 👑 Emperor Tutu of the empire centred on the Sunplains dies at 84, after 61 years. Empress Veel succeeds: nerve 10; much ambition, little caution, little honour; war 4, rule 4, craft 0
 - **year 299,851 of the people** 🏜️ Three years of drought from the White Reach and the Emberlands to the Greatwood. Tens of millions starve
-- **year 299,852 of the people** 👑 Empress Vehar of the empire centred on the Black Throat dies at 92, after 66 years. Empress Anmo succeeds: nerve 8; little caution, much honour; war 2, rule 4, craft 6
 - **year 299,853 of the people** 🌊 A titan surfaces off the Snowfells and the sea comes in over the coast: about 427,000 drown. It is gone again by morning. For a generation that shore is left empty
+- **year 299,860 of the people** 👑 Emperor Mohar of the empire centred on the Sunplains dies at 76, after 55 years. Emperor Tenhar succeeds: nerve 8; much ambition; war 1, rule 1, craft 3, mana 1
+- **year 299,869 of the people** 🎭 Emperor Tenhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,887 of the people** 👑 Emperor Tenhar of the empire centred on the Sunplains dies at 69, after 27 years. Emperor Riba succeeds: nerve 9; an even temper; war 0, rule 3, craft 2, mana 1
+- **year 299,887 of the people** 👑 Emperor Raos of the empire centred on the Black Throat dies at 89, after 66 years. Empress Bashe succeeds: nerve 8; little caution; war 1, rule 7, craft 3
 - **year 299,888 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 5,000 lives. Nobody there trusts a grave for a generation
-- **year 299,895 of the people** 👑 Empress Anmo of the empire centred on the Black Throat dies at 75, after 43 years. Emperor Rihar succeeds: nerve 10; much ambition, little caution, little mercy, much honour, little stubborn; war 2, rule 3, craft 3, mana 2
-- **year 299,897 of the people** 👑 Empress Veel of the empire centred on the Sunplains dies at 93, after 68 years. Emperor Niel succeeds: nerve 7; much ambition; war 2, rule 4, craft 3, mana 1
-- **year 299,897 of the people** 🎭 Emperor Niel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 299,941 of the people** 👑 Emperor Rihar of the empire centred on the Black Throat dies at 79, after 46 years. Emperor Yeel succeeds: nerve 10; much ambition; war 4, rule 4, craft 2, mana 2
+- **year 299,899 of the people** 🌀 Emperor Riba of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,899 of the people** 👑 Empress Elve of the empire centred on the Green Isle dies at 98, after 72 years. Emperor Nira succeeds: nerve 8; little caution; war 3, rule 3, craft 2
+- **year 299,911 of the people** 🌀 Emperor Riba of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 299,919 of the people** 🎭 Emperor Riba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 299,926 of the people** 👑 Emperor Riba of the empire centred on the Sunplains dies at 90, after 39 years. Empress Kamo succeeds: nerve 7; much honour; war 2, rule 4, craft 4
+- **year 299,926 of the people** 🎭 Empress Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,942 of the people** 🌫️ A thin spot opens in the Round Lakes, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 65% of normal
-- **year 299,956 of the people** 👑 Emperor Niel of the empire centred on the Sunplains dies at 83, after 59 years. Emperor Kador succeeds: nerve 9; little caution, little mercy; war 1, rule 2, craft 3
+- **year 299,955 of the people** 👑 Empress Bashe of the empire centred on the Black Throat dies at 99, after 68 years. Empress Tenka succeeds: nerve 10; little caution, much stubborn; war 3, rule 3, craft 5
+- **year 299,972 of the people** 👑 Emperor Nira of the empire centred on the Green Isle dies at 105, after 73 years. Emperor Yeten succeeds: nerve 6; little caution; war 1, rule 4, craft 5, mana 1
+- **year 299,979 of the people** 👑 Empress Kamo of the empire centred on the Sunplains dies at 85, after 53 years. Empress Koim succeeds: nerve 6; little mercy, much honour; war 3, rule 3, craft 5, mana 1
+- **year 299,979 of the people** 🎭 Empress Koim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 299,986 of the people** 🌟 For some weeks a light with no source hangs over the Gold Mouths: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
 
 ### After today (projections)
 
-- **year 300,007 of the people** 👑 Emperor Kador of the empire centred on the Sunplains dies at 84, after 51 years. Empress Kaos succeeds: nerve 8; much ambition; war 1, rule 4, craft 3, mana 1
-- **year 300,019 of the people** 👑 Emperor Yeel of the empire centred on the Black Throat dies at 99, after 78 years. Emperor Nisa succeeds: nerve 8; much ambition, little mercy; war 2, rule 5, craft 1, mana 2
+- **year 300,009 of the people** 👑 Empress Tenka of the empire centred on the Black Throat dies at 86, after 54 years. Empress Tuan succeeds: nerve 5; little caution, little mercy, much honour; war 2, rule 4, craft 4, mana 2
+- **year 300,009 of the people** 🎭 Empress Tuan of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 300,028 of the people** 🧟 In the Deep Caves some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 4,000 lives. Nobody there trusts a grave for a generation
+- **year 300,039 of the people** 👑 Emperor Yeten of the empire centred on the Green Isle dies at 90, after 67 years. Emperor Elra succeeds: nerve 7; much ambition, little caution; war 1, rule 3, craft 4
 - **year 300,044 of the people** 🐋 Fishers off the Gravelwaste see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 300,074 of the people** 👑 Empress Kaos of the empire centred on the Sunplains dies at 97, after 67 years. Empress Harye succeeds: nerve 7; little stubborn; war 4, rule 6, craft 3
-- **year 300,074 of the people** 🎭 Empress Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,094 of the people** 👑 Emperor Nisa of the empire centred on the Black Throat dies at 99, after 75 years. Empress Shedor succeeds: nerve 8; much ambition, little caution; war 2, rule 5, craft 3
+- **year 300,048 of the people** 👑 Empress Koim of the empire centred on the Sunplains dies at 91, after 69 years. Empress Koshe succeeds: nerve 10; much ambition, much honour; war 3, rule 4, craft 2
+- **year 300,078 of the people** 👑 Empress Tuan of the empire centred on the Black Throat dies at 94, after 69 years. Empress Luba succeeds: nerve 9; little caution, much honour; war 2, rule 2, craft 4, mana 2
+- **year 300,090 of the people** 🌀 Empress Luba of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,099 of the people** 👑 Emperor Elra of the empire centred on the Green Isle dies at 86, after 60 years. Emperor Osri succeeds: nerve 10; much ambition, little caution; war 1, rule 5, craft 3, mana 1
+- **year 300,102 of the people** 🌀 Empress Luba of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 300,109 of the people** 🌫️ A thin spot opens in the First Cities, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 65% of normal
+- **year 300,112 of the people** 👑 Empress Luba of the empire centred on the Black Throat dies at 78, after 34 years. Emperor Tenri succeeds: nerve 10; little caution, little mercy, much stubborn; war 3, rule 3, craft 1, mana 2
+- **year 300,120 of the people** 👑 Empress Koshe of the empire centred on the Sunplains dies at 96, after 72 years. Empress Yeshe succeeds: nerve 9; much ambition; war 3, rule 5, craft 3, mana 1
+- **year 300,124 of the people** 🌀 Emperor Tenri of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,132 of the people** 🌀 Empress Yeshe of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,136 of the people** 🌀 Emperor Tenri of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,140 of the people** 👑 Emperor Osri of the empire centred on the Green Isle dies at 74, after 41 years. Empress Harshe succeeds: nerve 9; much ambition, little caution, little stubborn; war 3, rule 4, craft 4
+- **year 300,144 of the people** 🌀 Empress Yeshe of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,147 of the people** 👑 Emperor Tenri of the empire centred on the Black Throat dies at 85, after 35 years. Empress Kaos succeeds: nerve 6; much ambition, little caution; war 2, rule 3, craft 4, mana 2
+- **year 300,147 of the people** 🎭 Empress Kaos of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 300,148 of the people** 🌟 For some weeks a light with no source hangs over the Paddy Coast: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 300,149 of the people** 👑 Empress Harye of the empire centred on the Sunplains dies at 96, after 75 years. Empress Anmo succeeds: nerve 5; little caution; war 1, rule 6, craft 2
-- **year 300,149 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,155 of the people** 👑 Empress Yeshe of the empire centred on the Sunplains dies at 102, after 35 years. Emperor Nisa succeeds: nerve 8; much honour; war 1, rule 5, craft 3, mana 1
 - **year 300,157 of the people** 🧟 In the Greenmarsh some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 1,000 lives. Nobody there trusts a grave for a generation
-- **year 300,157 of the people** 👑 Empress Shedor of the empire centred on the Black Throat dies at 84, after 63 years. Empress Tutu succeeds: nerve 7; much ambition, little mercy; war 1, rule 3, craft 1, mana 2
-- **year 300,157 of the people** 🎭 Empress Tutu of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,167 of the people** 🌀 Emperor Nisa of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
 - **year 300,174 of the people** 🐋 Fishers off the Green Hills see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
-- **year 300,196 of the people** 👑 Empress Tutu of the empire centred on the Black Throat dies at 68, after 39 years. Emperor Anye succeeds: nerve 9; much ambition, little caution, much honour; war 3, rule 1, craft 3, mana 2
-- **year 300,205 of the people** 👑 Empress Anmo of the empire centred on the Sunplains dies at 82, after 56 years. Emperor Lusa succeeds: nerve 7; much ambition, much honour; war 4, rule 6, craft 4, mana 1
-- **year 300,205 of the people** 🎭 Emperor Lusa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,259 of the people** 👑 Emperor Anye of the empire centred on the Black Throat dies at 89, after 63 years. Emperor Koye succeeds: nerve 10; an even temper; war 2, rule 3, craft 3
+- **year 300,179 of the people** 🌀 Emperor Nisa of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,180 of the people** 🎭 Emperor Nisa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,181 of the people** 👑 Empress Harshe of the empire centred on the Green Isle dies at 68, after 41 years. Empress Eldor succeeds: nerve 10; much ambition, little caution, little stubborn; war 2, rule 3, craft 2
+- **year 300,188 of the people** 👑 Emperor Nisa of the empire centred on the Sunplains dies at 89, after 33 years. Emperor Anel succeeds: nerve 8; an even temper; war 5, rule 4, craft 3, mana 1
+- **year 300,200 of the people** 🌀 Emperor Anel of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,212 of the people** 🌀 Emperor Anel of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,217 of the people** 🎭 Emperor Anel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,218 of the people** 👑 Emperor Anel of the empire centred on the Sunplains dies at 81, after 30 years. Emperor Kave succeeds: nerve 6; much honour; war 5, rule 4, craft 5
+- **year 300,218 of the people** 🎭 Emperor Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,222 of the people** 👑 Empress Kaos of the empire centred on the Black Throat dies at 97, after 75 years. Emperor Harhar succeeds: nerve 6; much ambition, little caution, little mercy, much stubborn; war 4, rule 3, craft 3
+- **year 300,222 of the people** 🎭 Emperor Harhar of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,251 of the people** 👑 Empress Eldor of the empire centred on the Green Isle dies at 93, after 70 years. Empress Bani succeeds: nerve 8; much ambition, little stubborn; war 1, rule 4, craft 3
+- **year 300,258 of the people** 👑 Emperor Harhar of the empire centred on the Black Throat dies at 69, after 36 years. Emperor Baten succeeds: nerve 6; much ambition, little caution; war 3, rule 4, craft 1, mana 2
+- **year 300,258 of the people** 🎭 Emperor Baten of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
 - **year 300,265 of the people** 🌫️ A thin spot opens in the Deep Caves, and for a season the weather there obeys nothing: and something comes up with it from Uldaska: blight on the grain, black water in the wells. Then it closes. The harvest is 94% of normal
-- **year 300,271 of the people** 👑 Emperor Lusa of the empire centred on the Sunplains dies at 93, after 66 years. Empress Balu succeeds: nerve 9; much ambition, little caution, little mercy; war 2, rule 4, craft 1
-- **year 300,291 of the people** ⛏️ The crystal seams of the northern Cradle are worked out, 2,027 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,289 of the people** 👑 Emperor Kave of the empire centred on the Sunplains dies at 92, after 71 years. Empress Kaka succeeds: nerve 8; much stubborn; war 3, rule 2, craft 3
 - **year 300,299 of the people** 🧟 In the Shell Isles some of the dead get up, for no reason anyone can find. They are put down again, at a cost of about 2,000 lives. Nobody there trusts a grave for a generation
-- **year 300,301 of the people** 👑 Emperor Koye of the empire centred on the Black Throat dies at 67, after 42 years. Empress Luba succeeds: nerve 9; little caution, little mercy; war 3, rule 5, craft 1
 - **year 300,303 of the people** 🐋 Fishers off the Low Shores see a titan surface, far out: a back like a line of hills. Nobody is hurt. It will be talked about for a lifetime
 - **year 300,311 of the people** 🌟 For some weeks a light with no source hangs over the White Shore: a thin spot to Ammaruun. People take it for a sign, and the land thinks better of itself for a generation
-- **year 300,343 of the people** ⛏️ The crystal seams of the Emberlands are worked out, 2,079 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 300,344 of the people** 👑 Empress Balu of the empire centred on the Sunplains dies at 99, after 73 years. Empress Raten succeeds: nerve 10; much ambition, little caution; war 3, rule 3, craft 3
-- **year 300,359 of the people** 👑 Empress Luba of the empire centred on the Black Throat dies at 83, after 58 years. Emperor Lutu succeeds: nerve 9; little caution, little mercy; war 3, rule 4, craft 5
+- **year 300,316 of the people** 👑 Emperor Baten of the empire centred on the Black Throat dies at 86, after 58 years. Empress Kani succeeds: nerve 9; much ambition, little caution, little honour; war 4, rule 4, craft 2, mana 2
+- **year 300,317 of the people** 👑 Empress Bani of the empire centred on the Green Isle dies at 87, after 66 years. Emperor Rael succeeds: nerve 8; much ambition, little caution; war 1, rule 3, craft 2, mana 1
+- **year 300,328 of the people** 🌀 Empress Kani of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,340 of the people** 🌀 Empress Kani of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,345 of the people** 👑 Empress Kaka of the empire centred on the Sunplains dies at 86, after 56 years. Emperor Rave succeeds: nerve 8; much honour; war 2, rule 2, craft 2, mana 1
+- **year 300,352 of the people** 🌀 Empress Kani of the empire centred on the Black Throat has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,353 of the people** 🎭 Empress Kani of the empire centred on the Black Throat chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,357 of the people** 🌀 Emperor Rave of the empire centred on the Sunplains has leaned on mana too long. There are days now that the ruler cannot remember, and decisions nobody will own to having made
+- **year 300,365 of the people** 👑 Empress Kani of the empire centred on the Black Throat dies at 94, after 49 years. Empress Ansa succeeds: nerve 9; much ambition, little caution; war 1, rule 3, craft 3
+- **year 300,366 of the people** 👑 Emperor Rave of the empire centred on the Sunplains dies at 67, after 21 years. Emperor Vedor succeeds: nerve 9; little caution, little stubborn; war 1, rule 3, craft 2, mana 1
 - **year 300,399 of the people** ✊ The Rain Coast breaks away from the kingdom centred on the Black Throat
-- **year 300,474 of the people** 🎭 Empress Luten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 300,665 of the people** ⛏️ The crystal seams of the northern Greatwood are worked out, 2,401 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 300,899 of the people** 🎭 Emperor Riri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 300,938 of the people** ⛏️ The crystal seams of the Stormreach are worked out, 2,674 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 301,207 of the people** ⛏️ The crystal seams of the Heartland are worked out, 2,943 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 301,374 of the people** 🎭 Empress Veel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,674 of the people** 🎭 Emperor Tuve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,749 of the people** 🎭 Emperor Mohar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,949 of the people** 🎭 Empress Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 301,999 of the people** 🎭 Empress Koim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,338 of the people** ⛏️ The crystal seams of the southern Greatwood are worked out, 4,074 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 302,374 of the people** 🎭 Emperor Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 302,699 of the people** 🎭 Empress Anten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 303,149 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 303,399 of the people** 🎭 Emperor Sheim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,299 of the people** 🎭 Emperor Osri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,649 of the people** 🎭 Emperor Imve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,799 of the people** 🎭 Empress Moni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 304,874 of the people** 🎭 Emperor Elel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 305,074 of the people** 🎭 Empress Nisa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 305,474 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 305,999 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,074 of the people** 🎭 Emperor Lura of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,149 of the people** 🎭 Emperor Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,199 of the people** 🎭 Emperor Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,424 of the people** 🎭 Empress Moten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,549 of the people** 🎭 Emperor Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 306,824 of the people** 🎭 Emperor Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,524 of the people** 🎭 Empress Kador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,574 of the people** 🎭 Emperor Osan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,649 of the people** 🎭 Emperor Sheos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,774 of the people** 🎭 Empress Rari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,849 of the people** 🎭 Emperor Tendor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 307,949 of the people** 🎭 Emperor Save of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 308,199 of the people** 🎭 Emperor Harlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 308,249 of the people** 🎭 Emperor Tuel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 308,324 of the people** 🎭 Emperor Dorve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 308,724 of the people** 🎭 Emperor Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,099 of the people** 🎭 Emperor Dordor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,349 of the people** 🎭 Empress Shesa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,574 of the people** 🎭 Empress Tenlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 309,649 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 309,799 of the people** 🎭 Empress Veko of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 310,624 of the people** 🎭 Emperor Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 310,674 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 310,999 of the people** 🎭 Emperor Bamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,374 of the people** 🎭 Emperor Luan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,449 of the people** 🎭 Emperor Kaye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 311,824 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,249 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,299 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 312,574 of the people** 🎭 Empress Save of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 312,824 of the people** 🎭 Emperor Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,074 of the people** 🎭 Empress Rini of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,124 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,324 of the people** 🎭 Empress Koshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,399 of the people** 🎭 Emperor Elim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,474 of the people** 🎭 Emperor Kori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,649 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 313,949 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 314,474 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 314,649 of the people** 🎭 Empress Tenim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 314,874 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 314,924 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,149 of the people** 🎭 Empress Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,524 of the people** 🎭 Empress Harri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 316,624 of the people** 🎭 Empress Rashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,699 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 316,774 of the people** 🎭 Emperor Kael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 317,549 of the people** 🎭 Emperor Elmo of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 317,674 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 317,974 of the people** 🎭 Empress Yeko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 318,299 of the people** 🎭 Empress Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 318,699 of the people** 🎭 Emperor Koel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 319,074 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 319,149 of the people** 🎭 Empress Tenve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 319,574 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 319,924 of the people** 🎭 Empress Basa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 319,999 of the people** 🎭 Emperor Kaka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 320,249 of the people** 🎭 Empress Haros of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 320,874 of the people** 🎭 Emperor Balu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 321,299 of the people** 🎭 Empress Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 321,449 of the people** 🎭 Empress Veshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 321,649 of the people** 🎭 Empress Moim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 321,699 of the people** 🎭 Empress Dorel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 321,999 of the people** 🎭 Emperor Harmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,274 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,474 of the people** 🎭 Emperor Motu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,674 of the people** 🎭 Emperor Imtu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,749 of the people** 🎭 Empress Shehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,799 of the people** 🎭 Emperor Anka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 322,833 of the people** ⛏️ The crystal seams of the outer Stormreach are worked out, 24,569 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
-- **year 322,949 of the people** 🎭 Emperor Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 323,024 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 323,624 of the people** 🎭 Emperor Katen of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 323,774 of the people** 🎭 Empress Saan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 324,274 of the people** 🎭 Emperor Rika of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 324,599 of the people** 🎭 Emperor Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 324,849 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,074 of the people** 🎭 Empress Koye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,274 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,599 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 325,674 of the people** 🎭 Emperor Veko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 326,149 of the people** 🎭 Empress Sheri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 326,224 of the people** 🎭 Empress Baos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 326,724 of the people** 🎭 Empress Dorko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 326,824 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 326,899 of the people** 🎭 Empress Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 327,399 of the people** 🎭 Empress Moshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 327,474 of the people** 🎭 Emperor Tentu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,149 of the people** 🎭 Empress Lumo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,199 of the people** 🎭 Empress Move of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,249 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,399 of the people** 🎭 Emperor Veve of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 328,749 of the people** 🎭 Empress Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,824 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 328,949 of the people** 🎭 Emperor Niri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 329,674 of the people** 🎭 Empress Yera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 329,774 of the people** 🎭 Emperor Imsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 329,849 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 330,574 of the people** 🎭 Emperor Katu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 330,724 of the people** 🎭 Emperor Nitu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 330,774 of the people** 🎭 Empress Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 331,224 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 331,874 of the people** 🎭 Emperor Raye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 331,949 of the people** 🎭 Emperor Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,124 of the people** 🎭 Emperor Satu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,324 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,874 of the people** 🎭 Emperor Mori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,949 of the people** 🎭 Empress Yehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 332,999 of the people** 🎭 Empress Riba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,649 of the people** 🎭 Emperor Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,799 of the people** 🎭 Empress Luri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 333,949 of the people** 🎭 Empress Yemo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 334,199 of the people** 🎭 Empress Koten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 335,149 of the people** 🎭 Empress Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 335,299 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 335,874 of the people** 🎭 Emperor Harri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 336,174 of the people** 🎭 Emperor Tuni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 336,449 of the people** 🎭 Empress Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,024 of the people** 🎭 Emperor Koko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,149 of the people** 🎭 Emperor Kari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,274 of the people** 🎭 Empress Luel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,349 of the people** 🎭 Empress Imka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,499 of the people** 🎭 Empress Elka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,774 of the people** 🎭 Emperor Elhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 337,999 of the people** 🎭 Emperor Tenra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 338,049 of the people** 🎭 Empress Baim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 338,449 of the people** 🎭 Empress Saos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 338,874 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 338,949 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 339,099 of the people** 🎭 Empress Tenos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 339,224 of the people** 🎭 Emperor Sheten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 339,524 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,174 of the people** 🎭 Empress Harel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,474 of the people** 🎭 Empress Osye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,549 of the people** 🎭 Emperor Dorim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,724 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 340,924 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,074 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,499 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 341,849 of the people** 🎭 Empress Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,674 of the people** 🎭 Emperor Anni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,799 of the people** 🎭 Empress Dorshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 342,874 of the people** 🎭 Empress Kaan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 343,024 of the people** 🎭 Empress Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 343,874 of the people** 🎭 Emperor Dorsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 344,424 of the people** 🎭 Empress Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 344,549 of the people** 🎭 Empress Sador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 344,774 of the people** 🎭 Emperor Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 345,249 of the people** 🎭 Empress Yeba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 345,299 of the people** 🎭 Emperor Tulu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 345,449 of the people** 🎭 Empress Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 345,524 of the people** 🎭 Emperor Mosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 345,824 of the people** 🎭 Emperor Harel of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 345,974 of the people** 🎭 Emperor Tenan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 346,099 of the people** 🎭 Empress Tuos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 346,149 of the people** 🎭 Empress Veka of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 346,449 of the people** 🎭 Emperor Bael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 346,849 of the people** 🎭 Empress Anim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,049 of the people** 🎭 Empress Sashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,199 of the people** 🎭 Emperor Osni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,474 of the people** 🎭 Emperor Nian of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,799 of the people** 🎭 Emperor Rador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 347,874 of the people** 🎭 Emperor Sahar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,324 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,399 of the people** 🎭 Empress Raba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,699 of the people** 🎭 Empress Vean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 348,774 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,049 of the people** 🎭 Empress Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,099 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 349,924 of the people** 🎭 Empress Bani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 350,599 of the people** 🎭 Empress Sasa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 350,949 of the people** 🎭 Empress Imlu of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 351,024 of the people** 🎭 Empress Osko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 351,099 of the people** 🎭 Emperor Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 351,149 of the people** 🎭 Empress Kodor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 351,649 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,249 of the people** 🎭 Emperor Osve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,649 of the people** 🎭 Empress Sheka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,724 of the people** 🎭 Emperor Rian of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,899 of the people** 🎭 Emperor Imdor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,949 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 352,999 of the people** 🎭 Emperor Sheye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 353,099 of the people** 🎭 Empress Sako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 353,724 of the people** 🎭 Empress Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,074 of the people** 🎭 Emperor Harve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,299 of the people** 🎭 Emperor Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,449 of the people** 🎭 Empress Vetu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,699 of the people** 🎭 Empress Imko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 354,949 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
-- **year 355,374 of the people** 🎭 Empress Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,474 of the people** 🎭 Emperor Bari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,549 of the people** 🎭 Empress Ramo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,699 of the people** 🎭 Empress Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,824 of the people** 🎭 Empress Ossa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 355,899 of the people** 🎭 Emperor Tuni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 356,024 of the people** 🎭 Empress Raba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 356,174 of the people** 🎭 Emperor Shelu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
-- **year 356,324 of the people** 🎭 Empress Moos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,474 of the people** 🎭 Empress Anten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 300,729 of the people** ⛏️ The crystal seams of the Emberlands are worked out, 2,347 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 300,874 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 301,074 of the people** 🎭 Emperor Sheim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 301,318 of the people** ⛏️ The crystal seams of the southern Cradle are worked out, 2,936 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,531 of the people** ⛏️ The crystal seams of the northern Greatwood are worked out, 3,149 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,943 of the people** ⛏️ The crystal seams of the northern Cradle are worked out, 3,561 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 301,974 of the people** 🎭 Emperor Osri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,274 of the people** 🎭 Emperor Imve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,399 of the people** 🎭 Empress Moni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,474 of the people** 🎭 Emperor Elel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,649 of the people** 🎭 Empress Nisa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 302,770 of the people** ⛏️ The crystal seams of the southern Greatwood are worked out, 4,388 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 302,999 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,449 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,524 of the people** 🎭 Emperor Lura of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,599 of the people** 🎭 Emperor Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,649 of the people** 🎭 Emperor Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,874 of the people** 🎭 Empress Moten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 303,999 of the people** 🎭 Emperor Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,249 of the people** 🎭 Emperor Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,924 of the people** 🎭 Empress Kador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 304,974 of the people** 🎭 Emperor Osan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,049 of the people** 🎭 Emperor Sheos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,174 of the people** 🎭 Empress Rari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,249 of the people** 🎭 Emperor Tendor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,349 of the people** 🎭 Emperor Save of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,549 of the people** 🎭 Emperor Harlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,599 of the people** 🎭 Emperor Tuel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 305,674 of the people** 🎭 Emperor Dorve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,049 of the people** 🎭 Emperor Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,399 of the people** 🎭 Emperor Dordor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,649 of the people** 🎭 Empress Shesa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,874 of the people** 🎭 Empress Tenlu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 306,949 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 307,099 of the people** 🎭 Empress Veko of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 307,874 of the people** 🎭 Emperor Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 307,924 of the people** 🎭 Empress Riri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,224 of the people** 🎭 Emperor Bamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,549 of the people** 🎭 Emperor Luan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,624 of the people** 🎭 Emperor Kaye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 308,924 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,324 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,374 of the people** 🎭 Emperor Elve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 309,624 of the people** 🎭 Empress Save of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 309,849 of the people** 🎭 Emperor Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,074 of the people** 🎭 Empress Rini of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,124 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,324 of the people** 🎭 Empress Koshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,399 of the people** 🎭 Emperor Elim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,474 of the people** 🎭 Emperor Kori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,649 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 310,924 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,424 of the people** 🎭 Emperor Kosa of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 311,599 of the people** 🎭 Empress Tenim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 311,824 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 311,874 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 312,101 of the people** ⛏️ The crystal seams of the Stormreach are worked out, 13,719 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 312,874 of the people** 🎭 Empress Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,112 of the people** ⛏️ The crystal seams of the White Reach are worked out, 14,730 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 313,174 of the people** 🎭 Empress Harri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 313,274 of the people** 🎭 Empress Rashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,349 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 313,424 of the people** 🎭 Emperor Kael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,099 of the people** 🎭 Emperor Elmo of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 314,224 of the people** 🎭 Empress Raan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,499 of the people** 🎭 Empress Yeko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 314,799 of the people** 🎭 Empress Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,174 of the people** 🎭 Emperor Koel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,499 of the people** 🎭 Emperor Salu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,574 of the people** 🎭 Empress Tenve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 315,949 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,274 of the people** 🎭 Empress Basa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,349 of the people** 🎭 Emperor Kaka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 316,599 of the people** 🎭 Empress Haros of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,124 of the people** 🎭 Emperor Balu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,499 of the people** 🎭 Empress Sheko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,649 of the people** 🎭 Empress Veshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,824 of the people** 🎭 Empress Moim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 317,874 of the people** 🎭 Empress Dorel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,149 of the people** 🎭 Emperor Harmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,424 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,599 of the people** 🎭 Emperor Motu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,774 of the people** 🎭 Emperor Imtu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,849 of the people** 🎭 Empress Shehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 318,899 of the people** 🎭 Emperor Anka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,049 of the people** 🎭 Emperor Harye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,124 of the people** 🎭 Empress Anmo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,649 of the people** 🎭 Emperor Katen of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 319,749 of the people** 🎭 Empress Saan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,224 of the people** 🎭 Emperor Rika of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,549 of the people** 🎭 Emperor Kamo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,799 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 320,999 of the people** 🎭 Empress Koye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,174 of the people** 🎭 Empress Tenko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,499 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,574 of the people** 🎭 Emperor Veko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 321,999 of the people** 🎭 Empress Sheri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,074 of the people** 🎭 Empress Baos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,549 of the people** 🎭 Empress Dorko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,649 of the people** 🎭 Emperor Rishe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 322,724 of the people** 🎭 Empress Veri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,174 of the people** 🎭 Empress Moshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,249 of the people** 🎭 Emperor Tentu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,849 of the people** 🎭 Empress Lumo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,899 of the people** 🎭 Empress Move of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 323,949 of the people** 🎭 Empress Rios of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,023 of the people** ⛏️ The crystal seams of the outer Stormreach are worked out, 25,641 years after the first engine. Its machines stop, or go back to burning fuel. What the veins give day by day is only enough for trained hands
+- **year 324,099 of the people** 🎭 Emperor Veve of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 324,424 of the people** 🎭 Empress Yeve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,499 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 324,624 of the people** 🎭 Emperor Niri of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 325,199 of the people** 🎭 Empress Yera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,299 of the people** 🎭 Emperor Imsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 325,374 of the people** 🎭 Emperor Yeim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,049 of the people** 🎭 Emperor Katu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,199 of the people** 🎭 Emperor Nitu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,249 of the people** 🎭 Empress Tutu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 326,649 of the people** 🎭 Emperor Veni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,224 of the people** 🎭 Emperor Raye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,299 of the people** 🎭 Emperor Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,474 of the people** 🎭 Emperor Satu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 327,674 of the people** 🎭 Emperor Kashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,199 of the people** 🎭 Emperor Mori of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,274 of the people** 🎭 Empress Yehar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,324 of the people** 🎭 Empress Riba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 328,899 of the people** 🎭 Emperor Koos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,049 of the people** 🎭 Empress Luri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,199 of the people** 🎭 Empress Yemo of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 329,399 of the people** 🎭 Empress Koten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,199 of the people** 🎭 Empress Tenka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,349 of the people** 🎭 Emperor Kora of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 330,899 of the people** 🎭 Emperor Harri of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 331,199 of the people** 🎭 Emperor Tuni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 331,399 of the people** 🎭 Empress Elra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 331,899 of the people** 🎭 Emperor Koko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,024 of the people** 🎭 Emperor Kari of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,149 of the people** 🎭 Empress Luel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,224 of the people** 🎭 Empress Imka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,349 of the people** 🎭 Empress Elka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,599 of the people** 🎭 Emperor Elhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,799 of the people** 🎭 Emperor Tenra of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 332,849 of the people** 🎭 Empress Baim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,199 of the people** 🎭 Empress Saos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,599 of the people** 🎭 Empress Niba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,674 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,799 of the people** 🎭 Empress Tenos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 333,924 of the people** 🎭 Emperor Sheten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 334,199 of the people** 🎭 Emperor Anhar of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 334,799 of the people** 🎭 Empress Harel of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,074 of the people** 🎭 Empress Osye of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,149 of the people** 🎭 Emperor Dorim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,299 of the people** 🎭 Emperor Kako of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,499 of the people** 🎭 Emperor Ralu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,624 of the people** 🎭 Emperor Antu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 335,974 of the people** 🎭 Emperor Sara of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 336,274 of the people** 🎭 Empress Kave of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 336,999 of the people** 🎭 Emperor Anni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,124 of the people** 🎭 Empress Dorshe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,199 of the people** 🎭 Empress Kaan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 337,349 of the people** 🎭 Empress Oslu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,124 of the people** 🎭 Emperor Dorsa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,624 of the people** 🎭 Empress Vedor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,749 of the people** 🎭 Empress Sador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 338,949 of the people** 🎭 Emperor Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,349 of the people** 🎭 Empress Yeba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,399 of the people** 🎭 Emperor Tulu of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,549 of the people** 🎭 Empress Shera of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,624 of the people** 🎭 Emperor Mosa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 339,899 of the people** 🎭 Emperor Harel of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,024 of the people** 🎭 Emperor Tenan of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,149 of the people** 🎭 Empress Tuos of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,199 of the people** 🎭 Empress Veka of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 340,474 of the people** 🎭 Emperor Bael of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 340,824 of the people** 🎭 Empress Anim of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,024 of the people** 🎭 Empress Sashe of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,149 of the people** 🎭 Emperor Osni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,399 of the people** 🎭 Emperor Nian of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,699 of the people** 🎭 Emperor Rador of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 341,774 of the people** 🎭 Emperor Sahar of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 342,199 of the people** 🎭 Empress Nidor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,274 of the people** 🎭 Empress Raba of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,574 of the people** 🎭 Empress Vean of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,649 of the people** 🎭 Emperor Koni of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,924 of the people** 🎭 Empress Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 342,974 of the people** 🎭 Emperor Tenten of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 343,724 of the people** 🎭 Empress Bani of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,324 of the people** 🎭 Empress Sasa of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,624 of the people** 🎭 Empress Imlu of the empire centred on the Sunplains chooses to found schools to train the core, though the wiser course was to take a neighbour's land
+- **year 344,699 of the people** 🎭 Empress Osko of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,774 of the people** 🎭 Emperor Koka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 344,824 of the people** 🎭 Empress Kodor of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,249 of the people** 🎭 Empress Turi of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 345,849 of the people** 🎭 Emperor Osve of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
+- **year 346,149 of the people** 🎭 Empress Sheka of the empire centred on the Sunplains chooses to keep the peace and put the realm in order, though the wiser course was to take a neighbour's land
